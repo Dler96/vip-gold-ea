@@ -210,7 +210,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
 </div>
 <div class="band guides" id="guides">
   <h2 class="ch2">Guides</h2>
-  <div class="tabs" id="gtabs" role="tablist"><button type="button" data-p="calc" aria-pressed="true">Prop calculator</button><button type="button" data-p="notes" aria-pressed="false">Prop: steady or fast</button><button type="button" data-p="mil" aria-pressed="false">How to be a millionaire</button></div>
+  <div class="tabs" id="gtabs" role="tablist"><button type="button" data-p="calc" aria-pressed="true">Prop calculator</button><button type="button" data-p="notes" aria-pressed="false">Recommended prop settings</button><button type="button" data-p="mil" aria-pressed="false">How to be a millionaire</button></div>
 <div class="gpanel" id="gp-calc">
   <h3 class="gh">Prop challenge calculator</h3>
   <p class="note" style="margin:0 0 12px">Uses the profile, risk, period and date range above. Target and loss limits are measured on the account size; leave Current balance empty to start fresh, or enter your balance now (for example after a losing run) to see how far you are from the target and the floor.</p>
@@ -220,11 +220,11 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
   <div class="kpis" id="pkpis"></div>
 </div>
 <section class="gpanel notes" id="gp-notes" hidden>
-  <h3 class="gh">Steady or fast: what passed in the backtest</h3>
+  <h3 class="gh">Recommended settings for prop challenges</h3>
   <p class="note" style="margin:0 0 18px">Standard challenge: $100,000 account, +10% target, 10% max loss, 5% daily loss. Each setting was started on every one of 1,222 trading days from Jan 2022 to Sep 2026 (exact lots, EA rules). Risk is per engine, per trade. The risk you choose matters more than the profile.</p>
   <div class="ntwo">
     <div>
-      <h3>Steady: fewest failures</h3>
+      <h3>Safest: almost never fails</h3>
       <div class="scroll"><table class="nt">
         <thead><tr><th>Family</th><th>Risk</th><th>Passed</th><th>Failed</th><th>Typical time</th><th>Biggest drop</th></tr></thead>
         <tbody>
@@ -238,7 +238,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
       <p class="note">Family rows are averages of its profiles. At 0.05% per engine the Prop family never failed; doubling the risk roughly halves the time but about 1 in 8 challenges failed.</p>
     </div>
     <div>
-      <h3>Fast: under 25 days</h3>
+      <h3>Fastest: pass in under 25 days</h3>
       <div class="scroll"><table class="nt">
         <thead><tr><th>Setting</th><th>Risk</th><th>Passed</th><th>Failed</th><th>Typical time</th><th>Slowest quarter</th></tr></thead>
         <tbody>
