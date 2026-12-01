@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="VIP Gold EA: 28 backtested gold profiles for prop firms, gain and win rate, 2022-2026.">
+<meta name="description" content="VIP Gold EA: 28 backtested gold profiles for prop firms, gain and win rate, plus every Max and Prime profile, 2022-2026.">
 <title>VIP Gold EA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -89,7 +89,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
 <body>
 <div class="band">
   <h1>VIP Gold EA</h1>
-  <p class="sub">28 VIP profiles in three families: Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history, then pick any date range: the account starts fresh on the first day.</p>
+  <p class="sub">28 VIP profiles in three families (Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners), plus every single profile of the Max (P1–P19) and Prime (P1–P20) EAs. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history, then pick any date range: the account starts fresh on the first day.</p>
   <p class="sub" id="perNote" style="margin-top:6px"></p>
   <div class="tabs" id="tabs" role="group" aria-label="Ranking"></div>
   <form class="ctl" id="ctl" onsubmit="return false">
@@ -138,7 +138,7 @@ let D=null, setIx=0, rankIx=0, sel=new Set(), custom=false;
 const fmt=v=>(v<0?'−':'')+'$'+Math.round(Math.abs(v)).toLocaleString('en-US');
 const fk=v=>{const a=Math.abs(v),sg=v<0?'−':'+';return sg+'$'+(a>=1e9?(a/1e9).toFixed(2)+'B':a>=1e6?(a/1e6).toFixed(2)+'M':(a/1000).toFixed(a>=100000?0:1)+'k')};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function label(c){return c.length===1?'VIP '+c[0]:'Custom'}
+function label(c){return c.length!==1?'Custom':(/^(Max|Prime) /.test(c[0])?c[0]:'VIP '+c[0])}
 const cache=new Map();
 const CFG={bal:100000,risk:0.1,mode:'fixed',tg:10,ml:10,dl:5,mo:0,cur:0};
 function calc(names){
@@ -216,10 +216,10 @@ function kpis(){
   $('pkpis').innerHTML=PK.map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b>${k[2]?`<em>${esc(k[2])}</em>`:''}<span>${esc(k[3])}</span></div>`).join('');
   $('kpis').innerHTML=K.map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b>${k[2]?`<em>${esc(k[2])}</em>`:''}<span>${esc(k[3])}</span></div>`).join('');
   $('title').textContent=sel.size?label([...sel]):'No profiles selected';
-  const S=D.sets[setIx]; const P=D.profiles.find(p=>p.n===[...sel][0]); $('tag').textContent=(P?P.e:0)+' engines, each risking the amount you set';
+  const S=D.sets[setIx]; const P=D.profiles.find(p=>p.n===[...sel][0]); $('tag').textContent=(P&&P.e===1)?'single profile, risking the amount you set per trade':(P?P.e:0)+' engines, each risking the amount you set';
 }
 function list(){
-  const S=D.sets[setIx]; const hint={prop:'Prop 1-10: in Nov 2025 – Nov 2026, at $100k and 0.1% per engine, these never broke a 5% drop or a 2.5% day. Ranked by how often and how fast +10% is reached.',profit:'Gain 1-10: most year profit while the drop stayed under 5% (ranked at $100k, 0.1% per engine).',wr:'Win Rate 1-8: highest share of winning trades.'}[S.id];
+  const S=D.sets[setIx]; const hint={prop:'Prop 1-10: in Nov 2025 – Nov 2026, at $100k and 0.1% per engine, these never broke a 5% drop or a 2.5% day. Ranked by how often and how fast +10% is reached.',profit:'Gain 1-10: most year profit while the drop stayed under 5% (ranked at $100k, 0.1% per engine).',wr:'Win Rate 1-8: highest share of winning trades.',max:'Max P1 (safest) to P19 (highest gain): the single profiles of the Gold Profiles Max EA.',prime:'Prime P1 (safest) to P20 (highest gain): the single profiles of the Gold Profiles Prime EA. P1 and P2 trade the same as Max P1 and P2.'}[S.id];
   $('lhint').textContent=hint;
   $('list').innerHTML=S.combos.map((c,i)=>{const r=calc(c);const right=S.id==='prop'?`${r.med!=null?Math.round(r.med)+' days':'–'}<small>${fk(r.net)}</small>`:S.id==='wr'?`${(r.wins/r.n*100).toFixed(1)}%<small>${fk(r.net)}</small>`:`${fk(r.net)}<small>drop ${(r.pdd*100).toFixed(1)}%</small>`;
     return `<li><button data-i="${i}" aria-current="${!custom&&i===rankIx}"><span class="rk">${i+1}</span><span class="mx">${esc(label(c))}</span><span class="mv">${right}</span></button></li>`}).join('');
