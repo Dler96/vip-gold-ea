@@ -223,7 +223,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
     <p class="qhint">✎ Change these to see your own numbers</p>
     <form class="ctl qctl" id="ctl" onsubmit="return false">
       <div class="qf"><label>Account size<span class="in">$<input id="iBal" type="number" inputmode="decimal" min="100" step="any" value="100000"></span></label></div>
-      <div class="qf"><label>Risk per trade (each engine)<span class="in"><input id="iRisk" type="number" inputmode="decimal" min="0.01" max="10" step="any" value="0.1">%</span></label>
+      <div class="qf"><label>Risk per trade (each engine)<span class="in"><input id="iRisk" type="number" inputmode="decimal" min="0.01" max="10" step="any" value="1">%</span></label>
       <div class="pre" id="pre" role="group" aria-label="Risk presets"><button type="button" data-r="0.05">0.05%</button><button type="button" data-r="0.1">0.1%</button><button type="button" data-r="0.25">0.25%</button><button type="button" data-r="0.5">0.5%</button><button type="button" data-r="1">1%</button></div></div>
       <div class="qf"><span class="qlab">Lot size</span>
       <div class="seg" role="group" aria-label="Sizing"><button type="button" id="mFix" aria-pressed="true">Fixed</button><button type="button" id="mCmp" aria-pressed="false">Compounding</button></div></div>
@@ -335,7 +335,7 @@ const fk=v=>{const a=Math.abs(v),sg=v<0?'−':'+';return sg+'$'+(a>=1e9?(a/1e9).
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function label(c){return c.length!==1?'Custom':(/^(Max|Prime) /.test(c[0])?c[0]:'VIP '+c[0])}
 const cache=new Map();
-const CFG={bal:100000,risk:0.1,mode:'fixed',tg:10,ml:10,dl:5,mo:0,cur:0};
+const CFG={bal:100000,risk:1,mode:'fixed',tg:10,ml:10,dl:5,mo:0,cur:0};
 function calc(names){
   const BASE=CFG.bal, key=PER+'#'+OFF+'#'+ND+'#'+[...names].sort().join('|')+'#'+BASE+'#'+CFG.risk+'#'+CFG.mode+'#'+CFG.tg+'#'+CFG.ml+'#'+CFG.dl+'#'+CFG.mo+'#'+CFG.cur; if(cache.has(key))return cache.get(key);
   const T=[]; for(const p of D.profiles){ if(!names.includes(p.n))continue; const lo=OFF, hi=OFF+ND*1440; if(p.t){for(const t of p.t) if(t[0]>=lo&&t[1]<hi) T.push([t[0]-OFF,t[1]-OFF,t[2],t[3],t[4],t[5]])} else {for(const id of p.ids) for(const t of D.engines[id]) if(t[0]>=lo&&t[0]+t[1]<hi) T.push([t[0]-OFF,t[0]+t[1]-OFF,t[2],t[3],t[4],t[5]])} }
