@@ -50,6 +50,17 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .rng{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end;width:100%}
 .rng label{display:flex;flex-direction:column;font-size:13.5px;font-weight:600;color:var(--mut);gap:4px}
 .rng input{font:600 16px Manrope,sans-serif;padding:8px 10px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink);min-height:42px}
+.notes{border-top:1px solid var(--line)}
+.notes h2{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
+.notes h3{font-size:17px;margin:0 0 10px;font-weight:800}
+.ntwo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.nt{width:100%;border-collapse:collapse;font-size:14.5px;font-variant-numeric:tabular-nums}
+.nt th{text-align:left;font-size:12.5px;font-weight:700;color:var(--mut);padding:8px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.nt td{padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.nt td:first-child{font-weight:700}
+.nt tr.hl td{background:color-mix(in srgb,var(--y) 22%,transparent)}
+.nt td.g{color:var(--grn);font-weight:700}.nt td.r{color:var(--red);font-weight:700}
+@media(max-width:860px){.ntwo{grid-template-columns:minmax(0,1fr)}}
 .prop{border-top:1px solid var(--line)}
 .prop h2{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
 #iCur{width:9em}
@@ -149,6 +160,41 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
   </form>
   <div class="kpis" id="pkpis"></div>
 </div>
+<section class="band notes">
+  <h2>Prop notes: steady or fast</h2>
+  <p class="note" style="margin:0 0 18px">Standard challenge: $100,000 account, +10% target, 10% max loss, 5% daily loss. Each setting was started on every one of 1,222 trading days from Jan 2022 to Sep 2026 (exact lots, EA rules). Risk is per engine, per trade. The risk you choose matters more than the profile.</p>
+  <div class="ntwo">
+    <div>
+      <h3>Steady: fewest failures</h3>
+      <div class="scroll"><table class="nt">
+        <thead><tr><th>Family</th><th>Risk</th><th>Passed</th><th>Failed</th><th>Typical time</th><th>Biggest drop</th></tr></thead>
+        <tbody>
+          <tr class="hl"><td>Prop</td><td>0.05%</td><td>95%</td><td class="g">0%</td><td>~110 days</td><td>−7.5%</td></tr>
+          <tr><td>Gain</td><td>0.05%</td><td>96%</td><td>0.2%</td><td>~92 days</td><td>−9.0%</td></tr>
+          <tr><td>Prop</td><td>0.1%</td><td>85%</td><td class="r">12%</td><td>~45 days</td><td>−14.6%</td></tr>
+          <tr><td>Gain</td><td>0.1%</td><td>84%</td><td class="r">15%</td><td>~40 days</td><td>−17.2%</td></tr>
+          <tr><td>Win Rate</td><td>0.1%</td><td>91%</td><td class="g">0%</td><td>~176 days</td><td>−5.0%</td></tr>
+          <tr class="hl"><td>Win Rate 8</td><td>0.1%</td><td>96%</td><td class="g">0%</td><td>~99 days</td><td>−7.6%</td></tr>
+        </tbody></table></div>
+      <p class="note">Family rows are averages of its profiles. At 0.05% per engine the Prop family never failed; doubling the risk roughly halves the time but about 1 in 8 challenges failed.</p>
+    </div>
+    <div>
+      <h3>Fast: under 25 days</h3>
+      <div class="scroll"><table class="nt">
+        <thead><tr><th>Setting</th><th>Risk</th><th>Passed</th><th>Failed</th><th>Typical time</th><th>Slowest quarter</th></tr></thead>
+        <tbody>
+          <tr class="hl"><td>VIP Prop 1</td><td>0.2%</td><td>80%</td><td class="r">20%</td><td>22 days</td><td>51 days</td></tr>
+          <tr><td>Prime P11</td><td>1.0%</td><td>77%</td><td class="r">23%</td><td>24 days</td><td>55 days</td></tr>
+          <tr><td>VIP Win Rate 7</td><td>0.5%</td><td>77%</td><td class="r">23%</td><td>22 days</td><td>49 days</td></tr>
+          <tr><td>VIP Win Rate 8</td><td>0.4%</td><td>77%</td><td class="r">23%</td><td>23 days</td><td>50 days</td></tr>
+          <tr><td>VIP Gain 9 / Gain 1</td><td>0.2%</td><td>76%</td><td class="r">24%</td><td>22 days</td><td>49–50 days</td></tr>
+          <tr><td>VIP Win Rate 8</td><td>0.5%</td><td>76%</td><td class="r">24%</td><td>19 days</td><td>42 days</td></tr>
+        </tbody></table></div>
+      <p class="note">The fastest settings with the fewest failures out of 603 tested. Under 25 days, about 1 challenge in 5 still failed.</p>
+    </div>
+  </div>
+  <p class="note">Backtest results, not a promise of future results and not financial advice. Try any row yourself: pick the profile and risk above, then set the Prop challenge rules.</p>
+</section>
 <div class="band build">
 <p class="note" style="margin:0">Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Max open trades: a new trade is skipped while that many trades of the profile are already open (blank = unlimited, as tested). Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
 </div>
