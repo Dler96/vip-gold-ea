@@ -127,6 +127,18 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .bar{display:block;height:6px;border-radius:9px;background:var(--line);margin:6px 0 4px;overflow:hidden}.bar span{display:block;height:100%;background:var(--grn);border-radius:9px}
 .dots{display:flex;flex-wrap:wrap;gap:3px;margin:6px 0 2px}.dots i{width:9px;height:9px;border-radius:50%;display:block}.dots i.up{background:var(--grn)}.dots i.dn{background:var(--red)}
 @media(max-width:600px){.pn #nxt span:first-child{max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+.chead{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gbtn{font:700 14px Manrope,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #d8b25c;background:transparent;color:#b0842f;cursor:pointer}
+.tip{position:absolute;z-index:50;max-width:290px;padding:14px 16px 12px;border-radius:14px;background:#1a150b;color:#f3ead2;border:1px solid #d8b25c;box-shadow:0 14px 36px rgba(0,0,0,.35);font-size:14.5px;line-height:1.45;animation:tipin .25s ease-out}
+.tip b{display:block;color:#f0d98f;font-size:15.5px;margin-bottom:4px}
+.tip .ta{position:absolute;width:14px;height:14px;background:#1a150b;border-left:1px solid #d8b25c;border-top:1px solid #d8b25c;transform:rotate(45deg);top:-8px;left:24px}
+.tip .tb{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:10px}
+.tip .tb span{font-size:12.5px;color:#b9ae94}
+.tip button{font:700 13.5px Manrope,sans-serif;min-height:36px;padding:0 14px;border-radius:999px;cursor:pointer}
+.tip .tn{background:linear-gradient(100deg,#f3dc9a,#d8b25c);color:#1a1408;border:0}
+.tip .ts{background:transparent;color:#b9ae94;border:0;padding:0 6px}
+.tipfocus{outline:3px solid #d8b25c;outline-offset:4px;border-radius:12px}
+@keyframes tipin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .nthree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .nthree h3 span{font-weight:600;color:var(--mut);font-size:13.5px}
 .steps{margin:22px 0 0;padding-left:20px;max-width:90ch}
@@ -221,13 +233,13 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
   <p class="gfine">Past backtest results, not a promise and not financial advice.</p>
 </section>
 <div class="band calc" id="calc">
-  <h2 class="ch2">Calculator</h2>
-  <div class="tabs" id="tabs" role="group" aria-label="Profile family"></div>
+  <div class="chead"><h2 class="ch2">Calculator</h2><button type="button" class="gbtn" id="gOpen">? Guide</button></div>
+  <div class="tabs" id="tabs" role="group" aria-label="Profile family" data-tip="tip-tabs"></div>
   <div class="quick" id="ctlq">
     <p class="qhint">✎ Change these to see your own numbers</p>
     <form class="ctl qctl" id="ctl" onsubmit="return false">
       <div class="qf"><label>Account size<span class="in">$<input id="iBal" type="number" inputmode="decimal" min="100" step="any" value="100000"></span></label></div>
-      <div class="qf"><label>Risk per trade (each engine)<span class="in"><input id="iRisk" type="number" inputmode="decimal" min="0.01" max="10" step="any" value="1">%</span></label>
+      <div class="qf"><label>Risk per trade (each engine)<span class="in"><input id="iRisk" type="number" inputmode="decimal" min="0.01" max="10" step="any" value="0.1">%</span></label>
       <div class="pre" id="pre" role="group" aria-label="Risk presets"><button type="button" data-r="0.05">0.05%</button><button type="button" data-r="0.1">0.1%</button><button type="button" data-r="0.25">0.25%</button><button type="button" data-r="0.5">0.5%</button><button type="button" data-r="1">1%</button></div></div>
       <div class="qf"><span class="qlab">Lot size</span>
       <div class="seg" role="group" aria-label="Sizing"><button type="button" id="mFix" aria-pressed="true">Fixed</button><button type="button" id="mCmp" aria-pressed="false">Compounding</button></div></div>
@@ -333,13 +345,13 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
 const $=id=>document.getElementById(id);
 let ND=366, NH=ND*24, Y0=Date.UTC(2025,10,12), LONG=false, PER='y1', Y0B=Y0, NDB=366, OFF=0; const DATA={};
 const ymd=t=>new Date(t).toISOString().slice(0,10); const nice=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
-let D=null, setIx=0, rankIx=0, sel=new Set(), custom=false;
+let D=null, setIx=1, rankIx=0, sel=new Set(), custom=false;
 const fmt=v=>(v<0?'−':'')+'$'+Math.round(Math.abs(v)).toLocaleString('en-US');
 const fk=v=>{const a=Math.abs(v),sg=v<0?'−':'+';return sg+'$'+(a>=1e9?(a/1e9).toFixed(2)+'B':a>=1e6?(a/1e6).toFixed(2)+'M':(a/1000).toFixed(a>=100000?0:1)+'k')};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function label(c){return c.length!==1?'Custom':(/^(Max|Prime) /.test(c[0])?c[0]:'VIP '+c[0])}
 const cache=new Map();
-const CFG={bal:100000,risk:1,mode:'fixed',tg:10,ml:10,dl:5,mo:0,cur:0};
+const CFG={bal:100000,risk:0.1,mode:'comp',tg:10,ml:10,dl:5,mo:0,cur:0};
 function calc(names){
   const BASE=CFG.bal, key=PER+'#'+OFF+'#'+ND+'#'+[...names].sort().join('|')+'#'+BASE+'#'+CFG.risk+'#'+CFG.mode+'#'+CFG.tg+'#'+CFG.ml+'#'+CFG.dl+'#'+CFG.mo+'#'+CFG.cur; if(cache.has(key))return cache.get(key);
   const T=[]; for(const p of D.profiles){ if(!names.includes(p.n))continue; const lo=OFF, hi=OFF+ND*1440; if(p.t){for(const t of p.t) if(t[0]>=lo&&t[1]<hi) T.push([t[0]-OFF,t[1]-OFF,t[2],t[3],t[4],t[5]])} else {for(const id of p.ids) for(const t of D.engines[id]) if(t[0]>=lo&&t[0]+t[1]<hi) T.push([t[0]-OFF,t[0]+t[1]-OFF,t[2],t[3],t[4],t[5]])} }
@@ -479,6 +491,30 @@ function pnBar(){const S=D&&D.sets[setIx];if(!S||custom){$('nxt').hidden=true;$(
 $('nxt').onclick=()=>{const n=D.sets[setIx].combos.length;pick(setIx,(rankIx+1)%n)};
 $('prv').onclick=()=>{const n=D.sets[setIx].combos.length;pick(setIx,(rankIx-1+n)%n)};
 document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')$('nxt').click();if(e.key==='ArrowLeft')$('prv').click()});
+//--- guide balloons (first visit; replay with "? Guide")
+const TIPS=[
+ {el:()=>$('tabs'),t:'Pick a family',d:'Prop = prop-firm challenges, Gain = most profit, Win Rate = most winning trades. Max and Prime = single profiles.'},
+ {el:()=>$('ctlq'),t:'Change your money and risk',d:'Type your account size, pick a risk per trade, Fixed or Compounding, and the test period. Everything updates instantly.'},
+ {el:()=>$('list'),t:'Tap any profile',d:'Each row is one setup. The numbers on the right show its result with your settings.'},
+ {el:()=>$('nxt'),t:'See the next one',d:'Step through every profile with Next (or the arrow keys) and compare.'}];
+let tipI=-1,tipEl=null;
+function tipClose(done){if(tipEl)tipEl.remove();tipEl=null;document.querySelectorAll('.tipfocus').forEach(x=>x.classList.remove('tipfocus'));tipI=-1;if(done){try{localStorage.setItem('vipGuide','1')}catch(e){}}}
+function tipShow(i){tipClose(false);const T=TIPS[i],t=T.el();if(!t){return}tipI=i;t.classList.add('tipfocus');t.scrollIntoView({block:'center',behavior:'smooth'});
+  const d=document.createElement('div');d.className='tip';d.setAttribute('role','dialog');
+  const b=document.createElement('b');b.textContent=T.t;const p=document.createElement('div');p.textContent=T.d;const ar=document.createElement('i');ar.className='ta';
+  const bar=document.createElement('div');bar.className='tb';const st=document.createElement('span');st.textContent=(i+1)+' of '+TIPS.length;
+  const sk=document.createElement('button');sk.type='button';sk.className='ts';sk.textContent='Skip';sk.onclick=()=>tipClose(true);
+  const nx=document.createElement('button');nx.type='button';nx.className='tn';nx.textContent=i<TIPS.length-1?'Next':'Got it';nx.onclick=()=>i<TIPS.length-1?tipShow(i+1):tipClose(true);
+  const g=document.createElement('div');g.append(sk,nx);bar.append(st,g);d.append(ar,b,p,bar);document.body.appendChild(d);tipEl=d;
+  const place=()=>{if(!tipEl)return;const r=t.getBoundingClientRect(),W=document.documentElement.clientWidth,w=Math.min(290,W-32);d.style.maxWidth=w+'px';
+    let x=r.left+window.scrollX+Math.min(24,r.width/2)-20;x=Math.max(16,Math.min(x,W-w-16));d.style.left=x+'px';d.style.top=(r.bottom+window.scrollY+14)+'px';
+    ar.style.left=Math.max(12,Math.min(r.left+window.scrollX+Math.min(24,r.width/2)-x-7,w-30))+'px'};
+  place();setTimeout(place,450)}
+window.addEventListener('resize',()=>{if(tipI>=0)tipShow(tipI)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tipI>=0)tipClose(true)});
+$('gOpen').onclick=()=>tipShow(0);
+function tipAuto(){let seen=false;try{seen=localStorage.getItem('vipGuide')==='1'}catch(e){}if(seen||!('IntersectionObserver' in window))return;
+  const io=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)){io.disconnect();setTimeout(()=>{if(tipI<0&&D)tipShow(0)},600)}},{threshold:0.25});io.observe($('calc'))}
 const ro=new ResizeObserver(()=>draw()); ['fBal','fDD','fMo'].forEach(id=>ro.observe($(id)));
 const NOTE={y1:'Nov 2025 – Nov 2026: broker ticks, the year the 28 profiles were ranked on, exact lot sizes including the 0.01 minimum.',
  y5:'Jan 2022 – Nov 2026: Dukascopy ticks with the EA\'s default settings (daily trend guard + safety mode). 2022 – Oct 2025 was not used to pick the profiles, so it is the fairer test. Exact lot sizes, including the 0.01 minimum.'};
@@ -499,7 +535,8 @@ $('yrs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)se
 const rd=()=>{const a=Date.parse($('dFrom').value),b=Date.parse($('dTo').value);if(!isNaN(a)&&!isNaN(b))setRange(a,b)};
 $('dFrom').addEventListener('change',rd);$('dTo').addEventListener('change',rd);
 $('pY1').onclick=()=>setPer('y1');$('pY5').onclick=()=>setPer('y5');
-setPer('y1');
+setPer('y5');
+tipAuto();
 }
 </script>
 
