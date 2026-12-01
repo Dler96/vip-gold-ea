@@ -159,6 +159,7 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .mv{font-weight:700;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .mv small{display:block;font-weight:500;color:var(--mut);font-size:12.5px;text-align:right}
 .lhint{color:var(--mut);font-size:13.5px;margin:0 0 8px}
+.lh>summary{cursor:pointer;font-weight:700;color:#b0842f;list-style:none}.lh>summary::-webkit-details-marker{display:none}.lh p{margin:6px 0 0}
 .wchip{display:block;margin-top:8px;padding:8px 10px;border-radius:8px;border:1px solid var(--red);background:color-mix(in srgb,var(--red) 12%,transparent);color:var(--ink);font-weight:700;font-size:13.5px}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;align-items:flex-end;margin-bottom:14px}
 .head h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;letter-spacing:-.02em;margin:0;font-weight:800}
@@ -424,7 +425,9 @@ function kpis(){
 }
 function list(){
   const S=D.sets[setIx]; const hint={prop:'Prop 1-10: in Nov 2025 – Nov 2026, at $100k and 0.1% per engine, these never broke a 5% drop or a 2.5% day. Ranked by how often and how fast +10% is reached.',profit:'Gain 1-10: most year profit while the drop stayed under 5% (ranked at $100k, 0.1% per engine).',wr:'Win Rate 1-8: highest share of winning trades.',max:'Max P1 (safest) to P19 (highest gain): the single profiles of the Gold Profiles Max EA.',prime:'Prime P1 (safest) to P20 (highest gain): the single profiles of the Gold Profiles Prime EA. P1 and P2 trade the same as Max P1 and P2.'}[S.id];
-  $('lhint').textContent=hint; if((S.id==='prop'||S.id==='profit')&&CFG.risk!==0.1){const w=document.createElement('span');w.className='wchip';w.textContent='⚠ These were ranked at 0.1% per engine. You are at '+CFG.risk+'%, so drops are bigger than described. Check the Worst drop card.';$('lhint').appendChild(w)}
+  { const op=$('lhint').querySelector('details')?.open; const dt=document.createElement('details'); dt.className='lh'; if(op)dt.open=true; const sm=document.createElement('summary'); sm.textContent='How these are ranked ⓘ'; const tx=document.createElement('p'); tx.textContent=hint; dt.append(sm,tx);
+    if((S.id==='prop'||S.id==='profit')&&CFG.risk!==0.1){const w=document.createElement('span');w.className='wchip';w.textContent='⚠ Ranked at 0.1% per engine. You are at '+CFG.risk+'%, so drops are bigger. Check the Worst drop card.';dt.appendChild(w)}
+    $('lhint').replaceChildren(dt) }
   $('list').innerHTML=S.combos.map((c,i)=>{const r=calc(c);const right=S.id==='prop'?`${r.med!=null?Math.round(r.med)+' days':'–'}<small>${fk(r.net)}</small>`:S.id==='wr'?`${(r.wins/r.n*100).toFixed(1)}%<small>${fk(r.net)}</small>`:`${fk(r.net)}<small>drop ${(r.pdd*100).toFixed(1)}%</small>`;
     return `<li><button data-i="${i}" aria-current="${!custom&&i===rankIx}"><span class="rk">${i+1}</span><span class="mx">${esc(label(c))}</span><span class="mv">${right}</span></button></li>`}).join('');
 }
