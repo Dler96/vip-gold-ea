@@ -50,6 +50,12 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .rng{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end;width:100%}
 .rng label{display:flex;flex-direction:column;font-size:13.5px;font-weight:600;color:var(--mut);gap:4px}
 .rng input{font:600 16px Manrope,sans-serif;padding:8px 10px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink);min-height:42px}
+.nthree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.nthree h3 span{font-weight:600;color:var(--mut);font-size:13.5px}
+.steps{margin:22px 0 0;padding-left:20px;max-width:90ch}
+.steps li{margin:6px 0}
+.disc{margin-top:20px;padding:14px 16px;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:8px;background:var(--panel);font-size:14px;line-height:1.55;max-width:100ch}
+@media(max-width:1000px){.nthree{grid-template-columns:minmax(0,1fr)}}
 .notes{border-top:1px solid var(--line)}
 .notes h2{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
 .notes h3{font-size:17px;margin:0 0 10px;font-weight:800}
@@ -195,6 +201,21 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
   </div>
   <p class="note">Backtest results, not a promise of future results and not financial advice. Try any row yourself: pick the profile and risk above, then set the Prop challenge rules.</p>
 </section>
+<section class="band notes mil">
+  <h2>How to be a millionaire</h2>
+  <p class="note" style="margin:0 0 14px">What it took in the backtest to turn $100,000 into a million or more while keeping the biggest drop under a limit. Every top result uses <b>compounding</b>: the risk per trade is a % of the balance at that moment, so lots grow as the account grows. Tested: every VIP, Max and Prime profile at 0.05% to 1% risk per engine, fixed and compounding.</p>
+  <div class="seg" role="group" aria-label="Millionaire period" style="margin-bottom:16px"><button type="button" id="mY5" aria-pressed="true">Jan 2022 – Nov 2026 (fairer test)</button><button type="button" id="mY1" aria-pressed="false">Nov 2025 – Nov 2026 (picking year)</button></div>
+  <div class="nthree" id="milT"></div>
+  <ol class="steps">
+    <li><b>Pick the drop you can live with.</b> 10%, 15% or 20% of the balance at the time. That limit decides everything else.</li>
+    <li><b>Set the profile and risk from the table</b> and choose <b>Compounding</b> in the EA ("Compound every trade").</li>
+    <li><b>Leave it for years, not weeks.</b> On 2022 – 2026 the growth came mostly in 2024 – 2025; 2022 – 2023 were slow with the deepest drops.</li>
+    <li><b>Check it on this page first:</b> select the profile above, set the risk, switch to Compounding and pick your date range.</li>
+  </ol>
+  <div class="disc">
+    <b>Not financial advice.</b> These are backtest results on historical tick data, not live trading and not a promise of future results. The profiles were chosen using the same history, so real results will very likely be lower. Compounding to millions needs very large lot sizes that brokers limit and prop firms do not allow, and slippage grows with size. Drops are measured on closed trades; floating losses can make real drops deeper. Trading gold with leverage can lose more than you expect, including your whole deposit. Only trade money you can afford to lose, test on a demo first, and get independent advice if you are unsure.
+  </div>
+</section>
 <div class="band build">
 <p class="note" style="margin:0">Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Max open trades: a new trade is skipped while that many trades of the profile are already open (blank = unlimited, as tested). Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
 </div>
@@ -316,6 +337,12 @@ setRules();$('iRisk').addEventListener('input',setCfg);
 $('pre').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('iRisk').value=b.dataset.r;setCfg()}});
 $('mFix').onclick=()=>{CFG.mode='fixed';setCfg()};$('mCmp').onclick=()=>{CFG.mode='comp';setCfg()};
 setCfg();
+const MIL={"y5_10":[["Max P2",0.5,"compound",611895,9.0],["VIP Gain 4",0.05,"compound",596632,8.9],["VIP Gain 2",0.05,"compound",595237,9.5],["VIP Gain 5",0.05,"compound",592071,9.4],["VIP Win Rate 6",0.15,"compound",589310,9.7],["VIP Gain 1",0.05,"compound",573875,9.3]],"y5_15":[["Max P2",0.75,"compound",1459937,13.7],["Prime P12",0.4,"compound",1393974,14.8],["VIP Win Rate 7",0.2,"compound",1264731,14.6],["Prime P4",0.5,"compound",1213175,14.2],["VIP Win Rate 4",0.4,"compound",1179977,14.0],["VIP Win Rate 5",0.25,"compound",1165574,14.1]],"y5_20":[["VIP Gain 9",0.1,"compound",4256918,20.0],["VIP Prop 2",0.1,"compound",3590119,17.5],["VIP Prop 3",0.1,"compound",3322875,18.5],["Max P2",1.0,"compound",3271842,18.1],["Max P14",0.75,"compound",3235897,19.2],["VIP Prop 1",0.1,"compound",2980495,16.8]],"y1_10":[["VIP Prop 8",0.25,"compound",1743968,10.0],["VIP Gain 5",0.2,"compound",1737172,10.0],["VIP Gain 2",0.2,"compound",1734118,9.9],["VIP Gain 4",0.2,"compound",1732871,9.9],["VIP Prop 7",0.25,"compound",1715568,9.9],["VIP Gain 1",0.2,"compound",1627601,9.8]],"y1_15":[["VIP Gain 2",0.3,"compound",6356544,14.9],["VIP Gain 5",0.3,"compound",6217550,14.9],["VIP Gain 4",0.3,"compound",6154329,14.6],["VIP Gain 1",0.3,"compound",5884658,14.4],["VIP Gain 3",0.3,"compound",5817161,14.3],["VIP Gain 7",0.3,"compound",5681237,14.5]],"y1_20":[["VIP Gain 2",0.4,"compound",20482734,19.6],["VIP Gain 5",0.4,"compound",20298419,19.7],["VIP Gain 4",0.4,"compound",20238414,19.6],["VIP Prop 8",0.5,"compound",20030308,19.9],["VIP Prop 7",0.5,"compound",19319864,20.0],["VIP Gain 1",0.4,"compound",18540158,19.1]]};
+function milRender(p){$('mY5').setAttribute('aria-pressed',String(p==='y5'));$('mY1').setAttribute('aria-pressed',String(p==='y1'));
+  const fm=v=>v>=1e6?'$'+(v/1e6).toFixed(2)+'M':'$'+Math.round(v/1e3)+'k';
+  $('milT').innerHTML=[10,15,20].map(c=>{const rows=MIL[p+'_'+c]||[];return `<div><h3>Drop ${c}% or less <span>· top ${rows.length}</span></h3><div class="scroll"><table class="nt"><thead><tr><th>Setup</th><th>Risk</th><th>Final</th><th>Drop</th></tr></thead><tbody>`+
+    rows.map((r,i)=>`<tr${i===0?' class="hl"':''}><td>${esc(r[0])}</td><td>${r[1]}%</td><td>${fm(r[3])}</td><td>−${r[4]}%</td></tr>`).join('')+`</tbody></table></div></div>`}).join('')}
+$('mY5').onclick=()=>milRender('y5');$('mY1').onclick=()=>milRender('y1');milRender('y5');
 const ro=new ResizeObserver(()=>draw()); ['fBal','fDD','fMo'].forEach(id=>ro.observe($(id)));
 const NOTE={y1:'Nov 2025 – Nov 2026: broker ticks, the year the 28 profiles were ranked on, exact lot sizes including the 0.01 minimum.',
  y5:'Jan 2022 – Nov 2026: Dukascopy ticks with the EA\'s default settings (daily trend guard + safety mode). 2022 – Oct 2025 was not used to pick the profiles, so it is the fairer test. Exact lot sizes, including the 0.01 minimum.'};
