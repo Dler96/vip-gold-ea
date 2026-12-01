@@ -38,6 +38,9 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .rng{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end;width:100%}
 .rng label{display:flex;flex-direction:column;font-size:13.5px;font-weight:600;color:var(--mut);gap:4px}
 .rng input{font:600 16px Manrope,sans-serif;padding:8px 10px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink);min-height:42px}
+.prop{border-top:1px solid var(--line)}
+.prop h2{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
+#iCur{width:9em}
 .warn{min-height:1.2em;margin:0 0 14px;font-size:13.5px;color:var(--red)}
 .grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);grid-template-areas:"list main";gap:28px;align-items:start}
 .list{grid-area:list}.main{grid-area:main}
@@ -94,7 +97,6 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
     <label>Risk per engine, per trade<span class="in"><input id="iRisk" type="number" inputmode="decimal" min="0.01" max="10" step="any" value="0.1">%</span></label>
     <div class="pre" id="pre" role="group" aria-label="Risk presets"><button type="button" data-r="0.05">0.05%</button><button type="button" data-r="0.1">0.1%</button><button type="button" data-r="0.25">0.25%</button><button type="button" data-r="0.5">0.5%</button><button type="button" data-r="1">1%</button></div>
     <div class="seg" role="group" aria-label="Period"><button type="button" id="pY1" aria-pressed="true">Nov 2025 – Nov 2026</button><button type="button" id="pY5" aria-pressed="false">2022 – 2026</button></div>
-    <div class="rng"><label>Target<span class="in"><input id="iTg" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Max loss<span class="in"><input id="iMl" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Daily loss<span class="in"><input id="iDl" type="number" inputmode="decimal" min="0.5" max="100" step="any" value="5">%</span></label><div class="pre" id="prp" role="group" aria-label="Prop rules"><button type="button" data-p="10,10,5">10 / 10 / 5</button><button type="button" data-p="8,10,5">8 / 10 / 5</button><button type="button" data-p="5,10,5">5 / 10 / 5</button><button type="button" data-p="6,6,3">6 / 6 / 3</button></div></div>
     <div class="rng"><label>Max open trades<span class="in"><input id="iMo" type="number" inputmode="numeric" min="0" step="1" placeholder="unlimited" value=""></span></label><div class="pre" id="mos" role="group" aria-label="Max open presets"><button type="button" data-m="0">Unlimited</button><button type="button" data-m="5">5</button><button type="button" data-m="10">10</button><button type="button" data-m="20">20</button><button type="button" data-m="50">50</button></div></div>
     <div class="rng"><label>From<input id="dFrom" type="date"></label><label>To<input id="dTo" type="date"></label><div class="pre" id="yrs" role="group" aria-label="Quick ranges"></div></div>
     <div class="seg" role="group" aria-label="Sizing"><button type="button" id="mFix" aria-pressed="true">Fixed</button><button type="button" id="mCmp" aria-pressed="false">Compounding</button></div>
@@ -115,6 +117,14 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
   </div>
 </div>
 
+<div class="band prop">
+  <h2>Prop challenge</h2>
+  <p class="note" style="margin:0 0 12px">Uses the profile, risk, period and date range above. Target and loss limits are measured on the account size; leave Current balance empty to start fresh, or enter your balance now (for example after a losing run) to see how far you are from the target and the floor.</p>
+  <form class="ctl" onsubmit="return false">
+    <div class="rng"><label>Current balance<span class="in">$<input id="iCur" type="number" inputmode="decimal" min="0" step="any" placeholder="= account size" value=""></span></label><label>Target<span class="in"><input id="iTg" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Max loss<span class="in"><input id="iMl" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Daily loss<span class="in"><input id="iDl" type="number" inputmode="decimal" min="0.5" max="100" step="any" value="5">%</span></label><div class="pre" id="prp" role="group" aria-label="Prop rules"><button type="button" data-p="10,10,5">10 / 10 / 5</button><button type="button" data-p="8,10,5">8 / 10 / 5</button><button type="button" data-p="5,10,5">5 / 10 / 5</button><button type="button" data-p="6,6,3">6 / 6 / 3</button></div></div>
+  </form>
+  <div class="kpis" id="pkpis"></div>
+</div>
 <div class="band build">
 <p class="note" style="margin:0">Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Max open trades: a new trade is skipped while that many trades of the profile are already open (blank = unlimited, as tested). Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
 </div>
@@ -130,35 +140,34 @@ const fk=v=>{const a=Math.abs(v),sg=v<0?'−':'+';return sg+'$'+(a>=1e9?(a/1e9).
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function label(c){return c.length===1?'VIP '+c[0]:'Custom'}
 const cache=new Map();
-const CFG={bal:100000,risk:0.1,mode:'fixed',tg:10,ml:10,dl:5,mo:0};
+const CFG={bal:100000,risk:0.1,mode:'fixed',tg:10,ml:10,dl:5,mo:0,cur:0};
 function calc(names){
-  const BASE=CFG.bal, key=PER+'#'+OFF+'#'+ND+'#'+[...names].sort().join('|')+'#'+BASE+'#'+CFG.risk+'#'+CFG.mode+'#'+CFG.tg+'#'+CFG.ml+'#'+CFG.dl+'#'+CFG.mo; if(cache.has(key))return cache.get(key);
+  const BASE=CFG.bal, key=PER+'#'+OFF+'#'+ND+'#'+[...names].sort().join('|')+'#'+BASE+'#'+CFG.risk+'#'+CFG.mode+'#'+CFG.tg+'#'+CFG.ml+'#'+CFG.dl+'#'+CFG.mo+'#'+CFG.cur; if(cache.has(key))return cache.get(key);
   const T=[]; for(const p of D.profiles){ if(!names.includes(p.n))continue; const lo=OFF, hi=OFF+ND*1440; if(p.t){for(const t of p.t) if(t[0]>=lo&&t[1]<hi) T.push([t[0]-OFF,t[1]-OFF,t[2],t[3],t[4],t[5]])} else {for(const id of p.ids) for(const t of D.engines[id]) if(t[0]>=lo&&t[0]+t[1]<hi) T.push([t[0]-OFF,t[0]+t[1]-OFF,t[2],t[3],t[4],t[5]])} }
   const op=T.map((t,i)=>i).sort((a,b)=>T[a][0]-T[b][0]), cl=T.map((t,i)=>i).sort((a,b)=>T[a][1]-T[b][1]);
-  const pnl=new Float64Array(T.length), lots=new Float64Array(T.length); let bal=BASE,j=0,minlot=0,wins=0,skip=0; const MO=CFG.mo, acc=new Uint8Array(T.length); let openC=[];
+  const pnl=new Float64Array(T.length), lots=new Float64Array(T.length); let bal=BASE,j=0,minlot=0,minskip=0,wins=0,skip=0; const MO=CFG.mo, acc=new Uint8Array(T.length); let openC=[];
   const comp=CFG.mode==='comp', f=CFG.risk/100;
   for(const i of op){ const [o,c,R,d,w]=T[i];
-    if(MO>0){openC=openC.filter(x=>x>o); if(openC.length>=MO){skip++;continue} openC.push(c)}
-    acc[i]=1;
     if(comp){ while(j<cl.length&&T[cl[j]][1]<=o){bal+=pnl[cl[j]];j++} }
-    if(T[i].length===3){pnl[i]=R*(comp?bal:BASE)*f; if(pnl[i]>0)wins++; continue}
-    const raw=Math.floor((comp?bal:BASE)*f*w/(d*100)*100+1e-9)/100, lot=Math.max(0.01,raw); lots[i]=lot; if(raw<0.01)minlot++;
-    pnl[i]=R*d*100*lot; if(pnl[i]>0)wins++ }
+    const rUsd=(comp?bal:BASE)*f*w; let lot=Math.floor(rUsd/(d*100)*100+1e-9)/100;
+    if(lot<0.01){ if(0.01*d*100<=1.5*rUsd){lot=0.01;minlot++} else {minskip++;continue} }
+    if(MO>0){openC=openC.filter(x=>x>o); if(openC.length>=MO){skip++;continue} openC.push(c)}
+    acc[i]=1; lots[i]=lot; pnl[i]=R*d*100*lot; if(pnl[i]>0)wins++ }
   const NHh=NH, h=new Float64Array(NHh), ev=[], mo=new Map(); const n=T.length;
   let nAcc=0; for(let i=0;i<n;i++){if(!acc[i])continue; nAcc++; const [o,c]=T[i]; h[Math.min(Math.ceil(c/60),NHh-1)]+=pnl[i]; ev.push([o,1],[c,-1]);
     const dt=new Date(Y0+c*60000), k=dt.getUTCFullYear()*12+dt.getUTCMonth(); mo.set(k,(mo.get(k)||0)+pnl[i])}
   let cum=0,peak=0,dd=0,ddp=0,pdd=0,pdd$=0,blown=false; const dc=new Float64Array(ND), dmin=new Float64Array(ND);
-  const TG=CFG.tg/100,ML=CFG.ml/100,DL=CFG.dl/100; let hUp=-1,hSt=-1,hTr=-1; for(let d=0;d<ND;d++){let mn=Infinity;for(let i=0;i<24;i++){cum+=h[d*24+i];{const hi=d*24+i;if(hUp<0&&cum>=TG*BASE)hUp=hi;if(hSt<0&&cum<=-ML*BASE)hSt=hi;if(hTr<0&&Math.max(peak,cum)-cum>=ML*(BASE+Math.max(peak,cum)))hTr=hi}if(cum>peak)peak=cum;if(peak-cum>dd){dd=peak-cum;ddp=dd/(BASE+peak)}{const q=(peak-cum)/(BASE+peak);if(q>pdd){pdd=q;pdd$=peak-cum}}if(cum<mn)mn=cum;if(BASE+cum<=0)blown=true}dc[d]=cum;dmin[d]=mn}
+  const TG=CFG.tg/100,ML=CFG.ml/100,DL=CFG.dl/100,CUR=CFG.cur>0?CFG.cur:BASE,TGT$=BASE*(1+TG),FLR$=BASE*(1-ML); let hUp=-1,hSt=-1,hTr=-1; for(let d=0;d<ND;d++){let mn=Infinity;for(let i=0;i<24;i++){cum+=h[d*24+i];{const hi=d*24+i;if(hUp<0&&CUR+cum>=TGT$)hUp=hi;if(hSt<0&&CUR+cum<=FLR$)hSt=hi;if(hTr<0&&Math.max(peak,cum)-cum>=ML*BASE)hTr=hi}if(cum>peak)peak=cum;if(peak-cum>dd){dd=peak-cum;ddp=dd/(BASE+peak)}{const q=(peak-cum)/(BASE+peak);if(q>pdd){pdd=q;pdd$=peak-cum}}if(cum<mn)mn=cum;if(BASE+cum<=0)blown=true}dc[d]=cum;dmin[d]=mn}
   const fail=new Uint8Array(ND); let wd=0,wdp=0,pwd=0,pwd$=0,dFail=-1;
   for(let d=0;d<ND;d++){const prev=d?dc[d-1]:0, x=Math.min(dmin[d],dc[d])-prev; if(x<wd){wd=x;wdp=x/(BASE+prev)}{const q=x/(BASE+prev);if(q<pwd){pwd=q;pwd$=x}} if(x<=-DL*BASE){fail[d]=1;if(dFail<0)dFail=d}}
   const res=[];
   for(let st=1;st<ND-60;st++){const wk=new Date(Y0+st*864e5).getUTCDay(); if(wk===0||wk===6)continue;
-    const b=dc[st-1]; let r=0; for(let d=st;d<ND;d++){ if(dmin[d]-b<=-ML*BASE||fail[d]){r=-1;break} if(dc[d]-b>=TG*BASE){r=d-st+1;break} } res.push(r)}
+    const b=dc[st-1]; let r=0; for(let d=st;d<ND;d++){ if(CUR+dmin[d]-b<=FLR$||fail[d]){r=-1;break} if(CUR+dc[d]-b>=TGT$){r=d-st+1;break} } res.push(r)}
   ev.sort((a,b)=>a[0]-b[0]||a[1]-b[1]); let open=0,mxo=0; for(const e of ev){open+=e[1];if(open>mxo)mxo=open}
   let run=BASE; const months=[...mo.entries()].sort((a,b)=>a[0]-b[0]).map(([k,v])=>{const p=v/run;run+=v;return [k,v,p]});
   const ym=new Map(); for(const [k,v] of mo){const yy=Math.floor(k/12); ym.set(yy,(ym.get(yy)||0)+v)} let run2=BASE; const years=[...ym.entries()].sort((a,b)=>a[0]-b[0]).map(([k,v])=>{const p=v/run2;run2+=v;return [k,v,p]});
   const all=res.map(r=>r>0?r:999).sort((x,y)=>x-y),hh=all.length>>1,md=all.length?(all.length%2?all[hh]:(all[hh-1]+all[hh])/2):999;
-  const out={skip,hUp,hSt,hTr,dFail,net:cum,dd,ddp,wd,wdp,pdd,pdd$,pwd,pwd$,n:nAcc,wins,mxo,dc,minlot,blown,pass:res.length?res.filter(r=>r>0).length/res.length:null,fails:res.filter(r=>r<0).length,med:md<999?md:null,months,years,starts:res.length};
+  const out={CUR,TGT$,FLR$,skip,hUp,hSt,hTr,dFail,net:cum,dd,ddp,wd,wdp,pdd,pdd$,pwd,pwd$,n:nAcc,wins,mxo,dc,minlot,minskip,blown,pass:res.length?res.filter(r=>r>0).length/res.length:null,fails:res.filter(r=>r<0).length,med:md<999?md:null,months,years,starts:res.length};
   cache.set(key,out); return out;
 }
 function svg(el,W,H,inner){el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img">${inner}</svg>`}
@@ -193,10 +202,18 @@ const ms=(hh,lab,g)=>hh<0?[g?'':'ok','never','',lab]:[g?'':'bad',nice(Y0+Math.fl
 function kpis(){
   const r=calc([...sel]); const BASE=CFG.bal; const up=r.months.filter(m=>m[1]>0).length;
   const pc=v=>(v<0?'−':'+')+Math.abs(v*100).toLocaleString('en-US',{maximumFractionDigits:1,minimumFractionDigits:1})+'%';
+  const bm=r.months.length?r.months.reduce((a,b)=>b[1]>a[1]?b:a):null, wm=r.months.length?r.months.reduce((a,b)=>b[1]<a[1]?b:a):null, mn=k=>MON[k%12]+' '+Math.floor(k/12);
   const K=[['hero',fk(r.net),pc(r.net/BASE),'profit '+nice(Y0)+' – '+nice(Y0+(ND-1)*864e5)+' on '+fmt(BASE)],['',r.n?(r.wins/r.n*100).toFixed(1)+'%':'–','','win rate · '+r.wins+' / '+r.n+' trades'],['bad',pc(-r.pdd),fmt(-r.pdd$)+' at the time','biggest drop, % of the balance when it dropped · largest $ drop '+fmt(-r.dd)],['bad',pc(r.pwd),fmt(r.pwd$)+' at the time','worst day incl. intraday dip, % of that day\'s opening balance · largest $ day '+fmt(r.wd)],
-    ['',r.pass==null?'–':Math.round(r.pass*100)+'%','',r.pass==null?'+'+CFG.tg+'% challenge (needs 60+ days)':'+'+CFG.tg+'% challenge passed (of all start days)'],['',r.med!=null?Math.round(r.med)+' days':'not reached','','median time to +'+CFG.tg+'%'],['',up+' / '+r.months.length,'','months up'],['',String(r.mxo),CFG.mo>0?'limit '+CFG.mo+' · '+r.skip+' trades skipped':'','max trades open at once'+(CFG.mo>0?'':' (no limit)')],
-    ms(r.hUp,'+'+CFG.tg+'% profit target first reached','good'),ms(r.hSt,'balance first '+CFG.ml+'% below the start (static max loss)'),ms(r.hTr,'first '+CFG.ml+'% below its high (trailing max loss)'),msD(r.dFail,'first day losing '+CFG.dl+'% of the start (daily loss limit)')];
-  $('moH').textContent=LONG?'Profit by year ($ and % of the year\'s opening balance)':'Profit by month ($ and % of the month\'s opening balance)'; $('nStart').textContent=r.starts; $('warn').textContent=(r.blown?'Account would have hit zero with these settings. ':'')+(CFG.mode==='comp'?'Compounding assumes lots can grow without limit; real brokers cap lot size and fills, so large results are not realistic. ':'')+(r.minlot?r.minlot+' of '+r.n+' trades were forced up to the 0.01 minimum lot, so real risk on those is higher than set.':'');
+    ['',up+' / '+r.months.length,'','months up'],['',String(r.mxo),CFG.mo>0?'limit '+CFG.mo+' · '+r.skip+' trades skipped':'','max trades open at once'+(CFG.mo>0?'':' (no limit)')],
+    ['',bm?fk(bm[1]):'–',bm?mn(bm[0]):'','best month'],[wm&&wm[1]<0?'bad':'',wm?fk(wm[1]):'–',wm?mn(wm[0]):'','worst month']];
+  const PK=[['hero',fmt(r.TGT$-r.CUR),'room to the floor: '+fmt(r.CUR-r.FLR$),'needed to reach '+fmt(r.TGT$)+' (start '+fmt(r.CUR)+', floor '+fmt(r.FLR$)+')'],
+    ['',r.pass==null?'–':Math.round(r.pass*100)+'%','',r.pass==null?'passed (needs 60+ days)':'passed: reached the target first, of '+r.starts+' start days'],
+    [r.fails?'bad':'ok',r.pass==null?'–':Math.round(r.fails/r.starts*100)+'%','','failed: hit the floor or the daily limit first'],
+    ['',r.med!=null?Math.round(r.med)+' days':'not reached','','median time to the target'],
+    ms(r.hUp,'target first reached (from the From date)','good'),ms(r.hSt,'balance first at the '+CFG.ml+'% floor (static max loss)'),ms(r.hTr,'first '+CFG.ml+'% of the account below its high (trailing max loss)'),msD(r.dFail,'first day losing '+CFG.dl+'% of the account (daily loss limit)')];
+  $('moH').textContent=LONG?'Profit by year ($ and % of the year\'s opening balance)':'Profit by month ($ and % of the month\'s opening balance)'; $('nStart').textContent=r.starts;
+  $('warn').textContent=(r.blown?'Account would have hit zero with these settings. ':'')+(CFG.mode==='comp'?'Compounding assumes lots can grow without limit; real brokers cap lot size and fills, so large results are not realistic. ':'')+(r.minskip?r.minskip+' trades skipped because even the 0.01 minimum lot would risk more than 1.5x your setting (the EA does the same). ':'')+(r.minlot?r.minlot+' trades used the 0.01 minimum lot, risking up to 1.5x your setting.':'');
+  $('pkpis').innerHTML=PK.map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b>${k[2]?`<em>${esc(k[2])}</em>`:''}<span>${esc(k[3])}</span></div>`).join('');
   $('kpis').innerHTML=K.map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b>${k[2]?`<em>${esc(k[2])}</em>`:''}<span>${esc(k[3])}</span></div>`).join('');
   $('title').textContent=sel.size?label([...sel]):'No profiles selected';
   const S=D.sets[setIx]; const P=D.profiles.find(p=>p.n===[...sel][0]); $('tag').textContent=(P?P.e:0)+' engines, each risking the amount you set';
@@ -219,6 +236,7 @@ $('iBal').addEventListener('input',setCfg);
 function setRules(){const t=parseFloat($('iTg').value),m=parseFloat($('iMl').value),d=parseFloat($('iDl').value);if(t>0)CFG.tg=t;if(m>0)CFG.ml=m;if(d>0)CFG.dl=d;
   document.querySelectorAll('#prp button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.p===[CFG.tg,CFG.ml,CFG.dl].join(','))));if(D)render()}
 ['iTg','iMl','iDl'].forEach(i=>$(i).addEventListener('input',setRules));
+$('iCur').addEventListener('input',()=>{const v=parseFloat($('iCur').value);CFG.cur=(v>0)?v:0;if(D)render()});
 function setMo(){const v=parseInt($('iMo').value,10);CFG.mo=(v>0)?v:0;document.querySelectorAll('#mos button').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.m===CFG.mo)));if(D)render()}
 $('iMo').addEventListener('input',setMo);
 $('mos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('iMo').value=(+b.dataset.m>0)?b.dataset.m:'';setMo()});
