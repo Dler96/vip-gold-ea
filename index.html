@@ -58,6 +58,7 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font:700 15px Manrope,sans-serif;text-decoration:none}
 .btn.gold{background:linear-gradient(100deg,#f3dc9a,#d8b25c 50%,#b98a35);color:#1a1408}
 .btn.ghost{border:1px solid rgba(216,178,92,.6);color:#f0d98f}
+.btn.tv{border-color:rgba(255,255,255,.35);color:#efe6cf}
 .hcta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .ch2{font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;margin:0 0 12px;font-weight:800}
 .goals h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;margin:0 0 4px;font-weight:800}
@@ -163,7 +164,7 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 @media(max-width:860px){.ntwo{grid-template-columns:minmax(0,1fr)}}
 
 .prop h2{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
-#iCur{width:9em}
+
 .warn.hot{color:var(--red);font-weight:700}
 .warn{min-height:1.2em;margin:0 0 14px;font-size:13px;color:var(--mut)}
 .grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);grid-template-areas:"list main";gap:28px;align-items:start}
@@ -220,7 +221,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
     <h1><span>VIP</span> Gold EA</h1>
     <div class="rule" aria-hidden="true"></div>
     <p class="lead">Gold expert advisor for MetaTrader 5. Every profile replayed on real XAUUSD ticks, trade by trade.</p>
-    <div class="hcta"><a href="#goals" class="btn gold">Pick your goal</a><a href="#calc" class="btn ghost">Open the calculator</a></div>
+    <div class="hcta"><a href="#goals" class="btn gold">Pick your goal</a><a href="#calc" class="btn ghost">Open the calculator</a><a href="https://www.tradingview.com/script/v3bqHG1M-Gold-Profiles-Safest-Stable-High-gain/" class="btn ghost tv" target="_blank" rel="noopener">Free TradingView indicator ↗</a></div>
     <div class="facts">
       <div><b>28</b><span>VIP profiles</span></div>
       <div><b>39</b><span>Max &amp; Prime profiles</span></div>
@@ -284,9 +285,9 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
   <div class="tabs" id="gtabs" role="tablist"><button type="button" data-p="calc" aria-pressed="true">Prop calculator</button><button type="button" data-p="notes" aria-pressed="false">Recommended prop settings</button><button type="button" data-p="mil" aria-pressed="false">How to be a millionaire</button></div>
 <div class="gpanel" id="gp-calc">
   <h3 class="gh">Prop challenge calculator</h3>
-  <p class="note" style="margin:0 0 12px">Uses the profile, risk, period and date range above. Target and loss limits are measured on the account size; leave Current balance empty to start fresh, or enter your balance now (for example after a losing run) to see how far you are from the target and the floor.</p>
+  <p class="note" style="margin:0 0 12px">Uses the profile, risk, period and date range above. Each challenge starts fresh at the account size; target and loss limits are measured on the account size.</p>
   <form class="ctl" onsubmit="return false">
-    <div class="rng"><label>Current balance<span class="in">$<input id="iCur" type="number" inputmode="decimal" min="0" step="any" placeholder="= account size" value=""></span></label><label>Target<span class="in"><input id="iTg" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Max loss<span class="in"><input id="iMl" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Daily loss<span class="in"><input id="iDl" type="number" inputmode="decimal" min="0.5" max="100" step="any" value="5">%</span></label><div class="pre" id="prp" role="group" aria-label="Prop rules"><button type="button" data-p="10,10,5">10 / 10 / 5</button><button type="button" data-p="8,10,5">8 / 10 / 5</button><button type="button" data-p="5,10,5">5 / 10 / 5</button><button type="button" data-p="6,6,3">6 / 6 / 3</button></div></div>
+    <div class="rng"><label>Target<span class="in"><input id="iTg" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Max loss<span class="in"><input id="iMl" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Daily loss<span class="in"><input id="iDl" type="number" inputmode="decimal" min="0.5" max="100" step="any" value="5">%</span></label><div class="pre" id="prp" role="group" aria-label="Prop rules"><button type="button" data-p="10,10,5">10 / 10 / 5</button><button type="button" data-p="8,10,5">8 / 10 / 5</button><button type="button" data-p="5,10,5">5 / 10 / 5</button><button type="button" data-p="6,6,3">6 / 6 / 3</button></div></div>
   </form>
   <div class="kpis" id="pkpis"></div>
 </div>
@@ -463,7 +464,6 @@ $('iBal').addEventListener('input',setCfg);
 function setRules(){const t=parseFloat($('iTg').value),m=parseFloat($('iMl').value),d=parseFloat($('iDl').value);if(t>0)CFG.tg=t;if(m>0)CFG.ml=m;if(d>0)CFG.dl=d;
   document.querySelectorAll('#prp button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.p===[CFG.tg,CFG.ml,CFG.dl].join(','))));if(D)render()}
 ['iTg','iMl','iDl'].forEach(i=>$(i).addEventListener('input',setRules));
-$('iCur').addEventListener('input',()=>{const v=parseFloat($('iCur').value);CFG.cur=(v>0)?v:0;if(D)render()});
 function setMo(){const v=parseInt($('iMo').value,10);CFG.mo=(v>0)?v:0;document.querySelectorAll('#mos button').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.m===CFG.mo)));if(D)render()}
 $('iMo').addEventListener('input',setMo);
 $('mos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('iMo').value=(+b.dataset.m>0)?b.dataset.m:'';setMo()});
