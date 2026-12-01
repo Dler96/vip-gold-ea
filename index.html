@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="VIP Gold EA: 28 backtested gold profiles for prop firms, gain and win rate, 2022-2026.">
+<title>VIP Gold EA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a backtest desk report
+   IDEA an audit sheet of the top mixes, pick one and read its record
+   PICTURE the selected mix's balance curve, drawn large with its drop strip and monthly bars
+   COLOUR white / ink #101418, one yellow slab behind the year profit, red for drops, green for up months
+   TYPE Manrope 800 display + Manrope text
+   LAYOUT laptop: ranked list left, record right; phone: tabs, record, list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eceee9);--mut:light-dark(#5d6670,#9aa3ad);--line:light-dark(#e4e7eb,#252b33);--panel:light-dark(#f6f7f8,#171c23);--y:#ffd84a;--yink:#101418;--red:light-dark(#c8382f,#ff6b5e);--grn:light-dark(#2b8a57,#4fc98a);--area:light-dark(rgba(255,216,74,.35),rgba(255,216,74,.16))}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1340px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
+.sub{color:var(--mut);margin:0;max-width:70ch}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 18px}
+.tabs button{font:600 15px Manrope,sans-serif;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:44px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:flex-end;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:0 0 8px}
+.ctl label{display:flex;flex-direction:column;font-size:13.5px;font-weight:600;color:var(--mut);gap:4px}
+.ctl .in{display:flex;align-items:center;gap:6px;color:var(--ink);font-weight:700}
+.ctl input{font:600 16px Manrope,sans-serif;width:8.5em;padding:9px 10px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink)}
+#iRisk{width:5.5em}
+.pre,.seg{display:flex;flex-wrap:wrap;gap:4px}
+.pre button,.seg button{font:600 14px Manrope,sans-serif;min-height:42px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.pre button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.warn{min-height:1.2em;margin:0 0 14px;font-size:13.5px;color:var(--red)}
+.grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);grid-template-areas:"list main";gap:28px;align-items:start}
+.list{grid-area:list}.main{grid-area:main}
+.list ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list li button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;width:100%;padding:11px 8px;border-bottom:1px solid var(--line);cursor:pointer;align-items:center}
+.list li button:hover{background:var(--panel)}
+.list li button:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.list li button[aria-current=true]{background:var(--panel);box-shadow:inset 3px 0 0 var(--ink)}
+.rk{font-weight:800;font-size:15px;color:var(--mut)}
+.mx{font-weight:600;font-size:14px;line-height:1.3}
+.mv{font-weight:700;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mv small{display:block;font-weight:500;color:var(--mut);font-size:12.5px;text-align:right}
+.lhint{color:var(--mut);font-size:13.5px;margin:0 0 8px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;align-items:flex-end;margin-bottom:14px}
+.head h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;letter-spacing:-.02em;margin:0;font-weight:800}
+.head .tag{font-size:13.5px;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:18px}
+.kpi{background:var(--bg);padding:12px 14px}
+.kpi b{display:block;font-size:clamp(20px,2.2vw,26px);font-weight:800;letter-spacing:-.01em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.kpi em{display:block;font-style:normal;font-weight:700;font-size:15px;margin-top:1px}.kpi span{font-size:13px;color:var(--mut)}
+.kpi.hero{background:var(--y);color:var(--yink)}.kpi.hero span{color:#3d3a2a}
+.kpi.bad b{color:var(--red)}
+.ch{margin-bottom:6px}
+.ch h3{font-size:15px;margin:0 0 4px;font-weight:700}
+.fig{position:relative;min-height:300px}.fig.s{min-height:120px}.fig.m{min-height:200px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.build{border-top:1px solid var(--line);margin-top:10px;padding-block:20px}
+.build h2{font-size:24px;letter-spacing:-.02em;margin:0 0 4px;font-weight:800}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px;align-items:center}
+.row .lb{font-weight:700;width:56px;font-size:14px}
+.chip{font:600 14px Manrope,sans-serif;min-width:44px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--mut)}
+.chip[aria-pressed=true]{background:var(--y);color:var(--yink);border-color:#d9b21c}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.acts button{font:600 14px Manrope,sans-serif;padding:9px 14px;border-radius:8px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;min-height:40px}
+.note{color:var(--mut);font-size:13.5px;max-width:90ch}
+.empty{padding:40px 0;color:var(--mut)}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "list"}}
+@media(max-width:520px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.fig{min-height:240px}.row .lb{width:100%}}
+</style>
+
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<div class="band">
+  <h1>VIP Gold EA</h1>
+  <p class="sub">28 VIP profiles in three families: Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history.</p>
+  <p class="sub" id="perNote" style="margin-top:6px"></p>
+  <div class="tabs" id="tabs" role="group" aria-label="Ranking"></div>
+  <form class="ctl" id="ctl" onsubmit="return false">
+    <label>Account size<span class="in">$<input id="iBal" type="number" inputmode="decimal" min="100" step="any" value="100000"></span></label>
+    <label>Risk per engine, per trade<span class="in"><input id="iRisk" type="number" inputmode="decimal" min="0.01" max="10" step="any" value="0.1">%</span></label>
+    <div class="pre" id="pre" role="group" aria-label="Risk presets"><button type="button" data-r="0.05">0.05%</button><button type="button" data-r="0.1">0.1%</button><button type="button" data-r="0.25">0.25%</button><button type="button" data-r="0.5">0.5%</button><button type="button" data-r="1">1%</button></div>
+    <div class="seg" role="group" aria-label="Period"><button type="button" id="pY1" aria-pressed="true">Nov 2025 – Nov 2026</button><button type="button" id="pY5" aria-pressed="false">2022 – 2026</button></div>
+    <div class="seg" role="group" aria-label="Sizing"><button type="button" id="mFix" aria-pressed="true">Fixed</button><button type="button" id="mCmp" aria-pressed="false">Compounding</button></div>
+  </form>
+  <p class="warn" id="warn"></p>
+  <div class="grid">
+    <section class="main" id="main" aria-live="polite">
+      <div class="head"><h2 id="title">Loading…</h2><span class="tag" id="tag"></span></div>
+      <div class="kpis" id="kpis"></div>
+      <div class="ch"><h3>Balance (closed trades)</h3><div class="fig" id="fBal"></div></div>
+      <div class="ch"><h3>Drop from peak, % of the balance at the time (dashed line = −5%)</h3><div class="fig s" id="fDD"></div></div>
+      <div class="ch"><h3 id="moH">Profit by month ($ and % of the month's opening balance)</h3><div class="fig m" id="fMo"></div></div>
+    </section>
+    <aside class="list">
+      <p class="lhint" id="lhint"></p>
+      <ol id="list"></ol>
+    </aside>
+  </div>
+</div>
+
+<div class="band build">
+<p class="note" style="margin:0">Challenge test: started on each of <span id="nStart">217</span> trading days, +10% target, fail at a −5% day (including intraday dips) or −10% total, all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+let ND=366, NH=ND*24, Y0=Date.UTC(2025,10,12), LONG=false, PER='y1'; const DATA={};
+let D=null, setIx=0, rankIx=0, sel=new Set(), custom=false;
+const fmt=v=>(v<0?'−':'')+'$'+Math.round(Math.abs(v)).toLocaleString('en-US');
+const fk=v=>{const a=Math.abs(v),sg=v<0?'−':'+';return sg+'$'+(a>=1e9?(a/1e9).toFixed(2)+'B':a>=1e6?(a/1e6).toFixed(2)+'M':(a/1000).toFixed(a>=100000?0:1)+'k')};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function label(c){return c.length===1?'VIP '+c[0]:'Custom'}
+const cache=new Map();
+const CFG={bal:100000,risk:0.1,mode:'fixed'};
+function calc(names){
+  const BASE=CFG.bal, key=PER+'#'+[...names].sort().join('|')+'#'+BASE+'#'+CFG.risk+'#'+CFG.mode; if(cache.has(key))return cache.get(key);
+  const T=[]; for(const p of D.profiles){ if(!names.includes(p.n))continue; if(p.t){for(const t of p.t) T.push(t)} else {for(const id of p.ids) for(const t of D.engines[id]) T.push([t[0],t[0]+t[1],t[2]])} }
+  const op=T.map((t,i)=>i).sort((a,b)=>T[a][0]-T[b][0]), cl=T.map((t,i)=>i).sort((a,b)=>T[a][1]-T[b][1]);
+  const pnl=new Float64Array(T.length); let bal=BASE,j=0,minlot=0,wins=0;
+  const comp=CFG.mode==='comp', f=CFG.risk/100;
+  for(const i of op){ const [o,c,R,d,w]=T[i];
+    if(comp){ while(j<cl.length&&T[cl[j]][1]<=o){bal+=pnl[cl[j]];j++} }
+    if(T[i].length===3){pnl[i]=R*(comp?bal:BASE)*f; if(pnl[i]>0)wins++; continue}
+    const raw=Math.floor((comp?bal:BASE)*f*w/(d*100)*100+1e-9)/100, lot=Math.max(0.01,raw); if(raw<0.01)minlot++;
+    pnl[i]=R*d*100*lot; if(pnl[i]>0)wins++ }
+  const NHh=NH, h=new Float64Array(NHh), ev=[], mo=new Map(); const n=T.length;
+  for(let i=0;i<n;i++){const [o,c]=T[i]; h[Math.min(Math.ceil(c/60),NHh-1)]+=pnl[i]; ev.push([o,1],[c,-1]);
+    const dt=new Date(Y0+c*60000), k=dt.getUTCFullYear()*12+dt.getUTCMonth(); mo.set(k,(mo.get(k)||0)+pnl[i])}
+  let cum=0,peak=0,dd=0,ddp=0,pdd=0,pdd$=0,blown=false; const dc=new Float64Array(ND), dmin=new Float64Array(ND);
+  for(let d=0;d<ND;d++){let mn=Infinity;for(let i=0;i<24;i++){cum+=h[d*24+i];if(cum>peak)peak=cum;if(peak-cum>dd){dd=peak-cum;ddp=dd/(BASE+peak)}{const q=(peak-cum)/(BASE+peak);if(q>pdd){pdd=q;pdd$=peak-cum}}if(cum<mn)mn=cum;if(BASE+cum<=0)blown=true}dc[d]=cum;dmin[d]=mn}
+  const fail=new Uint8Array(ND); let wd=0,wdp=0,pwd=0,pwd$=0;
+  for(let d=0;d<ND;d++){const prev=d?dc[d-1]:0, x=Math.min(dmin[d],dc[d])-prev; if(x<wd){wd=x;wdp=x/(BASE+prev)}{const q=x/(BASE+prev);if(q<pwd){pwd=q;pwd$=x}} if(x<=-0.05*BASE)fail[d]=1}
+  const res=[];
+  for(let st=1;st<ND-60;st++){const wk=new Date(Y0+st*864e5).getUTCDay(); if(wk===0||wk===6)continue;
+    const b=dc[st-1]; let r=0; for(let d=st;d<ND;d++){ if(dmin[d]-b<=-0.1*BASE||fail[d]){r=-1;break} if(dc[d]-b>=0.1*BASE){r=d-st+1;break} } res.push(r)}
+  ev.sort((a,b)=>a[0]-b[0]||a[1]-b[1]); let open=0,mxo=0; for(const e of ev){open+=e[1];if(open>mxo)mxo=open}
+  let run=BASE; const months=[...mo.entries()].sort((a,b)=>a[0]-b[0]).map(([k,v])=>{const p=v/run;run+=v;return [k,v,p]});
+  const ym=new Map(); for(const [k,v] of mo){const yy=Math.floor(k/12); ym.set(yy,(ym.get(yy)||0)+v)} let run2=BASE; const years=[...ym.entries()].sort((a,b)=>a[0]-b[0]).map(([k,v])=>{const p=v/run2;run2+=v;return [k,v,p]});
+  const all=res.map(r=>r>0?r:999).sort((x,y)=>x-y),hh=all.length>>1,md=all.length?(all.length%2?all[hh]:(all[hh-1]+all[hh])/2):999;
+  const out={net:cum,dd,ddp,wd,wdp,pdd,pdd$,pwd,pwd$,n,wins,mxo,dc,minlot,blown,pass:res.filter(r=>r>0).length/res.length,fails:res.filter(r=>r<0).length,med:md<999?md:null,months,years,starts:res.length};
+  cache.set(key,out); return out;
+}
+function svg(el,W,H,inner){el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img">${inner}</svg>`}
+function ticks(mn,mx,k){const span=mx-mn||1,st0=span/k,mag=10**Math.floor(Math.log10(st0)),st=[1,2,2.5,5,10].map(x=>x*mag).find(x=>x>=st0);const t=[];for(let v=Math.ceil(mn/st)*st;v<=mx+1e-9;v+=st)t.push(v);return t}
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function xAxis(W,H,L,R,y){let s='';for(let d=0;d<ND;d++){const dt=new Date(Y0+d*864e5);if(dt.getUTCDate()===1){const m=dt.getUTCMonth();if(LONG){if(m!==0)continue;const x=L+(R-L)*d/(ND-1);s+=`<text x="${x}" y="${y}" text-anchor="middle">${dt.getUTCFullYear()}</text>`;continue}if(W<520&&m%2)continue;const x=L+(R-L)*d/365;s+=`<text x="${x}" y="${y}" text-anchor="middle">${MON[m]}${m===0?" '"+String(dt.getUTCFullYear()).slice(2):''}</text>`}}return s}
+function draw(){
+  if(!D)return; const r=calc([...sel]); const css=getComputedStyle(document.body);
+  // balance
+  {const el=$('fBal'),W=el.clientWidth,H=el.clientHeight,L=58,R=W-12,T=18,B=H-26;
+   const BASE=CFG.bal; const v=[0,...r.dc].map(x=>BASE+x), mn=Math.min(...v), mx=Math.max(...v)*1.02, y=x=>B-(B-T)*(x-mn)/((mx-mn)||1), xs=i=>L+(R-L)*i/ND;
+   let p=v.map((x,i)=>`${i?'L':'M'}${xs(i).toFixed(1)},${y(x).toFixed(1)}`).join('');
+   let g=ticks(mn,mx,4).map(t=>`<line x1="${L}" x2="${R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L-8}" y="${y(t)+4}" text-anchor="end">${fk(t).slice(1)}</text>`).join('');
+   const last=v[v.length-1];
+   svg(el,W,H,g+`<path d="${p}L${R},${B}L${L},${B}Z" fill="var(--area)"/><path d="${p}" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="${xs(ND)}" cy="${y(last)}" r="4" fill="var(--ink)"/><text x="${xs(ND)-8}" y="${y(last)-10}" text-anchor="end" style="fill:var(--ink);font-weight:800;font-size:14px">${fmt(last)}</text>`+xAxis(W,H,L,R,H-6))}
+  // drawdown
+  {const el=$('fDD'),W=el.clientWidth,H=el.clientHeight,L=58,R=W-12,T=8,B=H-24;
+   const BASE=CFG.bal; let pk=0; const dd=[0,...r.dc].map(x=>{pk=Math.max(pk,x);return (x-pk)/(BASE+pk)*100}); const mn=Math.min(-5.6,Math.min(...dd)*1.1), y=x=>T+(B-T)*x/mn, xs=i=>L+(R-L)*i/ND;
+   const p=dd.map((x,i)=>`${i?'L':'M'}${xs(i).toFixed(1)},${y(x).toFixed(1)}`).join('');
+   svg(el,W,H,`<line x1="${L}" x2="${R}" y1="${T}" y2="${T}" stroke="var(--line)"/><path d="${p}L${R},${T}L${L},${T}Z" fill="var(--red)" fill-opacity=".55"/><line x1="${L}" x2="${R}" y1="${y(-5)}" y2="${y(-5)}" stroke="var(--red)" stroke-dasharray="5 4"/><text x="${L-8}" y="${T+4}" text-anchor="end">0%</text><text x="${L-8}" y="${y(-5)+4}" text-anchor="end">−5%</text>${mn<-12?`<text x="${L-8}" y="${B+4}" text-anchor="end">${Math.round(mn/1.1)}%</text>`:''}`+xAxis(W,H,L,R,H-4))}
+  // months
+  {const el=$('fMo'),W=el.clientWidth,H=el.clientHeight,L=58,R=W-6,T=38,B=H-24; const m=LONG?r.years:r.months, n=m.length||1;
+   const mx=Math.max(1,...m.map(x=>x[1])), mn=Math.min(0,...m.map(x=>x[1])), y=x=>T+(B-T)*(mx-x)/(mx-mn), bw=(R-L)/n;
+   let s=`<line x1="${L}" x2="${R}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>`;
+   m.forEach(([k,v,pp],i)=>{const x=L+i*bw+bw*.18,w=bw*.64,y0=y(0),y1=y(v);s+=`<rect x="${x}" y="${Math.min(y0,y1)}" width="${w}" height="${Math.max(1,Math.abs(y1-y0))}" rx="3" fill="${v>=0?'var(--grn)':'var(--red)'}"/>`;
+     if(W>=520||i%2===0)s+=`<text x="${x+w/2}" y="${v>=0?y1-20:y1+14}" text-anchor="middle" style="font-size:12px;fill:var(--ink)">${fk(v)}</text><text x="${x+w/2}" y="${v>=0?y1-6:y1+28}" text-anchor="middle" style="font-size:11.5px">${(pp>=0?'+':'−')+Math.abs(pp*100).toFixed(1)}%</text>`;
+     if(W>=520||i%2===0)s+=`<text x="${x+w/2}" y="${H-6}" text-anchor="middle">${LONG?k:MON[k%12]}</text>`});
+   svg(el,W,H,s)}
+}
+function kpis(){
+  const r=calc([...sel]); const BASE=CFG.bal; const up=r.months.filter(m=>m[1]>0).length;
+  const pc=v=>(v<0?'−':'+')+Math.abs(v*100).toLocaleString('en-US',{maximumFractionDigits:1,minimumFractionDigits:1})+'%';
+  const K=[['hero',fk(r.net),pc(r.net/BASE),(LONG?'profit Jan 2022 – Nov 2026 on ':'year profit on ')+fmt(BASE)],['',r.n?(r.wins/r.n*100).toFixed(1)+'%':'–','','win rate · '+r.wins+' / '+r.n+' trades'],['bad',pc(-r.pdd),fmt(-r.pdd$)+' at the time','biggest drop, % of the balance when it dropped · largest $ drop '+fmt(-r.dd)],['bad',pc(r.pwd),fmt(r.pwd$)+' at the time','worst day incl. intraday dip, % of that day\'s opening balance · largest $ day '+fmt(r.wd)],
+    ['',Math.round(r.pass*100)+'%','','+10% challenge reached'],['',r.med!=null?Math.round(r.med)+' days':'not reached','','median time to +10%'],['',up+' / '+r.months.length,'','months up'],['',String(r.mxo),'','max trades open at once']];
+  $('moH').textContent=LONG?'Profit by year ($ and % of the year\'s opening balance)':'Profit by month ($ and % of the month\'s opening balance)'; $('nStart').textContent=r.starts; $('warn').textContent=(r.blown?'Account would have hit zero with these settings. ':'')+(CFG.mode==='comp'?'Compounding assumes lots can grow without limit; real brokers cap lot size and fills, so large results are not realistic. ':'')+(r.minlot?r.minlot+' of '+r.n+' trades were forced up to the 0.01 minimum lot, so real risk on those is higher than set.':'');
+  $('kpis').innerHTML=K.map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b>${k[2]?`<em>${esc(k[2])}</em>`:''}<span>${esc(k[3])}</span></div>`).join('');
+  $('title').textContent=sel.size?label([...sel]):'No profiles selected';
+  const S=D.sets[setIx]; const P=D.profiles.find(p=>p.n===[...sel][0]); $('tag').textContent=(P?P.e:0)+' engines, each risking the amount you set';
+}
+function list(){
+  const S=D.sets[setIx]; const hint={prop:'Prop 1-10: in Nov 2025 – Nov 2026, at $100k and 0.1% per engine, these never broke a 5% drop or a 2.5% day. Ranked by how often and how fast +10% is reached.',profit:'Gain 1-10: most year profit while the drop stayed under 5% (ranked at $100k, 0.1% per engine).',wr:'Win Rate 1-8: highest share of winning trades.'}[S.id];
+  $('lhint').textContent=hint;
+  $('list').innerHTML=S.combos.map((c,i)=>{const r=calc(c);const right=S.id==='prop'?`${r.med!=null?Math.round(r.med)+' days':'–'}<small>${fk(r.net)}</small>`:S.id==='wr'?`${(r.wins/r.n*100).toFixed(1)}%<small>${fk(r.net)}</small>`:`${fk(r.net)}<small>drop ${(r.pdd*100).toFixed(1)}%</small>`;
+    return `<li><button data-i="${i}" aria-current="${!custom&&i===rankIx}"><span class="rk">${i+1}</span><span class="mx">${esc(label(c))}</span><span class="mv">${right}</span></button></li>`}).join('');
+}
+function tabs(){$('tabs').innerHTML=D.sets.map((s,i)=>`<button data-s="${i}" aria-pressed="${i===setIx}">${esc(s.name)}</button>`).join('')}
+function pick(s,i){setIx=s;rankIx=i;custom=false;sel=new Set(D.sets[s].combos[i]);render()}
+function render(){tabs();list();kpis();draw()}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.s,0)});
+$('list').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(setIx,+b.dataset.i)});
+function setCfg(){const b=parseFloat($('iBal').value),r=parseFloat($('iRisk').value);if(b>=100)CFG.bal=b;if(r>0&&r<=10)CFG.risk=r;
+  document.querySelectorAll('#pre button').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.r===CFG.risk)));
+  $('mFix').setAttribute('aria-pressed',String(CFG.mode==='fixed'));$('mCmp').setAttribute('aria-pressed',String(CFG.mode==='comp'));if(D)render()}
+$('iBal').addEventListener('input',setCfg);$('iRisk').addEventListener('input',setCfg);
+$('pre').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('iRisk').value=b.dataset.r;setCfg()}});
+$('mFix').onclick=()=>{CFG.mode='fixed';setCfg()};$('mCmp').onclick=()=>{CFG.mode='comp';setCfg()};
+setCfg();
+const ro=new ResizeObserver(()=>draw()); ['fBal','fDD','fMo'].forEach(id=>ro.observe($(id)));
+const NOTE={y1:'Nov 2025 – Nov 2026: broker ticks, the year the 28 profiles were ranked on, exact lot sizes including the 0.01 minimum.',
+ y5:'Jan 2022 – Nov 2026: Dukascopy ticks with the EA\'s default settings (daily trend guard + safety mode). 2022 – Oct 2025 was not used to pick the profiles, so it is the fairer test. Lot rounding is not modelled here.'};
+function setPer(p){PER=p;$('pY1').setAttribute('aria-pressed',String(p==='y1'));$('pY5').setAttribute('aria-pressed',String(p==='y5'));$('perNote').textContent=NOTE[p];
+  const go=d=>{DATA[p]=d;D=d;LONG=(p==='y5');if(LONG){Y0=Date.UTC(d.y0[0],d.y0[1],d.y0[2]);ND=d.nd}else{Y0=Date.UTC(2025,10,12);ND=366}NH=ND*24;pick(setIx,rankIx)};
+  if(DATA[p])return go(DATA[p]);
+  $('title').textContent='Loading…';
+  fetch(p==='y1'?'data.json':'data22.json').then(r=>r.json()).then(go).catch(()=>{$('title').textContent='Could not load the data file.'})}
+$('pY1').onclick=()=>setPer('y1');$('pY5').onclick=()=>setPer('y5');
+setPer('y1');
+}
+</script>
+
+</body>
+</html>
