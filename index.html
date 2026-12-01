@@ -30,7 +30,8 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .ctl .in{display:flex;align-items:center;gap:6px;color:var(--ink);font-weight:700}
 .ctl input{font:600 16px Manrope,sans-serif;width:8.5em;padding:9px 10px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink)}
 #iRisk{width:5.5em}
-#iTg,#iMl,#iDl{width:4.5em}
+#iTg,#iMl,#iDl,#iSo{width:4.5em}
+#iLev{width:5.5em}
 .pre,.seg{display:flex;flex-wrap:wrap;gap:4px}
 .pre button,.seg button{font:600 14px Manrope,sans-serif;min-height:42px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .pre button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -94,6 +95,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
     <div class="pre" id="pre" role="group" aria-label="Risk presets"><button type="button" data-r="0.05">0.05%</button><button type="button" data-r="0.1">0.1%</button><button type="button" data-r="0.25">0.25%</button><button type="button" data-r="0.5">0.5%</button><button type="button" data-r="1">1%</button></div>
     <div class="seg" role="group" aria-label="Period"><button type="button" id="pY1" aria-pressed="true">Nov 2025 – Nov 2026</button><button type="button" id="pY5" aria-pressed="false">2022 – 2026</button></div>
     <div class="rng"><label>Target<span class="in"><input id="iTg" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Max loss<span class="in"><input id="iMl" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Daily loss<span class="in"><input id="iDl" type="number" inputmode="decimal" min="0.5" max="100" step="any" value="5">%</span></label><div class="pre" id="prp" role="group" aria-label="Prop rules"><button type="button" data-p="10,10,5">10 / 10 / 5</button><button type="button" data-p="8,10,5">8 / 10 / 5</button><button type="button" data-p="5,10,5">5 / 10 / 5</button><button type="button" data-p="6,6,3">6 / 6 / 3</button></div></div>
+    <div class="rng"><label>Leverage<span class="in">1:<input id="iLev" type="number" inputmode="numeric" min="1" step="any" value="100"></span></label><div class="pre" id="levs" role="group" aria-label="Leverage presets"><button type="button" data-l="30">1:30</button><button type="button" data-l="100">1:100</button><button type="button" data-l="200">1:200</button><button type="button" data-l="500">1:500</button><button type="button" data-l="1000">1:1000</button></div><label>Stop-out<span class="in"><input id="iSo" type="number" inputmode="decimal" min="0" step="any" value="50">%</span></label></div>
     <div class="rng"><label>From<input id="dFrom" type="date"></label><label>To<input id="dTo" type="date"></label><div class="pre" id="yrs" role="group" aria-label="Quick ranges"></div></div>
     <div class="seg" role="group" aria-label="Sizing"><button type="button" id="mFix" aria-pressed="true">Fixed</button><button type="button" id="mCmp" aria-pressed="false">Compounding</button></div>
   </form>
@@ -114,7 +116,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
 </div>
 
 <div class="band build">
-<p class="note" style="margin:0">Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
+<p class="note" style="margin:0">Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Margin uses each trade's lot, gold price at entry and your leverage; floating losses on open trades are not included, so the real margin level can be lower. Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
 </div>
 
 <script>
@@ -128,17 +130,17 @@ const fk=v=>{const a=Math.abs(v),sg=v<0?'−':'+';return sg+'$'+(a>=1e9?(a/1e9).
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function label(c){return c.length===1?'VIP '+c[0]:'Custom'}
 const cache=new Map();
-const CFG={bal:100000,risk:0.1,mode:'fixed',tg:10,ml:10,dl:5};
+const CFG={bal:100000,risk:0.1,mode:'fixed',tg:10,ml:10,dl:5,lev:100,so:50};
 function calc(names){
-  const BASE=CFG.bal, key=PER+'#'+OFF+'#'+ND+'#'+[...names].sort().join('|')+'#'+BASE+'#'+CFG.risk+'#'+CFG.mode+'#'+CFG.tg+'#'+CFG.ml+'#'+CFG.dl; if(cache.has(key))return cache.get(key);
-  const T=[]; for(const p of D.profiles){ if(!names.includes(p.n))continue; const lo=OFF, hi=OFF+ND*1440; if(p.t){for(const t of p.t) if(t[0]>=lo&&t[1]<hi) T.push([t[0]-OFF,t[1]-OFF,t[2],t[3],t[4]])} else {for(const id of p.ids) for(const t of D.engines[id]) if(t[0]>=lo&&t[0]+t[1]<hi) T.push([t[0]-OFF,t[0]+t[1]-OFF,t[2]])} }
+  const BASE=CFG.bal, key=PER+'#'+OFF+'#'+ND+'#'+[...names].sort().join('|')+'#'+BASE+'#'+CFG.risk+'#'+CFG.mode+'#'+CFG.tg+'#'+CFG.ml+'#'+CFG.dl+'#'+CFG.lev+'#'+CFG.so; if(cache.has(key))return cache.get(key);
+  const T=[]; for(const p of D.profiles){ if(!names.includes(p.n))continue; const lo=OFF, hi=OFF+ND*1440; if(p.t){for(const t of p.t) if(t[0]>=lo&&t[1]<hi) T.push([t[0]-OFF,t[1]-OFF,t[2],t[3],t[4],t[5]])} else {for(const id of p.ids) for(const t of D.engines[id]) if(t[0]>=lo&&t[0]+t[1]<hi) T.push([t[0]-OFF,t[0]+t[1]-OFF,t[2],t[3],t[4],t[5]])} }
   const op=T.map((t,i)=>i).sort((a,b)=>T[a][0]-T[b][0]), cl=T.map((t,i)=>i).sort((a,b)=>T[a][1]-T[b][1]);
-  const pnl=new Float64Array(T.length); let bal=BASE,j=0,minlot=0,wins=0;
+  const pnl=new Float64Array(T.length), lots=new Float64Array(T.length); let bal=BASE,j=0,minlot=0,wins=0;
   const comp=CFG.mode==='comp', f=CFG.risk/100;
   for(const i of op){ const [o,c,R,d,w]=T[i];
     if(comp){ while(j<cl.length&&T[cl[j]][1]<=o){bal+=pnl[cl[j]];j++} }
     if(T[i].length===3){pnl[i]=R*(comp?bal:BASE)*f; if(pnl[i]>0)wins++; continue}
-    const raw=Math.floor((comp?bal:BASE)*f*w/(d*100)*100+1e-9)/100, lot=Math.max(0.01,raw); if(raw<0.01)minlot++;
+    const raw=Math.floor((comp?bal:BASE)*f*w/(d*100)*100+1e-9)/100, lot=Math.max(0.01,raw); lots[i]=lot; if(raw<0.01)minlot++;
     pnl[i]=R*d*100*lot; if(pnl[i]>0)wins++ }
   const NHh=NH, h=new Float64Array(NHh), ev=[], mo=new Map(); const n=T.length;
   for(let i=0;i<n;i++){const [o,c]=T[i]; h[Math.min(Math.ceil(c/60),NHh-1)]+=pnl[i]; ev.push([o,1],[c,-1]);
@@ -152,9 +154,13 @@ function calc(names){
     const b=dc[st-1]; let r=0; for(let d=st;d<ND;d++){ if(dmin[d]-b<=-ML*BASE||fail[d]){r=-1;break} if(dc[d]-b>=TG*BASE){r=d-st+1;break} } res.push(r)}
   ev.sort((a,b)=>a[0]-b[0]||a[1]-b[1]); let open=0,mxo=0; for(const e of ev){open+=e[1];if(open>mxo)mxo=open}
   let run=BASE; const months=[...mo.entries()].sort((a,b)=>a[0]-b[0]).map(([k,v])=>{const p=v/run;run+=v;return [k,v,p]});
+  //--- margin: each open trade holds lot x 100 oz x price / leverage; equity = closed balance (floating P/L not included)
+  let mUsed=0,mPeak=0,mPeakPct=0,mLvl=Infinity,mSO=-1,mRej=0,mRejT=-1; {const LEV=CFG.lev, evm=[]; for(let i=0;i<n;i++){const m=lots[i]*100*(T[i][5]||0)/LEV; evm.push([T[i][0],1,i,m],[T[i][1],0,i,m])}
+   evm.sort((a,b)=>a[0]-b[0]||a[1]-b[1]); let b2=BASE;
+   for(const [t,k,i,m] of evm){ if(k===0){mUsed-=m;b2+=pnl[i];continue} if(mUsed+m>b2){mRej++;if(mRejT<0)mRejT=t} mUsed+=m; if(mUsed>mPeak)mPeak=mUsed; if(mUsed/b2>mPeakPct)mPeakPct=mUsed/b2; const lv=b2/mUsed*100; if(lv<mLvl)mLvl=lv; if(mSO<0&&lv<=CFG.so)mSO=t }}
   const ym=new Map(); for(const [k,v] of mo){const yy=Math.floor(k/12); ym.set(yy,(ym.get(yy)||0)+v)} let run2=BASE; const years=[...ym.entries()].sort((a,b)=>a[0]-b[0]).map(([k,v])=>{const p=v/run2;run2+=v;return [k,v,p]});
   const all=res.map(r=>r>0?r:999).sort((x,y)=>x-y),hh=all.length>>1,md=all.length?(all.length%2?all[hh]:(all[hh-1]+all[hh])/2):999;
-  const out={hUp,hSt,hTr,dFail,net:cum,dd,ddp,wd,wdp,pdd,pdd$,pwd,pwd$,n,wins,mxo,dc,minlot,blown,pass:res.length?res.filter(r=>r>0).length/res.length:null,fails:res.filter(r=>r<0).length,med:md<999?md:null,months,years,starts:res.length};
+  const out={mPeak,mPeakPct,mLvl,mSO,mRej,mRejT,hUp,hSt,hTr,dFail,net:cum,dd,ddp,wd,wdp,pdd,pdd$,pwd,pwd$,n,wins,mxo,dc,minlot,blown,pass:res.length?res.filter(r=>r>0).length/res.length:null,fails:res.filter(r=>r<0).length,med:md<999?md:null,months,years,starts:res.length};
   cache.set(key,out); return out;
 }
 function svg(el,W,H,inner){el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img">${inner}</svg>`}
@@ -191,7 +197,11 @@ function kpis(){
   const pc=v=>(v<0?'−':'+')+Math.abs(v*100).toLocaleString('en-US',{maximumFractionDigits:1,minimumFractionDigits:1})+'%';
   const K=[['hero',fk(r.net),pc(r.net/BASE),'profit '+nice(Y0)+' – '+nice(Y0+(ND-1)*864e5)+' on '+fmt(BASE)],['',r.n?(r.wins/r.n*100).toFixed(1)+'%':'–','','win rate · '+r.wins+' / '+r.n+' trades'],['bad',pc(-r.pdd),fmt(-r.pdd$)+' at the time','biggest drop, % of the balance when it dropped · largest $ drop '+fmt(-r.dd)],['bad',pc(r.pwd),fmt(r.pwd$)+' at the time','worst day incl. intraday dip, % of that day\'s opening balance · largest $ day '+fmt(r.wd)],
     ['',r.pass==null?'–':Math.round(r.pass*100)+'%','',r.pass==null?'+'+CFG.tg+'% challenge (needs 60+ days)':'+'+CFG.tg+'% challenge passed (of all start days)'],['',r.med!=null?Math.round(r.med)+' days':'not reached','','median time to +'+CFG.tg+'%'],['',up+' / '+r.months.length,'','months up'],['',String(r.mxo),'','max trades open at once'],
-    ms(r.hUp,'+'+CFG.tg+'% profit target first reached','good'),ms(r.hSt,'balance first '+CFG.ml+'% below the start (static max loss)'),ms(r.hTr,'first '+CFG.ml+'% below its high (trailing max loss)'),msD(r.dFail,'first day losing '+CFG.dl+'% of the start (daily loss limit)')];
+    ms(r.hUp,'+'+CFG.tg+'% profit target first reached','good'),ms(r.hSt,'balance first '+CFG.ml+'% below the start (static max loss)'),ms(r.hTr,'first '+CFG.ml+'% below its high (trailing max loss)'),msD(r.dFail,'first day losing '+CFG.dl+'% of the start (daily loss limit)'),
+    [r.mPeakPct>0.5?'bad':'',fmt(r.mPeak),(r.mPeakPct*100).toFixed(1)+'% of the balance','peak margin used at 1:'+CFG.lev],
+    [r.mLvl<=CFG.so*2?'bad':'',isFinite(r.mLvl)?Math.round(r.mLvl).toLocaleString('en-US')+'%':'–','','lowest margin level (equity ÷ margin)'],
+    r.mSO<0?['ok','never','','margin level at or below the '+CFG.so+'% stop-out']:['bad',nice(Y0+Math.floor(r.mSO/1440)*864e5),'day '+(Math.floor(r.mSO/1440)+1)+' of the range','margin level first at or below the '+CFG.so+'% stop-out'],
+    r.mRej?['bad',String(r.mRej),'first '+nice(Y0+Math.floor(r.mRejT/1440)*864e5),'trades with not enough free margin to open']:['ok','0','','trades with not enough free margin to open']];
   $('moH').textContent=LONG?'Profit by year ($ and % of the year\'s opening balance)':'Profit by month ($ and % of the month\'s opening balance)'; $('nStart').textContent=r.starts; $('warn').textContent=(r.blown?'Account would have hit zero with these settings. ':'')+(CFG.mode==='comp'?'Compounding assumes lots can grow without limit; real brokers cap lot size and fills, so large results are not realistic. ':'')+(r.minlot?r.minlot+' of '+r.n+' trades were forced up to the 0.01 minimum lot, so real risk on those is higher than set.':'');
   $('kpis').innerHTML=K.map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b>${k[2]?`<em>${esc(k[2])}</em>`:''}<span>${esc(k[3])}</span></div>`).join('');
   $('title').textContent=sel.size?label([...sel]):'No profiles selected';
@@ -215,6 +225,10 @@ $('iBal').addEventListener('input',setCfg);
 function setRules(){const t=parseFloat($('iTg').value),m=parseFloat($('iMl').value),d=parseFloat($('iDl').value);if(t>0)CFG.tg=t;if(m>0)CFG.ml=m;if(d>0)CFG.dl=d;
   document.querySelectorAll('#prp button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.p===[CFG.tg,CFG.ml,CFG.dl].join(','))));if(D)render()}
 ['iTg','iMl','iDl'].forEach(i=>$(i).addEventListener('input',setRules));
+function setLev(){const l=parseFloat($('iLev').value),s=parseFloat($('iSo').value);if(l>=1)CFG.lev=l;if(s>=0)CFG.so=s;document.querySelectorAll('#levs button').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.l===CFG.lev)));if(D)render()}
+['iLev','iSo'].forEach(i=>$(i).addEventListener('input',setLev));
+$('levs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('iLev').value=b.dataset.l;setLev()});
+setLev();
 $('prp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const [t,m,d]=b.dataset.p.split(',');$('iTg').value=t;$('iMl').value=m;$('iDl').value=d;setRules()});
 setRules();$('iRisk').addEventListener('input',setCfg);
 $('pre').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('iRisk').value=b.dataset.r;setCfg()}});
@@ -222,7 +236,7 @@ $('mFix').onclick=()=>{CFG.mode='fixed';setCfg()};$('mCmp').onclick=()=>{CFG.mod
 setCfg();
 const ro=new ResizeObserver(()=>draw()); ['fBal','fDD','fMo'].forEach(id=>ro.observe($(id)));
 const NOTE={y1:'Nov 2025 – Nov 2026: broker ticks, the year the 28 profiles were ranked on, exact lot sizes including the 0.01 minimum.',
- y5:'Jan 2022 – Nov 2026: Dukascopy ticks with the EA\'s default settings (daily trend guard + safety mode). 2022 – Oct 2025 was not used to pick the profiles, so it is the fairer test. Lot rounding is not modelled here.'};
+ y5:'Jan 2022 – Nov 2026: Dukascopy ticks with the EA\'s default settings (daily trend guard + safety mode). 2022 – Oct 2025 was not used to pick the profiles, so it is the fairer test. Exact lot sizes, including the 0.01 minimum.'};
 function setPer(p){PER=p;$('pY1').setAttribute('aria-pressed',String(p==='y1'));$('pY5').setAttribute('aria-pressed',String(p==='y5'));$('perNote').textContent=NOTE[p];
   const go=d=>{DATA[p]=d;D=d;if(p==='y5'){Y0B=Date.UTC(d.y0[0],d.y0[1],d.y0[2]);NDB=d.nd}else{Y0B=Date.UTC(2025,10,12);NDB=366}buildYrs();setRange(Y0B,Y0B+(NDB-1)*864e5)};
   if(DATA[p])return go(DATA[p]);
