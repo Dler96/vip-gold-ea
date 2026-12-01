@@ -102,6 +102,29 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .quick .adv{margin:12px 0 0;background:var(--bg)}
 .quick .adv>summary::after{content:"Show ▾"}
 .quick .adv[open]>summary::after{content:"Hide ▴"}
+.res{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:18px 20px;margin:0 0 14px;border-radius:16px;background:linear-gradient(120deg,#17130b,#0d0c09);color:#efe6cf}
+.res .rs{font:700 clamp(22px,2.6vw,30px) Manrope,sans-serif;color:#b9ae94}
+.res .ra{font-size:clamp(22px,2.6vw,30px);color:#d8b25c}
+.res .re{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:clamp(46px,6vw,72px);line-height:1;background:linear-gradient(100deg,#f6e7b8,#d8b25c 50%,#c99a45);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.res .re.neg{background:none;color:#ff8a7e}
+.res .rsub{flex-basis:100%;font-size:14px;color:#b9ae94}
+.head>div:first-child{display:flex;flex-direction:column;gap:2px}
+.pn{display:flex;gap:6px;align-items:center}
+.pn button{font:700 14px Manrope,sans-serif;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;padding:0 14px;display:inline-flex;gap:8px;align-items:center}
+.pn #nxt{border-color:#d8b25c;background:color-mix(in srgb,#d8b25c 14%,var(--bg))}
+.pn #nxt b{color:var(--grn)}
+.pn button:hover{border-color:#d8b25c}
+.kc{animation:kin .45s ease-out both;animation-delay:var(--d)}
+@keyframes kin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.kc{animation:none}}
+.kc .kl{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--mut);margin-bottom:4px}
+.kc .qi{font-weight:400;opacity:.6;cursor:help}
+.kc b{font-size:clamp(24px,2.6vw,32px)!important}
+.kc em{margin-top:2px}
+.kpi.k-profit{background:var(--y);color:var(--yink)}.kpi.k-profit .kl{color:#3d3a2a}.kpi.k-profit em{color:#3d3a2a}
+.bar{display:block;height:6px;border-radius:9px;background:var(--line);margin:6px 0 4px;overflow:hidden}.bar span{display:block;height:100%;background:var(--grn);border-radius:9px}
+.dots{display:flex;flex-wrap:wrap;gap:3px;margin:6px 0 2px}.dots i{width:9px;height:9px;border-radius:50%;display:block}.dots i.up{background:var(--grn)}.dots i.dn{background:var(--red)}
+@media(max-width:600px){.pn #nxt span:first-child{max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 .nthree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .nthree h3 span{font-weight:600;color:var(--mut);font-size:13.5px}
 .steps{margin:22px 0 0;padding-left:20px;max-width:90ch}
@@ -219,7 +242,8 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
   <p class="warn" id="warn"></p>
   <div class="grid">
     <section class="main" id="main" aria-live="polite">
-      <div class="head"><h2 id="title">Loading…</h2><span class="tag" id="tag"></span></div>
+      <div class="res" id="res"><span class="rs" id="rStart"></span><span class="ra">→</span><span class="re" id="rEnd"></span><span class="rsub" id="rSub"></span></div>
+      <div class="head"><div><h2 id="title">Loading…</h2><span class="tag" id="tag"></span></div><div class="pn"><button type="button" id="prv" aria-label="Previous profile">◀</button><button type="button" id="nxt"></button></div></div>
       <div class="kpis" id="kpis"></div>
       <div class="ch"><h3>Balance (closed trades)</h3><div class="fig" id="fBal"></div></div>
       <details class="more"><summary>More charts: drops and profit by month</summary>
@@ -374,9 +398,16 @@ function kpis(){
   const r=calc([...sel]); const BASE=CFG.bal; const up=r.months.filter(m=>m[1]>0).length;
   const pc=v=>(v<0?'−':'+')+Math.abs(v*100).toLocaleString('en-US',{maximumFractionDigits:1,minimumFractionDigits:1})+'%';
   const bm=r.months.length?r.months.reduce((a,b)=>b[1]>a[1]?b:a):null, wm=r.months.length?r.months.reduce((a,b)=>b[1]<a[1]?b:a):null, mn=k=>MON[k%12]+' '+Math.floor(k/12);
-  const K=[['hero',fk(r.net),pc(r.net/BASE),'profit '+nice(Y0)+' – '+nice(Y0+(ND-1)*864e5)+' on '+fmt(BASE)],['',r.n?(r.wins/r.n*100).toFixed(1)+'%':'–','','win rate · '+r.wins+' / '+r.n+' trades'],['bad',pc(-r.pdd),fmt(-r.pdd$)+' at the time','biggest drop, % of the balance when it dropped · largest $ drop '+fmt(-r.dd)],['bad',pc(r.pwd),fmt(r.pwd$)+' at the time','worst day incl. intraday dip, % of that day\'s opening balance · largest $ day '+fmt(r.wd)],
-    ['',up+' / '+r.months.length,'','months up'],['',String(r.mxo),CFG.mo>0?'limit '+CFG.mo+' · '+r.skip+' trades skipped':'','max trades open at once'+(CFG.mo>0?'':' (no limit)')],
-    ['',bm?fk(bm[1]):'–',bm?mn(bm[0]):'','best month'],[wm&&wm[1]<0?'bad':'',wm?fk(wm[1]):'–',wm?mn(wm[0]):'','worst month']];
+  const wr=r.n?r.wins/r.n:0, dots=r.months.map(m=>`<i class="${m[1]>=0?'up':'dn'}" title="${MON[m[0]%12]} ${Math.floor(m[0]/12)}: ${fk(m[1])}"></i>`).join('');
+  const K=[
+    ['k-profit','Profit',pc(r.net/BASE),fk(r.net)+' on '+fmt(BASE),'Profit '+nice(Y0)+' – '+nice(Y0+(ND-1)*864e5)+', closed trades only.',''],
+    ['','Win rate',r.n?(wr*100).toFixed(1)+'%':'–',r.wins+' of '+r.n+' trades won','Share of trades that closed in profit.',`<span class="bar"><span style="width:${(wr*100).toFixed(1)}%"></span></span>`],
+    ['bad','Worst drop',pc(-r.pdd),fmt(-r.pdd$)+' at the time','Biggest fall from a high, as % of the balance at that time. Largest $ drop: '+fmt(-r.dd)+'.',''],
+    ['bad','Worst day',pc(r.pwd),fmt(r.pwd$)+' that day','Worst day including dips during the day, as % of that day\'s opening balance. Largest $ day: '+fmt(r.wd)+'.',''],
+    ['','Months in profit',up+' / '+r.months.length,'',  'Each dot is one month: green = profit, red = loss.',`<span class="dots">${dots}</span>`],
+    ['','Best month',bm?fk(bm[1]):'–',bm?mn(bm[0]):'','Highest profit in a single month.',''],
+    [wm&&wm[1]<0?'bad':'','Worst month',wm?fk(wm[1]):'–',wm?mn(wm[0]):'','Lowest result in a single month.',''],
+    ['','Most trades open',String(r.mxo),CFG.mo>0?'limit '+CFG.mo+' · '+r.skip+' skipped':'at the same time','Highest number of trades open at once'+(CFG.mo>0?'':' (no limit set)')+'.','']];
   const PK=[['hero',fmt(r.TGT$-r.CUR),'room to the floor: '+fmt(r.CUR-r.FLR$),'needed to reach '+fmt(r.TGT$)+' (start '+fmt(r.CUR)+', floor '+fmt(r.FLR$)+')'],
     ['',r.pass==null?'–':Math.round(r.pass*100)+'%','',r.pass==null?'passed (needs 60+ days)':'passed: reached the target first, of '+r.starts+' start days'],
     [r.fails?'bad':'ok',r.pass==null?'–':Math.round(r.fails/r.starts*100)+'%','','failed: hit the floor or the daily limit first'],
@@ -385,7 +416,8 @@ function kpis(){
   $('moH').textContent=LONG?'Profit by year ($ and % of the year\'s opening balance)':'Profit by month ($ and % of the month\'s opening balance)'; $('nStart').textContent=r.starts;
   $('warn').classList.toggle('hot',!!r.blown); $('warn').textContent=(r.blown?'Account would have hit zero with these settings. ':'')+(CFG.mode==='comp'?'Compounding assumes lots can grow without limit; real brokers cap lot size and fills, so large results are not realistic. ':'')+(r.minskip?r.minskip+' trades skipped because even the 0.01 minimum lot would risk more than 1.5x your setting (the EA does the same). ':'')+(r.minlot?r.minlot+' trades used the 0.01 minimum lot, risking up to 1.5x your setting.':'');
   $('pkpis').innerHTML=PK.map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b>${k[2]?`<em>${esc(k[2])}</em>`:''}<span>${esc(k[3])}</span></div>`).join('');
-  $('kpis').innerHTML=K.map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b>${k[2]?`<em>${esc(k[2])}</em>`:''}<span>${esc(k[3])}</span></div>`).join('');
+  $('kpis').innerHTML=K.map((k,i)=>`<div class="kpi kc ${k[0]}" style="--d:${i*45}ms" title="${esc(k[4])}"><span class="kl">${esc(k[1])}<span class="qi" aria-hidden="true">ⓘ</span></span><b>${esc(k[2])}</b>${k[5]}${k[3]?`<em>${esc(k[3])}</em>`:''}</div>`).join('');
+  resBanner(r,BASE); pnBar();
   $('title').textContent=sel.size?label([...sel]):'No profiles selected';
   const S=D.sets[setIx]; const P=D.profiles.find(p=>p.n===[...sel][0]); $('tag').textContent=(P&&P.e===1)?'single profile, risking the amount you set per trade':(P?P.e:0)+' engines, each risking the amount you set';
 }
@@ -431,6 +463,16 @@ function showGuide(p){document.querySelectorAll('#gtabs button').forEach(b=>b.se
 $('gtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showGuide(b.dataset.p)});
 const GOALS={prop:{s:0,i:5,r:0.05,m:'fixed',g:'calc'},fast:{s:0,i:0,r:0.2,m:'fixed',g:'notes'},mil:{s:1,i:8,r:0.1,m:'comp',g:'mil'}};
 document.querySelectorAll('.gcard').forEach(b=>b.addEventListener('click',()=>{const G=GOALS[b.dataset.g];setIx=G.s;rankIx=G.i;$('iRisk').value=G.r;CFG.mode=G.m;$('iBal').value=100000;setCfg();showGuide(G.g);setPer('y5');$('calc').scrollIntoView({behavior:'smooth'})}));
+//--- result banner (count-up) and prev / next with a teaser of the next profile
+let cuT=null,cuFrom=0;
+function resBanner(r,BASE){const end=BASE+r.net;$('rStart').textContent=fmt(BASE);$('rSub').textContent=label([...sel])+' · '+CFG.risk+'% per engine · '+(CFG.mode==='comp'?'compounding':'fixed')+' · '+nice(Y0)+' – '+nice(Y0+(ND-1)*864e5);
+  const el=$('rEnd');el.classList.toggle('neg',end<BASE);cancelAnimationFrame(cuT);const a=cuFrom||BASE,t0=performance.now(),dur=matchMedia('(prefers-reduced-motion: reduce)').matches?0:900;
+  const step=t=>{const q=dur?Math.min(1,(t-t0)/dur):1,e=1-Math.pow(1-q,3),v=a+(end-a)*e;el.textContent=fmt(v);if(q<1)cuT=requestAnimationFrame(step);else cuFrom=end};cuT=requestAnimationFrame(step)}
+function pnBar(){const S=D&&D.sets[setIx];if(!S||custom){$('nxt').hidden=true;$('prv').hidden=true;return}$('nxt').hidden=false;$('prv').hidden=false;
+  const n=S.combos.length,j=(rankIx+1)%n,c=S.combos[j],r2=calc(c);$('nxt').innerHTML=`<span>Next: ${esc(label(c))}</span><b>${esc(fk(r2.net))}</b><span>▶</span>`;$('prv').disabled=false}
+$('nxt').onclick=()=>{const n=D.sets[setIx].combos.length;pick(setIx,(rankIx+1)%n)};
+$('prv').onclick=()=>{const n=D.sets[setIx].combos.length;pick(setIx,(rankIx-1+n)%n)};
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')$('nxt').click();if(e.key==='ArrowLeft')$('prv').click()});
 const ro=new ResizeObserver(()=>draw()); ['fBal','fDD','fMo'].forEach(id=>ro.observe($(id)));
 const NOTE={y1:'Nov 2025 – Nov 2026: broker ticks, the year the 28 profiles were ranked on, exact lot sizes including the 0.01 minimum.',
  y5:'Jan 2022 – Nov 2026: Dukascopy ticks with the EA\'s default settings (daily trend guard + safety mode). 2022 – Oct 2025 was not used to pick the profiles, so it is the fairer test. Exact lot sizes, including the 0.01 minimum.'};
