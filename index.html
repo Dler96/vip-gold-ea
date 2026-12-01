@@ -85,6 +85,14 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 @keyframes dr{to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){.draw path.ln{animation:none;stroke-dashoffset:0}}
 @media(max-width:860px){.gcards{grid-template-columns:minmax(0,1fr)}}
+.setup{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px;padding:8px 10px;border:1.5px solid #d8b25c;border-radius:10px;background:color-mix(in srgb,#d8b25c 12%,transparent)}
+.setup em{font-style:normal;font-size:11.5px;font-weight:800;color:#b0842f;margin-right:2px}
+.setup b{font-family:Manrope,sans-serif;font-size:15.5px;line-height:1.2;margin:0;font-weight:800}
+.gcard .setup b{-webkit-text-fill-color:currentColor;background:none}
+.setup i{font-style:normal;font-weight:700;font-size:13px;padding:3px 8px;border-radius:999px;background:#d8b25c;color:#1a1408}
+.gcard.gold .setup{background:rgba(216,178,92,.12)}.gcard.gold .setup b{color:#f6e7b8}
+.rk1{display:inline-block;font-weight:800;padding:2px 9px;border-radius:999px;background:#d8b25c;color:#1a1408}
+.howto{margin:18px 0 0;padding:12px 14px;border-radius:10px;background:var(--panel);border:1px solid var(--line);font-size:14.5px;max-width:100ch}
 .nthree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .nthree h3 span{font-weight:600;color:var(--mut);font-size:13.5px}
 .steps{margin:22px 0 0;padding-left:20px;max-width:90ch}
@@ -170,9 +178,9 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
   <h2>Pick your goal</h2>
   <p class="gsub">One tap loads the setup into the calculator. Backtest on real gold ticks, Jan 2022 – Nov 2026, from $100,000.</p>
   <div class="gcards">
-    <button type="button" class="gcard" data-g="prop"><span class="gk">Pass a prop challenge</span><b>95%</b><span class="gv">passed, 0% failed</span><span class="gd">VIP Prop 6 · 0.05% per engine · ~106 days</span><span class="go">Load this setup →</span></button>
-    <button type="button" class="gcard" data-g="fast"><span class="gk">Pass it faster</span><b>22 days</b><span class="gv">typical time, 80% passed</span><span class="gd">VIP Prop 1 · 0.2% per engine · 1 in 5 failed</span><span class="go">Load this setup →</span></button>
-    <button type="button" class="gcard gold" data-g="mil"><span class="gk">Grow to millions</span><b>$4.16M</b><span class="gv">from $100k, biggest drop −20%</span><span class="gd">VIP Gain 9 · 0.1% · compounding</span><span class="go">Load this setup →</span></button>
+    <button type="button" class="gcard" data-g="prop"><span class="gk">Pass a prop challenge</span><b>95%</b><span class="gv">passed, 0% failed</span><span class="setup"><em>Setting</em><b>VIP Prop 6</b><i>Risk 0.05%</i><i>Fixed</i></span><span class="gd">~106 days typical</span><span class="go">Load this setup →</span></button>
+    <button type="button" class="gcard" data-g="fast"><span class="gk">Pass it faster</span><b>22 days</b><span class="gv">typical time, 80% passed</span><span class="setup"><em>Setting</em><b>VIP Prop 1</b><i>Risk 0.2%</i><i>Fixed</i></span><span class="gd">1 in 5 failed</span><span class="go">Load this setup →</span></button>
+    <button type="button" class="gcard gold" data-g="mil"><span class="gk">Grow to millions</span><b>$4.16M</b><span class="gv">from $100k, biggest drop −20%</span><span class="setup"><em>Setting</em><b>VIP Gain 9</b><i>Risk 0.1%</i><i>Compounding</i></span><span class="gd">Jan 2022 – Nov 2026</span><span class="go">Load this setup →</span></button>
   </div>
   <p class="gfine">Past backtest results, not a promise and not financial advice.</p>
 </section>
@@ -226,32 +234,33 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
     <div>
       <h3>Safest: almost never fails</h3>
       <div class="scroll"><table class="nt">
-        <thead><tr><th>Family</th><th>Risk</th><th>Passed</th><th>Failed</th><th>Typical time</th><th>Biggest drop</th></tr></thead>
+        <thead><tr><th>Setting</th><th>Risk per trade</th><th>Passed</th><th>Failed</th><th>Typical time</th><th>Biggest drop</th></tr></thead>
         <tbody>
-          <tr class="hl"><td>Prop</td><td>0.05%</td><td>95%</td><td class="g">0%</td><td>~110 days</td><td>−7.5%</td></tr>
-          <tr><td>Gain</td><td>0.05%</td><td>96%</td><td>0.2%</td><td>~92 days</td><td>−9.0%</td></tr>
-          <tr><td>Prop</td><td>0.1%</td><td>85%</td><td class="r">12%</td><td>~45 days</td><td>−14.6%</td></tr>
-          <tr><td>Gain</td><td>0.1%</td><td>84%</td><td class="r">15%</td><td>~40 days</td><td>−17.2%</td></tr>
-          <tr><td>Win Rate</td><td>0.1%</td><td>91%</td><td class="g">0%</td><td>~176 days</td><td>−5.0%</td></tr>
-          <tr class="hl"><td>Win Rate 8</td><td>0.1%</td><td>96%</td><td class="g">0%</td><td>~99 days</td><td>−7.6%</td></tr>
+          <tr class="hl"><td>VIP Prop (any 1–10)</td><td><span class="rk1">0.05%</span></td><td>95%</td><td class="g">0%</td><td>~110 days</td><td>−7.5%</td></tr>
+          <tr><td>VIP Gain (any 1–10)</td><td><span class="rk1">0.05%</span></td><td>96%</td><td>0.2%</td><td>~92 days</td><td>−9.0%</td></tr>
+          <tr><td>VIP Prop (any 1–10)</td><td><span class="rk1">0.1%</span></td><td>85%</td><td class="r">12%</td><td>~45 days</td><td>−14.6%</td></tr>
+          <tr><td>VIP Gain (any 1–10)</td><td><span class="rk1">0.1%</span></td><td>84%</td><td class="r">15%</td><td>~40 days</td><td>−17.2%</td></tr>
+          <tr><td>VIP Win Rate (any 1–8)</td><td><span class="rk1">0.1%</span></td><td>91%</td><td class="g">0%</td><td>~176 days</td><td>−5.0%</td></tr>
+          <tr class="hl"><td>VIP Win Rate 8</td><td><span class="rk1">0.1%</span></td><td>96%</td><td class="g">0%</td><td>~99 days</td><td>−7.6%</td></tr>
         </tbody></table></div>
-      <p class="note">Family rows are averages of its profiles. At 0.05% per engine the Prop family never failed; doubling the risk roughly halves the time but about 1 in 8 challenges failed.</p>
+      <p class="note">"Any" rows are the average of that family; every profile in it was close. At 0.05% per engine the Prop family never failed; doubling the risk roughly halves the time but about 1 in 8 challenges failed.</p>
     </div>
     <div>
       <h3>Fastest: pass in under 25 days</h3>
       <div class="scroll"><table class="nt">
-        <thead><tr><th>Setting</th><th>Risk</th><th>Passed</th><th>Failed</th><th>Typical time</th><th>Slowest quarter</th></tr></thead>
+        <thead><tr><th>Setting</th><th>Risk per trade</th><th>Passed</th><th>Failed</th><th>Typical time</th><th>Slowest quarter</th></tr></thead>
         <tbody>
-          <tr class="hl"><td>VIP Prop 1</td><td>0.2%</td><td>80%</td><td class="r">20%</td><td>22 days</td><td>51 days</td></tr>
-          <tr><td>Prime P11</td><td>1.0%</td><td>77%</td><td class="r">23%</td><td>24 days</td><td>55 days</td></tr>
-          <tr><td>VIP Win Rate 7</td><td>0.5%</td><td>77%</td><td class="r">23%</td><td>22 days</td><td>49 days</td></tr>
-          <tr><td>VIP Win Rate 8</td><td>0.4%</td><td>77%</td><td class="r">23%</td><td>23 days</td><td>50 days</td></tr>
-          <tr><td>VIP Gain 9 / Gain 1</td><td>0.2%</td><td>76%</td><td class="r">24%</td><td>22 days</td><td>49–50 days</td></tr>
-          <tr><td>VIP Win Rate 8</td><td>0.5%</td><td>76%</td><td class="r">24%</td><td>19 days</td><td>42 days</td></tr>
+          <tr class="hl"><td>VIP Prop 1</td><td><span class="rk1">0.2%</span></td><td>80%</td><td class="r">20%</td><td>22 days</td><td>51 days</td></tr>
+          <tr><td>Prime P11</td><td><span class="rk1">1.0%</span></td><td>77%</td><td class="r">23%</td><td>24 days</td><td>55 days</td></tr>
+          <tr><td>VIP Win Rate 7</td><td><span class="rk1">0.5%</span></td><td>77%</td><td class="r">23%</td><td>22 days</td><td>49 days</td></tr>
+          <tr><td>VIP Win Rate 8</td><td><span class="rk1">0.4%</span></td><td>77%</td><td class="r">23%</td><td>23 days</td><td>50 days</td></tr>
+          <tr><td>VIP Gain 9 / Gain 1</td><td><span class="rk1">0.2%</span></td><td>76%</td><td class="r">24%</td><td>22 days</td><td>49–50 days</td></tr>
+          <tr><td>VIP Win Rate 8</td><td><span class="rk1">0.5%</span></td><td>76%</td><td class="r">24%</td><td>19 days</td><td>42 days</td></tr>
         </tbody></table></div>
       <p class="note">The fastest settings with the fewest failures out of 603 tested. Under 25 days, about 1 challenge in 5 still failed.</p>
     </div>
   </div>
+  <p class="howto"><b>How to use a row:</b> in the EA choose that <b>VIP profile</b> and type the <b>Risk</b> number into "Risk percent per engine, per trade" (for example 0.05). Fixed = "No compounding" with starting balance = your account size.</p>
   <p class="note">Backtest results, not a promise of future results and not financial advice. Try any row yourself: pick the profile and risk above, then set the Prop challenge rules.</p>
 </section>
 <section class="gpanel notes mil" id="gp-mil" hidden>
@@ -394,8 +403,8 @@ setCfg();
 const MIL={"y5_10":[["Max P2",0.5,"compound",611895,9.0],["VIP Gain 4",0.05,"compound",596632,8.9],["VIP Gain 2",0.05,"compound",595237,9.5],["VIP Gain 5",0.05,"compound",592071,9.4],["VIP Win Rate 6",0.15,"compound",589310,9.7],["VIP Gain 1",0.05,"compound",573875,9.3]],"y5_15":[["Max P2",0.75,"compound",1459937,13.7],["Prime P12",0.4,"compound",1393974,14.8],["VIP Win Rate 7",0.2,"compound",1264731,14.6],["Prime P4",0.5,"compound",1213175,14.2],["VIP Win Rate 4",0.4,"compound",1179977,14.0],["VIP Win Rate 5",0.25,"compound",1165574,14.1]],"y5_20":[["VIP Gain 9",0.1,"compound",4256918,20.0],["VIP Prop 2",0.1,"compound",3590119,17.5],["VIP Prop 3",0.1,"compound",3322875,18.5],["Max P2",1.0,"compound",3271842,18.1],["Max P14",0.75,"compound",3235897,19.2],["VIP Prop 1",0.1,"compound",2980495,16.8]],"y1_10":[["VIP Prop 8",0.25,"compound",1743968,10.0],["VIP Gain 5",0.2,"compound",1737172,10.0],["VIP Gain 2",0.2,"compound",1734118,9.9],["VIP Gain 4",0.2,"compound",1732871,9.9],["VIP Prop 7",0.25,"compound",1715568,9.9],["VIP Gain 1",0.2,"compound",1627601,9.8]],"y1_15":[["VIP Gain 2",0.3,"compound",6356544,14.9],["VIP Gain 5",0.3,"compound",6217550,14.9],["VIP Gain 4",0.3,"compound",6154329,14.6],["VIP Gain 1",0.3,"compound",5884658,14.4],["VIP Gain 3",0.3,"compound",5817161,14.3],["VIP Gain 7",0.3,"compound",5681237,14.5]],"y1_20":[["VIP Gain 2",0.4,"compound",20482734,19.6],["VIP Gain 5",0.4,"compound",20298419,19.7],["VIP Gain 4",0.4,"compound",20238414,19.6],["VIP Prop 8",0.5,"compound",20030308,19.9],["VIP Prop 7",0.5,"compound",19319864,20.0],["VIP Gain 1",0.4,"compound",18540158,19.1]]};
 function milRender(p){$('mY5').setAttribute('aria-pressed',String(p==='y5'));$('mY1').setAttribute('aria-pressed',String(p==='y1'));
   const fm=v=>v>=1e6?'$'+(v/1e6).toFixed(2)+'M':'$'+Math.round(v/1e3)+'k';
-  $('milT').innerHTML=[10,15,20].map(c=>{const rows=MIL[p+'_'+c]||[];return `<div><h3>Drop ${c}% or less <span>· top ${rows.length}</span></h3><div class="scroll"><table class="nt"><thead><tr><th>Setup</th><th>Risk</th><th>Final</th><th>Drop</th></tr></thead><tbody>`+
-    rows.map((r,i)=>`<tr${i===0?' class="hl"':''}><td>${esc(r[0])}</td><td>${r[1]}%</td><td>${fm(r[3])}</td><td>−${r[4]}%</td></tr>`).join('')+`</tbody></table></div></div>`}).join('')}
+  $('milT').innerHTML=[10,15,20].map(c=>{const rows=MIL[p+'_'+c]||[];return `<div><h3>Drop ${c}% or less <span>· top ${rows.length}</span></h3><div class="scroll"><table class="nt"><thead><tr><th>Setting</th><th>Risk per trade</th><th>Final</th><th>Drop</th></tr></thead><tbody>`+
+    rows.map((r,i)=>`<tr${i===0?' class="hl"':''}><td>${esc(r[0])}</td><td><span class="rk1">${r[1]}%</span></td><td>${fm(r[3])}</td><td>−${r[4]}%</td></tr>`).join('')+`</tbody></table></div></div>`}).join('')}
 $('mY5').onclick=()=>milRender('y5');$('mY1').onclick=()=>milRender('y1');milRender('y5');
 //--- goal cards, guides tabs, settings summary, line animation
 let lastKey='';
