@@ -6,7 +6,7 @@
 <meta name="description" content="VIP Gold EA: 28 backtested gold profiles for prop firms, gain and win rate, plus every Max and Prime profile, 2022-2026.">
 <title>VIP Gold EA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: a backtest desk report
    IDEA an audit sheet of the top mixes, pick one and read its record
@@ -20,6 +20,18 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
 .band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1340px;margin:0 auto}
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 140% at 85% -10%,#3a2d12 0%,#15120c 45%,#0b0a08 100%);color:#efe6cf;margin-top:calc(-1*env(safe-area-inset-top,0px));padding:calc(env(safe-area-inset-top,0px) + clamp(40px,7vw,88px)) max(5vw,16px,env(safe-area-inset-right,0px)) clamp(36px,5vw,64px) max(5vw,16px,env(safe-area-inset-left,0px))}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(214,175,85,.05) 0 1px,transparent 1px 26px);pointer-events:none}
+.hin{position:relative;z-index:1;max-width:1340px;margin:0 auto}
+.maker{margin:0 0 14px;font:600 13px Manrope,sans-serif;letter-spacing:.08em;color:#c9a75a}
+.hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:clamp(52px,9vw,112px);line-height:.95;letter-spacing:-.01em;margin:0;background:linear-gradient(100deg,#f6e7b8 0%,#d8b25c 35%,#a87b2c 60%,#f3dc9a 85%,#c99a45 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 span{font-weight:600;font-style:italic}
+.rule{width:min(320px,60%);height:2px;margin:22px 0 18px;background:linear-gradient(90deg,#d8b25c,rgba(216,178,92,0))}
+.lead{margin:0;max-width:56ch;font-size:clamp(16px,1.5vw,19px);line-height:1.5;color:#d9cfb6}
+.facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:28px}
+.facts div{display:flex;flex-direction:column;border-left:1px solid rgba(216,178,92,.45);padding-left:14px}
+.facts b{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(28px,3vw,38px);font-weight:700;color:#f0d98f;line-height:1}
+.facts span{font-size:13.5px;color:#b9ae94;margin-top:4px}
 h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
 .sub{color:var(--mut);margin:0;max-width:70ch}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 18px}
@@ -87,8 +99,20 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
 <style>body{margin:0}[hidden]{display:none!important}</style>
 </head>
 <body>
+<header class="hero">
+  <div class="hin">
+    <p class="maker">Numeromancer Studios</p>
+    <h1><span>VIP</span> Gold EA</h1>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="lead">Gold expert advisor for MetaTrader 5. Every profile replayed on real XAUUSD ticks, trade by trade.</p>
+    <div class="facts">
+      <div><b>28</b><span>VIP profiles</span></div>
+      <div><b>39</b><span>Max &amp; Prime profiles</span></div>
+      <div><b>2022–2026</b><span>tick-by-tick history</span></div>
+    </div>
+  </div>
+</header>
 <div class="band">
-  <h1>VIP Gold EA</h1>
   <p class="sub">28 VIP profiles in three families (Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners), plus every single profile of the Max (P1–P19) and Prime (P1–P20) EAs. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history, then pick any date range: the account starts fresh on the first day.</p>
   <p class="sub" id="perNote" style="margin-top:6px"></p>
   <div class="tabs" id="tabs" role="group" aria-label="Ranking"></div>
