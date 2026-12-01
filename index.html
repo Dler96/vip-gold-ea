@@ -50,6 +50,41 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .rng{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end;width:100%}
 .rng label{display:flex;flex-direction:column;font-size:13.5px;font-weight:600;color:var(--mut);gap:4px}
 .rng input{font:600 16px Manrope,sans-serif;padding:8px 10px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink);min-height:42px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font:700 15px Manrope,sans-serif;text-decoration:none}
+.btn.gold{background:linear-gradient(100deg,#f3dc9a,#d8b25c 50%,#b98a35);color:#1a1408}
+.btn.ghost{border:1px solid rgba(216,178,92,.6);color:#f0d98f}
+.hcta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.ch2{font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;margin:0 0 12px;font-weight:800}
+.goals h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;margin:0 0 4px;font-weight:800}
+.gsub{color:var(--mut);margin:0 0 18px}
+.gcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.gcard{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:20px 20px 18px;border:1px solid var(--line);border-radius:16px;background:var(--panel);transition:transform .15s,box-shadow .15s,border-color .15s}
+.gcard:hover,.gcard:focus-visible{transform:translateY(-3px);border-color:#d8b25c;box-shadow:0 10px 28px rgba(0,0,0,.12)}
+.gcard .gk{font-weight:700;font-size:15px}
+.gcard b{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(44px,5vw,60px);line-height:1;margin-top:6px;font-weight:700}
+.gcard .gv{font-weight:600;font-size:15px}
+.gcard .gd{color:var(--mut);font-size:13.5px;margin-top:6px}
+.gcard .go{margin-top:12px;font-weight:700;font-size:14px;color:#b0842f}
+.gcard.gold{background:linear-gradient(150deg,#1d170c,#0e0c08);color:#efe6cf;border-color:#5a4520}
+.gcard.gold b{background:linear-gradient(100deg,#f6e7b8,#d8b25c 50%,#c99a45);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gcard.gold .gd{color:#b9ae94}.gcard.gold .go{color:#f0d98f}
+.gfine{color:var(--mut);font-size:13px;margin:12px 0 0}
+.adv{border:1px solid var(--line);border-radius:12px;background:var(--panel);margin:0 0 10px}
+.adv>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:14px 16px;font-weight:700}
+.adv>summary::-webkit-details-marker{display:none}
+.adv>summary::after{content:"Change ▾";margin-left:auto;font-weight:700;color:#b0842f;font-size:14px}
+.adv[open]>summary::after{content:"Done ▴"}
+.adv .ctl{border:0;margin:0;background:transparent;padding-top:0}
+.sumtxt{font-weight:500;color:var(--mut);font-size:14.5px}
+.more{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.more>summary{cursor:pointer;font-weight:700;color:#b0842f;padding:6px 0}
+.guides,.calc{border-top:1px solid var(--line)}
+.gh{font-size:20px;margin:6px 0 8px;font-weight:800}
+.gpanel{padding-top:6px}
+.draw path.ln{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:dr 1.1s ease-out forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.draw path.ln{animation:none;stroke-dashoffset:0}}
+@media(max-width:860px){.gcards{grid-template-columns:minmax(0,1fr)}}
 .nthree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .nthree h3 span{font-weight:600;color:var(--mut);font-size:13.5px}
 .steps{margin:22px 0 0;padding-left:20px;max-width:90ch}
@@ -67,10 +102,11 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .nt tr.hl td{background:color-mix(in srgb,var(--y) 22%,transparent)}
 .nt td.g{color:var(--grn);font-weight:700}.nt td.r{color:var(--red);font-weight:700}
 @media(max-width:860px){.ntwo{grid-template-columns:minmax(0,1fr)}}
-.prop{border-top:1px solid var(--line)}
+
 .prop h2{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
 #iCur{width:9em}
-.warn{min-height:1.2em;margin:0 0 14px;font-size:13.5px;color:var(--red)}
+.warn.hot{color:var(--red);font-weight:700}
+.warn{min-height:1.2em;margin:0 0 14px;font-size:13px;color:var(--mut)}
 .grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);grid-template-areas:"list main";gap:28px;align-items:start}
 .list{grid-area:list}.main{grid-area:main}
 .list ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
@@ -122,6 +158,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
     <h1><span>VIP</span> Gold EA</h1>
     <div class="rule" aria-hidden="true"></div>
     <p class="lead">Gold expert advisor for MetaTrader 5. Every profile replayed on real XAUUSD ticks, trade by trade.</p>
+    <div class="hcta"><a href="#goals" class="btn gold">Pick your goal</a><a href="#calc" class="btn ghost">Open the calculator</a></div>
     <div class="facts">
       <div><b>28</b><span>VIP profiles</span></div>
       <div><b>39</b><span>Max &amp; Prime profiles</span></div>
@@ -129,10 +166,20 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
     </div>
   </div>
 </header>
-<div class="band">
-  <p class="sub">28 VIP profiles in three families (Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners), plus every single profile of the Max (P1–P19) and Prime (P1–P20) EAs. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history, then pick any date range: the account starts fresh on the first day.</p>
-  <p class="sub" id="perNote" style="margin-top:6px"></p>
-  <div class="tabs" id="tabs" role="group" aria-label="Ranking"></div>
+<section class="band goals" id="goals">
+  <h2>Pick your goal</h2>
+  <p class="gsub">One tap loads the setup into the calculator. Backtest on real gold ticks, Jan 2022 – Nov 2026, from $100,000.</p>
+  <div class="gcards">
+    <button type="button" class="gcard" data-g="prop"><span class="gk">Pass a prop challenge</span><b>95%</b><span class="gv">passed, 0% failed</span><span class="gd">VIP Prop 6 · 0.05% per engine · ~106 days</span><span class="go">Load this setup →</span></button>
+    <button type="button" class="gcard" data-g="fast"><span class="gk">Pass it faster</span><b>22 days</b><span class="gv">typical time, 80% passed</span><span class="gd">VIP Prop 1 · 0.2% per engine · 1 in 5 failed</span><span class="go">Load this setup →</span></button>
+    <button type="button" class="gcard gold" data-g="mil"><span class="gk">Grow to millions</span><b>$4.16M</b><span class="gv">from $100k, biggest drop −20%</span><span class="gd">VIP Gain 9 · 0.1% · compounding</span><span class="go">Load this setup →</span></button>
+  </div>
+  <p class="gfine">Past backtest results, not a promise and not financial advice.</p>
+</section>
+<div class="band calc" id="calc">
+  <h2 class="ch2">Calculator</h2>
+  <div class="tabs" id="tabs" role="group" aria-label="Profile family"></div>
+  <details class="adv" id="adv"><summary><span>Settings</span><span id="sumTxt" class="sumtxt"></span></summary>
   <form class="ctl" id="ctl" onsubmit="return false">
     <label>Account size<span class="in">$<input id="iBal" type="number" inputmode="decimal" min="100" step="any" value="100000"></span></label>
     <label>Risk per engine, per trade<span class="in"><input id="iRisk" type="number" inputmode="decimal" min="0.01" max="10" step="any" value="0.1">%</span></label>
@@ -142,14 +189,18 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
     <div class="rng"><label>From<input id="dFrom" type="date"></label><label>To<input id="dTo" type="date"></label><div class="pre" id="yrs" role="group" aria-label="Quick ranges"></div></div>
     <div class="seg" role="group" aria-label="Sizing"><button type="button" id="mFix" aria-pressed="true">Fixed</button><button type="button" id="mCmp" aria-pressed="false">Compounding</button></div>
   </form>
+  <p class="sub" id="perNote" style="margin:4px 16px 14px"></p>
+  </details>
   <p class="warn" id="warn"></p>
   <div class="grid">
     <section class="main" id="main" aria-live="polite">
       <div class="head"><h2 id="title">Loading…</h2><span class="tag" id="tag"></span></div>
       <div class="kpis" id="kpis"></div>
       <div class="ch"><h3>Balance (closed trades)</h3><div class="fig" id="fBal"></div></div>
+      <details class="more"><summary>More charts: drops and profit by month</summary>
       <div class="ch"><h3>Drop from peak, % of the balance at the time (dashed line = −5%)</h3><div class="fig s" id="fDD"></div></div>
       <div class="ch"><h3 id="moH">Profit by month ($ and % of the month's opening balance)</h3><div class="fig m" id="fMo"></div></div>
+      </details>
     </section>
     <aside class="list">
       <p class="lhint" id="lhint"></p>
@@ -157,17 +208,19 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
     </aside>
   </div>
 </div>
-
-<div class="band prop">
-  <h2>Prop challenge</h2>
+<div class="band guides" id="guides">
+  <h2 class="ch2">Guides</h2>
+  <div class="tabs" id="gtabs" role="tablist"><button type="button" data-p="calc" aria-pressed="true">Prop calculator</button><button type="button" data-p="notes" aria-pressed="false">Prop: steady or fast</button><button type="button" data-p="mil" aria-pressed="false">How to be a millionaire</button></div>
+<div class="gpanel" id="gp-calc">
+  <h3 class="gh">Prop challenge calculator</h3>
   <p class="note" style="margin:0 0 12px">Uses the profile, risk, period and date range above. Target and loss limits are measured on the account size; leave Current balance empty to start fresh, or enter your balance now (for example after a losing run) to see how far you are from the target and the floor.</p>
   <form class="ctl" onsubmit="return false">
     <div class="rng"><label>Current balance<span class="in">$<input id="iCur" type="number" inputmode="decimal" min="0" step="any" placeholder="= account size" value=""></span></label><label>Target<span class="in"><input id="iTg" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Max loss<span class="in"><input id="iMl" type="number" inputmode="decimal" min="1" max="100" step="any" value="10">%</span></label><label>Daily loss<span class="in"><input id="iDl" type="number" inputmode="decimal" min="0.5" max="100" step="any" value="5">%</span></label><div class="pre" id="prp" role="group" aria-label="Prop rules"><button type="button" data-p="10,10,5">10 / 10 / 5</button><button type="button" data-p="8,10,5">8 / 10 / 5</button><button type="button" data-p="5,10,5">5 / 10 / 5</button><button type="button" data-p="6,6,3">6 / 6 / 3</button></div></div>
   </form>
   <div class="kpis" id="pkpis"></div>
 </div>
-<section class="band notes">
-  <h2>Prop notes: steady or fast</h2>
+<section class="gpanel notes" id="gp-notes" hidden>
+  <h3 class="gh">Steady or fast: what passed in the backtest</h3>
   <p class="note" style="margin:0 0 18px">Standard challenge: $100,000 account, +10% target, 10% max loss, 5% daily loss. Each setting was started on every one of 1,222 trading days from Jan 2022 to Sep 2026 (exact lots, EA rules). Risk is per engine, per trade. The risk you choose matters more than the profile.</p>
   <div class="ntwo">
     <div>
@@ -201,8 +254,8 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
   </div>
   <p class="note">Backtest results, not a promise of future results and not financial advice. Try any row yourself: pick the profile and risk above, then set the Prop challenge rules.</p>
 </section>
-<section class="band notes mil">
-  <h2>How to be a millionaire</h2>
+<section class="gpanel notes mil" id="gp-mil" hidden>
+  <h3 class="gh">How to be a millionaire</h3>
   <p class="note" style="margin:0 0 14px">What it took in the backtest to turn $100,000 into a million or more while keeping the biggest drop under a limit. Every top result uses <b>compounding</b>: the risk per trade is a % of the balance at that moment, so lots grow as the account grows. Tested: every VIP, Max and Prime profile at 0.05% to 1% risk per engine, fixed and compounding.</p>
   <div class="seg" role="group" aria-label="Millionaire period" style="margin-bottom:16px"><button type="button" id="mY5" aria-pressed="true">Jan 2022 – Nov 2026 (fairer test)</button><button type="button" id="mY1" aria-pressed="false">Nov 2025 – Nov 2026 (picking year)</button></div>
   <div class="nthree" id="milT"></div>
@@ -216,8 +269,9 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
     <b>Not financial advice.</b> These are backtest results on historical tick data, not live trading and not a promise of future results. The profiles were chosen using the same history, so real results will very likely be lower. Compounding to millions needs very large lot sizes that brokers limit and prop firms do not allow, and slippage grows with size. Drops are measured on closed trades; floating losses can make real drops deeper. Trading gold with leverage can lose more than you expect, including your whole deposit. Only trade money you can afford to lose, test on a demo first, and get independent advice if you are unsure.
   </div>
 </section>
+</div>
 <div class="band build">
-<p class="note" style="margin:0">Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Max open trades: a new trade is skipped while that many trades of the profile are already open (blank = unlimited, as tested). Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
+<p class="note" style="margin:0">28 VIP profiles in three families (Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners), plus every single profile of the Max (P1–P19) and Prime (P1–P20) EAs. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history, then pick any date range: the account starts fresh on the first day. Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Max open trades: a new trade is skipped while that many trades of the profile are already open (blank = unlimited, as tested). Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
 </div>
 
 <script>
@@ -257,7 +311,7 @@ function calc(names){
   ev.sort((a,b)=>a[0]-b[0]||a[1]-b[1]); let open=0,mxo=0; for(const e of ev){open+=e[1];if(open>mxo)mxo=open}
   let run=BASE; const months=[...mo.entries()].sort((a,b)=>a[0]-b[0]).map(([k,v])=>{const p=v/run;run+=v;return [k,v,p]});
   const ym=new Map(); for(const [k,v] of mo){const yy=Math.floor(k/12); ym.set(yy,(ym.get(yy)||0)+v)} let run2=BASE; const years=[...ym.entries()].sort((a,b)=>a[0]-b[0]).map(([k,v])=>{const p=v/run2;run2+=v;return [k,v,p]});
-  const all=res.map(r=>r>0?r:999).sort((x,y)=>x-y),hh=all.length>>1,md=all.length?(all.length%2?all[hh]:(all[hh-1]+all[hh])/2):999;
+  const all=res.filter(r=>r>0).sort((x,y)=>x-y),hh=all.length>>1,md=all.length?(all.length%2?all[hh]:(all[hh-1]+all[hh])/2):999;
   const out={CUR,TGT$,FLR$,skip,hUp,hSt,hTr,dFail,net:cum,dd,ddp,wd,wdp,pdd,pdd$,pwd,pwd$,n:nAcc,wins,mxo,dc,minlot,minskip,blown,pass:res.length?res.filter(r=>r>0).length/res.length:null,fails:res.filter(r=>r<0).length,med:md<999?md:null,months,years,starts:res.length};
   cache.set(key,out); return out;
 }
@@ -273,7 +327,7 @@ function draw(){
    let p=v.map((x,i)=>`${i?'L':'M'}${xs(i).toFixed(1)},${y(x).toFixed(1)}`).join('');
    let g=ticks(mn,mx,4).map(t=>`<line x1="${L}" x2="${R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L-8}" y="${y(t)+4}" text-anchor="end">${fk(t).slice(1)}</text>`).join('');
    const last=v[v.length-1];
-   svg(el,W,H,g+`<path d="${p}L${R},${B}L${L},${B}Z" fill="var(--area)"/><path d="${p}" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="${xs(ND)}" cy="${y(last)}" r="4" fill="var(--ink)"/><text x="${xs(ND)-8}" y="${y(last)-10}" text-anchor="end" style="fill:var(--ink);font-weight:800;font-size:14px">${fmt(last)}</text>`+xAxis(W,H,L,R,H-6))}
+   svg(el,W,H,g+`<path d="${p}L${R},${B}L${L},${B}Z" fill="var(--area)"/><path class="ln" d="${p}" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="${xs(ND)}" cy="${y(last)}" r="4" fill="var(--ink)"/><text x="${xs(ND)-8}" y="${y(last)-10}" text-anchor="end" style="fill:var(--ink);font-weight:800;font-size:14px">${fmt(last)}</text>`+xAxis(W,H,L,R,H-6))}
   // drawdown
   {const el=$('fDD'),W=el.clientWidth,H=el.clientHeight,L=58,R=W-12,T=8,B=H-24;
    const BASE=CFG.bal; let pk=0; const dd=[0,...r.dc].map(x=>{pk=Math.max(pk,x);return (x-pk)/(BASE+pk)*100}); const mn=Math.min(-5.6,Math.min(...dd)*1.1), y=x=>T+(B-T)*x/mn, xs=i=>L+(R-L)*i/ND;
@@ -300,10 +354,10 @@ function kpis(){
   const PK=[['hero',fmt(r.TGT$-r.CUR),'room to the floor: '+fmt(r.CUR-r.FLR$),'needed to reach '+fmt(r.TGT$)+' (start '+fmt(r.CUR)+', floor '+fmt(r.FLR$)+')'],
     ['',r.pass==null?'–':Math.round(r.pass*100)+'%','',r.pass==null?'passed (needs 60+ days)':'passed: reached the target first, of '+r.starts+' start days'],
     [r.fails?'bad':'ok',r.pass==null?'–':Math.round(r.fails/r.starts*100)+'%','','failed: hit the floor or the daily limit first'],
-    ['',r.med!=null?Math.round(r.med)+' days':'not reached','','median time to the target'],
+    ['',r.med!=null?Math.round(r.med)+' days':'not reached','','typical time to the target (median of the passes)'],
     ms(r.hUp,'target first reached (from the From date)','good'),ms(r.hSt,'balance first at the '+CFG.ml+'% floor (static max loss)'),ms(r.hTr,'first '+CFG.ml+'% of the account below its high (trailing max loss)'),msD(r.dFail,'first day losing '+CFG.dl+'% of the account (daily loss limit)')];
   $('moH').textContent=LONG?'Profit by year ($ and % of the year\'s opening balance)':'Profit by month ($ and % of the month\'s opening balance)'; $('nStart').textContent=r.starts;
-  $('warn').textContent=(r.blown?'Account would have hit zero with these settings. ':'')+(CFG.mode==='comp'?'Compounding assumes lots can grow without limit; real brokers cap lot size and fills, so large results are not realistic. ':'')+(r.minskip?r.minskip+' trades skipped because even the 0.01 minimum lot would risk more than 1.5x your setting (the EA does the same). ':'')+(r.minlot?r.minlot+' trades used the 0.01 minimum lot, risking up to 1.5x your setting.':'');
+  $('warn').classList.toggle('hot',!!r.blown); $('warn').textContent=(r.blown?'Account would have hit zero with these settings. ':'')+(CFG.mode==='comp'?'Compounding assumes lots can grow without limit; real brokers cap lot size and fills, so large results are not realistic. ':'')+(r.minskip?r.minskip+' trades skipped because even the 0.01 minimum lot would risk more than 1.5x your setting (the EA does the same). ':'')+(r.minlot?r.minlot+' trades used the 0.01 minimum lot, risking up to 1.5x your setting.':'');
   $('pkpis').innerHTML=PK.map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b>${k[2]?`<em>${esc(k[2])}</em>`:''}<span>${esc(k[3])}</span></div>`).join('');
   $('kpis').innerHTML=K.map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b>${k[2]?`<em>${esc(k[2])}</em>`:''}<span>${esc(k[3])}</span></div>`).join('');
   $('title').textContent=sel.size?label([...sel]):'No profiles selected';
@@ -317,7 +371,7 @@ function list(){
 }
 function tabs(){$('tabs').innerHTML=D.sets.map((s,i)=>`<button data-s="${i}" aria-pressed="${i===setIx}">${esc(s.name)}</button>`).join('')}
 function pick(s,i){setIx=s;rankIx=i;custom=false;sel=new Set(D.sets[s].combos[i]);render()}
-function render(){tabs();list();kpis();draw()}
+function render(){tabs();list();kpis();draw();sumTxt();animLine()}
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.s,0)});
 $('list').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(setIx,+b.dataset.i)});
 function setCfg(){const b=parseFloat($('iBal').value),r=parseFloat($('iRisk').value);if(b>=100)CFG.bal=b;if(r>0&&r<=10)CFG.risk=r;
@@ -343,6 +397,14 @@ function milRender(p){$('mY5').setAttribute('aria-pressed',String(p==='y5'));$('
   $('milT').innerHTML=[10,15,20].map(c=>{const rows=MIL[p+'_'+c]||[];return `<div><h3>Drop ${c}% or less <span>· top ${rows.length}</span></h3><div class="scroll"><table class="nt"><thead><tr><th>Setup</th><th>Risk</th><th>Final</th><th>Drop</th></tr></thead><tbody>`+
     rows.map((r,i)=>`<tr${i===0?' class="hl"':''}><td>${esc(r[0])}</td><td>${r[1]}%</td><td>${fm(r[3])}</td><td>−${r[4]}%</td></tr>`).join('')+`</tbody></table></div></div>`}).join('')}
 $('mY5').onclick=()=>milRender('y5');$('mY1').onclick=()=>milRender('y1');milRender('y5');
+//--- goal cards, guides tabs, settings summary, line animation
+let lastKey='';
+function animLine(){const el=$('fBal'),pth=el.querySelector('path.ln');if(!pth)return;const k=[...sel].join()+PER+CFG.risk+CFG.mode+Y0+ND;if(k===lastKey)return;lastKey=k;const L=pth.getTotalLength();pth.style.setProperty('--len',L);const s=el.querySelector('svg');s.classList.remove('draw');void s.offsetWidth;s.classList.add('draw')}
+function sumTxt(){const t=$('sumTxt');if(!t)return;t.textContent=fmt(CFG.bal)+' · '+CFG.risk+'% per engine · '+(CFG.mode==='comp'?'compounding':'fixed')+' · '+nice(Y0)+' – '+nice(Y0+(ND-1)*864e5)+(CFG.mo>0?' · max '+CFG.mo+' open':'')}
+function showGuide(p){document.querySelectorAll('#gtabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.p===p)));['calc','notes','mil'].forEach(x=>$('gp-'+x).hidden=(x!==p))}
+$('gtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showGuide(b.dataset.p)});
+const GOALS={prop:{s:0,i:5,r:0.05,m:'fixed',g:'calc'},fast:{s:0,i:0,r:0.2,m:'fixed',g:'notes'},mil:{s:1,i:8,r:0.1,m:'comp',g:'mil'}};
+document.querySelectorAll('.gcard').forEach(b=>b.addEventListener('click',()=>{const G=GOALS[b.dataset.g];setIx=G.s;rankIx=G.i;$('iRisk').value=G.r;CFG.mode=G.m;$('iBal').value=100000;setCfg();showGuide(G.g);setPer('y5');$('calc').scrollIntoView({behavior:'smooth'})}));
 const ro=new ResizeObserver(()=>draw()); ['fBal','fDD','fMo'].forEach(id=>ro.observe($(id)));
 const NOTE={y1:'Nov 2025 – Nov 2026: broker ticks, the year the 28 profiles were ranked on, exact lot sizes including the 0.01 minimum.',
  y5:'Jan 2022 – Nov 2026: Dukascopy ticks with the EA\'s default settings (daily trend guard + safety mode). 2022 – Oct 2025 was not used to pick the profiles, so it is the fairer test. Exact lot sizes, including the 0.01 minimum.'};
