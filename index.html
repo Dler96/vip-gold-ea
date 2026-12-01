@@ -93,6 +93,15 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .gcard.gold .setup{background:rgba(216,178,92,.12)}.gcard.gold .setup b{color:#f6e7b8}
 .rk1{display:inline-block;font-weight:800;padding:2px 9px;border-radius:999px;background:#d8b25c;color:#1a1408}
 .howto{margin:18px 0 0;padding:12px 14px;border-radius:10px;background:var(--panel);border:1px solid var(--line);font-size:14.5px;max-width:100ch}
+.quick{border:1.5px solid #d8b25c;border-radius:14px;background:var(--panel);padding:14px 16px 14px;margin:0 0 12px;box-shadow:0 0 0 4px color-mix(in srgb,#d8b25c 12%,transparent)}
+.qhint{margin:0 0 10px;font-weight:800;color:#b0842f;font-size:14.5px}
+.qctl{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:flex-end;border:0;padding:0;margin:0;background:transparent}
+.qf{display:flex;flex-direction:column;gap:6px}
+.qf .pre{margin-top:2px}
+.qlab{font-size:13.5px;font-weight:600;color:var(--mut)}
+.quick .adv{margin:12px 0 0;background:var(--bg)}
+.quick .adv>summary::after{content:"Show ▾"}
+.quick .adv[open]>summary::after{content:"Hide ▴"}
 .nthree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .nthree h3 span{font-weight:600;color:var(--mut);font-size:13.5px}
 .steps{margin:22px 0 0;padding-left:20px;max-width:90ch}
@@ -187,18 +196,26 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
 <div class="band calc" id="calc">
   <h2 class="ch2">Calculator</h2>
   <div class="tabs" id="tabs" role="group" aria-label="Profile family"></div>
-  <details class="adv" id="adv"><summary><span>Settings</span><span id="sumTxt" class="sumtxt"></span></summary>
-  <form class="ctl" id="ctl" onsubmit="return false">
-    <label>Account size<span class="in">$<input id="iBal" type="number" inputmode="decimal" min="100" step="any" value="100000"></span></label>
-    <label>Risk per engine, per trade<span class="in"><input id="iRisk" type="number" inputmode="decimal" min="0.01" max="10" step="any" value="0.1">%</span></label>
-    <div class="pre" id="pre" role="group" aria-label="Risk presets"><button type="button" data-r="0.05">0.05%</button><button type="button" data-r="0.1">0.1%</button><button type="button" data-r="0.25">0.25%</button><button type="button" data-r="0.5">0.5%</button><button type="button" data-r="1">1%</button></div>
-    <div class="seg" role="group" aria-label="Period"><button type="button" id="pY1" aria-pressed="true">Nov 2025 – Nov 2026</button><button type="button" id="pY5" aria-pressed="false">2022 – 2026</button></div>
-    <div class="rng"><label>Max open trades<span class="in"><input id="iMo" type="number" inputmode="numeric" min="0" step="1" placeholder="unlimited" value=""></span></label><div class="pre" id="mos" role="group" aria-label="Max open presets"><button type="button" data-m="0">Unlimited</button><button type="button" data-m="5">5</button><button type="button" data-m="10">10</button><button type="button" data-m="20">20</button><button type="button" data-m="50">50</button></div></div>
+  <div class="quick" id="ctlq">
+    <p class="qhint">✎ Change these to see your own numbers</p>
+    <form class="ctl qctl" id="ctl" onsubmit="return false">
+      <div class="qf"><label>Account size<span class="in">$<input id="iBal" type="number" inputmode="decimal" min="100" step="any" value="100000"></span></label></div>
+      <div class="qf"><label>Risk per trade (each engine)<span class="in"><input id="iRisk" type="number" inputmode="decimal" min="0.01" max="10" step="any" value="0.1">%</span></label>
+      <div class="pre" id="pre" role="group" aria-label="Risk presets"><button type="button" data-r="0.05">0.05%</button><button type="button" data-r="0.1">0.1%</button><button type="button" data-r="0.25">0.25%</button><button type="button" data-r="0.5">0.5%</button><button type="button" data-r="1">1%</button></div></div>
+      <div class="qf"><span class="qlab">Lot size</span>
+      <div class="seg" role="group" aria-label="Sizing"><button type="button" id="mFix" aria-pressed="true">Fixed</button><button type="button" id="mCmp" aria-pressed="false">Compounding</button></div></div>
+      <div class="qf"><span class="qlab">Test period</span>
+      <div class="seg" role="group" aria-label="Period"><button type="button" id="pY1" aria-pressed="true">Nov 2025 – Nov 2026</button><button type="button" id="pY5" aria-pressed="false">2022 – 2026</button></div></div>
+    </form>
+    <details class="adv" id="adv"><summary><span>More options</span><span class="sumtxt">exact dates, max open trades</span></summary>
+    <form class="ctl" onsubmit="return false">
     <div class="rng"><label>From<input id="dFrom" type="date"></label><label>To<input id="dTo" type="date"></label><div class="pre" id="yrs" role="group" aria-label="Quick ranges"></div></div>
-    <div class="seg" role="group" aria-label="Sizing"><button type="button" id="mFix" aria-pressed="true">Fixed</button><button type="button" id="mCmp" aria-pressed="false">Compounding</button></div>
-  </form>
-  <p class="sub" id="perNote" style="margin:4px 16px 14px"></p>
-  </details>
+    <div class="rng"><label>Max open trades<span class="in"><input id="iMo" type="number" inputmode="numeric" min="0" step="1" placeholder="unlimited" value=""></span></label><div class="pre" id="mos" role="group" aria-label="Max open presets"><button type="button" data-m="0">Unlimited</button><button type="button" data-m="5">5</button><button type="button" data-m="10">10</button><button type="button" data-m="20">20</button><button type="button" data-m="50">50</button></div></div>
+    </form>
+    </details>
+    <p class="sub" id="perNote" style="margin:8px 0 0"></p>
+    <span id="sumTxt" hidden></span>
+  </div>
   <p class="warn" id="warn"></p>
   <div class="grid">
     <section class="main" id="main" aria-live="polite">
