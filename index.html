@@ -196,6 +196,7 @@ h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 .ch h3{font-size:15px;margin:0 0 4px;font-weight:700}
 .fig{position:relative;min-height:300px}.fig.s{min-height:120px}.fig.m{min-height:200px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig.mt5{background:#fff;border:1px solid #b9c2cc;border-radius:4px}.fig.mt5 svg text{font:12px Tahoma,Verdana,Segoe UI,sans-serif;fill:#333;stroke:none}.mtn{font-size:12.5px;color:var(--mut);margin:6px 0 0}
 svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
 .build{border-top:1px solid var(--line);margin-top:10px;padding-block:20px}
 .build h2{font-size:24px;letter-spacing:-.02em;margin:0 0 4px;font-weight:800}
@@ -270,6 +271,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mut);paint-order:stroke;stroke:
       <div class="head"><div><h2 id="title">Loading…</h2><span class="tag" id="tag"></span></div><div class="pn"><button type="button" id="prv" aria-label="Previous profile">◀</button><button type="button" id="nxt"></button></div></div>
       <div class="kpis" id="kpis"></div>
       <div class="ch"><h3>Balance (closed trades)</h3><div class="fig" id="fBal"></div></div>
+      <div class="ch mt5w"><h3>Strategy-tester view: balance by trade number</h3><div class="fig mt5" id="fMT"></div><p class="mtn">MT5-style chart drawn from our backtest data, not an MT5 screenshot. Same trades as the chart above, plotted one point per closed trade.</p></div>
       <details class="more"><summary>More charts: drops and profit by month</summary>
       <div class="ch"><h3>Drop from peak, % of the balance at the time (dashed line = −5%)</h3><div class="fig s" id="fDD"></div></div>
       <div class="ch"><h3 id="moH">Profit by month ($ and % of the month's opening balance)</h3><div class="fig m" id="fMo"></div></div>
@@ -396,6 +398,7 @@ function calcX(names,CFG,X){const {D,OFF,ND,NH,Y0,PER}=X;
   const NHh=NH, h=new Float64Array(NHh), ev=[], mo=new Map(); const n=T.length;
   let nAcc=0; for(let i=0;i<n;i++){if(!acc[i])continue; nAcc++; const [o,c]=T[i]; h[Math.min(Math.ceil(c/60),NHh-1)]+=pnl[i]; ev.push([o,1],[c,-1]);
     const dt=new Date(Y0+c*60000), k=dt.getUTCFullYear()*12+dt.getUTCMonth(); mo.set(k,(mo.get(k)||0)+pnl[i])}
+  const tb=(()=>{let b=BASE;const a=[BASE];for(const i of cl){if(acc[i]){b+=pnl[i];a.push(b)}}return a})();
   let cum=0,peak=0,dd=0,ddp=0,pdd=0,pdd$=0,blown=false; const dc=new Float64Array(ND), dmin=new Float64Array(ND);
   const TG=CFG.tg/100,ML=CFG.ml/100,DL=CFG.dl/100,CUR=CFG.cur>0?CFG.cur:BASE,TGT$=BASE*(1+TG),FLR$=BASE*(1-ML); let hUp=-1,hSt=-1,hTr=-1; for(let d=0;d<ND;d++){let mn=Infinity;for(let i=0;i<24;i++){cum+=h[d*24+i];{const hi=d*24+i;if(hUp<0&&CUR+cum>=TGT$)hUp=hi;if(hSt<0&&CUR+cum<=FLR$)hSt=hi;if(hTr<0&&Math.max(peak,cum)-cum>=ML*BASE)hTr=hi}if(cum>peak)peak=cum;if(peak-cum>dd){dd=peak-cum;ddp=dd/(BASE+peak)}{const q=(peak-cum)/(BASE+peak);if(q>pdd){pdd=q;pdd$=peak-cum}}if(cum<mn)mn=cum;if(BASE+cum<=0)blown=true}dc[d]=cum;dmin[d]=mn}
   const fail=new Uint8Array(ND); let wd=0,wdp=0,pwd=0,pwd$=0,dFail=-1;
@@ -407,7 +410,7 @@ function calcX(names,CFG,X){const {D,OFF,ND,NH,Y0,PER}=X;
   let run=BASE; const months=[...mo.entries()].sort((a,b)=>a[0]-b[0]).map(([k,v])=>{const p=v/run;run+=v;return [k,v,p]});
   const ym=new Map(); for(const [k,v] of mo){const yy=Math.floor(k/12); ym.set(yy,(ym.get(yy)||0)+v)} let run2=BASE; const years=[...ym.entries()].sort((a,b)=>a[0]-b[0]).map(([k,v])=>{const p=v/run2;run2+=v;return [k,v,p]});
   const all=res.filter(r=>r>0).sort((x,y)=>x-y),hh=all.length>>1,md=all.length?(all.length%2?all[hh]:(all[hh-1]+all[hh])/2):999;
-  const out={CUR,TGT$,FLR$,skip,hUp,hSt,hTr,dFail,net:cum,dd,ddp,wd,wdp,pdd,pdd$,pwd,pwd$,n:nAcc,wins,mxo,dc,minlot,minskip,blown,pass:res.length?res.filter(r=>r>0).length/res.length:null,fails:res.filter(r=>r<0).length,med:md<999?md:null,months,years,starts:res.length};
+  const out={CUR,TGT$,FLR$,skip,hUp,hSt,hTr,dFail,net:cum,dd,ddp,wd,wdp,pdd,pdd$,pwd,pwd$,n:nAcc,wins,mxo,dc,minlot,minskip,blown,pass:res.length?res.filter(r=>r>0).length/res.length:null,fails:res.filter(r=>r<0).length,med:md<999?md:null,months,years,starts:res.length,tb};
   cache.set(key,out); return out;
 }
 function svg(el,W,H,inner){el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img">${inner}</svg>`}
@@ -423,6 +426,17 @@ function draw(){
    let g=ticks(mn,mx,4).map(t=>`<line x1="${L}" x2="${R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L-8}" y="${y(t)+4}" text-anchor="end">${fk(t).slice(1)}</text>`).join('');
    const last=v[v.length-1];
    svg(el,W,H,g+`<path d="${p}L${R},${B}L${L},${B}Z" fill="var(--area)"/><path class="ln" d="${p}" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="${xs(ND)}" cy="${y(last)}" r="4" fill="var(--ink)"/><text x="${xs(ND)-8}" y="${y(last)-10}" text-anchor="end" style="fill:var(--ink);font-weight:800;font-size:14px">${fmt(last)}</text>`+xAxis(W,H,L,R,H-6))}
+  // MT5-style balance by trade number
+  {const el=$('fMT');if(el){const W=el.clientWidth,H=el.clientHeight,L=10,R=W-70,T=30,B=H-26; const v=r.tb, n=v.length-1||1;
+   const mn=Math.min(...v), mx=Math.max(...v), pad=(mx-mn)*.06||1, lo=mn-pad, hi=mx+pad, y=x=>B-(B-T)*(x-lo)/(hi-lo), xs=i=>L+(R-L)*i/n;
+   let g=`<rect x="${L}" y="${T}" width="${R-L}" height="${B-T}" fill="#fff" stroke="#9aa5b1"/>`;
+   for(const t of ticks(lo,hi,6)) g+=`<line x1="${L}" x2="${R}" y1="${y(t)}" y2="${y(t)}" stroke="#d6dbe0" stroke-dasharray="2 3"/><text x="${R+6}" y="${y(t)+4}">${Math.round(t).toLocaleString('en-US')}</text>`;
+   for(const t of ticks(0,n,W<520?4:8)){ if(t>n)continue; g+=`<line x1="${xs(t)}" x2="${xs(t)}" y1="${T}" y2="${B}" stroke="#e3e7eb" stroke-dasharray="2 3"/><text x="${xs(t)}" y="${B+16}" text-anchor="middle">${t}</text>`}
+   const step=Math.max(1,Math.floor(n/1500)); let pth=''; for(let i=0;i<=n;i+=step) pth+=`${pth?'L':'M'}${xs(i).toFixed(1)},${y(v[i]).toFixed(1)}`; pth+=`L${xs(n).toFixed(1)},${y(v[n]).toFixed(1)}`;
+   g+=`<line x1="${L}" x2="${R}" y1="${y(v[0])}" y2="${y(v[0])}" stroke="#9aa5b1" stroke-dasharray="4 3"/>`;
+   g+=`<path d="${pth}" fill="none" stroke="#1f4fd8" stroke-width="1.6" stroke-linejoin="round"/>`;
+   g+=`<rect x="${L+8}" y="8" width="12" height="12" fill="#1f4fd8"/><text x="${L+26}" y="18">Balance</text><text x="${R}" y="18" text-anchor="end">${(n).toLocaleString('en-US')} trades · ${(v[n]>=v[0]?'+':'')}${Math.round(v[n]-v[0]).toLocaleString('en-US')} USD</text>`;
+   svg(el,W,H,g)}}
   // drawdown
   {const el=$('fDD'),W=el.clientWidth,H=el.clientHeight,L=58,R=W-12,T=8,B=H-24;
    const BASE=CFG.bal; let pk=0; const dd=[0,...r.dc].map(x=>{pk=Math.max(pk,x);return (x-pk)/(BASE+pk)*100}); const mn=Math.min(-5.6,Math.min(...dd)*1.1), y=x=>T+(B-T)*x/mn, xs=i=>L+(R-L)*i/ND;
