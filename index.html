@@ -340,6 +340,7 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
   <a href="#guides" data-s="guides"><i>06</i>Guides</a>
   <a href="#guides" class="sub" data-g="notes">Recommended prop settings</a>
   <a href="#guides" class="sub" data-g="mil">How to be a millionaire</a>
+  <a href="#ladder" data-s="ladder"><i>07</i>VIP Ladder EA <b style="color:var(--acc);font-size:12px;margin-left:4px">NEW</b></a>
   <div class="sn-sep"></div>
   <a href="https://www.tradingview.com/script/v3bqHG1M-Gold-Profiles-Safest-Stable-High-gain/" target="_blank" rel="noopener" class="ext">Free TradingView indicator ↗</a>
   <a href="https://wa.me/601123510339" target="_blank" rel="noopener" class="ext wa2">WhatsApp +60 11-2351 0339</a>
@@ -524,6 +525,74 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
   </div>
 </section>
 </div>
+<style>
+.lad .newb{display:inline-block;background:var(--acc);color:#fff;font:800 13px Nunito,sans-serif;letter-spacing:.04em;padding:3px 10px;border-radius:999px;vertical-align:middle;margin-left:10px}
+.lad .lgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:860px){.lad .lgrid{grid-template-columns:1fr}}
+.lad ul.lf{margin:0 0 14px;padding-left:20px}.lad ul.lf li{margin:0 0 6px}
+.lad .ltab{width:100%;border-collapse:collapse;font-size:14.5px}
+.lad .ltab th{text-align:left;color:var(--mut);font-weight:700;padding:8px 6px;border-bottom:2px solid var(--line);white-space:nowrap}
+.lad .ltab td{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.lad .ltab td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lad .ltab tr.pk td{background:var(--y)}
+.lad .lbars{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:6px;margin:12px 0 0}
+.lad .lb{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 4px;text-align:center;font-size:12.5px}
+.lad .lb b{display:block;font-size:13.5px;font-variant-numeric:tabular-nums}
+.lad .lb.g b{color:var(--grn)}.lad .lb.r b{color:var(--red)}
+.lad .lsd{font-size:13px;color:var(--mut)}
+.lad #lK{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lad .lwarn{border:1px solid var(--red);background:color-mix(in srgb,var(--red) 10%,transparent);border-radius:10px;padding:10px 12px;font-size:14px;margin:12px 0 0}
+</style>
+<div class="band calc lad" id="ladder">
+  <h2 class="ch2">VIP Ladder EA<span class="newb">NEW</span></h2>
+  <p class="gsub">A separate EA. All 37 VIP engines vote on every candle; the net direction opens a 3-leg ladder that takes profit at 70, 100 and 150 pips, each with a stop three times its target. Pick a preset, or set your own inside the danger lock.</p>
+  <div class="lgrid">
+    <div>
+      <ul class="lf">
+        <li><b>Entries:</b> the net vote of 37 VIP engines (Max P1–P19, Prime P3–P20). One position per leg at a time.</li>
+        <li><b>Exits:</b> leg 1 TP 70 / SL 210 pips, leg 2 TP 100 / SL 300, leg 3 TP 150 / SL 450. The risk per signal is split across the three legs.</li>
+        <li><b>Stacking (Strong, Best gain):</b> extra half-size positions as price moves in your favour, with the same stop and target as their leg.</li>
+        <li><b>Safety:</b> quarterly re-base, a danger lock on risky custom settings, and a 30% equity hard stop that closes everything and stops trading.</li>
+      </ul>
+      <div style="overflow-x:auto"><table class="ltab"><thead><tr><th>Preset</th><th class="n">MT5 test, 2026</th><th class="n">Research, 2022–2026</th></tr></thead><tbody id="lTab"></tbody></table></div>
+      <p class="gfine">MT5 test: the EA itself in the Strategy Tester on real ticks, Jan–Oct 2026, $100k start. Research: the same rules replayed on Dukascopy ticks (2022–2024) and broker ticks (2025–2026), per-trade, from $10k. For the same Jan–Oct 2026 months the replay made about +51% on Balanced against +21.7% for the real EA, so read the research column as an upper bound.</p>
+    </div>
+    <div class="quick" style="margin:0">
+      <form class="ctl qctl" onsubmit="return false">
+        <div class="qf"><label>Starting balance<span class="in">$<input id="lBal" type="number" inputmode="decimal" min="100" step="any" value="10000"></span></label></div>
+        <div class="qf"><span class="qlab">Preset</span><div class="seg" id="lPre" role="group" aria-label="Preset"></div></div>
+        <div class="qf"><span class="qlab">Data</span><div class="seg" id="lSrc" role="group" aria-label="Data"><button type="button" data-s="t" aria-pressed="true">MT5 test 2026</button><button type="button" data-s="r" aria-pressed="false">Research 2022–2026</button></div></div>
+      </form>
+      <p class="psum" id="lSum"></p>
+      <div class="kpis" id="lK" style="margin-bottom:6px"></div>
+      <div class="lbars" id="lM"></div>
+      <div class="lwarn" id="lW" hidden></div>
+    </div>
+  </div>
+  <p class="gfine">Backtest only, not live results and not financial advice. Monthly gains compound on the balance (Safest keeps its starting-balance lot size). Demo first.</p>
+</div>
+<script>(function(){
+const D={"t":{"safest":{"tot":10.0,"dd":2.19,"m":{"2026-01":2.93,"2026-02":0.23,"2026-03":-0.8,"2026-04":0.98,"2026-05":0.66,"2026-06":2.34,"2026-07":3.17,"2026-08":0.23,"2026-09":0.29,"2026-10":-0.34},"trades":287,"wr":"238 (82.93%)"},"balanced":{"tot":21.7,"dd":4.74,"m":{"2026-01":5.89,"2026-02":0.44,"2026-03":-1.6,"2026-04":2.04,"2026-05":1.37,"2026-06":4.78,"2026-07":6.91,"2026-08":0.45,"2026-09":0.62,"2026-10":-0.75},"trades":287,"wr":"238 (82.93%)"},"strong":{"tot":43.6,"dd":7.59,"m":{"2026-01":12.74,"2026-02":1.64,"2026-03":-2.39,"2026-04":3.33,"2026-05":3.17,"2026-06":7.14,"2026-07":10.7,"2026-08":1.31,"2026-09":0.98,"2026-10":-0.72},"trades":810,"wr":"714 (88.15%)"},"best":{"tot":64.2,"dd":9.83,"m":{"2026-01":19.06,"2026-02":2.62,"2026-03":-2.95,"2026-04":4.46,"2026-05":3.89,"2026-06":8.92,"2026-07":13.93,"2026-08":2.01,"2026-09":1.28,"2026-10":-0.47},"trades":2186,"wr":"1970 (90.12%)"}},"r":{"safest":{"m":{"2022-01":-0.45,"2022-02":1.4,"2022-03":0.45,"2022-04":-0.54,"2022-05":1.02,"2022-06":0.58,"2022-07":0.7,"2022-08":-0.07,"2022-09":0.02,"2022-10":-2.2,"2022-11":-1.2,"2022-12":0.37,"2023-01":2.73,"2023-02":-0.31,"2023-03":1.98,"2023-04":-1.16,"2023-05":-0.48,"2023-06":-0.21,"2023-07":-1.4,"2023-08":0.92,"2023-09":0.89,"2023-10":-0.01,"2023-11":1.13,"2023-12":-1.66,"2024-01":0.25,"2024-02":0.66,"2024-03":2.62,"2024-04":1.31,"2024-05":2.0,"2024-06":-1.13,"2024-07":3.5,"2024-08":0.15,"2024-09":2.5,"2024-10":2.16,"2024-11":-0.72,"2024-12":-0.34,"2025-01":2.21,"2025-02":2.76,"2025-03":5.48,"2025-04":4.11,"2025-05":-1.32,"2025-06":-2.52,"2025-07":1.28,"2025-08":0.18,"2025-09":8.77,"2025-10":2.7,"2025-11":0.76,"2025-12":-0.45,"2026-01":5.64,"2026-02":0.51,"2026-03":2.08,"2026-04":-0.48,"2026-05":-0.51,"2026-06":6.77,"2026-07":0.46,"2026-08":0.73,"2026-09":-0.78,"2026-10":0.31},"tot":68.6,"dd":5.9},"balanced":{"m":{"2022-01":-0.89,"2022-02":2.81,"2022-03":0.89,"2022-04":-1.11,"2022-05":2.07,"2022-06":1.17,"2022-07":1.43,"2022-08":-0.13,"2022-09":0.04,"2022-10":-4.46,"2022-11":-2.49,"2022-12":0.77,"2023-01":5.48,"2023-02":-0.6,"2023-03":3.87,"2023-04":-2.31,"2023-05":-1.01,"2023-06":-0.45,"2023-07":-2.91,"2023-08":1.91,"2023-09":1.83,"2023-10":-0.03,"2023-11":2.32,"2023-12":-3.37,"2024-01":0.49,"2024-02":1.36,"2024-03":5.31,"2024-04":2.74,"2024-05":4.21,"2024-06":-2.34,"2024-07":7.58,"2024-08":0.32,"2024-09":5.22,"2024-10":4.97,"2024-11":-1.62,"2024-12":-0.76,"2025-01":5.13,"2025-02":6.25,"2025-03":11.99,"2025-04":10.74,"2025-05":-3.21,"2025-06":-6.24,"2025-07":3.31,"2025-08":0.45,"2025-09":22.21,"2025-10":7.7,"2025-11":2.06,"2025-12":-1.21,"2026-01":16.56,"2026-02":1.36,"2026-03":5.49,"2026-04":-1.52,"2026-05":-1.62,"2026-06":22.02,"2026-07":1.54,"2026-08":2.42,"2026-09":-2.54,"2026-10":1.03},"tot":250.9,"dd":13.9},"strong":{"m":{"2022-01":-2.37,"2022-02":4.43,"2022-03":2.61,"2022-04":-1.78,"2022-05":4.16,"2022-06":3.34,"2022-07":3.21,"2022-08":-0.52,"2022-09":0.8,"2022-10":-8.19,"2022-11":-5.54,"2022-12":4.28,"2023-01":9.81,"2023-02":-0.62,"2023-03":4.44,"2023-04":-5.23,"2023-05":-1.49,"2023-06":-0.95,"2023-07":-5.1,"2023-08":3.88,"2023-09":4.1,"2023-10":0.28,"2023-11":3.54,"2023-12":-2.38,"2024-01":-0.01,"2024-02":1.62,"2024-03":9.43,"2024-04":5.0,"2024-05":7.16,"2024-06":-1.39,"2024-07":11.66,"2024-08":-0.55,"2024-09":7.2,"2024-10":8.48,"2024-11":-4.33,"2024-12":1.19,"2025-01":9.39,"2025-02":7.29,"2025-03":19.28,"2025-04":18.55,"2025-05":-4.59,"2025-06":-9.26,"2025-07":4.76,"2025-08":-0.18,"2025-09":36.75,"2025-10":15.44,"2025-11":4.14,"2025-12":-0.51,"2026-01":28.16,"2026-02":2.6,"2026-03":7.26,"2026-04":-2.11,"2026-05":0.72,"2026-06":37.47,"2026-07":2.15,"2026-08":2.63,"2026-09":-2.94,"2026-10":1.72},"tot":725.0,"dd":21.0},"best":{"m":{"2022-01":-3.82,"2022-02":6.9,"2022-03":6.01,"2022-04":-2.67,"2022-05":6.18,"2022-06":5.78,"2022-07":3.37,"2022-08":-3.59,"2022-09":1.17,"2022-10":-11.83,"2022-11":-10.6,"2022-12":8.81,"2023-01":12.7,"2023-02":-0.32,"2023-03":5.51,"2023-04":-7.86,"2023-05":-2.45,"2023-06":-2.5,"2023-07":-5.93,"2023-08":6.23,"2023-09":5.31,"2023-10":0.31,"2023-11":4.38,"2023-12":0.16,"2024-01":-0.71,"2024-02":0.37,"2024-03":14.75,"2024-04":7.6,"2024-05":8.5,"2024-06":-2.86,"2024-07":13.45,"2024-08":-2.21,"2024-09":9.12,"2024-10":11.51,"2024-11":-8.43,"2024-12":1.63,"2025-01":13.86,"2025-02":8.84,"2025-03":24.07,"2025-04":24.87,"2025-05":-3.63,"2025-06":-11.48,"2025-07":6.0,"2025-08":-2.68,"2025-09":51.23,"2025-10":22.03,"2025-11":6.13,"2025-12":-1.27,"2026-01":37.61,"2026-02":3.92,"2026-03":7.5,"2026-04":-3.58,"2026-05":2.12,"2026-06":52.55,"2026-07":6.78,"2026-08":4.73,"2026-09":-2.84,"2026-10":4.34},"tot":1475.4,"dd":30.3}}};
+const P=[['safest','Safest','1% fixed'],['balanced','Balanced','2%, quarterly'],['strong','Strong','2% + stack 20 pips x2'],['best','Best gain','1.5% + stack 10 pips x8']];
+let pre='balanced',src='t';
+const $=id=>document.getElementById(id);
+const money=v=>'$'+(Math.abs(v)>=1e6?(v/1e6).toFixed(2)+'M':Math.round(v).toLocaleString('en-US'));
+const pct=v=>(v>0?'+':'')+v.toFixed(1)+'%';
+const mn=m=>new Date(m+'-01T00:00Z').toLocaleString('en',{month:'short',year:'2-digit',timeZone:'UTC'});
+$('lTab').innerHTML=P.map(([k,n,s])=>`<tr${k=='balanced'?' class=pk':''}><td><b>${n}</b><br><span class="lsd">${s}</span></td><td class="n"><b>${pct(D.t[k].tot)}</b><br><span class="lsd">worst drop ${D.t[k].dd.toFixed(1)}%</span></td><td class="n"><b>${pct(D.r[k].tot)}</b><br><span class="lsd">worst drop ${D.r[k].dd.toFixed(1)}%</span></td></tr>`).join('');
+$('lPre').innerHTML=P.map(([k,n])=>`<button type="button" data-p="${k}" aria-pressed="${k==pre}">${n}</button>`).join('');
+function draw(){
+  const b0=Math.max(100,+$('lBal').value||10000), S=D[src][pre], ms=Object.keys(S.m).sort();
+  const b=b0*(1+S.tot/100), g=ms.filter(m=>S.m[m]>0).length;
+  $('lSum').innerHTML=`<b>${P.find(p=>p[0]==pre)[1]}</b> on ${money(b0)}, ${src=='t'?'MT5 Strategy Tester, Jan–Oct 2026':'research, Jan 2022 – Oct 2026'}`;
+  $('lK').innerHTML=[['End balance',money(b),'hero'],['Profit',(b>=b0?'+':'')+money(b-b0),b>=b0?'ok':'bad'],['Green months',g+' / '+ms.length,''],['Worst drop',S.dd.toFixed(1)+'%',S.dd>=25?'bad':'']].map(([l,v,c])=>`<div class="kpi ${c}"><b>${v}</b><span>${l}</span></div>`).join('');
+  $('lM').innerHTML=ms.map(m=>`<div class="lb ${S.m[m]>=0?'g':'r'}"><span>${mn(m)}</span><b>${pct(S.m[m])}</b></div>`).join('');
+  const w=$('lW'); w.hidden=!(src=='r'&&S.dd>=29); w.textContent='Over the full 2022–2026 run this preset\'s worst drop reaches about 30%, the level where the hard stop closes everything and stops the EA. Strong earned more for each 1% of drop.';
+}
+$('lPre').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;pre=t.dataset.p;[...$('lPre').children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.p==pre));draw()});
+$('lSrc').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;src=t.dataset.s;[...$('lSrc').children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.s==src));draw()});
+$('lBal').addEventListener('input',draw); draw();
+})();</script>
 <div class="band build">
 <p class="note" style="margin:0" data-i18n="foot_note">28 VIP profiles in three families (Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners), plus every single profile of the Max (P1–P19) and Prime (P1–P20) EAs. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history, then pick any date range: the account starts fresh on the first day. Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Max open trades: a new trade is skipped while that many trades of the profile are already open (blank = unlimited, as tested). Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
 </div>
