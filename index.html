@@ -580,9 +580,11 @@ const $=id=>document.getElementById(id);
 const money=v=>'$'+(Math.abs(v)>=1e6?(v/1e6).toFixed(2)+'M':Math.round(v).toLocaleString('en-US'));
 const pct=v=>(v>0?'+':'')+v.toFixed(1)+'%';
 const mn=m=>new Date(m+'-01T00:00Z').toLocaleString('en',{month:'short',year:'2-digit',timeZone:'UTC'});
-$('lTab').innerHTML=P.map(([k,n,s])=>`<tr${k=='balanced'?' class=pk':''}><td><b>${n}</b><br><span class="lsd">${s}</span></td><td class="n"><b>${pct(D.t[k].tot)}</b><br><span class="lsd">worst drop ${D.t[k].dd.toFixed(1)}%</span></td><td class="n"><b>${pct(D.r[k].tot)}</b><br><span class="lsd">worst drop ${D.r[k].dd.toFixed(1)}%</span></td></tr>`).join('');
+const SUB={safest:['1% fixed','1%, every trade'],balanced:['2%, quarterly','2%, every trade'],strong:['2% + stack 20 pips x2','2% + stack, every trade'],best:['1.5% + stack 10 pips x8','1.5% + stack, every trade']};
+function tab(){const c=cmp?'_c':'';$('lTab').innerHTML=P.map(([k,n])=>`<tr${k==pre?' class=pk':''}><td><b>${n}</b><br><span class="lsd">${SUB[k][cmp]}</span></td><td class="n"><b>${pct(D.t[k+c].tot)}</b><br><span class="lsd">worst drop ${D.t[k+c].dd.toFixed(1)}%</span></td><td class="n"><b>${pct(D.r[k+c].tot)}</b><br><span class="lsd">worst drop ${D.r[k+c].dd.toFixed(1)}%</span></td></tr>`).join('')}
 $('lPre').innerHTML=P.map(([k,n])=>`<button type="button" data-p="${k}" aria-pressed="${k==pre}">${n}</button>`).join('');
 function draw(){
+  tab();
   const b0=Math.max(100,+$('lBal').value||10000), S=D[src][pre+(cmp?'_c':'')], ms=Object.keys(S.m).sort();
   const b=b0*(1+S.tot/100), g=ms.filter(m=>S.m[m]>0).length;
   $('lSum').innerHTML=`<b>${P.find(p=>p[0]==pre)[1]}</b>${cmp?' compounding every trade':''} on ${money(b0)}, ${src=='t'?'MT5 Strategy Tester, Jan–Oct 2026':'research, Jan 2022 – Oct 2026'}`;
