@@ -297,6 +297,8 @@ html[lang=ta] body{line-height:1.65}
 html[lang=ms] .adv>summary::after{content:"Ubah ▾"}html[lang=ms] .adv[open]>summary::after{content:"Siap ▴"}html[lang=ms] .quick .adv>summary::after{content:"Tunjuk ▾"}html[lang=ms] .quick .adv[open]>summary::after{content:"Sembunyi ▴"}
 html[lang=zh] .adv>summary::after{content:"更改 ▾"}html[lang=zh] .adv[open]>summary::after{content:"完成 ▴"}html[lang=zh] .quick .adv>summary::after{content:"展开 ▾"}html[lang=zh] .quick .adv[open]>summary::after{content:"收起 ▴"}
 html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta] .adv[open]>summary::after{content:"முடிந்தது ▴"}html[lang=ta] .quick .adv>summary::after{content:"காட்டு ▾"}html[lang=ta] .quick .adv[open]>summary::after{content:"மறை ▴"}
+
+.fig svg text.ye{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}.fig svg .ye .yb{fill:var(--ink);font-weight:800;font-size:12.5px}.fig svg .ye .yp{fill:#23955f;font-weight:700;font-size:11.5px}.fig svg .ye .yp.neg{fill:var(--red)}
 </style>
 <style>body{margin:0}[hidden]{display:none!important}</style>
 </head>
@@ -548,11 +550,20 @@ function draw(){
   if(!D)return; const r=calc([...sel]); const css=getComputedStyle(document.body);
   // balance
   {const el=$('fBal'),W=el.clientWidth,H=el.clientHeight,L=58,R=W-12,T=18,B=H-26;
-   const BASE=CFG.bal; const v=[0,...r.dc].map(x=>BASE+x), mn=Math.min(...v), mx=Math.max(...v)*1.02, y=x=>B-(B-T)*(x-mn)/((mx-mn)||1), xs=i=>L+(R-L)*i/ND;
+   const BASE=CFG.bal; const v=[0,...r.dc].map(x=>BASE+x), mn=Math.min(...v), vmx=Math.max(...v), mx=vmx+(vmx-mn)*0.16+vmx*0.01, y=x=>B-(B-T)*(x-mn)/((mx-mn)||1), xs=i=>L+(R-L)*i/ND;
    let p=v.map((x,i)=>`${i?'L':'M'}${xs(i).toFixed(1)},${y(x).toFixed(1)}`).join('');
    let g=ticks(mn,mx,4).map(t=>`<line x1="${L}" x2="${R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L-8}" y="${y(t)+4}" text-anchor="end">${fk(t).slice(1)}</text>`).join('');
    const last=v[v.length-1];
-   svg(el,W,H,g+`<path d="${p}L${R},${B}L${L},${B}Z" fill="var(--area)"/><path class="ln" d="${p}" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="${xs(ND)}" cy="${y(last)}" r="4" fill="var(--ink)"/><text x="${xs(ND)-8}" y="${y(last)-10}" text-anchor="end" style="fill:var(--ink);font-weight:800;font-size:14px">${fmt(last)}</text>`+xAxis(W,H,L,R,H-6))}
+   // year-end markers: balance at 31 Dec and that year's profit
+   const ends=[];for(let d=0;d<ND-1;d++){const dt=new Date(Y0+d*864e5);if(dt.getUTCMonth()===11&&dt.getUTCDate()===31)ends.push(d)}
+   const slot=(R-L)/(ends.length+1),wide=slot>=100,mid=slot>=72; let ye='',prevI=0;
+   const lab=(X,Y,l1,pr,pc,anchor)=>{const up=Y-T>44,ty=up?Y-(wide?28:12):Y+20;return `<text x="${X}" y="${ty}" text-anchor="${anchor}" class="ye"><tspan class="yb">${l1}</tspan>${wide?`<tspan x="${X}" dy="15" class="yp${pr<0?' neg':''}">${fk(pr)} (${pc>=0?'+':'−'}${Math.abs(pc)>=1000?Math.round(Math.abs(pc)).toLocaleString('en-US'):Math.abs(pc).toFixed(0)}%)</tspan>`:''}</text>`};
+   for(const d of ends){const i=d+1,b=v[i],st=v[prevI],pr=b-st,pc=st>0?pr/st*100:0;prevI=i;const X=xs(i),Y=y(b),yr=new Date(Y0+d*864e5).getUTCFullYear(),Xl=Math.max(L+(wide?52:24),Math.min(X,R-(wide?52:24)));
+    ye+=`<line x1="${X}" x2="${X}" y1="${Y}" y2="${B}" stroke="var(--acc)" stroke-dasharray="3 3" opacity=".55"/><circle cx="${X}" cy="${Y}" r="4.5" fill="#fff" stroke="var(--acc)" stroke-width="2.2"/>`+lab(Xl,Y,(mid?yr+': ':'')+fk(b).slice(1),pr,pc,'middle')}
+   let fin=`<text x="${xs(ND)-8}" y="${y(last)-10}" text-anchor="end" style="fill:var(--ink);font-weight:800;font-size:14px">${fmt(last)}</text>`;
+   if(ends.length){const st=v[prevI],pr=last-st,pc=st>0?pr/st*100:0,yr=new Date(Y0+(ND-1)*864e5).getUTCFullYear();
+    const fy=Math.max(T+2,y(last)-(wide?28:12));fin=`<text x="${xs(ND)-8}" y="${fy}" text-anchor="end" class="ye"><tspan class="yb" style="font-size:14px">${fmt(last)}</tspan>${wide?`<tspan x="${xs(ND)-8}" dy="15" class="yp${pr<0?' neg':''}">${yr}: ${fk(pr)} (${pc>=0?'+':'−'}${Math.abs(pc).toFixed(0)}%)</tspan>`:''}</text>`}
+   svg(el,W,H,g+`<path d="${p}L${R},${B}L${L},${B}Z" fill="var(--area)"/><path class="ln" d="${p}" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round"/>`+ye+`<circle cx="${xs(ND)}" cy="${y(last)}" r="4" fill="var(--ink)"/>`+fin+xAxis(W,H,L,R,H-6))}
   // MT5-style balance by trade number
   {const el=$('fMT');if(el){const W=el.clientWidth,H=el.clientHeight,L=10,R=W-70,T=30,B=H-26; const v=r.tb, n=v.length-1||1;
    const mn=Math.min(...v), mx=Math.max(...v), pad=(mx-mn)*.06||1, lo=mn-pad, hi=mx+pad, y=x=>B-(B-T)*(x-lo)/(hi-lo), xs=i=>L+(R-L)*i/n;
