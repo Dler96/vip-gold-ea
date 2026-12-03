@@ -260,6 +260,30 @@ svg text{font:13px Nunito,sans-serif;fill:var(--mut);paint-order:stroke;stroke:v
 .res .re{text-shadow:none}
 
 @media(max-width:1179px){.hero{padding-top:calc(env(safe-area-inset-top,0px) + 78px)}}
+
+.gmon h2{margin-bottom:6px}
+.gm-key{margin:18px 0 22px;padding:16px 20px;border-radius:18px;background:#fff;border:1.5px solid #f6b8cf;font-size:17px;line-height:1.5;box-shadow:0 6px 20px rgba(232,70,124,.08)}
+.gmon mark{background:var(--y);color:var(--yink);padding:1px 7px;border-radius:8px;font-weight:800}
+.gm-picks .gcard strong{color:var(--ink);font-weight:800}
+.gm-tw{margin-top:26px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.gm-t{width:100%;min-width:760px;border-collapse:collapse;font-size:14px}
+.gm-t thead th{position:sticky;top:0;background:var(--panel);text-align:left;font-weight:800;font-size:13px;color:var(--mut);padding:12px 12px;border-bottom:1px solid var(--line)}
+.gm-t tbody th{text-align:left;padding:12px;vertical-align:top;border-bottom:1px solid var(--line);white-space:nowrap}
+.gm-t tbody th b{display:block;font-size:15.5px}.gm-t tbody th span{display:block;font-size:12.5px;color:var(--mut)}
+.gm-t tbody th .gm-g{display:inline-block;margin-top:6px;font-weight:800;color:#23955f;background:#e8f7ef;border-radius:999px;padding:1px 8px}
+.gm-t td{padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
+.gm-t tr.top{background:color-mix(in srgb,var(--y) 35%,transparent)}
+.gm-c{all:unset;box-sizing:border-box;display:block;width:100%;padding:8px 10px;border-radius:12px;cursor:pointer}
+.gm-c:hover,.gm-c:focus-visible{background:var(--panel);outline:2px solid #f6b8cf}
+.gm-c b{display:block;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}
+.gm-c small{display:block;font-size:13px;font-weight:700;color:#23955f}
+.gm-c .gm-x{color:var(--mut);font-size:15px}.gm-c .gm-x+small{color:var(--mut);font-weight:600;font-size:12px}
+.gm-w{display:block;margin-top:4px;font-size:12px;color:var(--mut)}.gm-w em{font-style:normal;font-weight:700;color:var(--red)}
+.gm-t td.hl .gm-c{background:#fff;outline:2.5px solid #e8467c;box-shadow:0 6px 18px rgba(232,70,124,.18)}
+.gm-t td.hl .gm-c::before{content:"Our pick";display:inline-block;margin-bottom:4px;font-size:11px;font-weight:800;color:#fff;background:#e8467c;border-radius:999px;padding:1px 8px}
+.gm-legend{margin:10px 2px 0;font-size:13px;color:var(--mut)}
+.gm-h{margin:30px 0 8px;font-size:20px}
+.gm-l{margin:0;padding-left:20px;max-width:80ch;line-height:1.6}.gm-l li{margin:8px 0}
 </style>
 <style>body{margin:0}[hidden]{display:none!important}</style>
 </head>
@@ -272,9 +296,10 @@ svg text{font:13px Nunito,sans-serif;fill:var(--mut);paint-order:stroke;stroke:v
   <div class="sn-top"><a href="#top" class="sn-logo">VIP Gold EA</a><button type="button" id="navX" class="sn-x" aria-label="Hide menu">✕</button></div>
   <a href="#top" data-s="top"><i>01</i>Home</a>
   <a href="#goals" data-s="goals"><i>02</i>Pick your goal</a>
-  <a href="#calc" data-s="calc"><i>03</i>Calculator</a>
-  <a href="#prop" data-s="prop"><i>04</i>Prop challenge calculator</a>
-  <a href="#guides" data-s="guides"><i>05</i>Guides</a>
+  <a href="#green" data-s="green"><i>03</i>Most green months</a>
+  <a href="#calc" data-s="calc"><i>04</i>Calculator</a>
+  <a href="#prop" data-s="prop"><i>05</i>Prop challenge calculator</a>
+  <a href="#guides" data-s="guides"><i>06</i>Guides</a>
   <a href="#guides" class="sub" data-g="notes">Recommended prop settings</a>
   <a href="#guides" class="sub" data-g="mil">How to be a millionaire</a>
   <div class="sn-sep"></div>
@@ -308,6 +333,32 @@ svg text{font:13px Nunito,sans-serif;fill:var(--mut);paint-order:stroke;stroke:v
     <button type="button" class="gcard gold" data-g="mil"><span class="gk">Grow to millions</span><b>$4.16M</b><span class="gv">from $100k, biggest drop −20%</span><span class="setup"><em>Setting</em><b>VIP Gain 9</b><i>Risk 0.1%</i><i>Compounding</i></span><span class="gd">Jan 2022 – Nov 2026</span><span class="go">Load this setup →</span></button>
   </div>
   <p class="gfine">Past backtest results, not a promise and not financial advice.</p>
+</section>
+
+<section class="band gmon" id="green">
+  <h2>Most green months</h2>
+  <p class="gsub">Which profile and setting made a profit in the most months? Every profile was tested month by month from <b>Jan 2022 to Nov 2026 (59 months)</b>, starting at $100,000, at 0.1% and 0.5% risk, fixed and compounding. Tap any pick or table cell to load it into the calculator.</p>
+  <p class="gm-key"><b>No profile was green every month.</b> The best was <mark>43 of 59 months</mark>: Max P11. Every profile, at every setting, made a profit in 35 to 43 months.</p>
+  <div class="gcards gm-picks">
+    <button type="button" class="gcard" data-gm="Max P11|0.1|fixed"><span class="gk">Calmest months</span><b>−0.9%</b><span class="gv">worst month · 43/59 green</span><span class="setup"><em>Setting</em><b>Max P11</b><i>Risk 0.1%</i><i>Fixed</i></span><span class="gd">$100k → <strong>$135k</strong> (+35%)</span><span class="go">Load this setup →</span></button>
+    <button type="button" class="gcard gold" data-gm="Max P11|0.5|fixed"><span class="gk">Our pick: calm growth</span><b>+207%</b><span class="gv">$100k → $307k · 43/59 green</span><span class="setup"><em>Setting</em><b>Max P11</b><i>Risk 0.5%</i><i>Fixed</i></span><span class="gd">Worst month only <strong>−4.9%</strong></span><span class="go">Load this setup →</span></button>
+    <button type="button" class="gcard" data-gm="Prop 6|0.1|fixed"><span class="gk">Bigger gain, still steady</span><b>+367%</b><span class="gv">$100k → $467k · 40/59 green</span><span class="setup"><em>Setting</em><b>VIP Prop 6</b><i>Risk 0.1%</i><i>Fixed</i></span><span class="gd">Worst month <strong>−7.3%</strong></span><span class="go">Load this setup →</span></button>
+  </div>
+  <div class="scroll gm-tw">
+  <table class="gm-t">
+    <thead><tr><th scope="col">Profile</th><th scope="col">0.1% · Fixed</th><th scope="col">0.1% · Compounding</th><th scope="col">0.5% · Fixed</th><th scope="col">0.5% · Compounding</th></tr></thead>
+    <tbody><tr class=top><th scope="row"><b>Max P11</b><span>1 engine</span><span class="gm-g">43/59 green</span></th><td><button type="button" class="gm-c" data-gm="Max P11|0.1|fixed"><b>$135k</b><small>+35%</small><span class="gm-w">43/59 green · worst month <em>-0.9%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P11|0.1|comp"><b>$142k</b><small>+42%</small><span class="gm-w">42/59 green · worst month <em>-1.0%</em></span></button></td><td class=hl><button type="button" class="gm-c" data-gm="Max P11|0.5|fixed"><b>$307k</b><small>+207%</small><span class="gm-w">43/59 green · worst month <em>-4.9%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P11|0.5|comp"><b>$744k</b><small>+644%</small><span class="gm-w">43/59 green · worst month <em>-6.2%</em></span></button></td></tr><tr><th scope="row"><b>Max P13</b><span>1 engine</span><span class="gm-g">42/59 green</span></th><td><button type="button" class="gm-c" data-gm="Max P13|0.1|fixed"><b>$139k</b><small>+39%</small><span class="gm-w">42/59 green · worst month <em>-1.0%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P13|0.1|comp"><b>$148k</b><small>+48%</small><span class="gm-w">41/59 green · worst month <em>-1.0%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P13|0.5|fixed"><b>$332k</b><small>+232%</small><span class="gm-w">42/59 green · worst month <em>-5.0%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P13|0.5|comp"><b>$924k</b><small>+824%</small><span class="gm-w">42/59 green · worst month <em>-6.1%</em></span></button></td></tr><tr><th scope="row"><b>Max P7</b><span>1 engine</span><span class="gm-g">42/59 green</span></th><td><button type="button" class="gm-c" data-gm="Max P7|0.1|fixed"><b>$142k</b><small>+42%</small><span class="gm-w">42/59 green · worst month <em>-1.4%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P7|0.1|comp"><b>$141k</b><small>+41%</small><span class="gm-w">42/59 green · worst month <em>-1.4%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P7|0.5|fixed"><b>$315k</b><small>+215%</small><span class="gm-w">42/59 green · worst month <em>-5.8%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P7|0.5|comp"><b>$742k</b><small>+642%</small><span class="gm-w">42/59 green · worst month <em>-7.4%</em></span></button></td></tr><tr><th scope="row"><b>Max P5</b><span>1 engine</span><span class="gm-g">41/59 green</span></th><td><button type="button" class="gm-c" data-gm="Max P5|0.1|fixed"><b>$140k</b><small>+40%</small><span class="gm-w">41/59 green · worst month <em>-1.4%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P5|0.1|comp"><b>$139k</b><small>+39%</small><span class="gm-w">41/59 green · worst month <em>-1.4%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P5|0.5|fixed"><b>$307k</b><small>+207%</small><span class="gm-w">41/59 green · worst month <em>-5.7%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Max P5|0.5|comp"><b>$685k</b><small>+585%</small><span class="gm-w">41/59 green · worst month <em>-7.2%</em></span></button></td></tr><tr><th scope="row"><b>VIP Prop 6</b><span>6–7 engines</span><span class="gm-g">40/59 green</span></th><td><button type="button" class="gm-c" data-gm="Prop 6|0.1|fixed"><b>$467k</b><small>+367%</small><span class="gm-w">40/59 green · worst month <em>-7.3%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Prop 6|0.1|comp"><b>$2.91M</b><small>+2,808%</small><span class="gm-w">39/59 green · worst month <em>-10.7%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Prop 6|0.5|fixed"><b>$2.03M</b><small>+1,931%</small><span class="gm-w">39/59 green · worst month <em>-25.2%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Prop 6|0.5|comp"><b class="gm-x">Unrealistic</b><small>billions, beyond any broker's lot limits</small><span class="gm-w">39/59 green · worst month <em>-49.9%</em></span></button></td></tr><tr><th scope="row"><b>VIP Gain 1</b><span>7–9 engines</span><span class="gm-g">40/59 green</span></th><td><button type="button" class="gm-c" data-gm="Gain 1|0.1|fixed"><b>$517k</b><small>+417%</small><span class="gm-w">40/59 green · worst month <em>-8.6%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Gain 1|0.1|comp"><b>$4.28M</b><small>+4,177%</small><span class="gm-w">39/59 green · worst month <em>-12.6%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Gain 1|0.5|fixed"><b>$2.28M</b><small>+2,176%</small><span class="gm-w">40/59 green · worst month <em>-28.6%</em></span></button></td><td><button type="button" class="gm-c" data-gm="Gain 1|0.5|comp"><b class="gm-x">Unrealistic</b><small>billions, beyond any broker's lot limits</small><span class="gm-w">36/59 green · worst month <em>-57.1%</em></span></button></td></tr></tbody>
+  </table>
+  </div>
+  <p class="gm-legend">Big number: end balance from $100,000 (Jan 2022 – Nov 2026). Below it: months in profit out of 59, and the worst single month.</p>
+  <h3 class="gm-h">What this tells you</h3>
+  <ul class="gm-l">
+    <li><b>Risk size barely changes the green months.</b> Max P11 is green in 43 months at 0.1% and at 0.5%. A bigger risk makes the <mark>red months deeper</mark>, not more frequent.</li>
+    <li><b>Fixed keeps the most green months.</b> Compounding grows the end balance much more, but turns a few small green months red and deepens the losing ones. VIP Gain 1 at 0.5% compounding: 36 green months and a <mark>worst month of −57%</mark>.</li>
+    <li><b>Max singles run 1 engine; VIP mixes run 6–9 at once.</b> The same risk setting gives VIP mixes bigger gains and deeper months. That is why VIP Prop 6 ends higher but has a −7.3% worst month at 0.1%.</li>
+    <li><b>Ignore the billion-dollar results.</b> Real brokers cap lot sizes and big orders slip, so compounding at 0.5% on a VIP mix cannot really grow that far.</li>
+  </ul>
+  <p class="gfine">Backtests on real XAUUSD ticks with the EA's default settings, Jan 2022 – Nov 2026. Past results are not a promise of future results and not financial advice.</p>
 </section>
 <div class="band calc" id="calc">
   <div class="chead"><h2 class="ch2">Calculator</h2><button type="button" class="gbtn" id="gOpen">? Guide</button></div>
@@ -584,7 +635,9 @@ function sumTxt(){const t=$('sumTxt');if(!t)return;t.textContent=fmt(CFG.bal)+' 
 function showGuide(p){document.querySelectorAll('#gtabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.p===p)));['notes','mil'].forEach(x=>$('gp-'+x).hidden=(x!==p))}
 $('gtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showGuide(b.dataset.p)});
 const GOALS={prop:{x:'Prop 6',r:0.05},fast:{x:'Prop 1',r:0.2},mil:{s:1,i:8,r:0.1,m:'comp',g:'mil'}};
-document.querySelectorAll('.gcard').forEach(b=>b.addEventListener('click',()=>{const G=GOALS[b.dataset.g];if(G.x){propLoad(G.x,G.r,'fixed','y5');$('prop').scrollIntoView({behavior:'smooth'});return}setIx=G.s;rankIx=G.i;$('iRisk').value=G.r;CFG.mode=G.m;$('iBal').value=100000;setCfg();showGuide(G.g);setPer('y5');$('calc').scrollIntoView({behavior:'smooth'})}));
+document.querySelectorAll('.gcard[data-g]').forEach(b=>b.addEventListener('click',()=>{const G=GOALS[b.dataset.g];if(G.x){propLoad(G.x,G.r,'fixed','y5');$('prop').scrollIntoView({behavior:'smooth'});return}setIx=G.s;rankIx=G.i;$('iRisk').value=G.r;CFG.mode=G.m;$('iBal').value=100000;setCfg();showGuide(G.g);setPer('y5');$('calc').scrollIntoView({behavior:'smooth'})}));
+function gmGo(v){const [n,r,m]=v.split('|');const d=DATA.y5;if(!d){getData('y5',()=>gmGo(v));return}let si=-1,ri=-1;d.sets.forEach((S,i)=>S.combos.forEach((c,j)=>{if(c[0]===n){si=i;ri=j}}));if(si<0)return;setIx=si;rankIx=ri;$('iRisk').value=r;CFG.mode=m;$('iBal').value=100000;setCfg();setPer('y5');$('calc').scrollIntoView({behavior:'smooth'})}
+document.querySelectorAll('[data-gm]').forEach(b=>b.addEventListener('click',()=>gmGo(b.dataset.gm)));
 //--- result banner (count-up) and prev / next with a teaser of the next profile
 let cuT=null,cuFrom=0;
 function resBanner(r,BASE){const end=BASE+r.net;$('rStart').textContent=fmt(BASE);$('rSub').textContent=label([...sel])+' · '+CFG.risk+'% per engine · '+(CFG.mode==='comp'?'compounding':'fixed')+' · '+nice(Y0)+' – '+nice(Y0+(ND-1)*864e5);
@@ -684,6 +737,8 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open
 addEventListener('resize',()=>set(nav.classList.contains('open')&&(wide()||!bg.hidden),false));
 nav.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.dataset.g&&typeof showGuide==='function')showGuide(a.dataset.g);if(!wide()&&!a.classList.contains('ext'))set(false,false)});
 const links=[...nav.querySelectorAll('a[data-s]')];const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.dataset.s===en.target.id))}})},{rootMargin:'-45% 0px -50% 0px'});
-['top','goals','calc','prop','guides'].forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)});})();</script>
+['top','goals','green','calc','prop','guides'].forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)});})();</script>
+
+
 </body>
 </html>
