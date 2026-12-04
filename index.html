@@ -344,7 +344,8 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
   <a href="#yakuza" data-s="yakuza"><i>08</i>The Yakuza <b style="color:var(--red);font-size:12px;margin-left:4px">HIGH RISK</b></a>
   <a href="#mafia" data-s="mafia"><i>09</i>The Mafia <b style="color:var(--red);font-size:12px;margin-left:4px">DANGER</b></a>
   <a href="#lastorder" data-s="lastorder"><i>10</i>The Last Order <b style="color:#fff;background:#ff1a1a;font-size:11px;margin-left:4px;padding:1px 5px">EXTREME</b></a>
-  <a href="#acknowledge" data-s="acknowledge"><i>11</i>Risk acknowledgement</a>
+  <a href="#pricing" data-s="pricing"><i>11</i>Pricing</a>
+  <a href="#acknowledge" data-s="acknowledge"><i>12</i>Risk acknowledgement</a>
   <div class="sn-sep"></div>
   <a href="https://www.tradingview.com/script/v3bqHG1M-Gold-Profiles-Safest-Stable-High-gain/" target="_blank" rel="noopener" class="ext">Free TradingView indicator ↗</a>
   <a href="https://wa.me/601123510339" target="_blank" rel="noopener" class="ext wa2">WhatsApp +60 11-2351 0339</a>
@@ -782,6 +783,66 @@ rows.push(`<tr><td><b>Total</b></td><td class="n"></td><td class="n"><b>${f(last
 document.getElementById('loM').innerHTML=rows.join('');
 })();</script>
 <!--/lastorder-->
+<style>
+.prc{background:#0c0607;color:#f3e7e7}
+.prc .ch2{color:#fff}
+.prc .gsub{color:#c9adad}
+.prc .ptog{display:inline-flex;border:1px solid #5a1c24;border-radius:999px;padding:3px;margin:6px 0 18px;background:#140809}
+.prc .ptog button{font:700 14px Nunito,sans-serif;border:0;background:transparent;color:#d9bcbc;padding:9px 16px;min-height:40px;border-radius:999px;cursor:pointer}
+.prc .ptog button[aria-pressed=true]{background:#ff2d3d;color:#fff}
+.prc .pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:14px;max-width:1080px}
+.prc .pc{position:relative;border-radius:16px;padding:20px 18px 18px;display:flex;flex-direction:column;gap:10px;background:#140809;border:1px solid #4a1820}
+.prc .pc .lv{font:800 12px/1.2 Nunito,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ff7a8b}
+.prc .pc h3{margin:0;font-size:22px;color:#fff}
+.prc .pc .pr{font:900 38px/1 Nunito,sans-serif;color:#fff;font-variant-numeric:tabular-nums}
+.prc .pc .pr small{font-size:15px;font-weight:700;color:#c9adad;margin-left:4px}
+.prc .pc .usd{font-size:13.5px;color:#b99}
+.prc .pc ul{margin:4px 0 6px;padding-left:18px;font-size:14px;line-height:1.55;color:#e8d6d6}
+.prc .pc button{margin-top:auto;font:800 15px Nunito,sans-serif;min-height:44px;border-radius:999px;border:1px solid #ff2d3d;background:transparent;color:#fff;cursor:pointer}
+.prc .pc button:hover,.prc .pc button:focus-visible{background:#ff2d3d}
+.prc .pc.y{border-color:#7a1d25}
+.prc .pc.m{border-color:#b0121f}
+.prc .pc.l{border:2px solid #ff1a1a;box-shadow:0 0 26px rgba(255,26,26,.25) inset}
+.prc .pc.b{background:linear-gradient(160deg,#3a0a10,#140809);border:2px solid #ff2d3d}
+.prc .pc.b .tagb{position:absolute;top:-12px;right:14px;background:#ff2d3d;color:#fff;font:800 12px Nunito,sans-serif;letter-spacing:.08em;padding:4px 10px;border-radius:999px;text-transform:uppercase}
+.prc .pc .save{font-size:13.5px;color:#7be3a6;font-weight:700}
+.prc .pnote{max-width:1080px;margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:10px}
+.prc .pnote div{border:1px solid #3a1418;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.5;color:#d9c4c4;background:#110708}
+.prc .pnote b{color:#fff}
+.prc .promo{max-width:1080px;margin:16px 0 0;border:2px dashed #ff2d3d;border-radius:12px;padding:12px 16px;font-size:15px;color:#fff}
+.prc .promo b{color:#ff5c6c}
+.prc .pdisc{max-width:1080px;margin-top:14px;font-size:13px;color:#a88c8c;line-height:1.5}
+</style>
+<div class="band calc prc" id="pricing">
+  <h2 class="ch2">Pricing</h2>
+  <p class="gsub">Monthly rental licence for one MT5 account. A software licence only: no signals, no account management, no promise of profit.</p>
+  <div class="ptog" role="group" aria-label="Billing period"><button type="button" data-b="m" aria-pressed="true">Monthly</button><button type="button" data-b="y" aria-pressed="false">Yearly (2 months free)</button></div>
+  <div class="pgrid">
+    <div class="pc y"><div class="lv">Level 1 · High risk</div><h3>The Yakuza</h3><div class="pr" data-m="149" data-y="1490">RM149<small>/month</small></div><div class="usd" data-m="about US$35" data-y="about US$350">about US$35</div><ul><li>30% hard stop</li><li>Trending days only</li></ul><button type="button" data-p="The Yakuza">Choose</button></div>
+    <div class="pc m"><div class="lv">Level 2 · Suicide coin flip</div><h3>The Mafia</h3><div class="pr" data-m="199" data-y="1990">RM199<small>/month</small></div><div class="usd" data-m="about US$45" data-y="about US$450">about US$45</div><ul><li>40% hard stop</li><li>Trending days only</li></ul><button type="button" data-p="The Mafia">Choose</button></div>
+    <div class="pc l"><div class="lv">Level 3 · Extreme</div><h3>The Last Order</h3><div class="pr" data-m="249" data-y="2490">RM249<small>/month</small></div><div class="usd" data-m="about US$55" data-y="about US$550">about US$55</div><ul><li>50% hard stop</li><li>Trending days only</li></ul><button type="button" data-p="The Last Order">Choose</button></div>
+    <div class="pc b"><span class="tagb">Best deal</span><div class="lv">All three levels</div><h3>Trio bundle</h3><div class="pr" data-m="449" data-y="4490">RM449<small>/month</small></div><div class="usd" data-m="about US$100" data-y="about US$1,000">about US$100</div><div class="save" data-m="Save RM148 a month" data-y="Save RM1,480 a year">Save RM148 a month</div><ul><li>Yakuza, Mafia and Last Order</li><li>Switch level month to month</li></ul><button type="button" data-p="Trio bundle (Yakuza + Mafia + Last Order)">Choose bundle</button></div>
+  </div>
+  <div class="promo"><b>Launch offer:</b> your first month of any single EA for RM99. Try it on a demo or a small account first.</div>
+  <div class="pnote">
+    <div><b>One live account per licence.</b> Each extra live account is +50%. Demo accounts are free.</div>
+    <div><b>Rental only, no lifetime licence.</b> These EAs are tuned on 2026 and get updates while you rent.</div>
+    <div><b>No profit sharing.</b> You pay a flat software fee. What happens on your account is yours, win or lose.</div>
+  </div>
+  <p class="pdisc">Prices in Malaysian ringgit; US$ figures are approximate. Every purchase needs the risk acknowledgement below. Backtests are not live results. These EAs can lose 30–50% of an account or more, and in 2022–2024 all three hit their hard stop.</p>
+</div>
+<script>
+(()=>{const s=document.getElementById('pricing');if(!s)return;let b='m';
+const draw=()=>{s.querySelectorAll('.pr').forEach(e=>{const v=+e.dataset[b];e.innerHTML='RM'+v.toLocaleString('en-US')+'<small>'+(b=='m'?'/month':'/year')+'</small>'});
+ s.querySelectorAll('.usd,.save').forEach(e=>e.textContent=e.dataset[b]);
+ s.querySelectorAll('.ptog button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.b==b))};
+s.querySelector('.ptog').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;b=t.dataset.b;draw()});
+s.querySelectorAll('.pc button').forEach(btn=>btn.addEventListener('click',()=>{const sel=document.getElementById('ackProd');if(sel){const name=btn.dataset.p+(b=='y'?' – yearly':' – monthly');let o=[...sel.options].find(x=>x.text==name);if(!o){o=new Option(name,name);sel.add(o)}sel.value=name;sel.dispatchEvent(new Event('change',{bubbles:true}))}
+ const a=document.getElementById('acknowledge');if(a)a.scrollIntoView({behavior:'smooth',block:'start'})}));
+draw()})();
+</script>
+<!--/pricing-->
+
 <style>
 .ack .ackcard{max-width:860px;border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:18px 20px}
 .ack .ackgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin:0 0 14px}
