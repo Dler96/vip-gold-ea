@@ -341,6 +341,7 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
   <a href="#guides" class="sub" data-g="notes">Recommended prop settings</a>
   <a href="#guides" class="sub" data-g="mil">How to be a millionaire</a>
   <a href="#ladder" data-s="ladder"><i>07</i>VIP Ladder EA <b style="color:var(--acc);font-size:12px;margin-left:4px">NEW</b></a>
+  <a href="#yakuza" data-s="yakuza"><i>08</i>The Yakuza <b style="color:var(--red);font-size:12px;margin-left:4px">HIGH RISK</b></a>
   <div class="sn-sep"></div>
   <a href="https://www.tradingview.com/script/v3bqHG1M-Gold-Profiles-Safest-Stable-High-gain/" target="_blank" rel="noopener" class="ext">Free TradingView indicator ↗</a>
   <a href="https://wa.me/601123510339" target="_blank" rel="noopener" class="ext wa2">WhatsApp +60 11-2351 0339</a>
@@ -597,6 +598,51 @@ $('lSrc').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)
 $('lCmp').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;cmp=+t.dataset.c;[...$('lCmp').children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.c==cmp));draw()});
 $('lBal').addEventListener('input',draw); draw();
 })();</script>
+<style>
+.yak .risk{display:inline-block;background:var(--red);color:#fff;font:800 13px Nunito,sans-serif;letter-spacing:.05em;padding:3px 10px;border-radius:999px;vertical-align:middle;margin-left:10px}
+.yak .ywarn{border:2px solid var(--red);background:color-mix(in srgb,var(--red) 9%,transparent);border-radius:12px;padding:12px 14px;margin:14px 0 18px;font-size:15px}
+.yak .ywarn b{color:var(--red)}
+.yak .ygrid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;max-width:820px}
+.yak .ytab{width:100%;border-collapse:collapse;font-size:14.5px}
+.yak .ytab th{text-align:left;color:var(--mut);font-weight:700;padding:8px 6px;border-bottom:2px solid var(--line);white-space:nowrap}
+.yak .ytab td{padding:8px 6px;border-bottom:1px solid var(--line)}
+.yak .ytab td.n,.yak .ytab th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.yak .ytab tr.pk td{background:var(--y)}
+.yak .ytab .up{color:var(--grn)}.yak .ytab .dn{color:var(--red)}
+.yak .ysm{font-size:13px;color:var(--mut)}
+@media(max-width:600px){.yak .ytab{font-size:12.5px}.yak .ytab th,.yak .ytab td{padding:6px 3px}.yak .ytab th{white-space:normal}}
+</style>
+<div class="band calc yak" id="yakuza">
+  <h2 class="ch2">The Yakuza<span class="risk">SUPER HIGH RISK</span></h2>
+  <p class="gsub">A separate max-gain EA, not part of the VIP series. Two crews on one account: the 9 Gain 4 engines trade their own setups, while all 37 engines vote into one basket that reverses on every opposite signal and adds to winning trades. Both compound on every trade, under one 30% hard stop.</p>
+  <div class="ywarn"><b>Only for days when gold is trending hard, up or down.</b> In quiet or choppy markets it gives back fast. <b>Recommended: use it month by month.</b> Start each month fresh with the same balance and take the profit out at month end, instead of letting it compound all year.</div>
+  <div class="ygrid">
+    <div>
+      <h3 style="margin:0 0 8px">Settings tested (MT5, real ticks, 1 Jan – 17 Nov 2026, $100k start)</h3>
+      <div style="overflow-x:auto"><table class="ytab"><thead><tr><th>Gain 4 crew</th><th>Basket</th><th class="n">End balance</th><th class="n">Profit</th><th class="n">Worst drop</th></tr></thead><tbody>
+        <tr><td>0.2%</td><td>0.5%</td><td class="n">$1,069,002</td><td class="n">+969%</td><td class="n">15.1%</td></tr>
+        <tr class="pk"><td><b>0.2%</b></td><td><b>0.75%</b> <span class="ysm">default</span></td><td class="n"><b>$1,689,785</b></td><td class="n"><b>+1,590%</b></td><td class="n">18.5%</td></tr>
+        <tr><td>0.25%</td><td>0.8%</td><td class="n">$2,508,455</td><td class="n">+2,408%</td><td class="n">20.9%</td></tr>
+        <tr><td>0.2%</td><td>1.0%</td><td class="n">$2,597,443</td><td class="n">+2,497%</td><td class="n">19.2%</td></tr>
+      </tbody></table></div>
+      <p class="gfine">Default: 1,509 trades, 59% won, profit factor 1.95. Risk is locked: Gain 4 crew risk + basket risk ÷ 4 must stay at or below 0.45.</p>
+    </div>
+    <div>
+      <h3 style="margin:0 0 8px">Default, month by month</h3>
+      <div style="overflow-x:auto"><table class="ytab"><thead><tr><th>Month</th><th class="n">Gain</th><th class="n">Balance, compounded</th><th class="n">Fresh $10k that month</th></tr></thead><tbody id="yM"></tbody></table></div>
+    </div>
+  </div>
+  <div class="disc"><b>Read this before using it.</b> These results are from a backtest, not live trading, and are not financial advice. The basket crew's settings were chosen month by month after seeing 2026, and the Gain 4 crew is 2026's best profile, so this test shows the most 2026 allowed, not what to expect next. January alone was +317%. Outside 2026 the basket crew uses one setting for the whole year and will make far less. Demo first, and only risk money you can afford to lose completely.</div>
+</div>
+<script>(function(){
+const M=[['Jan',316.9,416878],['Feb',11.9,466453],['Mar',6.2,495336],['Apr',10.7,548299],['May',1.1,554262],['Jun',36.7,757434],['Jul',69.0,1279904],['Aug',20.1,1536541],['Sep',5.6,1622113],['Oct',14.2,1852659],['Nov*',-8.8,1689785]];
+const f=v=>'$'+Math.round(v).toLocaleString('en-US');
+let sum=0;
+const rows=M.map(([m,p,b])=>{const e=10000*(1+p/100);sum+=e-10000;return `<tr><td>${m}</td><td class="n ${p>=0?'up':'dn'}">${p>0?'+':''}${p.toFixed(1)}%</td><td class="n">${f(b)}</td><td class="n">${f(e)}</td></tr>`});
+rows.push(`<tr><td><b>Total</b></td><td class="n"></td><td class="n"><b>${f(1689785)}</b></td><td class="n"><b>+${f(sum)}</b> taken out</td></tr>`);
+document.getElementById('yM').innerHTML=rows.join('');
+})();</script>
+<p class="gfine" style="margin:-6px max(5vw,16px) 18px">* November runs to the 17th. "Balance, compounded" starts at $100k on 1 January and never resets. "Fresh $10k that month" restarts at $10k on the 1st of every month; the total is the profit you would have taken out.</p>
 <div class="band build">
 <p class="note" style="margin:0" data-i18n="foot_note">28 VIP profiles in three families (Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners), plus every single profile of the Max (P1–P19) and Prime (P1–P20) EAs. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history, then pick any date range: the account starts fresh on the first day. Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Max open trades: a new trade is skipped while that many trades of the profile are already open (blank = unlimited, as tested). Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
 </div>
