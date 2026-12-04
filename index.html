@@ -344,6 +344,7 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
   <a href="#yakuza" data-s="yakuza"><i>08</i>The Yakuza <b style="color:var(--red);font-size:12px;margin-left:4px">HIGH RISK</b></a>
   <a href="#mafia" data-s="mafia"><i>09</i>The Mafia <b style="color:var(--red);font-size:12px;margin-left:4px">DANGER</b></a>
   <a href="#lastorder" data-s="lastorder"><i>10</i>The Last Order <b style="color:#fff;background:#ff1a1a;font-size:11px;margin-left:4px;padding:1px 5px">EXTREME</b></a>
+  <a href="#acknowledge" data-s="acknowledge"><i>11</i>Risk acknowledgement</a>
   <div class="sn-sep"></div>
   <a href="https://www.tradingview.com/script/v3bqHG1M-Gold-Profiles-Safest-Stable-High-gain/" target="_blank" rel="noopener" class="ext">Free TradingView indicator ↗</a>
   <a href="https://wa.me/601123510339" target="_blank" rel="noopener" class="ext wa2">WhatsApp +60 11-2351 0339</a>
@@ -601,51 +602,6 @@ $('lCmp').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)
 $('lBal').addEventListener('input',draw); draw();
 })();</script>
 <style>
-.yak .risk{display:inline-block;background:var(--red);color:#fff;font:800 13px Nunito,sans-serif;letter-spacing:.05em;padding:3px 10px;border-radius:999px;vertical-align:middle;margin-left:10px}
-.yak .ywarn{border:2px solid var(--red);background:color-mix(in srgb,var(--red) 9%,transparent);border-radius:12px;padding:12px 14px;margin:14px 0 18px;font-size:15px}
-.yak .ywarn b{color:var(--red)}
-.yak .ygrid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;max-width:820px}
-.yak .ytab{width:100%;border-collapse:collapse;font-size:14.5px}
-.yak .ytab th{text-align:left;color:var(--mut);font-weight:700;padding:8px 6px;border-bottom:2px solid var(--line);white-space:nowrap}
-.yak .ytab td{padding:8px 6px;border-bottom:1px solid var(--line)}
-.yak .ytab td.n,.yak .ytab th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.yak .ytab tr.pk td{background:var(--y)}
-.yak .ytab .up{color:var(--grn)}.yak .ytab .dn{color:var(--red)}
-.yak .ysm{font-size:13px;color:var(--mut)}
-@media(max-width:600px){.yak .ytab{font-size:12.5px}.yak .ytab th,.yak .ytab td{padding:6px 3px}.yak .ytab th{white-space:normal}}
-</style>
-<div class="band calc yak" id="yakuza">
-  <h2 class="ch2">The Yakuza<span class="risk">SUPER HIGH RISK</span></h2>
-  <p class="gsub">A separate max-gain EA, not part of the VIP series. Two crews on one account: the 9 Gain 4 engines trade their own setups, while all 37 engines vote into one basket that reverses on every opposite signal and adds to winning trades. Both compound on every trade, under one 30% hard stop.</p>
-  <div class="ywarn"><b>Only for days when gold is trending hard, up or down.</b> In quiet or choppy markets it gives back fast. <b>Recommended: use it month by month.</b> Start each month fresh with the same balance and take the profit out at month end, instead of letting it compound all year.</div>
-  <div class="ygrid">
-    <div>
-      <h3 style="margin:0 0 8px">Settings tested (MT5, real ticks, 1 Jan – 17 Nov 2026, $100k start)</h3>
-      <div style="overflow-x:auto"><table class="ytab"><thead><tr><th>Gain 4 crew</th><th>Basket</th><th class="n">End balance</th><th class="n">Profit</th><th class="n">Worst drop</th></tr></thead><tbody>
-        <tr><td>0.2%</td><td>0.5%</td><td class="n">$1,069,002</td><td class="n">+969%</td><td class="n">15.1%</td></tr>
-        <tr class="pk"><td><b>0.2%</b></td><td><b>0.75%</b> <span class="ysm">default</span></td><td class="n"><b>$1,689,785</b></td><td class="n"><b>+1,590%</b></td><td class="n">18.5%</td></tr>
-        <tr><td>0.25%</td><td>0.8%</td><td class="n">$2,508,455</td><td class="n">+2,408%</td><td class="n">20.9%</td></tr>
-        <tr><td>0.2%</td><td>1.0%</td><td class="n">$2,597,443</td><td class="n">+2,497%</td><td class="n">19.2%</td></tr>
-      </tbody></table></div>
-      <p class="gfine">Default: 1,509 trades, 59% won, profit factor 1.95. Risk is locked: Gain 4 crew risk + basket risk ÷ 4 must stay at or below 0.45.</p>
-    </div>
-    <div>
-      <h3 style="margin:0 0 8px">Default, month by month</h3>
-      <div style="overflow-x:auto"><table class="ytab"><thead><tr><th>Month</th><th class="n">Gain</th><th class="n">Balance, compounded</th><th class="n">Fresh $10k that month</th></tr></thead><tbody id="yM"></tbody></table></div>
-    </div>
-  </div>
-  <div class="disc"><b>Read this before using it.</b> These results are from a backtest, not live trading, and are not financial advice. The basket crew's settings were chosen month by month after seeing 2026, and the Gain 4 crew is 2026's best profile, so this test shows the most 2026 allowed, not what to expect next. January alone was +317%. Outside 2026 the basket crew uses one setting for the whole year and will make far less. Demo first, and only risk money you can afford to lose completely.</div>
-</div>
-<script>(function(){
-const M=[['Jan',316.9,416878],['Feb',11.9,466453],['Mar',6.2,495336],['Apr',10.7,548299],['May',1.1,554262],['Jun',36.7,757434],['Jul',69.0,1279904],['Aug',20.1,1536541],['Sep',5.6,1622113],['Oct',14.2,1852659],['Nov*',-8.8,1689785]];
-const f=v=>'$'+Math.round(v).toLocaleString('en-US');
-let sum=0;
-const rows=M.map(([m,p,b])=>{const e=10000*(1+p/100);sum+=e-10000;return `<tr><td>${m}</td><td class="n ${p>=0?'up':'dn'}">${p>0?'+':''}${p.toFixed(1)}%</td><td class="n">${f(b)}</td><td class="n">${f(e)}</td></tr>`});
-rows.push(`<tr><td><b>Total</b></td><td class="n"></td><td class="n"><b>${f(1689785)}</b></td><td class="n"><b>+${f(sum)}</b> taken out</td></tr>`);
-document.getElementById('yM').innerHTML=rows.join('');
-})();</script>
-<p class="gfine" style="margin:-6px max(5vw,16px) 18px">* November runs to the 17th. "Balance, compounded" starts at $100k on 1 January and never resets. "Fresh $10k that month" restarts at $10k on the 1st of every month; the total is the profit you would have taken out.</p>
-<style>
 .maf{background:#16090d;color:#f6e9ee}
 .maf .ch2{color:#fff}
 .maf .gsub,.maf .gfine{color:#d9b7c4}
@@ -667,6 +623,7 @@ document.getElementById('yM').innerHTML=rows.join('');
 </style>
 <div class="band calc maf" id="mafia">
   <h2 class="ch2">The Mafia<span class="risk">SUPER DANGEROUS · SUICIDE COIN FLIP</span></h2>
+<div class="yrs"><button type="button" aria-label="What if it traded 2022 to 2025">What if it traded 2022 – 2025?</button><div class="pop" role="tooltip"><h4>The Mafia: the same EA on earlier years</h4><table><thead><tr><th>Year</th><th class="n">End balance</th><th class="n">Profit</th><th class="n">Worst drop</th><th>Result</th></tr></thead><tbody><tr><td>2022</td><td class="n">$145,351</td><td class="n">+45%</td><td class="n">40.8%</td><td><span class="bad"><b>Stopped</b> Apr 2022</span></td></tr><tr><td>2023</td><td class="n">$141,180</td><td class="n">+41%</td><td class="n">40.2%</td><td><span class="bad"><b>Stopped</b> Feb 2023</span></td></tr><tr><td>2024</td><td class="n">$131,608</td><td class="n">+32%</td><td class="n">40.3%</td><td><span class="bad"><b>Stopped</b> May 2024</span></td></tr><tr><td>2025</td><td class="n">$63,903,318</td><td class="n">+63,803%</td><td class="n">17.9%</td><td><span class="ok">Survived</span></td></tr></tbody></table><p>MT5 Strategy Tester, $100k start each year, default settings. 2025 on real broker ticks; 2022 – 2024 on Dukascopy 1-minute bars (less precise than ticks). Outside 2026 the basket crew uses its one year-long setting, so these years were never used to tune it. In 2022, 2023 and 2024 gold chopped sideways for long stretches and the hard stop fired; the EA then stayed locked for the rest of the year, which is why the end balance is still above $100k. This is why we say: trending markets only, start anew every month.</p></div></div>
   <p class="gsub">The Yakuza at full throttle. The same two crews, the 9 Gain 4 engines and the 37-engine reverse basket, both compounding on every trade, with the hard stop at 40%. Built to chase 5,000%+ in a hard-trending year.</p>
   <div class="mwarn"><b>Only for days when gold is trending hard, up or down.</b> In quiet or choppy markets it gives back fast. <b>This is a coin flip with your account:</b> one small step more risk than the default turned a +9,600% year into a 40% wipe-out. <b>Recommended: use it month by month</b> with money you can lose completely. Start each month fresh and take the profit out at month end.</div>
   <div class="mwrap">
@@ -731,6 +688,7 @@ document.getElementById('mfM').innerHTML=rows.join('');
 </style>
 <div class="band calc lo" id="lastorder">
   <div class="lohead"><h2 class="ch2">The Last Order</h2><span class="lobadge">Extreme · Ultimate danger · 50% drop</span></div>
+<div class="yrs"><button type="button" aria-label="What if it traded 2022 to 2025">What if it traded 2022 – 2025?</button><div class="pop" role="tooltip"><h4>The Last Order: the same EA on earlier years</h4><table><thead><tr><th>Year</th><th class="n">End balance</th><th class="n">Profit</th><th class="n">Worst drop</th><th>Result</th></tr></thead><tbody><tr><td>2022</td><td class="n">$150,055</td><td class="n">+50%</td><td class="n">51.0%</td><td><span class="bad"><b>Stopped</b> Apr 2022</span></td></tr><tr><td>2023</td><td class="n">$145,261</td><td class="n">+45%</td><td class="n">50.1%</td><td><span class="bad"><b>Stopped</b> Feb 2023</span></td></tr><tr><td>2024</td><td class="n">$133,584</td><td class="n">+34%</td><td class="n">50.3%</td><td><span class="bad"><b>Stopped</b> May 2024</span></td></tr><tr><td>2025</td><td class="n">$289,237,076</td><td class="n">+289,137%</td><td class="n">20.5%</td><td><span class="ok">Survived</span></td></tr></tbody></table><p>MT5 Strategy Tester, $100k start each year, default settings. 2025 on real broker ticks; 2022 – 2024 on Dukascopy 1-minute bars (less precise than ticks). Outside 2026 the basket crew uses its one year-long setting, so these years were never used to tune it. In 2022, 2023 and 2024 gold chopped sideways for long stretches and the hard stop fired; the EA then stayed locked for the rest of the year, which is why the end balance is still above $100k. This is why we say: trending markets only, start anew every month.</p></div></div>
   <p class="gsub">The final step past The Mafia. The same two crews, the 9 Gain 4 engines and the 37-engine reverse basket, pushed to the edge of survival with the hard stop at 50%. This is the most 2026 allowed before the account dies.</p>
   <div class="lohero">
     <div class="hot"><b>+30,234%</b><span>profit, 1 Jan – 17 Nov 2026</span></div>
@@ -762,6 +720,122 @@ rows.push(`<tr><td><b>Total</b></td><td class="n"></td><td class="n"><b>${f(last
 document.getElementById('loM').innerHTML=rows.join('');
 })();</script>
 <!--/lastorder-->
+<style>
+.ack .ackcard{max-width:860px;border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:18px 20px}
+.ack .ackgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin:0 0 14px}
+.ack label.f{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px}
+.ack label.f input,.ack label.f select{font:16px inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
+.ack ol{margin:0 0 14px;padding-left:0;list-style:none;display:grid;gap:8px}
+.ack ol label{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.5;cursor:pointer}
+.ack ol input{margin-top:4px;width:18px;height:18px;flex:none;accent-color:var(--acc)}
+.ack .ackbtns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ack button{font:700 15px Nunito,sans-serif;padding:11px 18px;min-height:44px;border-radius:999px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer}
+.ack button.sec{background:transparent;color:var(--acc)}
+.ack button:disabled{opacity:.45;cursor:not-allowed}
+.ack .ackout{white-space:pre-wrap;font:14px/1.55 ui-monospace,Consolas,monospace;background:var(--bg);border:1px dashed var(--acc);border-radius:10px;padding:12px 14px;margin-top:14px}
+.ack .ackmsg{font-size:14px;color:var(--mut)}
+</style>
+<div class="band calc ack" id="acknowledge">
+  <h2 class="ch2">Risk acknowledgement</h2>
+  <p class="gsub">Required before buying any EA from The Numeromancer. Fill it in, tick every box, then send it to us on WhatsApp.</p>
+  <form class="ackcard" id="ackForm" novalidate>
+    <div class="ackgrid">
+      <label class="f">Full name<input id="ackName" autocomplete="name" required></label>
+      <label class="f">Phone or email<input id="ackContact" autocomplete="tel" required></label>
+      <label class="f">Product<select id="ackProd"><option>VIP Gold EA</option><option>VIP Ladder EA</option><option>The Yakuza</option><option>The Mafia</option><option>The Last Order</option></select></label>
+    </div>
+    <ol id="ackList">
+      <li><label><input type="checkbox">I understand that The Numeromancer (Numeromancer Studios) is not a financial advisor, broker, fund manager or financial institution, and does not provide investment, financial or trading advice or any financial service.</label></li>
+      <li><label><input type="checkbox">I understand that I am buying a digital product only: a software licence for an Expert Advisor. It is not a managed account, a signal service, an investment scheme or a promise of profit.</label></li>
+      <li><label><input type="checkbox">I understand that all results shown are backtests on past data. They are hypothetical, may include settings chosen after the fact, and do not guarantee any future result.</label></li>
+      <li><label><input type="checkbox">I understand that trading gold and other leveraged products can lose part or all of my money, and that The Yakuza, The Mafia and The Last Order are high to extreme risk products that can lose 30% to 50% of an account or more.</label></li>
+      <li><label><input type="checkbox">I accept that every decision to use the product, the account, broker, settings and amount I trade, and every profit or loss, is my sole responsibility in any condition, including software errors, broker or platform problems, internet or power outages, price gaps and spread spikes.</label></li>
+      <li><label><input type="checkbox">I agree that The Numeromancer is not liable for any loss or damage arising from my use of the product.</label></li>
+      <li><label><input type="checkbox">I am at least 18 years old and legally allowed to trade these products where I live.</label></li>
+    </ol>
+    <div class="ackbtns"><button type="submit" id="ackGo" disabled>I acknowledge and agree</button><span class="ackmsg" id="ackMsg">Fill in your name and contact, and tick all 7 boxes.</span></div>
+    <div id="ackDone" hidden>
+      <div class="ackout" id="ackText"></div>
+      <div class="ackbtns" style="margin-top:10px"><a class="ackwa" id="ackWa" href="#" target="_blank" rel="noopener"><button type="button">Send on WhatsApp</button></a><button type="button" class="sec" id="ackCopy">Copy text</button></div>
+    </div>
+  </form>
+</div>
+<script>(function(){
+const $=id=>document.getElementById(id), boxes=[...document.querySelectorAll('#ackList input')];
+function ok(){return $('ackName').value.trim().length>1&&$('ackContact').value.trim().length>4&&boxes.every(b=>b.checked)}
+function upd(){const n=boxes.filter(b=>b.checked).length;$('ackGo').disabled=!ok();$('ackMsg').textContent=ok()?'Ready.':`Fill in your name and contact, and tick all 7 boxes (${n}/7 ticked).`}
+$('ackForm').addEventListener('input',upd);
+$('ackForm').addEventListener('submit',e=>{e.preventDefault();if(!ok())return;
+  const d=new Date(),ts=d.toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'});
+  const items=[...document.querySelectorAll('#ackList label')].map((l,i)=>`${i+1}. ${l.textContent.trim()}`).join('\n');
+  const t=`RISK ACKNOWLEDGEMENT - The Numeromancer\n\nName: ${$('ackName').value.trim()}\nContact: ${$('ackContact').value.trim()}\nProduct: ${$('ackProd').value}\nDate: ${ts}\n\nI confirm that I have read, understood and agree to all of the following:\n${items}\n\nAgreed by: ${$('ackName').value.trim()}`;
+  $('ackText').textContent=t;$('ackWa').href='https://wa.me/601123510339?text='+encodeURIComponent(t);$('ackDone').hidden=false;$('ackDone').scrollIntoView({block:'nearest'})});
+$('ackCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('ackText').textContent);$('ackCopy').textContent='Copied'}catch(e){$('ackCopy').textContent='Select the text and copy'}});
+upd();
+})();</script>
+<!--/acknowledge-->
+<style>
+.yak .risk{display:inline-block;background:var(--red);color:#fff;font:800 13px Nunito,sans-serif;letter-spacing:.05em;padding:3px 10px;border-radius:999px;vertical-align:middle;margin-left:10px}
+.yak .ywarn{border:2px solid var(--red);background:color-mix(in srgb,var(--red) 9%,transparent);border-radius:12px;padding:12px 14px;margin:14px 0 18px;font-size:15px}
+.yak .ywarn b{color:var(--red)}
+.yak .ygrid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;max-width:820px}
+.yak .ytab{width:100%;border-collapse:collapse;font-size:14.5px}
+.yak .ytab th{text-align:left;color:var(--mut);font-weight:700;padding:8px 6px;border-bottom:2px solid var(--line);white-space:nowrap}
+.yak .ytab td{padding:8px 6px;border-bottom:1px solid var(--line)}
+.yak .ytab td.n,.yak .ytab th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.yak .ytab tr.pk td{background:var(--y)}
+
+.yak .ysm{font-size:13px;color:var(--mut)}
+@media(max-width:600px){.yak .ytab{font-size:12.5px}.yak .ytab th,.yak .ytab td{padding:6px 3px}.yak .ytab th{white-space:normal}}
+.yak{position:relative;overflow:hidden;background:linear-gradient(180deg,#2b0b12 0%,#1c070c 100%);color:#f7e8ec}
+.yak::before{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#c8102e 0 58%,rgba(200,16,46,0) 60%);opacity:.32;pointer-events:none}
+.yak>*{position:relative}
+.yak .ch2{color:#fff}
+.yak .gsub,.yak .gfine,.yak .ysm{color:#e2bcc6}
+.yak h3{color:#fff}
+.yak .ywarn{background:rgba(255,70,90,.12);border-color:#ff4d63;color:#fbe9ed}
+.yak .ywarn b{color:#ff7a8b}
+.yak .ytab th{color:#e2bcc6;border-bottom-color:#5a1f2b}
+.yak .ytab td{color:#f7e8ec;border-bottom-color:#3d1520}
+.yak .ytab td b{color:#fff}
+.yak .ytab tr.pk td{background:rgba(200,16,46,.28)}
+.yak .ytab td.up{color:#6ee7a1}.yak .ytab td.dn{color:#ff7a8b}
+.yak .disc{background:rgba(255,255,255,.05);border-color:#5a1f2b;border-left-color:#ff4d63;color:#f7e8ec}
+.yak .risk{background:#ff2d48;box-shadow:0 0 18px rgba(255,45,72,.55)}
+</style>
+<div class="band calc yak" id="yakuza">
+  <h2 class="ch2">The Yakuza<span class="risk">SUPER HIGH RISK</span></h2>
+<div class="yrs"><button type="button" aria-label="What if it traded 2022 to 2025">What if it traded 2022 – 2025?</button><div class="pop" role="tooltip"><h4>The Yakuza: the same EA on earlier years</h4><table><thead><tr><th>Year</th><th class="n">End balance</th><th class="n">Profit</th><th class="n">Worst drop</th><th>Result</th></tr></thead><tbody><tr><td>2022</td><td class="n">$132,601</td><td class="n">+33%</td><td class="n">30.0%</td><td><span class="bad"><b>Stopped</b> Apr 2022</span></td></tr><tr><td>2023</td><td class="n">$124,962</td><td class="n">+25%</td><td class="n">30.1%</td><td><span class="bad"><b>Stopped</b> Feb 2023</span></td></tr><tr><td>2024</td><td class="n">$312,769</td><td class="n">+213%</td><td class="n">30.1%</td><td><span class="bad"><b>Stopped</b> Oct 2024</span></td></tr><tr><td>2025</td><td class="n">$8,257,708</td><td class="n">+8,158%</td><td class="n">14.3%</td><td><span class="ok">Survived</span></td></tr></tbody></table><p>MT5 Strategy Tester, $100k start each year, default settings. 2025 on real broker ticks; 2022 – 2024 on Dukascopy 1-minute bars (less precise than ticks). Outside 2026 the basket crew uses its one year-long setting, so these years were never used to tune it. In 2022, 2023 and 2024 gold chopped sideways for long stretches and the hard stop fired; the EA then stayed locked for the rest of the year, which is why the end balance is still above $100k. This is why we say: trending markets only, start anew every month.</p></div></div>
+  <p class="gsub">A separate max-gain EA, not part of the VIP series. Two crews on one account: the 9 Gain 4 engines trade their own setups, while all 37 engines vote into one basket that reverses on every opposite signal and adds to winning trades. Both compound on every trade, under one 30% hard stop.</p>
+  <div class="ywarn"><b>Only for days when gold is trending hard, up or down.</b> In quiet or choppy markets it gives back fast. <b>Recommended: use it month by month.</b> Start each month fresh with the same balance and take the profit out at month end, instead of letting it compound all year.</div>
+  <div class="ygrid">
+    <div>
+      <h3 style="margin:0 0 8px">Settings tested (MT5, real ticks, 1 Jan – 17 Nov 2026, $100k start)</h3>
+      <div style="overflow-x:auto"><table class="ytab"><thead><tr><th>Gain 4 crew</th><th>Basket</th><th class="n">End balance</th><th class="n">Profit</th><th class="n">Worst drop</th></tr></thead><tbody>
+        <tr><td>0.2%</td><td>0.5%</td><td class="n">$1,069,002</td><td class="n">+969%</td><td class="n">15.1%</td></tr>
+        <tr class="pk"><td><b>0.2%</b></td><td><b>0.75%</b> <span class="ysm">default</span></td><td class="n"><b>$1,689,785</b></td><td class="n"><b>+1,590%</b></td><td class="n">18.5%</td></tr>
+        <tr><td>0.25%</td><td>0.8%</td><td class="n">$2,508,455</td><td class="n">+2,408%</td><td class="n">20.9%</td></tr>
+        <tr><td>0.2%</td><td>1.0%</td><td class="n">$2,597,443</td><td class="n">+2,497%</td><td class="n">19.2%</td></tr>
+      </tbody></table></div>
+      <p class="gfine">Default: 1,509 trades, 59% won, profit factor 1.95. Risk is locked: Gain 4 crew risk + basket risk ÷ 4 must stay at or below 0.45.</p>
+    </div>
+    <div>
+      <h3 style="margin:0 0 8px">Default, month by month</h3>
+      <div style="overflow-x:auto"><table class="ytab"><thead><tr><th>Month</th><th class="n">Gain</th><th class="n">Balance, compounded</th><th class="n">Fresh $10k that month</th></tr></thead><tbody id="yM"></tbody></table></div>
+    </div>
+  </div>
+<p class="gfine">* November runs to the 17th. "Balance, compounded" starts at $100k on 1 January and never resets. "Fresh $10k that month" restarts at $10k on the 1st of every month; the total is the profit you would have taken out.</p>
+  <div class="disc"><b>Read this before using it.</b> These results are from a backtest, not live trading, and are not financial advice. The basket crew's settings were chosen month by month after seeing 2026, and the Gain 4 crew is 2026's best profile, so this test shows the most 2026 allowed, not what to expect next. January alone was +317%. Outside 2026 the basket crew uses one setting for the whole year and will make far less. Demo first, and only risk money you can afford to lose completely.</div>
+</div>
+<script>(function(){
+const M=[['Jan',316.9,416878],['Feb',11.9,466453],['Mar',6.2,495336],['Apr',10.7,548299],['May',1.1,554262],['Jun',36.7,757434],['Jul',69.0,1279904],['Aug',20.1,1536541],['Sep',5.6,1622113],['Oct',14.2,1852659],['Nov*',-8.8,1689785]];
+const f=v=>'$'+Math.round(v).toLocaleString('en-US');
+let sum=0;
+const rows=M.map(([m,p,b])=>{const e=10000*(1+p/100);sum+=e-10000;return `<tr><td>${m}</td><td class="n ${p>=0?'up':'dn'}">${p>0?'+':''}${p.toFixed(1)}%</td><td class="n">${f(b)}</td><td class="n">${f(e)}</td></tr>`});
+rows.push(`<tr><td><b>Total</b></td><td class="n"></td><td class="n"><b>${f(1689785)}</b></td><td class="n"><b>+${f(sum)}</b> taken out</td></tr>`);
+document.getElementById('yM').innerHTML=rows.join('');
+})();</script>
+<!--/yakuza-->
 <div class="band build">
 <p class="note" style="margin:0" data-i18n="foot_note">28 VIP profiles in three families (Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners), plus every single profile of the Max (P1–P19) and Prime (P1–P20) EAs. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history, then pick any date range: the account starts fresh on the first day. Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Max open trades: a new trade is skipped while that many trades of the profile are already open (blank = unlimited, as tested). Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
 </div>
@@ -1089,5 +1163,18 @@ new MutationObserver(ms=>{if(busy)return;busy=true;try{for(const m of ms){if(m.t
 document.addEventListener('click',e=>{const b=e.target.closest('.langs button');if(!b)return;lang=b.dataset.l;try{localStorage.setItem('vipLang',lang)}catch(x){}apply()});
 apply();})();</script>
 
+<style>
+.yrs{position:relative;display:inline-block;margin:6px 0 4px;z-index:5}
+.yrs>button{font:800 13px Nunito,sans-serif;letter-spacing:.03em;padding:8px 14px;min-height:40px;border-radius:999px;cursor:help;border:1px dashed currentColor;background:transparent;color:inherit}
+.yrs .pop{display:none;position:absolute;left:0;top:calc(100% + 8px);width:min(560px,86vw);background:#0b0607;color:#f3e7e7;border:1px solid #5a1c24;border-radius:12px;padding:14px 16px;box-shadow:0 18px 48px rgba(0,0,0,.45)}
+.yrs:hover .pop,.yrs:focus-within .pop{display:block}
+.yrs .pop h4{margin:0 0 8px;font-size:15px;color:#fff}
+.yrs .pop table{width:100%;border-collapse:collapse;font-size:13.5px}
+.yrs .pop th{text-align:left;color:#b99;font-weight:700;padding:5px 4px;border-bottom:1px solid #5a1c24}
+.yrs .pop td{padding:6px 4px;border-bottom:1px solid #2a1216;color:#f3e7e7}
+.yrs .pop td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.yrs .pop .ok{color:#5fe39a}.yrs .pop .bad{color:#ff6b77}
+.yrs .pop p{margin:8px 0 0;font-size:12.5px;color:#b99;line-height:1.45}
+</style>
 </body>
 </html>
