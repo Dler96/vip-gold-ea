@@ -342,6 +342,7 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
   <a href="#guides" class="sub" data-g="mil">How to be a millionaire</a>
   <a href="#ladder" data-s="ladder"><i>07</i>VIP Ladder EA <b style="color:var(--acc);font-size:12px;margin-left:4px">NEW</b></a>
   <a href="#yakuza" data-s="yakuza"><i>08</i>The Yakuza <b style="color:var(--red);font-size:12px;margin-left:4px">HIGH RISK</b></a>
+  <a href="#mafia" data-s="mafia"><i>09</i>The Mafia <b style="color:var(--red);font-size:12px;margin-left:4px">DANGER</b></a>
   <div class="sn-sep"></div>
   <a href="https://www.tradingview.com/script/v3bqHG1M-Gold-Profiles-Safest-Stable-High-gain/" target="_blank" rel="noopener" class="ext">Free TradingView indicator ↗</a>
   <a href="https://wa.me/601123510339" target="_blank" rel="noopener" class="ext wa2">WhatsApp +60 11-2351 0339</a>
@@ -643,6 +644,59 @@ rows.push(`<tr><td><b>Total</b></td><td class="n"></td><td class="n"><b>${f(1689
 document.getElementById('yM').innerHTML=rows.join('');
 })();</script>
 <p class="gfine" style="margin:-6px max(5vw,16px) 18px">* November runs to the 17th. "Balance, compounded" starts at $100k on 1 January and never resets. "Fresh $10k that month" restarts at $10k on the 1st of every month; the total is the profit you would have taken out.</p>
+<style>
+.maf{background:#16090d;color:#f6e9ee}
+.maf .ch2{color:#fff}
+.maf .gsub,.maf .gfine{color:#d9b7c4}
+.maf .risk{display:inline-block;background:#ff2d3d;color:#fff;font:800 13px Nunito,sans-serif;letter-spacing:.05em;padding:3px 10px;border-radius:999px;vertical-align:middle;margin-left:10px}
+.maf .mwarn{border:2px solid #ff2d3d;background:rgba(255,45,61,.12);border-radius:12px;padding:12px 14px;margin:14px 0 18px;font-size:15px;max-width:860px}
+.maf .mwarn b{color:#ff6b77}
+.maf .mtab{width:100%;border-collapse:collapse;font-size:14.5px}
+.maf .mtab th{text-align:left;color:#d9b7c4;font-weight:700;padding:8px 6px;border-bottom:2px solid #4a2430;white-space:nowrap}
+.maf .mtab td{padding:8px 6px;border-bottom:1px solid #3a1c26;color:#f6e9ee}
+.maf .mtab td b{color:#fff}
+.maf .mtab td.n,.maf .mtab th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.maf .mtab tr.pk td{background:rgba(255,45,61,.18)}
+.maf .mtab tr.dead td{color:#ff6b77}
+.maf .mtab td.up{color:#5fe39a}.maf .mtab td.dn{color:#ff6b77}
+.maf .mwrap{max-width:860px;display:grid;gap:22px}
+.maf h3{color:#fff;margin:0 0 8px}
+.maf .disc{background:rgba(255,255,255,.04);border-color:#4a2430;border-left-color:#ff2d3d;color:#f6e9ee}
+@media(max-width:600px){.maf .mtab{font-size:12.5px}.maf .mtab th,.maf .mtab td{padding:6px 3px}.maf .mtab th{white-space:normal}}
+</style>
+<div class="band calc maf" id="mafia">
+  <h2 class="ch2">The Mafia<span class="risk">SUPER DANGEROUS · SUICIDE COIN FLIP</span></h2>
+  <p class="gsub">The Yakuza at full throttle. The same two crews, the 9 Gain 4 engines and the 37-engine reverse basket, both compounding on every trade, with the hard stop at 40%. Built to chase 5,000%+ in a hard-trending year.</p>
+  <div class="mwarn"><b>This is a coin flip with your account.</b> One small step more risk than the default turned a +9,600% year into a 40% wipe-out. Only for days when gold is trending hard. <b>Use it month by month with money you can lose completely:</b> start each month fresh and take the profit out.</div>
+  <div class="mwrap">
+    <div>
+      <h3>Settings tested (MT5, real ticks, 1 Jan – 17 Nov 2026, $100k start, 40% hard stop)</h3>
+      <div style="overflow-x:auto"><table class="mtab"><thead><tr><th>Gain 4 crew</th><th>Basket</th><th class="n">End balance</th><th class="n">Profit</th><th class="n">Worst drop</th></tr></thead><tbody>
+        <tr><td>0.3%</td><td>1.0%</td><td class="n">$4,681,635</td><td class="n">+4,582%</td><td class="n">15.3%</td></tr>
+        <tr class="pk"><td><b>0.3%</b></td><td><b>1.5%</b> default</td><td class="n"><b>$9,717,057</b></td><td class="n"><b>+9,617%</b></td><td class="n">18.3%</td></tr>
+        <tr><td>0.35%</td><td>1.25%</td><td class="n">$8,931,416</td><td class="n">+8,831%</td><td class="n">18.2%</td></tr>
+        <tr class="dead"><td>0.4%</td><td>1.5%</td><td class="n">$2,178,099</td><td class="n">+2,078%</td><td class="n">39.2% · stopped</td></tr>
+        <tr class="dead"><td>0.25%</td><td>2.0%</td><td class="n">$1,804,230</td><td class="n">+1,704%</td><td class="n">39.9% · stopped</td></tr>
+      </tbody></table></div>
+      <p class="gfine">Red rows hit the 40% hard stop mid-year and stopped trading. Default: 1,509 trades, 59% won, profit factor 1.73. Risk is locked: Gain 4 crew at most 0.35%, basket at most 1.5%.</p>
+    </div>
+    <div>
+      <h3>Default, month by month</h3>
+      <div style="overflow-x:auto"><table class="mtab"><thead><tr><th>Month</th><th class="n">Gain</th><th class="n">Balance, compounded</th><th class="n">Fresh $10k that month</th></tr></thead><tbody id="mfM"></tbody></table></div>
+      <p class="gfine">* November runs to the 17th. "Balance, compounded" starts at $100k on 1 January and never resets. "Fresh $10k that month" restarts at $10k on the 1st of every month; the total is the profit you would have taken out.</p>
+    </div>
+  </div>
+  <div class="disc"><b>Read this before you even think about it.</b> Backtest only, not live trading, not financial advice. Its settings were picked after seeing 2026, so this shows the most 2026 allowed, not what comes next. January alone was +1,015%. A normal year can lose 40% of the account in days. Demo first.</div>
+</div>
+<script>(function(){
+const M=[['Jan',1014.5,1114457],['Feb',19.6,1332759],['Mar',8.9,1451747],['Apr',17.1,1700703],['May',-3.0,1649288],['Jun',60.4,2644931],['Jul',124.8,5944862],['Aug',42.4,8466281],['Sep',11.0,9400581],['Oct',21.7,11437497],['Nov*',-15.0,9717057]];
+const f=v=>'$'+Math.round(v).toLocaleString('en-US');
+let sum=0;
+const rows=M.map(([m,p,b])=>{const e=10000*(1+p/100);sum+=e-10000;return `<tr><td>${m}</td><td class="n ${p>=0?'up':'dn'}">${p>0?'+':''}${p.toFixed(1)}%</td><td class="n">${f(b)}</td><td class="n">${f(e)}</td></tr>`});
+rows.push(`<tr><td><b>Total</b></td><td class="n"></td><td class="n"><b>${f(9717057)}</b></td><td class="n"><b>+${f(sum)}</b> taken out</td></tr>`);
+document.getElementById('mfM').innerHTML=rows.join('');
+})();</script>
+<!--/mafia-->
 <div class="band build">
 <p class="note" style="margin:0" data-i18n="foot_note">28 VIP profiles in three families (Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners), plus every single profile of the Max (P1–P19) and Prime (P1–P20) EAs. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history, then pick any date range: the account starts fresh on the first day. Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Max open trades: a new trade is skipped while that many trades of the profile are already open (blank = unlimited, as tested). Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
 </div>
