@@ -343,6 +343,7 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
   <a href="#ladder" data-s="ladder"><i>07</i>VIP Ladder EA <b style="color:var(--acc);font-size:12px;margin-left:4px">NEW</b></a>
   <a href="#yakuza" data-s="yakuza"><i>08</i>The Yakuza <b style="color:var(--red);font-size:12px;margin-left:4px">HIGH RISK</b></a>
   <a href="#mafia" data-s="mafia"><i>09</i>The Mafia <b style="color:var(--red);font-size:12px;margin-left:4px">DANGER</b></a>
+  <a href="#lastorder" data-s="lastorder"><i>10</i>The Last Order <b style="color:#fff;background:#ff1a1a;font-size:11px;margin-left:4px;padding:1px 5px">EXTREME</b></a>
   <div class="sn-sep"></div>
   <a href="https://www.tradingview.com/script/v3bqHG1M-Gold-Profiles-Safest-Stable-High-gain/" target="_blank" rel="noopener" class="ext">Free TradingView indicator ↗</a>
   <a href="https://wa.me/601123510339" target="_blank" rel="noopener" class="ext wa2">WhatsApp +60 11-2351 0339</a>
@@ -697,6 +698,70 @@ rows.push(`<tr><td><b>Total</b></td><td class="n"></td><td class="n"><b>${f(9717
 document.getElementById('mfM').innerHTML=rows.join('');
 })();</script>
 <!--/mafia-->
+<style>
+.lo{position:relative;background:#050505;color:#f2e6e6;overflow:hidden}
+.lo::before,.lo::after{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(-45deg,#ff1a1a 0 18px,#050505 18px 36px)}
+.lo::before{top:0}.lo::after{bottom:0}
+.lo .lohead{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 18px;margin-top:14px}
+.lo h2.ch2{margin:0;font-family:Impact,"Arial Black",sans-serif;font-size:clamp(40px,7vw,84px);line-height:.95;letter-spacing:.01em;text-transform:uppercase;color:#ff1a1a;text-shadow:0 0 18px rgba(255,26,26,.55),3px 3px 0 #2a0000}
+.lo .lotag{display:inline-block;background:#ff1a1a;color:#000;font:900 12px "Arial Black",sans-serif;letter-spacing:.08em;padding:3px 8px;text-transform:uppercase}
+.lo .lobadge{display:inline-block;border:2px solid #ff1a1a;color:#ff1a1a;font:900 13px "Arial Black",sans-serif;letter-spacing:.12em;padding:6px 12px;text-transform:uppercase;animation:loPulse 1.4s ease-in-out infinite}
+@keyframes loPulse{0%,100%{box-shadow:0 0 0 rgba(255,26,26,0)}50%{box-shadow:0 0 22px rgba(255,26,26,.75)}}
+@media(prefers-reduced-motion:reduce){.lo .lobadge{animation:none}}
+.lo .gsub{color:#c9b3b3;max-width:820px}
+.lo .lohero{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;margin:20px 0;max-width:900px}
+.lo .lohero div{border:1px solid #3a0d0d;background:#0d0404;padding:12px 14px}
+.lo .lohero b{display:block;font:900 clamp(24px,3.4vw,36px) "Arial Black",Impact,sans-serif;color:#fff;font-variant-numeric:tabular-nums}
+.lo .lohero span{font-size:13px;color:#b38f8f}
+.lo .lohero .hot b{color:#ff1a1a}
+.lo .lowarn{border:3px solid #ff1a1a;background:repeating-linear-gradient(-45deg,rgba(255,26,26,.10) 0 14px,rgba(255,26,26,.03) 14px 28px);padding:14px 16px;margin:6px 0 20px;font-size:15.5px;max-width:900px;color:#fff}
+.lo .lowarn b{color:#ff4d4d;text-transform:uppercase;letter-spacing:.02em}
+.lo h3{color:#fff;margin:0 0 8px;text-transform:uppercase;letter-spacing:.04em;font-size:16px}
+.lo .lotab{width:100%;border-collapse:collapse;font-size:14.5px}
+.lo .lotab th{text-align:left;color:#b38f8f;font-weight:700;padding:8px 6px;border-bottom:2px solid #ff1a1a;white-space:nowrap}
+.lo .lotab td{padding:8px 6px;border-bottom:1px solid #2a0b0b;color:#f2e6e6}
+.lo .lotab td.n,.lo .lotab th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lo .lotab tr.pk td{background:rgba(255,26,26,.2);color:#fff;font-weight:700}
+.lo .lotab tr.dead td{color:#ff4d4d;text-decoration:line-through;text-decoration-color:rgba(255,77,77,.5)}
+.lo .lotab td.up{color:#4dff8f}.lo .lotab td.dn{color:#ff4d4d}
+.lo .lowrap{max-width:900px;display:grid;gap:24px}
+.lo .gfine{color:#9c7f7f}
+.lo .disc{background:#0d0404;border:1px solid #3a0d0d;border-left:6px solid #ff1a1a;color:#f2e6e6}
+@media(max-width:600px){.lo .lohead{margin-top:44px}.lo .lotab{font-size:12.5px}.lo .lotab th,.lo .lotab td{padding:6px 3px}.lo .lotab th{white-space:normal}}
+</style>
+<div class="band calc lo" id="lastorder">
+  <div class="lohead"><h2 class="ch2">The Last Order</h2><span class="lobadge">Extreme · Ultimate danger · 50% drop</span></div>
+  <p class="gsub">The final step past The Mafia. The same two crews, the 9 Gain 4 engines and the 37-engine reverse basket, pushed to the edge of survival with the hard stop at 50%. This is the most 2026 allowed before the account dies.</p>
+  <div class="lohero">
+    <div class="hot"><b>+30,234%</b><span>profit, 1 Jan – 17 Nov 2026</span></div>
+    <div><b>$30,333,841</b><span>end balance from $100,000</span></div>
+    <div><b>23.8%</b><span>worst drop, tester measure (limit 50%)</span></div>
+    <div><b>0.4% / 2.0%</b><span>Gain 4 crew / basket risk</span></div>
+  </div>
+  <div class="lowarn"><b>Only for days when gold is trending hard, up or down.</b> In quiet or choppy markets it bleeds fast. <b>Half the account can vanish</b> before the hard stop pulls the plug. One step past the default and the test account died. <b>Use it month by month</b> with money you are ready to burn: start each month fresh and take the profit out.</div>
+  <div class="lowrap">
+    <div>
+      <h3>Settings tested · MT5 real ticks · 50% hard stop</h3>
+      <div style="overflow-x:auto"><table class="lotab"><thead><tr><th>Gain 4 crew</th><th>Basket</th><th class="n">End balance</th><th class="n">Profit</th><th class="n">Worst drop</th></tr></thead><tbody><tr class="pk"><td>0.4%</td><td>2.0% <span class=lotag>default</span></td><td class="n">$30,333,841</td><td class="n">+30,234%</td><td class="n">23.8%</td></tr><tr class=""><td>0.4%</td><td>1.75%</td><td class="n">$22,428,590</td><td class="n">+22,329%</td><td class="n">22.4%</td></tr><tr class=""><td>0.45%</td><td>1.5%</td><td class="n">$20,649,722</td><td class="n">+20,550%</td><td class="n">22.2%</td></tr><tr class=""><td>0.3%</td><td>2.0%</td><td class="n">$18,611,316</td><td class="n">+18,511%</td><td class="n">25.9%</td></tr><tr class=""><td>0.35%</td><td>1.75%</td><td class="n">$17,534,242</td><td class="n">+17,434%</td><td class="n">21.1%</td></tr><tr class=""><td>0.4%</td><td>1.5%</td><td class="n">$16,297,060</td><td class="n">+16,197%</td><td class="n">20.9%</td></tr><tr class="dead"><td>0.5%</td><td>3.0%</td><td class="n">$7,334,530</td><td class="n">+7,235%</td><td class="n">50.0% · dead</td></tr><tr class="dead"><td>0.5%</td><td>2.5%</td><td class="n">$4,641,842</td><td class="n">+4,542%</td><td class="n">49.9% · dead</td></tr><tr class="dead"><td>0.45%</td><td>2.25%</td><td class="n">$4,541,278</td><td class="n">+4,441%</td><td class="n">49.1% · dead</td></tr></tbody></table></div>
+      <p class="gfine">Crossed-out rows hit the 50% hard stop and stopped trading. All three died at the same moment: a spread spike right after the daily open on 28 May. The survivors went through that spike close to the line, deeper than the tester's worst-drop figure shows. $100k start, 1 Jan – 17 Nov 2026.</p>
+    </div>
+    <div>
+      <h3>Default, month by month</h3>
+      <div style="overflow-x:auto"><table class="lotab"><thead><tr><th>Month</th><th class="n">Gain</th><th class="n">Balance, compounded</th><th class="n">Fresh $10k that month</th></tr></thead><tbody id="loM"></tbody></table></div>
+      <p class="gfine">* November runs to the 17th. "Fresh $10k that month" restarts at $10k on the 1st of every month; the total is the profit you would have taken out.</p>
+    </div>
+  </div>
+  <div class="disc"><b>Last warning.</b> Backtest only, not live trading, not financial advice. Its settings were picked after seeing 2026, so this is the most 2026 allowed, not a forecast. A normal year can take half the account in days. Demo first.</div>
+</div>
+<script>(function(){
+const M=[["Jan", 2039.0, 2139046], ["Feb", 26.1, 2696377], ["Mar", 10.2, 2970929], ["Apr", 22.1, 3628082], ["May", -5.2, 3438025], ["Jun", 76.4, 6063735], ["Jul", 173.7, 16597692], ["Aug", 54.9, 25707162], ["Sep", 14.7, 29490009], ["Oct", 28.2, 37820069], ["Nov*", -19.8, 30333841]];
+const f=v=>'$'+Math.round(v).toLocaleString('en-US');
+let sum=0,last=0;
+const rows=M.map(([m,p,b])=>{const e=10000*(1+p/100);sum+=e-10000;last=b;return `<tr><td>${m}</td><td class="n ${p>=0?'up':'dn'}">${p>0?'+':''}${p.toFixed(1)}%</td><td class="n">${f(b)}</td><td class="n">${f(e)}</td></tr>`});
+rows.push(`<tr><td><b>Total</b></td><td class="n"></td><td class="n"><b>${f(last)}</b></td><td class="n"><b>${sum>=0?'+':''}${f(sum)}</b> taken out</td></tr>`);
+document.getElementById('loM').innerHTML=rows.join('');
+})();</script>
+<!--/lastorder-->
 <div class="band build">
 <p class="note" style="margin:0" data-i18n="foot_note">28 VIP profiles in three families (Prop for prop-firm challenges, Gain for the most profit with a small drop, Win Rate for the highest share of winners), plus every single profile of the Max (P1–P19) and Prime (P1–P20) EAs. Set your account size and risk per engine below (profiles were ranked at $100,000 and 0.1% per engine, fixed). XAUUSD, backtest on real ticks: switch between the year the profiles were picked on (Nov 2025 – Nov 2026) and the full 2022 – 2026 history, then pick any date range: the account starts fresh on the first day. Challenge test (target, max loss and daily loss as set above, e.g. 10 / 10 / 5 = phase 1, 5 / 10 / 5 = phase 2): started on each of <span id="nStart">217</span> trading days, fails at the daily or total loss limit (including intraday dips), all measured on the starting balance. In Nov 2025 – Nov 2026 the Prop profiles never broke half those limits (5% drop, 2.5% day); the 28 profiles were picked on that year, so its figures are best-case. The 2022 – 2026 view includes years that were not used for picking, and shows deeper drops. Max open trades: a new trade is skipped while that many trades of the profile are already open (blank = unlimited, as tested). Backtest only, not live results, not financial advice. VIP Gold EA by Numeromancer Studios.</p>
 </div>
