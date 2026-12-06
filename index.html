@@ -332,6 +332,7 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
 <div class="navbg" id="navBg" hidden></div>
 <nav id="sidenav" class="sidenav" aria-label="Page sections">
   <div class="sn-top"><a href="#top" class="sn-logo">VIP Gold EA</a><button type="button" id="navX" class="sn-x" aria-label="Hide menu">✕</button></div>
+  <a href="#pricing" class="sn-cta">See prices</a>
   <a href="#top" data-s="top"><i>01</i>Home</a>
   <a href="#goals" data-s="goals"><i>02</i>Pick your goal</a>
   <a href="#green" data-s="green"><i>03</i>Most green months</a>
@@ -345,7 +346,7 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
   <a href="#mafia" data-s="mafia"><i>09</i>The Mafia <b style="color:var(--red);font-size:12px;margin-left:4px">DANGER</b></a>
   <a href="#lastorder" data-s="lastorder"><i>10</i>The Last Order <b style="color:#fff;background:#ff1a1a;font-size:11px;margin-left:4px;padding:1px 5px">EXTREME</b></a>
   <a href="#allres" data-s="allres"><i>11</i>All results 2022 – 2026 <b style="color:var(--acc);font-size:12px;margin-left:4px">NEW</b></a>
-   <a href="#pricing" data-s="pricing"><i>12</i>Pricing</a>
+   <a href="#pricing" data-s="pricing" class="sn-price"><i>12</i>Pricing <b class="sn-from">from RM69</b></a>
   <a href="#acknowledge" data-s="acknowledge"><i>13</i>Risk acknowledgement</a>
   <div class="sn-sep"></div>
   <a href="https://www.tradingview.com/script/v3bqHG1M-Gold-Profiles-Safest-Stable-High-gain/" target="_blank" rel="noopener" class="ext">Free TradingView indicator ↗</a>
@@ -402,7 +403,7 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
   <div class="hxcopy">
     <h1 class="hxh">Gold, decoded into a formula.</h1>
     <p class="hxsub">Expert advisors for MetaTrader 5 that trade XAUUSD for you. Choose a calm profile for prop challenges, or a trend hunter that goes all in. Every one was replayed on real gold ticks before it reaches you.</p>
-    <div class="hcta"><a href="#goals" class="btn gold">Find your EA</a><a href="#pricing" class="btn ghost">See prices</a></div>
+    <div class="hcta"><a href="#goals" class="btn gold">Find your EA</a><a href="#pricing" class="btn pricebtn">See prices</a></div>
     <a class="tvl" href="https://www.tradingview.com/script/v3bqHG1M-Gold-Profiles-Safest-Stable-High-gain/" target="_blank" rel="noopener">Free TradingView indicator ↗</a>
   </div>
   <figure class="hxfig"><svg class="gch" viewBox="0 0 480 290" role="img" aria-label="Gold price, January 2022 to November 2026, from $1,796 to $3,869">
@@ -1406,5 +1407,23 @@ apply();})();</script>
 .yrs .pop .ok{color:#5fe39a}.yrs .pop .bad{color:#ff6b77}
 .yrs .pop p{margin:8px 0 0;font-size:12.5px;color:#b99;line-height:1.45}
 </style>
+<style>
+.btn.pricebtn{background:#3d2533;color:#fff;border:2px solid #3d2533;box-shadow:0 6px 18px rgba(61,37,51,.25)}
+.btn.pricebtn:hover{background:#5a2340}
+.sn-cta{display:block;text-align:center;margin:0 4px 14px;padding:11px 12px;border-radius:12px;background:linear-gradient(135deg,#e8467c,#ff8fb6);color:#fff!important;font:800 15px Nunito,sans-serif;text-decoration:none;box-shadow:0 6px 16px rgba(232,70,124,.35)}
+.sn-cta:hover{filter:brightness(1.05)}
+#sidenav a.sn-price{background:color-mix(in srgb,#e8467c 12%,transparent);border:1.5px solid #e8467c;border-radius:10px;color:#c2185b;font-weight:800}
+#sidenav a.sn-price .sn-from{margin-left:auto;font-size:12px;background:#e8467c;color:#fff;border-radius:999px;padding:2px 8px}
+.pfab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;gap:10px;padding:13px 20px;border-radius:999px;background:linear-gradient(135deg,#e8467c,#c2185b);color:#fff;font:800 16px Nunito,sans-serif;text-decoration:none;box-shadow:0 10px 28px rgba(194,24,91,.45);transition:transform .15s}
+.pfab:hover{transform:translateY(-2px)}
+.pfab small{font:700 12.5px Nunito,sans-serif;background:rgba(255,255,255,.22);border-radius:999px;padding:3px 9px}
+.pfab:focus-visible,.sn-cta:focus-visible{outline:3px solid #3d2533;outline-offset:3px}
+.pfab[hidden]{display:none}
+@media(max-width:600px){.pfab{left:16px;right:16px;justify-content:center;bottom:max(12px,env(safe-area-inset-bottom,0px))}body{padding-bottom:84px}}
+#sidenav a.sn-cta{justify-content:center}
+@media(prefers-reduced-motion:reduce){.pfab{transition:none}}
+</style>
+<a href="#pricing" class="pfab" id="pfab">See prices <small>from RM69</small></a>
+<script>(function(){const f=document.getElementById('pfab'),pr=document.getElementById('pricing');if(!f||!pr)return;const u=()=>{f.hidden=!pr.classList.contains('pg-off')&&pr.getAttribute('aria-hidden')!=='true'};new MutationObserver(u).observe(pr,{attributes:true,attributeFilter:['class','aria-hidden']});u()})();</script>
 </body>
 </html>
