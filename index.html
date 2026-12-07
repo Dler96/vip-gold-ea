@@ -659,6 +659,7 @@ $('lCmp').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)
 $('lBal').addEventListener('input',draw); draw();
 })();</script>
 <div id="trio">
+<div class="triobgw" aria-hidden="true"><video class="triobg" autoplay muted loop playsinline preload="metadata" poster="assets/trio-bg.jpg" tabindex="-1"><source src="assets/trio-bg.webm" type="video/webm"><source src="assets/trio-bg.mp4" type="video/mp4"></video></div>
 <style>
 .trio-head{padding-bottom:0}
 .trio-head .tjump{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
@@ -1391,6 +1392,19 @@ apply();})();</script>
 .hero .herobg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;opacity:.9}
 .hero .hin{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){.hero .herobg{display:none}.hero{background-image:url(assets/hero-bg.jpg);background-size:cover;background-position:center}}
+</style>
+<style>
+#trio{position:relative;background:#070103;isolation:isolate}
+#trio>.triobgw{position:absolute;inset:0;z-index:0;pointer-events:none}
+#trio .triobg{position:sticky;top:0;display:block;width:100%;height:100vh;height:100dvh;object-fit:cover;opacity:.95}
+#trio>*:not(.triobgw){position:relative;z-index:1}
+#trio .trio-head .ch2{color:#fff}
+#trio .trio-head .gsub{color:#f1c9d1}
+#trio .trio-head .tjump a{color:#ffd3da;border-color:#ff4d63;background:rgba(255,45,72,.12)}
+#trio .yak{background:linear-gradient(180deg,rgba(43,11,18,.74) 0%,rgba(28,7,12,.74) 100%)}
+#trio .maf{background:rgba(22,9,13,.72)}
+#trio .lo{background:rgba(5,5,5,.7)}
+@media(prefers-reduced-motion:reduce){#trio .triobg{display:none}#trio{background:#070103 url(assets/trio-bg.jpg) center/cover fixed}}
 </style>
 <style>
 /* audit fixes */
