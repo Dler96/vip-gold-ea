@@ -1492,7 +1492,7 @@ let RAW=[
 ['Sun 4:30 AM',510,'Primeira Liga','Web','Gil Vicente','Sporting CP',1.15,1.65,1.89,'Bookmakers make Over 2.5 about 53%; one model 62.6%.',{}]
 ];
 const T0=()=>({form:0,att:0,def:0,fat:0,mot:0});
-const mkF=p=>({h:{...T0(),...(p.h||{})},a:{...T0(),...(p.a||{})},ha:1,wx:0,pitch:0,ref:1,stakes:p.stakes||0,trav:0});
+const mkF=p=>({h:{...T0(),...(p.h||{})},a:{...T0(),...(p.a||{})},ha:p.ha??1,wx:p.wx||0,pitch:p.pitch||0,ref:p.ref??1,stakes:p.stakes||0,trav:p.trav||0});
 let M=[],KEY='nm-bola',META={updated:'2026-12-12T17:30:00+08:00',window:'Sat 12 Dec 8:30 PM – Sun 13 Dec 4:30 AM (MYT)',by:'Claude'};
 function build(){
   M=RAW.map((r,i)=>({id:i,time:r[0],k:r[1],lg:r[2],h:r[4],a:r[5],lh:+r[6],la:+r[7],book:r[8]||0,basis:r[9]||'',pre:r[10]||{},f:mkF(r[10]||{}),r:null,odds:r[8]||''}));
