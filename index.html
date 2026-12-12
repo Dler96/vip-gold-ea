@@ -1489,5 +1489,31 @@ apply();})();</script>
 </style>
 <a href="#pricing" class="pfab" id="pfab">See prices <small>from RM69</small></a>
 <script>(function(){const f=document.getElementById('pfab'),pr=document.getElementById('pricing'),ak=document.getElementById('acknowledge');if(!f||!pr)return;const on=e=>e&&!e.classList.contains('pg-off')&&e.getAttribute('aria-hidden')!=='true';const u=()=>{f.hidden=on(pr)||on(ak)};[pr,ak].forEach(e=>e&&new MutationObserver(u).observe(e,{attributes:true,attributeFilter:['class','aria-hidden']}));u()})();</script>
+<style id="mfix">/* mobile audit fixes 2026-12-13 */
+body #goals.pg-off,body #green.pg-off,body #calc.pg-off,body #prop.pg-off,body #guides.pg-off,body #ladder.pg-off,body #trio.pg-off,body #pricing.pg-off,body #acknowledge.pg-off,body #numeromancer.pg-off,body #top.pg-off{padding:0!important;margin:0!important;height:0!important;min-height:0!important;border:0!important}
+body:has(#calc.pg-off) .band.build{display:none}
+@media(max-width:600px){
+.nt th{white-space:normal;padding:7px 4px;font-size:11.5px}
+.nt th,.nt td{padding-left:3px!important;padding-right:3px!important}
+.nt td{padding-top:8px;padding-bottom:8px;font-size:12px}
+.nt td:first-child{white-space:normal;min-width:72px}
+.nt td span,.nt td b,.nt td i{padding-left:6px!important;padding-right:6px!important}
+.lad .ltab,.maf .mtab,.maf .ytab,.yak .ytab,.ytab,.mtab,.lotab{font-size:11.5px!important}
+.lad .ltab th,.lad .ltab td,.mtab th,.mtab td,.ytab th,.ytab td,.lotab th,.lotab td{padding:6px 2px!important}
+.lad .ltab th,.mtab th,.ytab th,.lotab th{white-space:normal!important}
+.gm-tw{overflow:visible!important}
+.gm-t{min-width:0!important;display:block}
+.gm-t thead{display:none}
+.gm-t tbody{display:block}
+.gm-t tr{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 10px;border-bottom:1px solid var(--line)}
+.gm-t tbody th{grid-column:1/-1;white-space:normal;border:0;padding:2px}
+.gm-t tbody th b{display:inline;margin-right:6px}
+.gm-t tbody th span{display:inline-block;margin-right:6px}
+.gm-t td{border:0;padding:0;min-width:0}
+.gm-t td::before{content:attr(data-l);display:block;font-size:11px;font-weight:800;color:var(--mut);margin:0 0 3px 2px}
+.gm-t td .gm-c{width:100%;text-align:left}
+}
+</style>
+<script>(function(){const T=document.getElementById('gmT');if(!T)return;const lab=()=>{const h=[...T.querySelectorAll('thead th')].map(x=>x.textContent.trim());T.querySelectorAll('tbody tr').forEach(r=>[...r.querySelectorAll('td')].forEach((c,i)=>{const l=h[i+1]||'';if(c.getAttribute('data-l')!==l)c.setAttribute('data-l',l)}))};lab();new MutationObserver(lab).observe(T,{childList:true,subtree:true,characterData:true})})();</script>
 </body>
 </html>

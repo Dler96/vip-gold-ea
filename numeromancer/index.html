@@ -605,7 +605,7 @@ body.xmas .mbub .mb-note{background:linear-gradient(180deg,#e0394b,#a5182a)}
     <a href="#home" data-v="home">Portal</a><a href="#spellbook" data-v="spellbook">Spellbook</a><a href="#duel" data-v="duel">Duel</a>
     <a href="#season" data-v="season">Season 1</a><a href="#academy" data-v="academy">Academy</a>
   </div>
-  <a class="iconbtn" href="../" title="Back to VIP Gold EA" style="text-decoration:none">← VIP Gold EA</a>
+  <a class="iconbtn backvip" href="../" title="Back to VIP Gold EA" style="text-decoration:none">←<span class="bvt"> VIP Gold EA</span></a>
   <button class="iconbtn" id="musicBtn" aria-pressed="false" title="Play the academy waltz">♪ Music</button>
 </div></nav>
 
@@ -1693,4 +1693,5 @@ document.querySelectorAll('[data-src]').forEach(b=>b.onclick=()=>{if(b.dataset.s
 let booted=false;const boot=()=>{if(location.hash==='#bola'&&!booted){booted=true;load('live')}};
 addEventListener('hashchange',()=>{boot();wake()});boot();
 })();</script>
+<style id="mfix">@media(max-width:430px){.backvip .bvt{display:none}}html,body{overflow-x:clip}</style>
 </body></html>
