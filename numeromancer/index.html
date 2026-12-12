@@ -226,6 +226,79 @@ select,input[type=search]{background:var(--panel);border:1px solid var(--line);c
 .dside>div{width:min(260px,100%)}
 @media (max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.grid .c-name{font-size:14px}.grid .c-type{font-size:8.5px}.grid .c-stats b{font-size:10.5px}.grid .c-stats span{font-size:7.5px}.grid .c-top{font-size:9px;padding:8px 9px 0}.grid .seen{top:26px;font-size:8.5px;right:8px}.grid .c-stats{left:6px;right:6px;bottom:6px;gap:3px}.grid .back{padding:10px;gap:3px}.grid .back .row{font-size:10px}.grid .back h4{font-size:13px}.grid .back .lore{font-size:9.5px}.dside .card .c-stats b{font-size:11px}}
 
+/* bola: hidden football Monte Carlo lab, reached only from the small button at the foot of the Academy */
+.bl-door{display:flex;justify-content:center;margin:34px 0 4px}
+.bl-door a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:6px 14px;background:rgba(18,26,46,.6);opacity:.55;transition:.2s}
+.bl-door a:hover,.bl-door a:focus-visible{opacity:1;color:var(--gold2);border-color:var(--gold)}
+#v-bola .bl-intro{max-width:720px;margin:-6px 0 16px}
+.bl-ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:end;padding:14px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+.bl-ctrl label{display:grid;gap:4px;font-size:12px;color:var(--mut)}
+.bl-ctrl select,.bl-ctrl input,.bl-in{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--ink);color:var(--txt);padding:0 10px;font:inherit;font-size:16px}
+.bl-ctrl input{width:104px}
+.bl-prog{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin-top:12px}
+.bl-prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .15s}
+.bl-stat{font-size:12.5px;color:var(--mut);margin-top:6px;min-height:20px}
+.bl-main{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);margin-top:18px}
+@media(min-width:960px){.bl-main{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}}
+.bl-card{background:linear-gradient(180deg,rgba(18,26,46,.92),rgba(10,13,26,.92));border:1px solid var(--line);border-radius:18px;padding:16px}
+.bl-card h3{font-size:20px}
+.bl-bh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.bl-rw{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:6px;align-items:center}
+.bl-row{display:grid;grid-template-columns:50px minmax(0,1fr) 46px;gap:10px;align-items:center;padding:9px 6px;border-top:1px solid var(--line);cursor:pointer;border-radius:10px}
+.bl-row:hover{background:rgba(255,255,255,.03)}
+.bl-row.sel{background:rgba(232,184,74,.08);box-shadow:inset 3px 0 0 var(--gold)}
+.bl-t{font-size:12px;color:var(--mut);line-height:1.2}
+.bl-n{font-weight:600;line-height:1.25}
+.bl-lg{font-size:12px;color:var(--mut)}
+.bl-trk{height:7px;background:var(--line);border-radius:6px;margin-top:6px;overflow:hidden}
+.bl-trk i{display:block;height:100%;background:var(--r1)}
+.bl-row.hi .bl-trk i,.bl-ln.on .bl-trk i{background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.bl-pct{font-family:var(--display);font-size:22px;text-align:right;color:var(--txt)}
+.bl-row.hi .bl-pct{color:var(--gold2)}
+.bl-add{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:none;font-size:18px}
+.bl-add[aria-pressed="true"]{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1206;border-color:var(--gold)}
+.bl-big{margin:14px 0}
+.bl-big b{font-family:var(--display);font-size:clamp(56px,11vw,88px);line-height:.95;color:var(--gold2);text-shadow:0 0 30px rgba(232,184,74,.35)}
+.bl-big span{display:block;font-size:13px;color:var(--mut)}
+.bl-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:12px 0}
+.bl-kv div{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px}
+.bl-kv b{display:block;font-family:var(--mono);font-size:19px}
+.bl-kv span{font-size:12px;color:var(--mut)}
+.bl-sub{margin-top:18px;font-size:17px}
+.bl-lines{display:grid;gap:6px;margin:8px 0 14px}
+.bl-ln{display:grid;grid-template-columns:90px minmax(0,1fr) 50px;gap:8px;align-items:center;font-size:13.5px}
+.bl-ln .bl-trk{margin:0;height:12px}
+.bl-ln b{text-align:right;font-family:var(--mono)}
+.bl-hist{display:flex;align-items:end;gap:6px;height:140px;margin:8px 0 4px}
+.bl-hist div{flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;height:100%;font-size:11px;color:var(--mut)}
+.bl-hist i{width:100%;background:var(--r1);border-radius:6px 6px 0 0;min-height:2px}
+.bl-hist i.o{background:linear-gradient(180deg,var(--gold2),var(--gold))}
+.bl-hx{display:flex;gap:6px}.bl-hx span{flex:1;text-align:center;font-size:12px;color:var(--mut)}
+.bl-sc{overflow-x:auto}
+.bl-tb{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:8px;font-family:var(--mono)}
+.bl-tb td,.bl-tb th{text-align:center;padding:6px 2px;border:1px solid var(--line)}
+.bl-tb th{color:var(--mut);font-weight:500;font-family:var(--body)}
+.bl-val{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.bl-val .bl-in{width:110px}
+.bl-tag{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12.5px;font-weight:700}
+.bl-pos{background:var(--up);color:#06140d}.bl-neg{background:var(--line)}
+.bl-fg{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:720px){.bl-fg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bl-fg fieldset{border:1px solid var(--line);border-radius:12px;padding:12px;margin:0}
+.bl-fg legend{font-weight:700;padding:0 6px;color:var(--gold2)}
+.bl-fg label{display:grid;gap:3px;font-size:12px;color:var(--mut);margin-top:8px}
+.bl-fg select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--ink);color:var(--txt);padding:0 8px;font:inherit;font-size:16px}
+.bl-slip div{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:6px;margin-top:6px}
+.bl-tot{display:flex;gap:28px;flex-wrap:wrap;margin-top:10px}
+.bl-tot b{font-family:var(--display);font-size:36px;display:block;line-height:1;color:var(--gold2)}
+.bl-steps{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);counter-reset:s;padding:0;list-style:none;margin:0}
+@media(min-width:720px){.bl-steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bl-steps li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;counter-increment:s;font-size:14px}
+.bl-steps li::before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1206;font-weight:700;margin-bottom:6px}
+.bl-steps b{display:block;color:var(--gold2)}
+.bl-sec{margin-top:22px}
+.bl-small{font-size:12.5px;color:var(--mut)}
+
 /* creator */
 .creator{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center;margin-top:40px;padding:22px;border-radius:20px;
   background:radial-gradient(90% 120% at 0% 50%,rgba(232,184,74,.10),transparent 60%),linear-gradient(180deg,rgba(18,26,46,.85),rgba(10,13,26,.9));border:1px solid rgba(232,184,74,.25)}
@@ -650,6 +723,61 @@ body.xmas .mbub .mb-note{background:linear-gradient(180deg,#e0394b,#a5182a)}
       <div class="scroll"><h3>The honest part</h3><ul><li>Spells were chosen on this same history, so these are best-case figures</li><li>Live trading adds outages, requotes and nerves</li><li>Every EA runs free on demo first</li></ul></div>
     </div>
   </section>
+  <div class="bl-door"><a href="#bola" title="Bola">⚽ Bola</a></div>
+</div>
+
+<!-- BOLA (hidden: reached only from the small button at the foot of the Academy) -->
+<div class="view" id="v-bola">
+  <section>
+    <div class="sh"><div><div class="eyebrow">The Academy · hidden room</div><h2 id="blTitle">Bola: Saturday night overs, simulated 100,000 times</h2></div>
+      <a class="btn ghost" href="#academy">← Back to the Academy</a></div>
+    <p class="bl-small" id="blMeta" style="margin:-8px 0 8px;color:var(--gold2)">Loading the latest slate…</p>
+    <p class="mut bl-intro">Every match is played out in 15-minute blocks with random form swings, red cards and game-state pressure, then ranked by its chance of 3 or more goals.</p>
+    <div class="bl-ctrl">
+      <label>Simulations per match<select id="blSims"><option value="10000">10,000</option><option value="50000">50,000</option><option value="100000" selected>100,000</option><option value="250000">250,000</option></select></label>
+      <label>Model uncertainty<select id="blUnc"><option value="0">Low</option><option value="1" selected>Medium</option><option value="2">High</option></select></label>
+      <label>Red cards<select id="blRed"><option value="1" selected>On</option><option value="0">Off</option></select></label>
+      <label>Game-state pressure<select id="blGs"><option value="1" selected>On</option><option value="0">Off</option></select></label>
+      <label>Seed<input id="blSeed" type="number" value="2026" inputmode="numeric"></label>
+      <button class="btn gold" id="blRun">Run all 20</button>
+    </div>
+    <div class="bl-prog"><i id="blBar"></i></div>
+    <div class="bl-stat" id="blStat">Waiting to start…</div>
+  </section>
+  <div class="bl-main">
+    <section class="bl-card" aria-labelledby="blBt">
+      <div class="bl-bh"><h3 id="blBt">Ranking by P(Over 2.5)</h3>
+        <div class="seg" role="group" aria-label="Sort"><button id="blSp" aria-pressed="true">Chance</button><button id="blSk" aria-pressed="false">Kick-off</button></div></div>
+      <div id="blBoard"></div>
+      <p class="bl-small">Tap a match for its full results and factors; tap + to add it to the slip. Gold bars are 65% or higher.</p>
+    </section>
+    <section class="bl-card" id="blDetail" aria-live="polite"><p class="bl-small">Results appear here when the run finishes.</p></section>
+  </div>
+  <section class="bl-card bl-sec" aria-labelledby="blFt">
+    <h3 id="blFt">Factors for <span id="blFname">—</span></h3>
+    <p class="bl-small">Internal factors belong to each team; external factors belong to the match. Changing any of them re-runs this match straight away.</p>
+    <div class="bl-fg" id="blForm"></div>
+    <div style="margin-top:12px"><button class="btn ghost" id="blReset">Reset to preset</button></div>
+  </section>
+  <section class="bl-card bl-sec" aria-labelledby="blSt">
+    <h3 id="blSt">Accumulator slip</h3>
+    <div class="bl-slip" id="blSlip"></div>
+    <div class="bl-tot"><div><b id="blCp">—</b><span class="bl-small">chance all land</span></div><div><b id="blCo">—</b><span class="bl-small">fair combined odds</span></div></div>
+    <p class="bl-small">Matches are treated as independent, so the chance is the product of each match's simulated P(Over 2.5).</p>
+  </section>
+  <section class="bl-sec">
+    <div class="sh"><div><div class="eyebrow">The method</div><h2>How each match is simulated</h2></div></div>
+    <ol class="bl-steps">
+      <li><b>Base expected goals</b>Each side starts from an expected-goals figure built from season scoring, conceding and recent form.</li>
+      <li><b>Internal factors</b>Form, missing attackers, missing defenders, midweek fatigue and motivation scale each team's attack and the opponent's.</li>
+      <li><b>External factors</b>Home advantage, weather, pitch, referee strictness, derby stakes and away travel shift the tempo and red-card risk.</li>
+      <li><b>Random strength swing</b>Every run draws a fresh match tempo and team-strength multiplier from a gamma distribution, so off days and great days happen.</li>
+      <li><b>Six 15-minute blocks</b>Goals are drawn per block from a Poisson process, with slightly more goals late on, as in real matches.</li>
+      <li><b>Red cards and game state</b>A red card cuts that side's attack and lifts the opponent's. After half-time a team losing by one pushes harder and the leader sits deeper.</li>
+    </ol>
+    <p class="bl-small" style="margin-top:12px">Base expected goals and factor presets are estimates from a pre-match briefing and previews published before 12 Dec 2026, not official data. Football is for analysis only here, not betting advice: only stake what you can afford to lose.</p>
+  </section>
+</div>
 </main>
 <div class="wrap foot"><span>Trading gold with leverage is high risk. Results are simulated on real gold tick data from 2022 to 2026 and do not guarantee future results. Software, not investment advice. The Numeromancer is an original story.</span><span>GOLD PROFILES · by SSXDE_Dler · <span class="build">build 22 Nov 2026 · 22:30</span></span></div>
 </div>
@@ -992,9 +1120,9 @@ function hookBal(el, after) { if (!el) return;
   el.addEventListener('focus', () => el.select()); }
 function save() { store.set('st', { ea: st.ea, r: st.r, sort: st.sort, risk: st.risk, bal: st.bal, q: st.q, dA: st.dA, dB: st.dB }); }
 function route() {
-  const h = (location.hash || '#home').slice(1); const v = h.startsWith('spell-') ? 'spell' : ['home', 'spellbook', 'duel', 'season', 'academy'].includes(h) ? h : 'home';
+  const h = (location.hash || '#home').slice(1); const v = h.startsWith('spell-') ? 'spell' : ['home', 'spellbook', 'duel', 'season', 'academy', 'bola'].includes(h) ? h : 'home';
   $$('.view').forEach(x => x.classList.toggle('on', x.id === 'v-' + v));
-  $$('.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v || (v === 'spell' && a.dataset.v === 'spellbook') ? 'page' : 'false'));
+  $$('.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v || (v === 'spell' && a.dataset.v === 'spellbook') || (v === 'bola' && a.dataset.v === 'academy') ? 'page' : 'false'));
   if (v === 'home') home(); if (v === 'spellbook') book(); if (v === 'spell') spell(h.slice(6)); if (v === 'duel') duel(); if (v === 'season') season();
   scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
 }
@@ -1076,7 +1204,7 @@ const bn = document.createElement('nav'); bn.className = 'bnav'; bn.setAttribute
 bn.innerHTML = [['home', 'Portal'], ['spellbook', 'Spells'], ['duel', 'Duel'], ['season', 'Season'], ['academy', 'Academy']]
   .map(([v, l]) => `<a href="#${v}" data-v="${v}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[v]}</svg>${l}</a>`).join('');
 document.body.appendChild(bn);
-function markNav() { const h = (location.hash || '#home').slice(1), v = h.startsWith('spell-') ? 'spellbook' : h;
+function markNav() { const h = (location.hash || '#home').slice(1), v = h.startsWith('spell-') ? 'spellbook' : h === 'bola' ? 'academy' : h;
   bn.querySelectorAll('a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v ? 'page' : 'false')); }
 addEventListener('hashchange', markNav); markNav();
 
@@ -1335,4 +1463,191 @@ st.music = false;
 route();
 (function loop(t) { drawSky(t); if (window.__snow) window.__snow(t); if (!reduce) requestAnimationFrame(loop); })(0);
 })();
-</script></body></html>
+</script>
+<script>/* Bola: hidden football Monte Carlo lab; data in bola.json, refreshed by Claude */(()=>{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// [time, sortKey(min after 20:00), league, source, home, away, xgH, xgA, bookOver, basis, presets]
+let RAW=[
+['Sat 8:30 PM',30,'League Two','PDF','Chesterfield','Grimsby Town',1.55,1.35,0,'Two of League Two\'s top-3 attacks; both unbeaten in 7 league games.',{}],
+['Sat 10:30 PM',150,'Bundesliga','PDF','1. FC Köln','RB Leipzig',1.35,2.05,0,'Leipzig 35 goals in 12; last 4 meetings all over 2.5. Köln miss Schmied, Leipzig miss Estève.',{h:{def:1},a:{def:1}}],
+['Sat 10:30 PM',150,'Bundesliga','PDF','SC Paderborn','SV Elversberg',1.5,1.45,0,'Both scored in all 6 recent meetings (5 of 6 over 2.5); Elversberg no clean sheet in 9.',{}],
+['Sat 10:30 PM',150,'Bundesliga','Web','VfB Stuttgart','Union Berlin',2.5,0.95,1.36,'Union 9 scored / 28 conceded in 11. Stuttgart lost 5–2 at Elversberg, played Lille midweek.',{h:{fat:1}}],
+['Sat 10:30 PM',150,'Bundesliga','Web','Borussia Dortmund','FC Augsburg',1.85,1.1,0,'Augsburg 27 scored / 21 conceded in 11. Dortmund best defence (9 in 12) but Kobel out, played Inter midweek.',{h:{fat:1,def:1},a:{form:1}}],
+['Sat 11:00 PM',180,'Premier League','PDF','Liverpool','Leeds United',2.0,1.15,0,'91 shots in 5 games but lost 1–2 to Porto and 0–3 at Chelsea. Leeds won 3 of last 4.',{h:{fat:1,form:-1},a:{form:1}}],
+['Sat 11:00 PM',180,'League Two','PDF','Shrewsbury Town','Port Vale',1.15,1.55,0,'Port Vale scored 3+ in 4 of last 6 (5 of 6 over 2.5).',{a:{form:1}}],
+['Sat 11:00 PM',180,'Premier League','Web','Ipswich Town','Newcastle United',1.3,1.75,0,'Ipswich 17th, a reliable both-teams-to-score side. One model has xG 1.42 vs 1.94.',{h:{form:-1}}],
+['Sat 11:00 PM',180,'Premier League','Web','Fulham','Brentford',1.4,1.6,1.73,'Brentford won 4–0 twice recently; only 3 of Fulham\'s last 10 went over 2.5.',{}],
+['Sat 11:15 PM',195,'LaLiga','PDF','Villarreal','Rayo Vallecano',1.8,0.95,0,'Villarreal on 5 straight wins, 3.0 goals a game in last 3. Rayo lost 9 of last 11 visits.',{h:{form:1}}],
+['Sat 11:30 PM',210,'Eredivisie','Web','FC Utrecht','Fortuna Sittard',1.4,1.35,0,'Utrecht conceded 2+ in 3 straight league games.',{h:{form:-1}}],
+['Sun 12:00 AM',240,'Süper Lig','Web','Eyüpspor','Galatasaray',0.85,2.0,0,'Galatasaray scored 2+ in 4 straight; meetings went 5–1, 0–2, 1–5, 2–2. Gala drew 3–3 at AEK midweek.',{a:{fat:1,form:1},h:{form:-1}}],
+['Sun 12:15 AM',255,'Ligue 1','PDF','Paris Saint-Germain','Paris FC',2.2,0.95,0,'PSG scored 2+ in 8 of 9; but the last two derbies ended 1–0 and 2–1.',{stakes:1}],
+['Sun 1:30 AM',330,'Premier League','PDF','Manchester City','Chelsea',1.75,1.4,0,'Both 27 league goals; Chelsea conceded 24 in 14; City lost 1–2 to Barcelona midweek.',{h:{fat:1},stakes:2}],
+['Sun 1:30 AM',330,'LaLiga','PDF','Málaga','Barcelona',1.0,3.5,0,'Barça 62 goals in 16 (3.88 a game); Málaga winless in 15, just lost 6–1. Yamal and De Jong out.',{a:{att:2,form:1},h:{form:-2}}],
+['Sun 1:30 AM',330,'Bundesliga','Web','Gladbach','Eintracht Frankfurt',1.45,1.85,0,'Gladbach 18th, conceded 3, 2 and 3 in last three, seven players out. Last season: 4–6 and 0–3.',{h:{form:-1,def:1}}],
+['Sun 1:45 AM',345,'Eredivisie','Web','SC Heerenveen','Go Ahead Eagles',2.2,1.2,0,'Heerenveen five straight wins, 31–19; Go Ahead 27–34. Over 2.5 in 67% / 71% of their games.',{h:{form:2}}],
+['Sun 4:00 AM',480,'LaLiga','PDF','Real Betis','Racing Santander',2.0,1.5,0,'Racing games average 3.93 goals, no clean sheet all season. Betis played Como midweek.',{h:{fat:1}}],
+['Sun 4:00 AM',480,'Eredivisie','Web','PEC Zwolle','Excelsior',1.25,1.15,0,'Last 4 meetings all over 2.5 (2–2, 2–1, 2–1, 2–4), but both drew 0–0 last week.',{}],
+['Sun 4:30 AM',510,'Primeira Liga','Web','Gil Vicente','Sporting CP',1.15,1.65,1.89,'Bookmakers make Over 2.5 about 53%; one model 62.6%.',{}]
+];
+const T0=()=>({form:0,att:0,def:0,fat:0,mot:0});
+const mkF=p=>({h:{...T0(),...(p.h||{})},a:{...T0(),...(p.a||{})},ha:1,wx:0,pitch:0,ref:1,stakes:p.stakes||0,trav:0});
+let M=[],KEY='nm-bola',META={updated:'2026-12-12T17:30:00+08:00',window:'Sat 12 Dec 8:30 PM – Sun 13 Dec 4:30 AM (MYT)',by:'Claude'};
+function build(){
+  M=RAW.map((r,i)=>({id:i,time:r[0],k:r[1],lg:r[2],h:r[4],a:r[5],lh:+r[6],la:+r[7],book:r[8]||0,basis:r[9]||'',pre:r[10]||{},f:mkF(r[10]||{}),r:null,odds:r[8]||''}));
+  KEY='nm-bola-'+META.updated;
+  try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');M.forEach(m=>{if(s.f&&s.f[m.id])m.f=s.f[m.id];if(s.o&&s.o[m.id])m.odds=s.o[m.id]})}catch(e){}
+}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({f:Object.fromEntries(M.map(m=>[m.id,m.f])),o:Object.fromEntries(M.map(m=>[m.id,m.odds]))}))}catch(e){}};
+
+// Factor tables
+const WX=[['Clear / mild',1],['Rain',.97],['Strong wind',.93],['Snow / frozen',.9]];
+const PITCH=[['Good grass',1],['Heavy / poor',.95],['Artificial',1.02]];
+const REF=[['Lenient',.98,.7],['Average',1,1],['Strict',1.03,1.5]];
+const STK=[['Normal league game',1,1],['Derby / rivalry',.97,1.4],['Top-of-table clash',.98,1.15],['Nothing to play for',1.05,.9]];
+const HA=[['None (neutral)'],['Normal'],['Strong (fortress)']];
+const UNC=[[60,40],[25,14],[10,6]];
+const W=[.15,.16,.16,.17,.17,.19];
+
+function eff(m){
+  const f=m.f,th=f.h,ta=f.a;
+  let H=m.lh*(1+.05*th.form)*(1-.07*th.att)*(1+.07*ta.def)*(th.fat?.96:1)*(ta.fat?1.04:1)*(1+.05*th.mot)*(1+.02*ta.mot)*(1-.03*ta.form);
+  let A=m.la*(1+.05*ta.form)*(1-.07*ta.att)*(1+.07*th.def)*(ta.fat?.96:1)*(th.fat?1.04:1)*(1+.05*ta.mot)*(1+.02*th.mot)*(1-.03*th.form);
+  if(f.ha==0){H*=.9;A*=1.1}else if(f.ha==2){H*=1.06;A*=.95}
+  if(f.trav)A*=.96;
+  const t=WX[f.wx][1]*PITCH[f.pitch][1]*REF[f.ref][1]*STK[f.stakes][1];
+  return {H:H*t,A:A*t,red:.06*REF[f.ref][2]*STK[f.stakes][2]};
+}
+
+function rngF(seed){let a=seed>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function normal(R){let u=0;while(!u)u=R();return Math.sqrt(-2*Math.log(u))*Math.cos(6.283185307*R())}
+function gamma(R,k){const d=k-1/3,c=1/Math.sqrt(9*d);for(;;){const x=normal(R),v0=1+c*x;if(v0<=0)continue;const v=v0*v0*v0,u=R();if(u<1-.0331*x**4)return d*v;if(Math.log(u)<.5*x*x+d*(1-v+Math.log(v)))return d*v}}
+function pois(R,l){if(l<=0)return 0;const L=Math.exp(-l);let k=0,p=1;do{k++;p*=R()}while(p>L);return k-1}
+
+function initSt(m,seed){const e=eff(m);return{e,R:rngF(seed+m.id*7919),done:0,tot:new Float64Array(12),sc:new Float64Array(49),hw:0,dr:0,aw:0,btts:0,sh:0,sa:0,reds:0}}
+function chunk(st,n,opt){
+  const {e,R}=st,[kT,kS]=UNC[opt.unc];
+  for(let i=0;i<n;i++){
+    const gT=gamma(R,kT)/kT,lh=e.H*gT*gamma(R,kS)/kS,la=e.A*gT*gamma(R,kS)/kS;
+    let h=0,a=0,rh=0,ra=0;
+    for(let p=0;p<6;p++){
+      const w=W[p];let mh=1,ma=1;
+      if(opt.red){if(!rh&&R()<e.red*w)rh=1;if(!ra&&R()<e.red*w)ra=1;if(rh){mh*=.72;ma*=1.3}if(ra){ma*=.72;mh*=1.3}}
+      if(opt.gs&&p>=3){const d=h-a;if(d===1){mh*=.92;ma*=1.15}else if(d===-1){mh*=1.15;ma*=.92}else if(d>=2||d<=-2){mh*=.97;ma*=.97}}
+      h+=pois(R,lh*w*mh);a+=pois(R,la*w*ma);
+    }
+    const t=h+a;st.tot[t>11?11:t]++;st.sc[(h>6?6:h)*7+(a>6?6:a)]++;
+    if(h>a)st.hw++;else if(h<a)st.aw++;else st.dr++;
+    if(h&&a)st.btts++;st.sh+=h;st.sa+=a;if(rh||ra)st.reds++;
+  }
+  st.done+=n;
+}
+function finish(st){
+  const N=st.done,ov=[];for(let k=0;k<6;k++){let s=0;for(let t=k+1;t<12;t++)s+=st.tot[t];ov.push(s/N)}
+  const p=ov[2];
+  return{N,ov,p,ci:1.96*Math.sqrt(p*(1-p)/N),tot:[...st.tot].map(x=>x/N),sc:[...st.sc].map(x=>x/N),hw:st.hw/N,dr:st.dr/N,aw:st.aw/N,btts:st.btts/N,xh:st.sh/N,xa:st.sa/N,reds:st.reds/N,eH:st.e.H,eA:st.e.A};
+}
+
+const opt=()=>({sims:+$('#blSims').value,unc:+$('#blUnc').value,red:+$('#blRed').value,gs:+$('#blGs').value,seed:(+$('#blSeed').value|0)||1});
+let token=0,sel=null,sort='p',started=false;const slip=new Set();
+const tick=()=>new Promise(r=>setTimeout(r,0));
+async function run(ids){
+  const my=++token,o=opt(),total=ids.length*o.sims;let doneAll=0;$('#blRun').disabled=true;const t0=performance.now();
+  for(const id of ids){
+    const m=M[id],st=initSt(m,o.seed);
+    while(st.done<o.sims){
+      const n=Math.min(10000,o.sims-st.done);chunk(st,n,o);doneAll+=n;
+      $('#blBar').style.width=(100*doneAll/total).toFixed(1)+'%';
+      $('#blStat').textContent=`Simulating ${m.h} vs ${m.a} · ${doneAll.toLocaleString()} of ${total.toLocaleString()} matches played`;
+      await tick();if(my!==token)return;
+    }
+    m.r=finish(st);
+  }
+  $('#blRun').disabled=false;
+  $('#blStat').textContent=`Done: ${total.toLocaleString()} simulated matches in ${((performance.now()-t0)/1000).toFixed(1)} s · seed ${o.seed}`;
+  if(sel===null)sel=[...M].sort((x,y)=>y.r.p-x.r.p)[0].id;
+  render();
+}
+const pc=x=>(100*x).toFixed(1)+'%';
+const fo=x=>x>0?(1/x).toFixed(2):'—';
+function board(){
+  const list=[...M].sort(sort==='p'?(x,y)=>(y.r?y.r.p:0)-(x.r?x.r.p:0):(x,y)=>x.k-y.k||x.id-y.id);
+  $('#blBoard').innerHTML=list.map(m=>{const p=m.r?m.r.p:0;return`<div class="bl-rw"><div class="bl-row${m.id===sel?' sel':''}${p>=.65?' hi':''}" data-id="${m.id}" role="button" tabindex="0" aria-label="${esc(m.h)} versus ${esc(m.a)}, ${pc(p)}">
+<div class="bl-t">${esc(m.time).replace(/^(Sat|Sun) /,'$1<br>')}</div>
+<div><div class="bl-n">${esc(m.h)} – ${esc(m.a)}</div><div class="bl-lg">${esc(m.lg)} · fair ${fo(p)}</div><div class="bl-trk"><i style="width:${(100*p).toFixed(1)}%"></i></div></div>
+<div class="bl-pct">${m.r?Math.round(100*p):'…'}</div></div>
+<button class="bl-add" data-add="${m.id}" aria-pressed="${slip.has(m.id)}" aria-label="Add to slip">${slip.has(m.id)?'✓':'+'}</button></div>`}).join('');
+}
+function detail(){
+  const m=M[sel];if(!m||!m.r)return;const r=m.r,maxT=Math.max(...r.tot),maxS=Math.max(...r.sc);
+  const odds=parseFloat(m.odds),edge=odds>1?r.p*odds-1:null;
+  $('#blDetail').innerHTML=`<div class="bl-small">${esc(m.time)} · ${esc(m.lg)}</div>
+<h2 style="font-size:clamp(24px,3.6vw,34px);margin-top:4px">${esc(m.h)} vs ${esc(m.a)}</h2>
+<div class="bl-big"><b>${pc(r.p)}</b><span>Over 2.5 goals · ±${(100*r.ci).toFixed(2)} pts (95%) · ${r.N.toLocaleString()} runs</span></div>
+<div class="bl-kv"><div><b>${(r.xh+r.xa).toFixed(2)}</b><span>avg total goals</span></div><div><b>${r.xh.toFixed(2)}–${r.xa.toFixed(2)}</b><span>avg goals each</span></div><div><b>${fo(r.p)}</b><span>fair Over 2.5 odds</span></div><div><b>${pc(r.btts)}</b><span>both teams score</span></div></div>
+<h3 class="bl-sub">Goal lines</h3>
+<div class="bl-lines">${r.ov.map((p,k)=>`<div class="bl-ln${k===2?' on':''}"><span>Over ${k}.5</span><div class="bl-trk"><i style="width:${(100*p).toFixed(1)}%"></i></div><b>${Math.round(100*p)}%</b></div>`).join('')}</div>
+<h3 class="bl-sub">Result</h3>
+<div class="bl-lines">${[[m.h,r.hw],['Draw',r.dr],[m.a,r.aw]].map(([n,p])=>`<div class="bl-ln"><span>${esc(n)}</span><div class="bl-trk"><i style="width:${(100*p).toFixed(1)}%"></i></div><b>${Math.round(100*p)}%</b></div>`).join('')}</div>
+<h3 class="bl-sub">Total goals distribution</h3>
+<div class="bl-hist">${r.tot.slice(0,9).map((p,t)=>`<div>${Math.round(100*p)}%<i class="${t>=3?'o':''}" style="height:${(100*p/maxT).toFixed(1)}%"></i></div>`).join('')}</div>
+<div class="bl-hx">${[0,1,2,3,4,5,6,7,'8+'].map(x=>`<span>${x}</span>`).join('')}</div>
+<p class="bl-small">Gold columns are the 3+ goal outcomes that win an Over 2.5 bet.</p>
+<h3 class="bl-sub">Scoreline chances (%)</h3>
+<div class="bl-sc"><table class="bl-tb"><tr><th>${esc(m.h.split(' ')[0])} ↓ / ${esc(m.a.split(' ')[0])} →</th>${[0,1,2,3,4,5,'6+'].map(x=>`<th>${x}</th>`).join('')}</tr>
+${[0,1,2,3,4,5,6].map(h=>`<tr><th>${h<6?h:'6+'}</th>${[0,1,2,3,4,5,6].map(a=>{const p=r.sc[h*7+a];return`<td style="background:${h+a>=3?'rgba(232,184,74,':'rgba(127,155,196,'}${(.75*p/maxS).toFixed(3)})">${(100*p).toFixed(1)}</td>`}).join('')}</tr>`).join('')}</table></div>
+<h3 class="bl-sub">Value check</h3>
+<div class="bl-val"><label for="blOdds" class="bl-small">Bookmaker Over 2.5 odds</label><input id="blOdds" class="bl-in" inputmode="decimal" value="${esc(m.odds)}" placeholder="e.g. 1.70">
+${edge===null?'<span class="bl-small">Enter odds to see the edge.</span>':`<span class="bl-tag ${edge>0?'bl-pos':'bl-neg'}">${edge>0?'+':''}${(100*edge).toFixed(1)}% edge</span><span class="bl-small">needs odds above ${fo(r.p)} to be value</span>`}</div>
+<p class="mut" style="font-size:14px;margin:12px 0 0"><b>Why this match:</b> ${esc(m.basis)}</p>
+<p class="bl-small">Adjusted xG after factors: ${r.eH.toFixed(2)} – ${r.eA.toFixed(2)} · a red card happened in ${pc(r.reds)} of runs.</p>`;
+  $('#blOdds').addEventListener('change',e=>{m.odds=e.target.value.trim();save();detail()});
+}
+const TF=[['form','Form',[[-2,'Very poor'],[-1,'Poor'],[0,'Normal'],[1,'Good'],[2,'Hot streak']]],['att','Key attackers missing',[[0,'None'],[1,'One'],[2,'Two'],[3,'Three or more']]],['def','Key defenders / GK missing',[[0,'None'],[1,'One'],[2,'Two'],[3,'Three or more']]],['fat','Fatigue',[[0,'Rested'],[1,'Played midweek']]],['mot','Motivation',[[-1,'Low'],[0,'Normal'],[1,'Must win']]]];
+const sl=(id,val,opts)=>`<select id="${id}">${opts.map(([v,l])=>`<option value="${v}"${v==val?' selected':''}>${esc(l)}</option>`).join('')}</select>`;
+function factors(){
+  const m=M[sel];if(!m)return;const f=m.f;$('#blFname').textContent=`${m.h} vs ${m.a}`;
+  const team=(s,n)=>`<fieldset><legend>${esc(n)} (internal)</legend>${TF.map(([k,l,o])=>`<label>${l}${sl(`bf-${s}-${k}`,f[s][k],o)}</label>`).join('')}</fieldset>`;
+  $('#blForm').innerHTML=team('h',m.h)+team('a',m.a)+`<fieldset><legend>Match (external)</legend>
+<label>Home advantage${sl('bf-ha',f.ha,HA.map((x,i)=>[i,x[0]]))}</label>
+<label>Weather${sl('bf-wx',f.wx,WX.map((x,i)=>[i,x[0]]))}</label>
+<label>Pitch${sl('bf-pitch',f.pitch,PITCH.map((x,i)=>[i,x[0]]))}</label>
+<label>Referee${sl('bf-ref',f.ref,REF.map((x,i)=>[i,x[0]]))}</label>
+<label>Stakes${sl('bf-stakes',f.stakes,STK.map((x,i)=>[i,x[0]]))}</label>
+<label>Away travel${sl('bf-trav',f.trav,[[0,'Short / normal'],[1,'Long trip']])}</label></fieldset>`;
+}
+function slipR(){
+  const ids=[...slip].filter(i=>M[i].r);
+  $('#blSlip').innerHTML=ids.length?ids.map(i=>`<div><span>${esc(M[i].h)} – ${esc(M[i].a)}</span><b class="num">${pc(M[i].r.p)}</b></div>`).join(''):'<p class="bl-small">Nothing added yet. Tap + next to a match.</p>';
+  const p=ids.reduce((s,i)=>s*M[i].r.p,1);
+  $('#blCp').textContent=ids.length?pc(p):'—';$('#blCo').textContent=ids.length?fo(p):'—';
+}
+function render(){board();detail();factors();slipR()}
+$('#blBoard').addEventListener('click',e=>{
+  const b=e.target.closest('[data-add]');
+  if(b){const i=+b.dataset.add;slip.has(i)?slip.delete(i):slip.add(i);board();slipR();return}
+  const r=e.target.closest('.bl-row');if(r){sel=+r.dataset.id;render();if(innerWidth<960)$('#blDetail').scrollIntoView({behavior:'smooth',block:'start'})}
+});
+$('#blBoard').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('bl-row')){e.preventDefault();e.target.click()}});
+$('#blForm').addEventListener('change',e=>{
+  const m=M[sel],id=e.target.id.split('-'),v=+e.target.value;
+  if(id.length===3)m.f[id[1]][id[2]]=v;else m.f[id[1]]=v;
+  save();run([sel]);
+});
+$('#blReset').addEventListener('click',()=>{const m=M[sel];m.f=mkF(m.pre);save();factors();run([sel])});
+$('#blRun').addEventListener('click',()=>run(M.map(m=>m.id)));
+['#blSims','#blUnc','#blRed','#blGs'].forEach(s=>$(s).addEventListener('change',()=>run(M.map(m=>m.id))));
+$('#blSp').addEventListener('click',()=>{sort='p';$('#blSp').setAttribute('aria-pressed','true');$('#blSk').setAttribute('aria-pressed','false');board()});
+$('#blSk').addEventListener('click',()=>{sort='k';$('#blSk').setAttribute('aria-pressed','true');$('#blSp').setAttribute('aria-pressed','false');board()});
+// Claude refreshes bola.json on a schedule; the page reads it fresh, and falls back to the built-in slate if it can't
+let ready=false;
+const showMeta=()=>{const d=new Date(META.updated);$('#blMeta').textContent=`Picks and inputs by ${META.by||'Claude'} · updated ${isNaN(d)?META.updated:d.toLocaleString([], {dateStyle:'medium',timeStyle:'short'})} · ${META.window||''}`};
+const wake=()=>{if(location.hash==='#bola'&&ready&&!started){started=true;setTimeout(()=>run(M.map(m=>m.id)),350)}};
+fetch('bola.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{
+  if(!Array.isArray(j.matches)||!j.matches.length)throw 0;
+  RAW=j.matches.map(x=>[x.time,+x.sort||0,x.league,'',x.home,x.away,+x.xg_home,+x.xg_away,+x.book_over25||0,x.basis,x.presets||{}]);
+  META={updated:j.updated,window:j.window,by:j.by};
+}).catch(()=>{}).finally(()=>{build();showMeta();$('#blTitle').textContent=`Bola: ${M.length} matches, simulated 100,000 times each`;$('#blRun').textContent=`Run all ${M.length}`;board();ready=true;wake()});
+addEventListener('hashchange',wake);
+})();</script>
+</body></html>
