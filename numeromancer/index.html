@@ -731,7 +731,8 @@ body.xmas .mbub .mb-note{background:linear-gradient(180deg,#e0394b,#a5182a)}
   <section>
     <div class="sh"><div><div class="eyebrow">The Academy · hidden room</div><h2 id="blTitle">Bola: Saturday night overs, simulated 100,000 times</h2></div>
       <a class="btn ghost" href="#academy">← Back to the Academy</a></div>
-    <p class="bl-small" id="blMeta" style="margin:-8px 0 8px;color:var(--gold2)">Loading the latest slate…</p>
+    <div class="seg" role="group" aria-label="Source" style="margin:-4px 0 10px;width:max-content;max-width:100%"><button data-src="live" aria-pressed="true">Live matches (auto)</button><button data-src="claude" aria-pressed="false">Claude's picks</button></div>
+    <p class="bl-small" id="blMeta" style="margin:0 0 8px;color:var(--gold2)">Open this room to load matches…</p>
     <p class="mut bl-intro">Every match is played out in 15-minute blocks with random form swings, red cards and game-state pressure, then ranked by its chance of 3 or more goals.</p>
     <div class="bl-ctrl">
       <label>Simulations per match<select id="blSims"><option value="10000">10,000</option><option value="50000">50,000</option><option value="100000" selected>100,000</option><option value="250000">250,000</option></select></label>
@@ -1464,7 +1465,7 @@ route();
 (function loop(t) { drawSky(t); if (window.__snow) window.__snow(t); if (!reduce) requestAnimationFrame(loop); })(0);
 })();
 </script>
-<script>/* Bola: hidden football Monte Carlo lab; data in bola.json, refreshed by Claude */(()=>{
+<script>/* Bola: hidden football Monte Carlo lab; live fixtures from ESPN's free feed, or Claude's picks in bola.json */(()=>{
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // [time, sortKey(min after 20:00), league, source, home, away, xgH, xgA, bookOver, basis, presets]
@@ -1639,15 +1640,57 @@ $('#blRun').addEventListener('click',()=>run(M.map(m=>m.id)));
 ['#blSims','#blUnc','#blRed','#blGs'].forEach(s=>$(s).addEventListener('change',()=>run(M.map(m=>m.id))));
 $('#blSp').addEventListener('click',()=>{sort='p';$('#blSp').setAttribute('aria-pressed','true');$('#blSk').setAttribute('aria-pressed','false');board()});
 $('#blSk').addEventListener('click',()=>{sort='k';$('#blSk').setAttribute('aria-pressed','true');$('#blSp').setAttribute('aria-pressed','false');board()});
-// Claude refreshes bola.json on a schedule; the page reads it fresh, and falls back to the built-in slate if it can't
-let ready=false;
-const showMeta=()=>{const d=new Date(META.updated);$('#blMeta').textContent=`Picks and inputs by ${META.by||'Claude'} · updated ${isNaN(d)?META.updated:d.toLocaleString([], {dateStyle:'medium',timeStyle:'short'})} · ${META.window||''}`};
+// Two sources: live fixtures pulled from ESPN's free public feed on every visit, or Claude's hand-made picks in bola.json
+let ready=false,SRC='live',liveCache=null,claudeCache=null;
+const LG=[['eng.1','Premier League'],['eng.2','Championship'],['eng.3','League One'],['eng.4','League Two'],['ger.1','Bundesliga'],['ger.2','2. Bundesliga'],['esp.1','LaLiga'],['esp.2','LaLiga 2'],['ita.1','Serie A'],['fra.1','Ligue 1'],['ned.1','Eredivisie'],['por.1','Primeira Liga'],['tur.1','Süper Lig'],['sco.1','Scottish Prem'],['bel.1','Belgian Pro League'],['uefa.champions','Champions League'],['uefa.europa','Europa League'],['uefa.europa.conf','Conference League']];
+const ESPN='https://site.api.espn.com/apis/';
+const getJ=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status));
+const ymd=d=>d.toISOString().slice(0,10).replace(/-/g,'');
+const fmtMY=d=>{const p=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Kuala_Lumpur',weekday:'short',hour:'numeric',minute:'2-digit'}).formatToParts(d),g=t=>(p.find(x=>x.type===t)||{}).value||'';return `${g('weekday')} ${g('hour')}:${g('minute')} ${g('dayPeriod')}`};
+const am2dec=a=>{a=parseFloat(a);return !isFinite(a)?0:a>0?1+a/100:1+100/-a};
+async function loadLive(){
+  const now=Date.now(),H=36,end=now+H*3600e3,days=[0,1,2].map(k=>ymd(new Date(now+k*864e5))),rows=[];let used=0;
+  await Promise.all(LG.map(async([code,name])=>{
+    try{
+      const boards=await Promise.all(days.map(d=>getJ(`${ESPN}site/v2/sports/soccer/${code}/scoreboard?dates=${d}`).catch(()=>({events:[]}))));
+      const seen=new Set(),ev=[];boards.forEach(b=>(b.events||[]).forEach(e=>{if(!seen.has(e.id)){seen.add(e.id);ev.push(e)}}));
+      const up=ev.filter(e=>{const t=Date.parse(e.date);return e.status&&e.status.type&&e.status.type.state==='pre'&&t>now&&t<end});
+      if(!up.length)return;
+      let tbl={},gp=0,gf=0;
+      try{const s=await getJ(`${ESPN}v2/sports/soccer/${code}/standings`);
+        const walk=n=>{if(!n)return;(n.standings&&n.standings.entries||[]).forEach(en=>{const st={};(en.stats||[]).forEach(x=>st[x.name]=x.value);tbl[en.team.id]={gp:+st.gamesPlayed||0,f:+st.pointsFor||0,a:+st.pointsAgainst||0};gp+=+st.gamesPlayed||0;gf+=+st.pointsFor||0});(n.children||[]).forEach(walk)};walk(s)}catch(e){}
+      const L=gp>0?gf/gp:1.35,K=4,str=t=>t&&t.gp?{att:((t.f+L*K)/(t.gp+K))/L,def:((t.a+L*K)/(t.gp+K))/L}:{att:1,def:1};
+      used++;
+      up.forEach(e=>{
+        const c=e.competitions[0],h=c.competitors.find(x=>x.homeAway==='home'),a=c.competitors.find(x=>x.homeAway==='away');if(!h||!a)return;
+        const th=tbl[h.team.id],ta=tbl[a.team.id],sh=str(th),sa=str(ta);
+        const xh=Math.max(.2,sh.att*sa.def*L*1.10),xa=Math.max(.2,sa.att*sh.def*L*0.92);
+        let book=0;const o=(c.odds||[])[0];if(o&&o.total&&o.total.over){for(const k of ['current','close','open']){const v=o.total.over[k];if(v&&v.line==='o2.5'){book=Math.round(am2dec(v.odds)*100)/100;break}}}
+        const pg=t=>t&&t.gp?`${(t.f/t.gp).toFixed(2)} scored, ${(t.a/t.gp).toFixed(2)} conceded a game over ${t.gp}`:'no table data yet';
+        const t=Date.parse(e.date);
+        rows.push([fmtMY(new Date(t)),Math.round((t-now)/6e4),name,'',h.team.displayName,a.team.displayName,+xh.toFixed(2),+xa.toFixed(2),book,
+          `${h.team.displayName}: ${pg(th)}. ${a.team.displayName}: ${pg(ta)}. League average ${L.toFixed(2)} goals per team per game.${book?` Bookmaker Over 2.5 about ${book.toFixed(2)}.`:''}`,{}]);
+      });
+    }catch(e){}
+  }));
+  rows.sort((p,q)=>(q[6]+q[7])-(p[6]+p[7]));const top=rows.slice(0,40).sort((p,q)=>p[1]-q[1]);
+  return {rows:top,meta:{updated:new Date().toISOString(),by:'ESPN live fixtures',window:`next ${H} hours · ${top.length} of ${rows.length} upcoming matches (highest expected goals) from ${used} competitions`}};
+}
+async function loadClaude(){const j=await getJ('bola.json?'+Date.now());if(!Array.isArray(j.matches)||!j.matches.length)throw 0;
+  return {rows:j.matches.map(x=>[x.time,+x.sort||0,x.league,'',x.home,x.away,+x.xg_home,+x.xg_away,+x.book_over25||0,x.basis,x.presets||{}]),meta:{updated:j.updated,window:j.window,by:j.by||'Claude'}}}
+const showMeta=note=>{const d=new Date(META.updated);$('#blMeta').textContent=(note?note+' ':'')+`${SRC==='live'?'Live fixtures from ESPN, xG from league tables':'Picks and inputs by '+(META.by||'Claude')} · updated ${isNaN(d)?META.updated:d.toLocaleString([], {dateStyle:'medium',timeStyle:'short'})} · ${META.window||''}`};
 const wake=()=>{if(location.hash==='#bola'&&ready&&!started){started=true;setTimeout(()=>run(M.map(m=>m.id)),350)}};
-fetch('bola.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{
-  if(!Array.isArray(j.matches)||!j.matches.length)throw 0;
-  RAW=j.matches.map(x=>[x.time,+x.sort||0,x.league,'',x.home,x.away,+x.xg_home,+x.xg_away,+x.book_over25||0,x.basis,x.presets||{}]);
-  META={updated:j.updated,window:j.window,by:j.by};
-}).catch(()=>{}).finally(()=>{build();showMeta();$('#blTitle').textContent=`Bola: ${M.length} matches, simulated 100,000 times each`;$('#blRun').textContent=`Run all ${M.length}`;board();ready=true;wake()});
-addEventListener('hashchange',wake);
+async function load(src){
+  SRC=src;ready=false;token++;started=false;sel=null;slip.clear();$('#blMeta').textContent=src==='live'?'Pulling upcoming matches from ESPN…':'Loading Claude\'s picks…';
+  document.querySelectorAll('[data-src]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.src===src));
+  let note='';
+  try{const r=src==='live'?(liveCache||(liveCache=await loadLive())):(claudeCache||(claudeCache=await loadClaude()));if(!r.rows.length)throw 0;RAW=r.rows;META=r.meta}
+  catch(e){if(src==='live'){note='No live matches came back, so this shows Claude\'s picks.';SRC='claude';try{const r=claudeCache||(claudeCache=await loadClaude());RAW=r.rows;META=r.meta}catch(e2){}}}
+  build();showMeta(note);$('#blTitle').textContent=`Bola: ${M.length} matches, simulated 100,000 times each`;$('#blRun').textContent=`Run all ${M.length}`;$('#blDetail').innerHTML='<p class="bl-small">Results appear here when the run finishes.</p>';board();ready=true;
+  if(location.hash==='#bola'){started=true;run(M.map(m=>m.id))}
+}
+document.querySelectorAll('[data-src]').forEach(b=>b.onclick=()=>{if(b.dataset.src==='live')liveCache=null;load(b.dataset.src)});
+let booted=false;const boot=()=>{if(location.hash==='#bola'&&!booted){booted=true;load('live')}};
+addEventListener('hashchange',()=>{boot();wake()});boot();
 })();</script>
 </body></html>
