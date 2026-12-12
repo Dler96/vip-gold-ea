@@ -324,6 +324,23 @@ html[lang=ta] .adv>summary::after{content:"மாற்று ▾"}html[lang=ta]
 .gm-yk{color:#23955f}
 </style>
 <style>body{margin:0}[hidden]{display:none!important}</style>
+<style>
+/* dark pages fade into the light page colour at the bottom */
+#trio,#numeromancer,#pricing{position:relative}
+#trio:not(.pg-off),#numeromancer:not(.pg-off){padding-bottom:170px}
+#pricing:not(.pg-off){padding-bottom:190px!important}
+#trio::after,#numeromancer::after,#pricing::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:180px;pointer-events:none;z-index:3;
+ background:linear-gradient(to bottom,rgba(255,248,251,0) 0%,rgba(255,248,251,.18) 30%,rgba(255,248,251,.62) 65%,#fff8fb 100%)}
+#trio.pg-off::after,#numeromancer.pg-off::after,#pricing.pg-off::after{display:none}
+.nmx .nmin{z-index:4}
+#numeromancer .pager{position:relative;z-index:4;max-width:1240px;margin:0 auto;color:#ece6d6;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+/* no hard lines where colours meet */
+.build{border-top:0!important}
+.nmx{border-top:0!important;border-bottom:0!important}
+/* softer seams between the three Trio blocks */
+#mafia,#lastorder{position:relative}
+#mafia::before,#lastorder::before{content:"";position:absolute;left:0;right:0;top:-60px;height:120px;pointer-events:none;z-index:0;background:linear-gradient(to bottom,rgba(0,0,0,0),rgba(0,0,0,.55) 50%,rgba(0,0,0,0))}
+</style>
 </head>
 <body>
 
@@ -1361,7 +1378,7 @@ const links=[...nav.querySelectorAll('a[data-s]')];const io=new IntersectionObse
 @media(max-width:600px){.pager a{max-width:100%;flex:1 1 40%}.pager .pgn{display:none}}
 </style>
 <script>(function(){
-const ORDER=[['top','Home'],['goals','Pick your goal'],['green','Most green months'],['calc','Calculator'],['prop','Prop challenge calculator'],['guides','Guides'],['ladder','VIP Ladder EA'],['trio','The Trio'],['pricing','Pricing'],['acknowledge','Risk acknowledgement']];
+const ORDER=[['top','Home'],['goals','Pick your goal'],['green','Most green months'],['calc','Calculator'],['prop','Prop challenge calculator'],['guides','Guides'],['ladder','VIP Ladder EA'],['trio','The Trio'],['numeromancer','The Numeromancer'],['pricing','Pricing'],['acknowledge','Risk acknowledgement']];
 const PG=ORDER.map(([id,l])=>({id,l,el:document.getElementById(id)})).filter(p=>p.el);
 const pageOf=el=>{const p=PG.find(p=>p.el===el||p.el.contains(el));return p?p.id:null};
 let cur=null;
