@@ -1,84 +1,23 @@
 {
- "updated": "2026-12-14T03:07:00+08:00",
- "window": "Mon 3:45 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-14T04:07:00+08:00",
+ "window": "Mon 4:30 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
   {
-   "time": "Mon 3:45 AM",
-   "sort": 38,
-   "league": "Serie A",
-   "home": "Napoli",
-   "away": "AC Milan",
-   "xg_home": 1.45,
-   "xg_away": 1.45,
-   "book_over25": 1.79,
-   "basis": "Update 03:07: line-ups confirmed. Napoli start De Bruyne, McTominay, Højlund, Lang and Giovane (Politano on the bench), so their attack is close to full strength, though Buongiorno and Meret are still out. Milan, chasing a sixth straight league win, start Modric, Pulisic, Hutchinson and Gonçalo Ramos with Rabiot only on the bench; Over 2.5 near 1.79.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "def": 2,
-     "fat": 1
-    },
-    "a": {
-     "att": 1,
-     "def": 1
-    },
-    "stakes": 2
-   }
-  },
-  {
-   "time": "Mon 3:45 AM",
-   "sort": 38,
-   "league": "Ligue 1",
-   "home": "Lyon",
-   "away": "Marseille",
-   "xg_home": 1.6,
-   "xg_away": 1.45,
-   "book_over25": null,
-   "basis": "Update 03:07: line-ups confirmed. Lyon go with Nuamah and Nakamura up front and Tolisso behind; Marseille start Gouiri as the lone striker with Harit, Paixão and Mmadi behind him. Second (OM) meets fourth (OL) in the Olympico; Lyon drew 2–2 in Europe on Thursday and Marseille have scored in nine straight league games.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 1,
-     "fat": 1
-    },
-    "a": {
-     "form": 1,
-     "def": 1
-    },
-    "stakes": 1
-   }
-  },
-  {
-   "time": "Mon 4:00 AM",
-   "sort": 53,
-   "league": "LaLiga",
-   "home": "Real Madrid",
-   "away": "Osasuna",
-   "xg_home": 2.4,
-   "xg_away": 0.85,
-   "book_over25": null,
-   "basis": "Update 03:07: line-ups confirmed. Vinícius returns and starts with Mbappé (14 league goals), Bellingham and Güler; Valverde is fit and starts at right-back, Tchouaméni is suspended and Rodrygo and Asencio are out. Osasuna (Budimir 10 goals) are missing Moi Gómez and others and have beaten Madrid twice in their last five meetings.",
-   "presets": {
-    "h": {
-     "form": 1
-    }
-   }
-  },
-  {
    "time": "Mon 4:30 AM",
-   "sort": 83,
+   "sort": 23,
    "league": "Primeira Liga",
    "home": "FC Porto",
    "away": "Estrela Amadora",
    "xg_home": 2.2,
    "xg_away": 0.65,
    "book_over25": null,
-   "basis": "League leaders Porto come off a midweek European win and a 2–2 draw with Santa Clara, their first dropped league points, so some rotation is possible; Gabriel Mec and Prpic are available again. Porto have won every home league game so far; line-ups due around 03:30 MYT.",
+   "basis": "Update 04:07: line-ups confirmed. Farioli makes four changes after the midweek win at Anfield: top striker Samu, William Gomes, Zaidu and Pablo Rosario start on the bench, with André Silva, Pietuszewski, Martim Fernandes and Alan Varela coming in. Estrela keep the same XI; Porto have won every home league game so far.",
    "presets": {
     "h": {
      "form": 1,
+     "att": 1,
      "fat": 1
     }
    }
