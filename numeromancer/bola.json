@@ -1,48 +1,12 @@
 {
- "updated": "2026-12-13T22:07:00+08:00",
- "window": "Sun 10:30 PM – Mon 4:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-13T23:07:00+08:00",
+ "window": "Sun 11:45 PM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
   {
-   "time": "Sun 10:30 PM",
-   "sort": 23,
-   "league": "Bundesliga",
-   "home": "Mainz 05",
-   "away": "SC Freiburg",
-   "xg_home": 1.3,
-   "xg_away": 1.45,
-   "book_over25": null,
-   "basis": "Update 22:07: Mainz are without defenders Posch, Potulski and Kohr, while Freiburg miss Scherhant and Beste. Mainz have scored and conceded 24 in 12 with one home win in six; fourth-placed Freiburg have conceded only 13 and are unbeaten in the last eight meetings.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "def": 2
-    },
-    "a": {
-     "att": 1
-    }
-   }
-  },
-  {
-   "time": "Sun 11:00 PM",
-   "sort": 53,
-   "league": "Belgian Pro League",
-   "home": "Club Brugge",
-   "away": "Westerlo",
-   "xg_home": 2.1,
-   "xg_away": 1,
-   "book_over25": null,
-   "basis": "Brugge played Napoli in the Champions League midweek. No fresh team news found for either side.",
-   "presets": {
-    "h": {
-     "fat": 1
-    }
-   }
-  },
-  {
    "time": "Sun 11:45 PM",
-   "sort": 98,
+   "sort": 38,
    "league": "Eredivisie",
    "home": "AZ Alkmaar",
    "away": "NEC Nijmegen",
@@ -61,7 +25,7 @@
   },
   {
    "time": "Mon 12:00 AM",
-   "sort": 113,
+   "sort": 53,
    "league": "Süper Lig",
    "home": "Fenerbahçe",
    "away": "Trabzonspor",
@@ -82,7 +46,7 @@
   },
   {
    "time": "Mon 12:15 AM",
-   "sort": 128,
+   "sort": 68,
    "league": "Ligue 1",
    "home": "Rennes",
    "away": "Monaco",
@@ -101,7 +65,7 @@
   },
   {
    "time": "Mon 12:30 AM",
-   "sort": 143,
+   "sort": 83,
    "league": "Bundesliga",
    "home": "Hoffenheim",
    "away": "Bayern Munich",
@@ -121,19 +85,24 @@
   },
   {
    "time": "Mon 12:30 AM",
-   "sort": 143,
+   "sort": 83,
    "league": "Premier League",
    "home": "Coventry City",
    "away": "Aston Villa",
    "xg_home": 1.3,
    "xg_away": 1.6,
    "book_over25": null,
-   "basis": "Update 22:07: Villa are without Onana (knee) and Mings is a doubt; Opta makes Villa about 43% to win. Coventry have scored 16 and conceded 27 in 14; Villa 21 and 23 with many draws.",
-   "presets": {}
+   "basis": "Update 23:07: Coventry are without strikers Awoniyi and Haji Wright, plus Eccles, Woolfenden and Amenda, with Yirenkyi a doubt. Villa miss Onana (knee) and Mings is a doubt; Coventry have scored 16 and conceded 27 in 14, Villa 21 and 23 with many draws.",
+   "presets": {
+    "h": {
+     "att": 2,
+     "def": 1
+    }
+   }
   },
   {
    "time": "Mon 2:15 AM",
-   "sort": 248,
+   "sort": 188,
    "league": "Belgian Pro League",
    "home": "Gent",
    "away": "Sint-Truiden",
@@ -153,7 +122,7 @@
   },
   {
    "time": "Mon 2:30 AM",
-   "sort": 263,
+   "sort": 203,
    "league": "Bundesliga",
    "home": "Werder Bremen",
    "away": "Bayer Leverkusen",
@@ -174,7 +143,7 @@
   },
   {
    "time": "Mon 3:00 AM",
-   "sort": 293,
+   "sort": 233,
    "league": "Premier League",
    "home": "Crystal Palace",
    "away": "Manchester United",
@@ -196,7 +165,7 @@
   },
   {
    "time": "Mon 3:00 AM",
-   "sort": 293,
+   "sort": 233,
    "league": "Eredivisie",
    "home": "Ajax",
    "away": "Cambuur",
@@ -214,7 +183,7 @@
   },
   {
    "time": "Mon 3:45 AM",
-   "sort": 338,
+   "sort": 278,
    "league": "Serie A",
    "home": "Napoli",
    "away": "AC Milan",
@@ -238,7 +207,7 @@
   },
   {
    "time": "Mon 3:45 AM",
-   "sort": 338,
+   "sort": 278,
    "league": "Ligue 1",
    "home": "Lyon",
    "away": "Marseille",
@@ -255,7 +224,7 @@
   },
   {
    "time": "Mon 4:00 AM",
-   "sort": 353,
+   "sort": 293,
    "league": "LaLiga",
    "home": "Real Madrid",
    "away": "Osasuna",
@@ -272,7 +241,7 @@
   },
   {
    "time": "Mon 4:30 AM",
-   "sort": 383,
+   "sort": 323,
    "league": "Primeira Liga",
    "home": "FC Porto",
    "away": "Estrela Amadora",
