@@ -1,71 +1,12 @@
 {
- "updated": "2026-12-14T00:07:00+08:00",
- "window": "Mon 12:15 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-14T01:07:00+08:00",
+ "window": "Mon 2:15 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
   {
-   "time": "Mon 12:15 AM",
-   "sort": 8,
-   "league": "Ligue 1",
-   "home": "Rennes",
-   "away": "Monaco",
-   "xg_home": 1.5,
-   "xg_away": 1.5,
-   "book_over25": null,
-   "basis": "Update 22:07: Rennes keeper Brice Samba is out after hip surgery, with Mahdi Camara and Quentin Merlin doubts; Monaco miss Paris Brunner and played Brighton in the Conference League on Thursday. Only three points separate the sides, and Monaco have won five of the last six league meetings.",
-   "presets": {
-    "h": {
-     "def": 1
-    },
-    "a": {
-     "fat": 1
-    }
-   }
-  },
-  {
-   "time": "Mon 12:30 AM",
-   "sort": 23,
-   "league": "Bundesliga",
-   "home": "Hoffenheim",
-   "away": "Bayern Munich",
-   "xg_home": 1.4,
-   "xg_away": 2.5,
-   "book_over25": null,
-   "basis": "Update 22:07: Hoffenheim also played on Thursday, beating Anderlecht 4–1 in the Conference League. Earlier: Bayern are without Harry Kane (ankle, out until about March), Manuel Neuer and Upamecano, so they lose their top scorer and first-choice keeper. Bayern scored four or more in each of the last three meetings.",
-   "presets": {
-    "h": {
-     "fat": 1
-    },
-    "a": {
-     "att": 1,
-     "def": 2
-    }
-   }
-  },
-  {
-   "time": "Mon 12:30 AM",
-   "sort": 23,
-   "league": "Premier League",
-   "home": "Coventry City",
-   "away": "Aston Villa",
-   "xg_home": 1.3,
-   "xg_away": 1.6,
-   "book_over25": null,
-   "basis": "Update 00:07: Villa drew 1–1 with PSG in the Champions League on Wednesday, so some fatigue is possible. Coventry are without strikers Awoniyi and Haji Wright, plus Eccles, Woolfenden and Amenda, with Yirenkyi a doubt. Villa miss Onana (knee) and Mings is a doubt; Coventry have scored 16 and conceded 27 in 14, Villa 21 and 23 with many draws.",
-   "presets": {
-    "h": {
-     "att": 2,
-     "def": 1
-    },
-    "a": {
-     "fat": 1
-    }
-   }
-  },
-  {
    "time": "Mon 2:15 AM",
-   "sort": 128,
+   "sort": 68,
    "league": "Belgian Pro League",
    "home": "Gent",
    "away": "Sint-Truiden",
@@ -85,7 +26,7 @@
   },
   {
    "time": "Mon 2:30 AM",
-   "sort": 143,
+   "sort": 83,
    "league": "Bundesliga",
    "home": "Werder Bremen",
    "away": "Bayer Leverkusen",
@@ -106,7 +47,7 @@
   },
   {
    "time": "Mon 3:00 AM",
-   "sort": 173,
+   "sort": 113,
    "league": "Premier League",
    "home": "Crystal Palace",
    "away": "Manchester United",
@@ -128,7 +69,7 @@
   },
   {
    "time": "Mon 3:00 AM",
-   "sort": 173,
+   "sort": 113,
    "league": "Eredivisie",
    "home": "Ajax",
    "away": "Cambuur",
@@ -146,7 +87,7 @@
   },
   {
    "time": "Mon 3:45 AM",
-   "sort": 218,
+   "sort": 158,
    "league": "Serie A",
    "home": "Napoli",
    "away": "AC Milan",
@@ -170,24 +111,30 @@
   },
   {
    "time": "Mon 3:45 AM",
-   "sort": 218,
+   "sort": 158,
    "league": "Ligue 1",
    "home": "Lyon",
    "away": "Marseille",
    "xg_home": 1.6,
    "xg_away": 1.45,
    "book_over25": null,
-   "basis": "Rivalry game. Lyon played Union SG in the Europa League on Thursday; Marseille have 26 goals in all competitions. One model puts Over 3.5 near 45%.",
+   "basis": "Update 01:07: Lyon have Sulc and Ouedraogo (knees), Morton (groin) and Mata (muscle) as injury worries, while Marseille are unbeaten in four with Cornelius a doubt and Emerson recovering. Rivalry game; Lyon drew 2–2 with Union SG on Thursday and have scored nine in their last four home league games, and Marseille have scored in nine straight league games.",
    "presets": {
     "h": {
+     "att": 1,
+     "def": 1,
      "fat": 1
+    },
+    "a": {
+     "form": 1,
+     "def": 1
     },
     "stakes": 1
    }
   },
   {
    "time": "Mon 4:00 AM",
-   "sort": 233,
+   "sort": 173,
    "league": "LaLiga",
    "home": "Real Madrid",
    "away": "Osasuna",
@@ -204,15 +151,20 @@
   },
   {
    "time": "Mon 4:30 AM",
-   "sort": 263,
+   "sort": 203,
    "league": "Primeira Liga",
    "home": "FC Porto",
    "away": "Estrela Amadora",
    "xg_home": 2.2,
    "xg_away": 0.65,
    "book_over25": null,
-   "basis": "Base estimate from season scoring; no fresh team news found, so factors are left neutral.",
-   "presets": {}
+   "basis": "Update 01:07: league leaders Porto come off a 2–1 Champions League win at Liverpool and a 2–2 draw with Santa Clara, their first dropped league points, so some rotation is possible; Gabriel Mec and Prpic are available again. Porto have won every home league game so far.",
+   "presets": {
+    "h": {
+     "form": 1,
+     "fat": 1
+    }
+   }
   }
  ]
 }
