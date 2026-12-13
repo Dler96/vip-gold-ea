@@ -1,329 +1,313 @@
 {
- "updated": "2026-12-12T21:40:00+08:00",
- "window": "Sat 12 Dec 10:30 PM – Sun 13 Dec 4:30 AM (MYT) · team-news update",
+ "updated": "2026-12-13T10:50:00+08:00",
+ "window": "Sun 7:15 PM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
- "note": "Base expected goals and presets estimated by Claude from pre-match briefings, previews and team news published by 9:30 PM MYT on 12 Dec 2026.",
+ "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
   {
-   "time": "Sat 10:30 PM",
-   "sort": 150,
-   "league": "Bundesliga",
-   "home": "1. FC Köln",
-   "away": "RB Leipzig",
+   "time": "Sun 7:15 PM",
+   "sort": 514,
+   "league": "Eredivisie",
+   "home": "PSV Eindhoven",
+   "away": "Telstar",
+   "xg_home": 2.7,
+   "xg_away": 0.9,
+   "book_over25": null,
+   "basis": "PSV lead the table after five straight league wins, scoring about 3 a game lately. Telstar are winless in four and have both scored and conceded about 2.6 a game over their last five.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "a": {
+     "form": -1
+    }
+   }
+  },
+  {
+   "time": "Sun 9:30 PM",
+   "sort": 649,
+   "league": "Eredivisie",
+   "home": "FC Groningen",
+   "away": "Feyenoord",
    "xg_home": 1.35,
-   "xg_away": 2.05,
+   "xg_away": 1.5,
    "book_over25": null,
-   "basis": "Köln lost twice in a row (0–2 at Augsburg) and went out of the cup; 2 wins in 16 vs Leipzig. 7 of the last 10 meetings went over 2.5.",
+   "basis": "Feyenoord are in a slump with 2 points from their last 5 and lost 1–0 at Willem II; Groningen drew their last two 1–1. Recent meetings: 3–1, 0–1, 4–1, 2–2.",
    "presets": {
     "h": {
-     "def": 1,
      "form": -1
     },
     "a": {
-     "def": 1
+     "form": -2
     }
    }
   },
   {
-   "time": "Sat 10:30 PM",
-   "sort": 150,
-   "league": "Bundesliga",
-   "home": "SC Paderborn",
-   "away": "SV Elversberg",
-   "xg_home": 1.6,
-   "xg_away": 1.6,
-   "book_over25": null,
-   "basis": "Elversberg's Bundesliga games average 4 goals; both teams scored in all 6 recent meetings. Campbell doubtful for Elversberg.",
-   "presets": {
-    "a": {
-     "att": 1
-    }
-   }
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 150,
-   "league": "Bundesliga",
-   "home": "VfB Stuttgart",
-   "away": "Union Berlin",
-   "xg_home": 2.5,
-   "xg_away": 0.95,
-   "book_over25": 1.36,
-   "basis": "Union 9 scored / 28 conceded in 11. Stuttgart lost 5–2 at Elversberg, played Lille midweek and are without centre-back Chabot; Union miss Skov.",
-   "presets": {
-    "h": {
-     "fat": 1,
-     "def": 1
-    },
-    "a": {
-     "att": 1
-    }
-   }
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 150,
-   "league": "Bundesliga",
-   "home": "Borussia Dortmund",
-   "away": "FC Augsburg",
+   "time": "Sun 10:00 PM",
+   "sort": 679,
+   "league": "Premier League",
+   "home": "Arsenal",
+   "away": "Bournemouth",
    "xg_home": 1.85,
-   "xg_away": 1.1,
+   "xg_away": 0.85,
    "book_over25": null,
-   "basis": "Kobel out after knee surgery: 35-year-old Meyer (1 game this season) starts in goal. Anton, Svensson and Sabitzer not back in training. Augsburg have scored in all 12 league games.",
+   "basis": "Arsenal have drawn four league games in a row (2–2, 1–1, 1–1, 2–2). Bournemouth lost 0–2 at home to Hull and drew 0–0 with Brighton.",
    "presets": {
     "h": {
-     "fat": 1,
-     "def": 3
+     "form": -1
     },
     "a": {
-     "form": 1
+     "form": -1
     }
    }
   },
   {
-   "time": "Sat 11:00 PM",
-   "sort": 180,
-   "league": "Premier League",
-   "home": "Liverpool",
-   "away": "Leeds United",
+   "time": "Sun 10:00 PM",
+   "sort": 679,
+   "league": "Serie A",
+   "home": "Inter",
+   "away": "Torino",
    "xg_home": 2,
-   "xg_away": 1.15,
+   "xg_away": 0.9,
    "book_over25": null,
-   "basis": "91 shots in 5 games but lost 1–2 to Porto and 0–3 at Chelsea. Leeds won 3 of last 4.",
-   "presets": {
-    "h": {
-     "fat": 1,
-     "form": -1
-    },
-    "a": {
-     "form": 1
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 180,
-   "league": "League Two",
-   "home": "Shrewsbury Town",
-   "away": "Port Vale",
-   "xg_home": 1.15,
-   "xg_away": 1.55,
-   "book_over25": null,
-   "basis": "Port Vale scored 3+ in 4 of last 6 (5 of 6 over 2.5).",
-   "presets": {
-    "a": {
-     "form": 1
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 180,
-   "league": "Premier League",
-   "home": "Ipswich Town",
-   "away": "Newcastle United",
-   "xg_home": 1.3,
-   "xg_away": 1.75,
-   "book_over25": null,
-   "basis": "Ipswich 17th, a reliable both-teams-to-score side. One model has xG 1.42 vs 1.94.",
-   "presets": {
-    "h": {
-     "form": -1
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 180,
-   "league": "Premier League",
-   "home": "Fulham",
-   "away": "Brentford",
-   "xg_home": 1.4,
-   "xg_away": 1.6,
-   "book_over25": 1.73,
-   "basis": "Brentford won 4–0 twice recently; only 3 of Fulham's last 10 went over 2.5.",
+   "basis": "Base estimate from season scoring; no fresh team news found, so factors are left neutral.",
    "presets": {}
   },
   {
-   "time": "Sat 11:15 PM",
-   "sort": 195,
-   "league": "LaLiga",
-   "home": "Villarreal",
-   "away": "Rayo Vallecano",
-   "xg_home": 1.8,
-   "xg_away": 0.95,
-   "book_over25": null,
-   "basis": "Villarreal on 5 straight wins, 3.0 goals a game in last 3. Rayo lost 9 of last 11 visits.",
-   "presets": {
-    "h": {
-     "form": 1
-    }
-   }
-  },
-  {
-   "time": "Sat 11:30 PM",
-   "sort": 210,
-   "league": "Eredivisie",
-   "home": "FC Utrecht",
-   "away": "Fortuna Sittard",
-   "xg_home": 1.4,
-   "xg_away": 1.35,
-   "book_over25": null,
-   "basis": "Utrecht conceded 2+ in 3 straight league games.",
-   "presets": {
-    "h": {
-     "form": -1
-    }
-   }
-  },
-  {
-   "time": "Sun 12:00 AM",
-   "sort": 240,
-   "league": "Süper Lig",
-   "home": "Eyüpspor",
-   "away": "Galatasaray",
-   "xg_home": 0.85,
-   "xg_away": 2,
-   "book_over25": null,
-   "basis": "Galatasaray scored 2+ in 4 straight; meetings went 5–1, 0–2, 1–5, 2–2. Gala drew 3–3 at AEK midweek.",
-   "presets": {
-    "a": {
-     "fat": 1,
-     "form": 1
-    },
-    "h": {
-     "form": -1
-    }
-   }
-  },
-  {
-   "time": "Sun 12:15 AM",
-   "sort": 255,
+   "time": "Sun 10:00 PM",
+   "sort": 679,
    "league": "Ligue 1",
-   "home": "Paris Saint-Germain",
-   "away": "Paris FC",
-   "xg_home": 2.2,
-   "xg_away": 0.95,
+   "home": "Lorient",
+   "away": "Lille",
+   "xg_home": 1.25,
+   "xg_away": 1.6,
    "book_over25": null,
-   "basis": "PSG scored 2+ in 8 of 9; but the last two derbies ended 1–0 and 2–1.",
+   "basis": "Base estimate from season scoring; no fresh team news found, so factors are left neutral.",
+   "presets": {}
+  },
+  {
+   "time": "Sun 10:30 PM",
+   "sort": 709,
+   "league": "Bundesliga",
+   "home": "Mainz 05",
+   "away": "SC Freiburg",
+   "xg_home": 1.3,
+   "xg_away": 1.45,
+   "book_over25": null,
+   "basis": "Mainz are 24 scored / 24 conceded in 12 but have only one home win; Freiburg are 24–13 and drew their last two. Recent meetings were tight (0–1, 4–0, 2–2, 0–0).",
    "presets": {
-    "stakes": 1
+    "h": {
+     "form": -1
+    }
    }
   },
   {
-   "time": "Sun 1:30 AM",
-   "sort": 330,
-   "league": "Premier League",
-   "home": "Manchester City",
-   "away": "Chelsea",
-   "xg_home": 1.75,
-   "xg_away": 1.4,
+   "time": "Sun 11:00 PM",
+   "sort": 739,
+   "league": "Belgian Pro League",
+   "home": "Club Brugge",
+   "away": "Westerlo",
+   "xg_home": 2.1,
+   "xg_away": 1,
    "book_over25": null,
-   "basis": "Chelsea without defenders James, Anselmino, Hato and Lacroix; João Pedro doubtful. City lost 1–2 at Barcelona midweek; Chelsea beat Liverpool 3–0.",
+   "basis": "Brugge played Napoli in the Champions League midweek. No fresh team news found for either side.",
    "presets": {
     "h": {
      "fat": 1
-    },
+    }
+   }
+  },
+  {
+   "time": "Sun 11:45 PM",
+   "sort": 784,
+   "league": "Eredivisie",
+   "home": "AZ Alkmaar",
+   "away": "NEC Nijmegen",
+   "xg_home": 1.7,
+   "xg_away": 1.4,
+   "book_over25": null,
+   "basis": "Base estimate from season scoring; no fresh team news found, so factors are left neutral.",
+   "presets": {}
+  },
+  {
+   "time": "Mon 12:00 AM",
+   "sort": 799,
+   "league": "Süper Lig",
+   "home": "Fenerbahçe",
+   "away": "Trabzonspor",
+   "xg_home": 1.6,
+   "xg_away": 1.3,
+   "book_over25": null,
+   "basis": "Title-race clash: Trabzonspor have won every league game under Thomas Reis, Fenerbahçe drew 2–2 at Başakşehir last time. Buğra Taşkınsoy referees.",
+   "presets": {
     "a": {
-     "def": 3,
-     "att": 1
+     "form": 1
     },
     "stakes": 2
    }
   },
   {
-   "time": "Sun 1:30 AM",
-   "sort": 330,
-   "league": "LaLiga",
-   "home": "Málaga",
-   "away": "Barcelona",
-   "xg_home": 1,
-   "xg_away": 3.5,
-   "book_over25": null,
-   "basis": "Barça 3.88 goals a game; Málaga winless in 15 and without Dotor, Lobete and Rafita (likely a 5-at-the-back setup). Yamal and De Jong out for Barça.",
-   "presets": {
-    "h": {
-     "form": -2,
-     "att": 1,
-     "def": 1
-    },
-    "a": {
-     "att": 2,
-     "form": 1
-    }
-   }
-  },
-  {
-   "time": "Sun 1:30 AM",
-   "sort": 330,
-   "league": "Bundesliga",
-   "home": "Gladbach",
-   "away": "Eintracht Frankfurt",
-   "xg_home": 1.45,
-   "xg_away": 1.85,
-   "book_over25": null,
-   "basis": "Gladbach 18th, conceded 3, 2 and 3 in last three, seven players out. Last season: 4–6 and 0–3.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "def": 1
-    }
-   }
-  },
-  {
-   "time": "Sun 1:45 AM",
-   "sort": 345,
-   "league": "Eredivisie",
-   "home": "SC Heerenveen",
-   "away": "Go Ahead Eagles",
-   "xg_home": 2.2,
-   "xg_away": 1.2,
-   "book_over25": null,
-   "basis": "Heerenveen five straight wins, 31–19; Go Ahead 27–34. Over 2.5 in 67% / 71% of their games.",
-   "presets": {
-    "h": {
-     "form": 2
-    }
-   }
-  },
-  {
-   "time": "Sun 4:00 AM",
-   "sort": 480,
-   "league": "LaLiga",
-   "home": "Real Betis",
-   "away": "Racing Santander",
-   "xg_home": 2,
+   "time": "Mon 12:15 AM",
+   "sort": 814,
+   "league": "Ligue 1",
+   "home": "Rennes",
+   "away": "Monaco",
+   "xg_home": 1.5,
    "xg_away": 1.5,
    "book_over25": null,
-   "basis": "Racing games average 3.93 goals, no clean sheet all season. Betis played Como midweek.",
+   "basis": "Monaco won 3–1 at Lyon recently. No fresh team news found for either side.",
+   "presets": {}
+  },
+  {
+   "time": "Mon 12:30 AM",
+   "sort": 829,
+   "league": "Bundesliga",
+   "home": "Hoffenheim",
+   "away": "Bayern Munich",
+   "xg_home": 1.4,
+   "xg_away": 2.5,
+   "book_over25": null,
+   "basis": "Bayern scored four or more in each of the last three meetings (1–4 and 5–1 last season). No confirmed team news yet.",
+   "presets": {}
+  },
+  {
+   "time": "Mon 12:30 AM",
+   "sort": 829,
+   "league": "Premier League",
+   "home": "Coventry City",
+   "away": "Aston Villa",
+   "xg_home": 1.3,
+   "xg_away": 1.6,
+   "book_over25": null,
+   "basis": "Coventry have scored 16 and conceded 27 in 14; Villa 21 and 23 with many draws. The market prices both teams to score at about 61%.",
+   "presets": {}
+  },
+  {
+   "time": "Mon 2:15 AM",
+   "sort": 934,
+   "league": "Belgian Pro League",
+   "home": "Gent",
+   "away": "Sint-Truiden",
+   "xg_home": 1.75,
+   "xg_away": 1.2,
+   "book_over25": null,
+   "basis": "Base estimate from season scoring; no fresh team news found, so factors are left neutral.",
+   "presets": {}
+  },
+  {
+   "time": "Mon 2:30 AM",
+   "sort": 949,
+   "league": "Bundesliga",
+   "home": "Werder Bremen",
+   "away": "Bayer Leverkusen",
+   "xg_home": 1.35,
+   "xg_away": 1.75,
+   "book_over25": null,
+   "basis": "Leverkusen played in the Europa League three days earlier, so rotation is likely. Their last visit to Bremen ended 3–3.",
    "presets": {
-    "h": {
+    "a": {
      "fat": 1
     }
    }
   },
   {
-   "time": "Sun 4:00 AM",
-   "sort": 480,
-   "league": "Eredivisie",
-   "home": "PEC Zwolle",
-   "away": "Excelsior",
-   "xg_home": 1.25,
-   "xg_away": 1.15,
+   "time": "Mon 3:00 AM",
+   "sort": 979,
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "xg_home": 1.35,
+   "xg_away": 1.5,
    "book_over25": null,
-   "basis": "Last 4 meetings all over 2.5 (2–2, 2–1, 2–1, 2–4), but both drew 0–0 last week.",
-   "presets": {}
+   "basis": "Bottom two meet: Palace have conceded 35 in 14 and lost four of five, United 30. Palace miss Riad, Sarr and Guessand; Mitchell and Tomiyasu doubtful.",
+   "presets": {
+    "h": {
+     "form": -1,
+     "att": 1,
+     "def": 1,
+     "mot": 1
+    },
+    "a": {
+     "mot": 1
+    }
+   }
   },
   {
-   "time": "Sun 4:30 AM",
-   "sort": 510,
+   "time": "Mon 3:00 AM",
+   "sort": 979,
+   "league": "Eredivisie",
+   "home": "Ajax",
+   "away": "Cambuur",
+   "xg_home": 2.5,
+   "xg_away": 0.9,
+   "book_over25": null,
+   "basis": "Ajax sit second, three points behind PSV. No fresh team news found.",
+   "presets": {
+    "h": {
+     "mot": 1
+    }
+   }
+  },
+  {
+   "time": "Mon 3:45 AM",
+   "sort": 1024,
+   "league": "Serie A",
+   "home": "Napoli",
+   "away": "AC Milan",
+   "xg_home": 1.3,
+   "xg_away": 1.3,
+   "book_over25": null,
+   "basis": "Leaders Milan visit 14th-placed Napoli, who played Club Brugge midweek. Recent league meetings: 1–0, 2–1, 2–1.",
+   "presets": {
+    "h": {
+     "fat": 1
+    },
+    "stakes": 2
+   }
+  },
+  {
+   "time": "Mon 3:45 AM",
+   "sort": 1024,
+   "league": "Ligue 1",
+   "home": "Lyon",
+   "away": "Marseille",
+   "xg_home": 1.6,
+   "xg_away": 1.45,
+   "book_over25": null,
+   "basis": "Rivalry game. Lyon played Union SG in the Europa League on Thursday; Marseille have 26 goals in all competitions. One model puts Over 3.5 near 45%.",
+   "presets": {
+    "h": {
+     "fat": 1
+    },
+    "stakes": 1
+   }
+  },
+  {
+   "time": "Mon 4:00 AM",
+   "sort": 1039,
+   "league": "LaLiga",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "xg_home": 2.4,
+   "xg_away": 0.85,
+   "book_over25": null,
+   "basis": "Real Madrid won 4–0 at Real Sociedad and are home after three away games; Mbappé leads LaLiga in goals.",
+   "presets": {
+    "h": {
+     "form": 1
+    }
+   }
+  },
+  {
+   "time": "Mon 4:30 AM",
+   "sort": 1069,
    "league": "Primeira Liga",
-   "home": "Gil Vicente",
-   "away": "Sporting CP",
-   "xg_home": 1.15,
-   "xg_away": 1.65,
-   "book_over25": 1.89,
-   "basis": "Bookmakers make Over 2.5 about 53%; one model 62.6%.",
+   "home": "FC Porto",
+   "away": "Estrela Amadora",
+   "xg_home": 2.2,
+   "xg_away": 0.65,
+   "book_over25": null,
+   "basis": "Base estimate from season scoring; no fresh team news found, so factors are left neutral.",
    "presets": {}
   }
  ]
