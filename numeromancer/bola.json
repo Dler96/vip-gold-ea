@@ -1,38 +1,19 @@
 {
- "updated": "2026-12-13T10:50:00+08:00",
- "window": "Sun 7:15 PM – Mon 4:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-13T21:07:00+08:00",
+ "window": "Sun 9:30 PM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
   {
-   "time": "Sun 7:15 PM",
-   "sort": 514,
-   "league": "Eredivisie",
-   "home": "PSV Eindhoven",
-   "away": "Telstar",
-   "xg_home": 2.7,
-   "xg_away": 0.9,
-   "book_over25": null,
-   "basis": "PSV lead the table after five straight league wins, scoring about 3 a game lately. Telstar are winless in four and have both scored and conceded about 2.6 a game over their last five.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "form": -1
-    }
-   }
-  },
-  {
    "time": "Sun 9:30 PM",
-   "sort": 649,
+   "sort": 23,
    "league": "Eredivisie",
    "home": "FC Groningen",
    "away": "Feyenoord",
    "xg_home": 1.35,
    "xg_away": 1.5,
    "book_over25": null,
-   "basis": "Feyenoord are in a slump with 2 points from their last 5 and lost 1–0 at Willem II; Groningen drew their last two 1–1. Recent meetings: 3–1, 0–1, 4–1, 2–2.",
+   "basis": "Update 20:07: Feyenoord are ten official games without a win (a club record is one more away) after defeats to Willem II and Viking; Groningen are eight without a win and drew their last two 1–1. Sander van der Eijk referees, and Feyenoord won six of the last seven meetings.",
    "presets": {
     "h": {
      "form": -1
@@ -44,50 +25,70 @@
   },
   {
    "time": "Sun 10:00 PM",
-   "sort": 679,
+   "sort": 53,
    "league": "Premier League",
    "home": "Arsenal",
    "away": "Bournemouth",
    "xg_home": 1.85,
    "xg_away": 0.85,
    "book_over25": null,
-   "basis": "Arsenal have drawn four league games in a row (2–2, 1–1, 1–1, 2–2). Bournemouth lost 0–2 at home to Hull and drew 0–0 with Brighton.",
+   "basis": "Update 20:07: Zubimendi has rejoined the squad and is expected to be available; Saka is still out. Arsenal are six without a win in all competitions after Wednesday's 4–2 loss to Real Madrid, Bournemouth won three of the last four meetings and failed to score in their last two league games.",
    "presets": {
     "h": {
-     "form": -1
+     "form": -1,
+     "att": 1,
+     "fat": 1
     },
     "a": {
-     "form": -1
+     "form": -1,
+     "fat": 1
     }
    }
   },
   {
    "time": "Sun 10:00 PM",
-   "sort": 679,
+   "sort": 53,
    "league": "Serie A",
    "home": "Inter",
    "away": "Torino",
    "xg_home": 2,
    "xg_away": 0.9,
    "book_over25": null,
-   "basis": "Base estimate from season scoring; no fresh team news found, so factors are left neutral.",
-   "presets": {}
+   "basis": "Update 20:07: Inter's defence is depleted: Bisseck was left out after a car accident on Friday night, and Bastoni and Carlos Augusto are also out, so Stones, Pavard and Akanji form a new back three; Thuram is on the bench at best and Çalhanoğlu and Zielinski are out. Torino are five without a win and miss keeper Israel and Belghali. Inter have won all seven home league games.",
+   "presets": {
+    "h": {
+     "form": 1,
+     "att": 1,
+     "def": 2,
+     "fat": 1
+    },
+    "a": {
+     "form": -1,
+     "def": 1
+    }
+   }
   },
   {
    "time": "Sun 10:00 PM",
-   "sort": 679,
+   "sort": 53,
    "league": "Ligue 1",
    "home": "Lorient",
    "away": "Lille",
-   "xg_home": 1.25,
-   "xg_away": 1.6,
+   "xg_home": 1.1,
+   "xg_away": 1.35,
    "book_over25": null,
-   "basis": "Base estimate from season scoring; no fresh team news found, so factors are left neutral.",
-   "presets": {}
+   "basis": "Update 19:07: Lille won 1–0 at Stuttgart in the Champions League on Wednesday while Lorient had a full week off; Lorient miss Adjei with Katseris doubtful, and Jérémy Stinat referees. Earlier: Lorient have scored 12 and conceded 11 in 13 (joint-best defence), so base goals were lowered; Lille miss Igamane, Santos, Lanssade and Nianzou and are winless in three. Their meetings have averaged about 3 goals, and Lille have scored in 12 straight away games.",
+   "presets": {
+    "a": {
+     "form": -1,
+     "att": 1,
+     "fat": 1
+    }
+   }
   },
   {
    "time": "Sun 10:30 PM",
-   "sort": 709,
+   "sort": 83,
    "league": "Bundesliga",
    "home": "Mainz 05",
    "away": "SC Freiburg",
@@ -103,7 +104,7 @@
   },
   {
    "time": "Sun 11:00 PM",
-   "sort": 739,
+   "sort": 113,
    "league": "Belgian Pro League",
    "home": "Club Brugge",
    "away": "Westerlo",
@@ -119,36 +120,47 @@
   },
   {
    "time": "Sun 11:45 PM",
-   "sort": 784,
+   "sort": 158,
    "league": "Eredivisie",
    "home": "AZ Alkmaar",
    "away": "NEC Nijmegen",
    "xg_home": 1.7,
    "xg_away": 1.4,
    "book_over25": null,
-   "basis": "Base estimate from season scoring; no fresh team news found, so factors are left neutral.",
-   "presets": {}
+   "basis": "Update 21:07: AZ (5th) are three league games without a win, while NEC (12th) arrive off a 3–0 win at Sparta and beat AZ twice in the league last season, though AZ won April's cup final 5–1. No confirmed absences found.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "form": 1
+    }
+   }
   },
   {
    "time": "Mon 12:00 AM",
-   "sort": 799,
+   "sort": 173,
    "league": "Süper Lig",
    "home": "Fenerbahçe",
    "away": "Trabzonspor",
    "xg_home": 1.6,
    "xg_away": 1.3,
    "book_over25": null,
-   "basis": "Title-race clash: Trabzonspor have won every league game under Thomas Reis, Fenerbahçe drew 2–2 at Başakşehir last time. Buğra Taşkınsoy referees.",
+   "basis": "Update 15:07: both sides played in Europe midweek (Fenerbahçe at LASK on Wednesday, Trabzonspor in the Conference League on Thursday), so some rotation is possible. Title-race clash: Trabzonspor have won every league game under Thomas Reis, Fenerbahçe drew 2–2 at Başakşehir last time. Buğra Taşkınsoy referees.",
    "presets": {
+    "h": {
+     "fat": 1
+    },
     "a": {
-     "form": 1
+     "form": 1,
+     "fat": 1
     },
     "stakes": 2
    }
   },
   {
    "time": "Mon 12:15 AM",
-   "sort": 814,
+   "sort": 188,
    "league": "Ligue 1",
    "home": "Rennes",
    "away": "Monaco",
@@ -160,19 +172,24 @@
   },
   {
    "time": "Mon 12:30 AM",
-   "sort": 829,
+   "sort": 203,
    "league": "Bundesliga",
    "home": "Hoffenheim",
    "away": "Bayern Munich",
    "xg_home": 1.4,
    "xg_away": 2.5,
    "book_over25": null,
-   "basis": "Bayern scored four or more in each of the last three meetings (1–4 and 5–1 last season). No confirmed team news yet.",
-   "presets": {}
+   "basis": "Update 13:10: Bayern are without Harry Kane (ankle, out until about March) and Manuel Neuer, and Upamecano is also listed out, so Bayern lose their top scorer and first-choice keeper. Bayern scored four or more in each of the last three meetings.",
+   "presets": {
+    "a": {
+     "att": 1,
+     "def": 2
+    }
+   }
   },
   {
    "time": "Mon 12:30 AM",
-   "sort": 829,
+   "sort": 203,
    "league": "Premier League",
    "home": "Coventry City",
    "away": "Aston Villa",
@@ -184,7 +201,7 @@
   },
   {
    "time": "Mon 2:15 AM",
-   "sort": 934,
+   "sort": 308,
    "league": "Belgian Pro League",
    "home": "Gent",
    "away": "Sint-Truiden",
@@ -196,7 +213,7 @@
   },
   {
    "time": "Mon 2:30 AM",
-   "sort": 949,
+   "sort": 323,
    "league": "Bundesliga",
    "home": "Werder Bremen",
    "away": "Bayer Leverkusen",
@@ -212,7 +229,7 @@
   },
   {
    "time": "Mon 3:00 AM",
-   "sort": 979,
+   "sort": 353,
    "league": "Premier League",
    "home": "Crystal Palace",
    "away": "Manchester United",
@@ -234,7 +251,7 @@
   },
   {
    "time": "Mon 3:00 AM",
-   "sort": 979,
+   "sort": 353,
    "league": "Eredivisie",
    "home": "Ajax",
    "away": "Cambuur",
@@ -250,24 +267,29 @@
   },
   {
    "time": "Mon 3:45 AM",
-   "sort": 1024,
+   "sort": 398,
    "league": "Serie A",
    "home": "Napoli",
    "away": "AC Milan",
-   "xg_home": 1.3,
-   "xg_away": 1.3,
-   "book_over25": null,
-   "basis": "Leaders Milan visit 14th-placed Napoli, who played Club Brugge midweek. Recent league meetings: 1–0, 2–1, 2–1.",
+   "xg_home": 1.45,
+   "xg_away": 1.45,
+   "book_over25": 1.79,
+   "basis": "Update 15:07: Milan midfielder Adrien Rabiot is listed out with a muscle injury. Napoli are without centre-back Buongiorno, keeper Meret, Vergara and Alisson Santos; Matteo Marcenaro referees and Over 2.5 is priced near 1.79. Milan have won five straight, while Napoli played Club Brugge midweek.",
    "presets": {
     "h": {
+     "att": 1,
+     "def": 2,
      "fat": 1
+    },
+    "a": {
+     "att": 1
     },
     "stakes": 2
    }
   },
   {
    "time": "Mon 3:45 AM",
-   "sort": 1024,
+   "sort": 398,
    "league": "Ligue 1",
    "home": "Lyon",
    "away": "Marseille",
@@ -284,23 +306,24 @@
   },
   {
    "time": "Mon 4:00 AM",
-   "sort": 1039,
+   "sort": 413,
    "league": "LaLiga",
    "home": "Real Madrid",
    "away": "Osasuna",
    "xg_home": 2.4,
    "xg_away": 0.85,
    "book_over25": null,
-   "basis": "Real Madrid won 4–0 at Real Sociedad and are home after three away games; Mbappé leads LaLiga in goals.",
+   "basis": "Update 17:07: Rodrygo and Raúl Asencio are out and Valverde is a doubt; Osasuna miss Bretones, Yeboah, Moi Gómez and backup keeper Aitor Fernández. Real won 4–0 at Real Sociedad and are heavy home favourites, with Mbappé on 14 league goals, but Osasuna (Budimir 10 goals) beat them 2–1 in February.",
    "presets": {
     "h": {
-     "form": 1
+     "form": 1,
+     "att": 1
     }
    }
   },
   {
    "time": "Mon 4:30 AM",
-   "sort": 1069,
+   "sort": 443,
    "league": "Primeira Liga",
    "home": "FC Porto",
    "away": "Estrela Amadora",
