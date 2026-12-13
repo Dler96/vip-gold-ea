@@ -767,7 +767,7 @@ body.xmas .mbub .mb-note{background:linear-gradient(180deg,#e0394b,#a5182a)}
   <div class="bl-main">
     <section class="bl-card" aria-labelledby="blBt">
       <div class="bl-bh"><h3 id="blBt">Ranking by P(Over 2.5)</h3>
-        <div class="seg" role="group" aria-label="Market"><button data-mk="o25" aria-pressed="true">Over 2.5</button><button data-mk="btts" aria-pressed="false">BTTS</button><button data-mk="u35" aria-pressed="false">Under 3.5</button></div>
+        <div class="seg" role="group" aria-label="Market"><button data-mk="o25" aria-pressed="true">Over 2.5</button><button data-mk="btts" aria-pressed="false">BTTS</button><button data-mk="o35" aria-pressed="false">Over 3.5</button><button data-mk="u35" aria-pressed="false">Under 3.5</button></div>
         <div class="seg" role="group" aria-label="Sort"><button id="blSp" aria-pressed="true">Chance</button><button id="blSk" aria-pressed="false">Kick-off</button></div></div>
       <div id="blBoard"></div>
       <p class="bl-small">Tap a match for its full results and factors; tap + to add it to the slip. Gold bars are 65% or higher.</p>
@@ -1571,7 +1571,7 @@ function finish(st){
 
 const opt=()=>({sims:+$('#blSims').value,unc:+$('#blUnc').value,red:+$('#blRed').value,gs:+$('#blGs').value,seed:(+$('#blSeed').value|0)||1});
 let token=0,sel=null,sort='p',started=false;const slip=new Set();
-let mk='o25';const MK={o25:['Over 2.5',r=>r.p],btts:['BTTS Yes',r=>r.btts],u35:['Under 3.5',r=>1-r.ov[3]]};const pm=r=>MK[mk][1](r);
+let mk='o25';const MK={o25:['Over 2.5',r=>r.p],btts:['BTTS Yes',r=>r.btts],o35:['Over 3.5',r=>r.ov[3]],u35:['Under 3.5',r=>1-r.ov[3]]};const pm=r=>MK[mk][1](r);
 const oddsOf=m=>{if(typeof m.odds!=='object'||m.odds===null)m.odds={o25:m.odds||''};return m.odds};
 const tick=()=>new Promise(r=>setTimeout(r,0));
 async function run(ids){
@@ -1607,7 +1607,7 @@ function detail(){
   const P=pm(r),odds=parseFloat(oddsOf(m)[mk]),edge=odds>1?P*odds-1:null;
   $('#blDetail').innerHTML=`<div class="bl-small">${esc(m.time)} · ${esc(m.lg)}</div>
 <h2 style="font-size:clamp(24px,3.6vw,34px);margin-top:4px">${esc(m.h)} vs ${esc(m.a)}</h2>
-<div class="bl-big" style="display:flex;flex-wrap:wrap;gap:6px 22px;align-items:end">${['o25','btts','u35'].map(k=>{const q=MK[k][1](r);return`<div><b style="${k===mk?'':'font-size:clamp(36px,6vw,52px);color:var(--txt);text-shadow:none'}">${pc(q)}</b><span>${MK[k][0]} · fair ${fo(q)}</span></div>`}).join('')}</div><p class="bl-small">±${(100*r.ci).toFixed(2)} pts (95%) · ${r.N.toLocaleString()} runs</p>
+<div class="bl-big" style="display:flex;flex-wrap:wrap;gap:6px 22px;align-items:end">${['o25','btts','o35','u35'].map(k=>{const q=MK[k][1](r);return`<div><b style="${k===mk?'':'font-size:clamp(36px,6vw,52px);color:var(--txt);text-shadow:none'}">${pc(q)}</b><span>${MK[k][0]} · fair ${fo(q)}</span></div>`}).join('')}</div><p class="bl-small">±${(100*r.ci).toFixed(2)} pts (95%) · ${r.N.toLocaleString()} runs</p>
 <div class="bl-kv"><div><b>${(r.xh+r.xa).toFixed(2)}</b><span>avg total goals</span></div><div><b>${r.xh.toFixed(2)}–${r.xa.toFixed(2)}</b><span>avg goals each</span></div><div><b>${fo(r.p)}</b><span>fair Over 2.5 odds</span></div><div><b>${pc(r.btts)}</b><span>both teams score</span></div></div>
 <h3 class="bl-sub">Goal lines</h3>
 <div class="bl-lines">${r.ov.map((p,k)=>`<div class="bl-ln${k===2?' on':''}"><span>Over ${k}.5</span><div class="bl-trk"><i style="width:${(100*p).toFixed(1)}%"></i></div><b>${Math.round(100*p)}%</b></div>`).join('')}</div>
