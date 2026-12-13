@@ -726,11 +726,30 @@ body.xmas .mbub .mb-note{background:linear-gradient(180deg,#e0394b,#a5182a)}
   <div class="bl-door"><a href="#bola" title="Bola">⚽ Bola</a></div>
 </div>
 
+<!-- BOLA · TRACK RECORD (hidden) -->
+<div class="view" id="v-bola-history">
+  <section>
+    <div class="sh"><div><div class="eyebrow">The Academy · hidden room</div><h2>Bola · track record</h2></div>
+      <a class="btn ghost" href="#bola">← Back to Bola</a></div>
+    <p class="bl-small" id="bhMeta" style="margin:0 0 8px;color:var(--gold2)">Loading past predictions…</p>
+    <p class="mut bl-intro">Every slate Bola has predicted, scored against the real full-time result. Over 2.5 means three goals or more; a pick counts as “Over” when the model gives it 50% or higher.</p>
+  </section>
+  <div class="bl-kv" id="bhStats" style="margin:4px 0 16px"></div>
+  <section class="bl-card bl-sec"><h3>Calibration</h3>
+    <p class="bl-small">If Bola says a group of matches is about 70% to go over, roughly 70% of them should. Each bar is the real over-rate for matches in that predicted band.</p>
+    <div id="bhCal" class="bl-lines" style="margin-top:10px"></div></section>
+  <section class="bl-card bl-sec"><div class="bl-bh"><h3>Every prediction</h3>
+    <div class="seg" role="group" aria-label="Filter"><button id="bhAll" aria-pressed="true">All</button><button id="bhDone" aria-pressed="false">Settled</button><button id="bhGold" aria-pressed="false">Gold picks</button></div></div>
+    <div class="bl-sc"><table class="bl-tb" id="bhTable"></table></div>
+    <p class="bl-small" id="bhNote" style="margin-top:10px"></p></section>
+  <p class="bl-small" style="margin-top:14px">Football is for analysis only here, not betting advice: only stake what you can afford to lose.</p>
+</div>
+
 <!-- BOLA (hidden: reached only from the small button at the foot of the Academy) -->
 <div class="view" id="v-bola">
   <section>
     <div class="sh"><div><div class="eyebrow">The Academy · hidden room</div><h2 id="blTitle">Bola: Saturday night overs, simulated 100,000 times</h2></div>
-      <a class="btn ghost" href="#academy">← Back to the Academy</a></div>
+      <a class="btn ghost" href="#bola-history">📊 Track record</a> <a class="btn ghost" href="#academy">← Back to the Academy</a></div>
     <div class="seg" role="group" aria-label="Source" style="margin:-4px 0 10px;width:max-content;max-width:100%"><button data-src="live" aria-pressed="true">Live matches (auto)</button><button data-src="claude" aria-pressed="false">Claude's picks</button></div>
     <p class="bl-small" id="blMeta" style="margin:0 0 8px;color:var(--gold2)">Open this room to load matches…</p>
     <p class="mut bl-intro">Every match is played out in 15-minute blocks with random form swings, red cards and game-state pressure, then ranked by its chance of 3 or more goals.</p>
@@ -748,6 +767,7 @@ body.xmas .mbub .mb-note{background:linear-gradient(180deg,#e0394b,#a5182a)}
   <div class="bl-main">
     <section class="bl-card" aria-labelledby="blBt">
       <div class="bl-bh"><h3 id="blBt">Ranking by P(Over 2.5)</h3>
+        <div class="seg" role="group" aria-label="Market"><button data-mk="o25" aria-pressed="true">Over 2.5</button><button data-mk="btts" aria-pressed="false">BTTS</button><button data-mk="u35" aria-pressed="false">Under 3.5</button></div>
         <div class="seg" role="group" aria-label="Sort"><button id="blSp" aria-pressed="true">Chance</button><button id="blSk" aria-pressed="false">Kick-off</button></div></div>
       <div id="blBoard"></div>
       <p class="bl-small">Tap a match for its full results and factors; tap + to add it to the slip. Gold bars are 65% or higher.</p>
@@ -1121,9 +1141,9 @@ function hookBal(el, after) { if (!el) return;
   el.addEventListener('focus', () => el.select()); }
 function save() { store.set('st', { ea: st.ea, r: st.r, sort: st.sort, risk: st.risk, bal: st.bal, q: st.q, dA: st.dA, dB: st.dB }); }
 function route() {
-  const h = (location.hash || '#home').slice(1); const v = h.startsWith('spell-') ? 'spell' : ['home', 'spellbook', 'duel', 'season', 'academy', 'bola'].includes(h) ? h : 'home';
+  const h = (location.hash || '#home').slice(1); const v = h.startsWith('spell-') ? 'spell' : ['home', 'spellbook', 'duel', 'season', 'academy', 'bola', 'bola-history'].includes(h) ? h : 'home';
   $$('.view').forEach(x => x.classList.toggle('on', x.id === 'v-' + v));
-  $$('.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v || (v === 'spell' && a.dataset.v === 'spellbook') || (v === 'bola' && a.dataset.v === 'academy') ? 'page' : 'false'));
+  $$('.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === v || (v === 'spell' && a.dataset.v === 'spellbook') || ((v === 'bola' || v === 'bola-history') && a.dataset.v === 'academy') ? 'page' : 'false'));
   if (v === 'home') home(); if (v === 'spellbook') book(); if (v === 'spell') spell(h.slice(6)); if (v === 'duel') duel(); if (v === 'season') season();
   scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
 }
@@ -1551,6 +1571,8 @@ function finish(st){
 
 const opt=()=>({sims:+$('#blSims').value,unc:+$('#blUnc').value,red:+$('#blRed').value,gs:+$('#blGs').value,seed:(+$('#blSeed').value|0)||1});
 let token=0,sel=null,sort='p',started=false;const slip=new Set();
+let mk='o25';const MK={o25:['Over 2.5',r=>r.p],btts:['BTTS Yes',r=>r.btts],u35:['Under 3.5',r=>1-r.ov[3]]};const pm=r=>MK[mk][1](r);
+const oddsOf=m=>{if(typeof m.odds!=='object'||m.odds===null)m.odds={o25:m.odds||''};return m.odds};
 const tick=()=>new Promise(r=>setTimeout(r,0));
 async function run(ids){
   const my=++token,o=opt(),total=ids.length*o.sims;let doneAll=0;$('#blRun').disabled=true;const t0=performance.now();
@@ -1567,13 +1589,14 @@ async function run(ids){
   $('#blRun').disabled=false;
   $('#blStat').textContent=`Done: ${total.toLocaleString()} simulated matches in ${((performance.now()-t0)/1000).toFixed(1)} s · seed ${o.seed}`;
   if(sel===null)sel=[...M].sort((x,y)=>y.r.p-x.r.p)[0].id;
+  try{var _d=new Date().toISOString().slice(0,10),_c=JSON.parse(localStorage.getItem('nm-bola-hist')||'[]'),_k=e=>e.date+'|'+e.home+'|'+e.away,_mp=new Map(_c.map(e=>[_k(e),e]));M.forEach(m=>{if(!m.r)return;var e={date:_d,time:m.time,sort:m.k,league:m.lg,home:m.h,away:m.a,source:SRC,xg_home:m.lh,xg_away:m.la,presets:m.pre,result:null};var k=_k(e);if(!_mp.has(k))_mp.set(k,e)});localStorage.setItem('nm-bola-hist',JSON.stringify([..._mp.values()].slice(-400)))}catch(_e){}
   render();
 }
 const pc=x=>(100*x).toFixed(1)+'%';
 const fo=x=>x>0?(1/x).toFixed(2):'—';
 function board(){
-  const list=[...M].sort(sort==='p'?(x,y)=>(y.r?y.r.p:0)-(x.r?x.r.p:0):(x,y)=>x.k-y.k||x.id-y.id);
-  $('#blBoard').innerHTML=list.map(m=>{const p=m.r?m.r.p:0;return`<div class="bl-rw"><div class="bl-row${m.id===sel?' sel':''}${p>=.65?' hi':''}" data-id="${m.id}" role="button" tabindex="0" aria-label="${esc(m.h)} versus ${esc(m.a)}, ${pc(p)}">
+  const list=[...M].sort(sort==='p'?(x,y)=>(y.r?pm(y.r):0)-(x.r?pm(x.r):0):(x,y)=>x.k-y.k||x.id-y.id);
+  $('#blBoard').innerHTML=list.map(m=>{const p=m.r?pm(m.r):0;return`<div class="bl-rw"><div class="bl-row${m.id===sel?' sel':''}${p>=.65?' hi':''}" data-id="${m.id}" role="button" tabindex="0" aria-label="${esc(m.h)} versus ${esc(m.a)}, ${pc(p)}">
 <div class="bl-t">${esc(m.time).replace(/^(Sat|Sun) /,'$1<br>')}</div>
 <div><div class="bl-n">${esc(m.h)} – ${esc(m.a)}</div><div class="bl-lg">${esc(m.lg)} · fair ${fo(p)}</div><div class="bl-trk"><i style="width:${(100*p).toFixed(1)}%"></i></div></div>
 <div class="bl-pct">${m.r?Math.round(100*p):'…'}</div></div>
@@ -1581,10 +1604,10 @@ function board(){
 }
 function detail(){
   const m=M[sel];if(!m||!m.r)return;const r=m.r,maxT=Math.max(...r.tot),maxS=Math.max(...r.sc);
-  const odds=parseFloat(m.odds),edge=odds>1?r.p*odds-1:null;
+  const P=pm(r),odds=parseFloat(oddsOf(m)[mk]),edge=odds>1?P*odds-1:null;
   $('#blDetail').innerHTML=`<div class="bl-small">${esc(m.time)} · ${esc(m.lg)}</div>
 <h2 style="font-size:clamp(24px,3.6vw,34px);margin-top:4px">${esc(m.h)} vs ${esc(m.a)}</h2>
-<div class="bl-big"><b>${pc(r.p)}</b><span>Over 2.5 goals · ±${(100*r.ci).toFixed(2)} pts (95%) · ${r.N.toLocaleString()} runs</span></div>
+<div class="bl-big" style="display:flex;flex-wrap:wrap;gap:6px 22px;align-items:end">${['o25','btts','u35'].map(k=>{const q=MK[k][1](r);return`<div><b style="${k===mk?'':'font-size:clamp(36px,6vw,52px);color:var(--txt);text-shadow:none'}">${pc(q)}</b><span>${MK[k][0]} · fair ${fo(q)}</span></div>`}).join('')}</div><p class="bl-small">±${(100*r.ci).toFixed(2)} pts (95%) · ${r.N.toLocaleString()} runs</p>
 <div class="bl-kv"><div><b>${(r.xh+r.xa).toFixed(2)}</b><span>avg total goals</span></div><div><b>${r.xh.toFixed(2)}–${r.xa.toFixed(2)}</b><span>avg goals each</span></div><div><b>${fo(r.p)}</b><span>fair Over 2.5 odds</span></div><div><b>${pc(r.btts)}</b><span>both teams score</span></div></div>
 <h3 class="bl-sub">Goal lines</h3>
 <div class="bl-lines">${r.ov.map((p,k)=>`<div class="bl-ln${k===2?' on':''}"><span>Over ${k}.5</span><div class="bl-trk"><i style="width:${(100*p).toFixed(1)}%"></i></div><b>${Math.round(100*p)}%</b></div>`).join('')}</div>
@@ -1598,11 +1621,11 @@ function detail(){
 <div class="bl-sc"><table class="bl-tb"><tr><th>${esc(m.h.split(' ')[0])} ↓ / ${esc(m.a.split(' ')[0])} →</th>${[0,1,2,3,4,5,'6+'].map(x=>`<th>${x}</th>`).join('')}</tr>
 ${[0,1,2,3,4,5,6].map(h=>`<tr><th>${h<6?h:'6+'}</th>${[0,1,2,3,4,5,6].map(a=>{const p=r.sc[h*7+a];return`<td style="background:${h+a>=3?'rgba(232,184,74,':'rgba(127,155,196,'}${(.75*p/maxS).toFixed(3)})">${(100*p).toFixed(1)}</td>`}).join('')}</tr>`).join('')}</table></div>
 <h3 class="bl-sub">Value check</h3>
-<div class="bl-val"><label for="blOdds" class="bl-small">Bookmaker Over 2.5 odds</label><input id="blOdds" class="bl-in" inputmode="decimal" value="${esc(m.odds)}" placeholder="e.g. 1.70">
-${edge===null?'<span class="bl-small">Enter odds to see the edge.</span>':`<span class="bl-tag ${edge>0?'bl-pos':'bl-neg'}">${edge>0?'+':''}${(100*edge).toFixed(1)}% edge</span><span class="bl-small">needs odds above ${fo(r.p)} to be value</span>`}</div>
+<div class="bl-val"><label for="blOdds" class="bl-small">Bookmaker ${MK[mk][0]} odds</label><input id="blOdds" class="bl-in" inputmode="decimal" value="${esc(oddsOf(m)[mk]||'')}" placeholder="e.g. 1.70">
+${edge===null?'<span class="bl-small">Enter odds to see the edge.</span>':`<span class="bl-tag ${edge>0?'bl-pos':'bl-neg'}">${edge>0?'+':''}${(100*edge).toFixed(1)}% edge</span><span class="bl-small">needs odds above ${fo(P)} to be value</span>`}</div>
 <p class="mut" style="font-size:14px;margin:12px 0 0"><b>Why this match:</b> ${esc(m.basis)}</p>
 <p class="bl-small">Adjusted xG after factors: ${r.eH.toFixed(2)} – ${r.eA.toFixed(2)} · a red card happened in ${pc(r.reds)} of runs.</p>`;
-  $('#blOdds').addEventListener('change',e=>{m.odds=e.target.value.trim();save();detail()});
+  $('#blOdds').addEventListener('change',e=>{oddsOf(m)[mk]=e.target.value.trim();save();detail()});
 }
 const TF=[['form','Form',[[-2,'Very poor'],[-1,'Poor'],[0,'Normal'],[1,'Good'],[2,'Hot streak']]],['att','Key attackers missing',[[0,'None'],[1,'One'],[2,'Two'],[3,'Three or more']]],['def','Key defenders / GK missing',[[0,'None'],[1,'One'],[2,'Two'],[3,'Three or more']]],['fat','Fatigue',[[0,'Rested'],[1,'Played midweek']]],['mot','Motivation',[[-1,'Low'],[0,'Normal'],[1,'Must win']]]];
 const sl=(id,val,opts)=>`<select id="${id}">${opts.map(([v,l])=>`<option value="${v}"${v==val?' selected':''}>${esc(l)}</option>`).join('')}</select>`;
@@ -1619,8 +1642,8 @@ function factors(){
 }
 function slipR(){
   const ids=[...slip].filter(i=>M[i].r);
-  $('#blSlip').innerHTML=ids.length?ids.map(i=>`<div><span>${esc(M[i].h)} – ${esc(M[i].a)}</span><b class="num">${pc(M[i].r.p)}</b></div>`).join(''):'<p class="bl-small">Nothing added yet. Tap + next to a match.</p>';
-  const p=ids.reduce((s,i)=>s*M[i].r.p,1);
+  $('#blSlip').innerHTML=ids.length?ids.map(i=>`<div><span>${esc(M[i].h)} – ${esc(M[i].a)}</span><b class="num">${pc(pm(M[i].r))}</b></div>`).join(''):'<p class="bl-small">Nothing added yet. Tap + next to a match.</p>';
+  const p=ids.reduce((s,i)=>s*pm(M[i].r),1);
   $('#blCp').textContent=ids.length?pc(p):'—';$('#blCo').textContent=ids.length?fo(p):'—';
 }
 function render(){board();detail();factors();slipR()}
@@ -1639,6 +1662,7 @@ $('#blReset').addEventListener('click',()=>{const m=M[sel];m.f=mkF(m.pre);save()
 $('#blRun').addEventListener('click',()=>run(M.map(m=>m.id)));
 ['#blSims','#blUnc','#blRed','#blGs'].forEach(s=>$(s).addEventListener('change',()=>run(M.map(m=>m.id))));
 $('#blSp').addEventListener('click',()=>{sort='p';$('#blSp').setAttribute('aria-pressed','true');$('#blSk').setAttribute('aria-pressed','false');board()});
+document.querySelectorAll('[data-mk]').forEach(b=>b.addEventListener('click',()=>{mk=b.dataset.mk;document.querySelectorAll('[data-mk]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#blBt').textContent='Ranking by P('+MK[mk][0]+')';board();detail();slipR()}));
 $('#blSk').addEventListener('click',()=>{sort='k';$('#blSk').setAttribute('aria-pressed','true');$('#blSp').setAttribute('aria-pressed','false');board()});
 // Two sources: live fixtures pulled from ESPN's free public feed on every visit, or Claude's hand-made picks in bola.json
 let ready=false,SRC='live',liveCache=null,claudeCache=null;
@@ -1692,6 +1716,41 @@ async function load(src){
 document.querySelectorAll('[data-src]').forEach(b=>b.onclick=()=>{if(b.dataset.src==='live')liveCache=null;load(b.dataset.src)});
 let booted=false;const boot=()=>{if(location.hash==='#bola'&&!booted){booted=true;load('live')}};
 addEventListener('hashchange',()=>{boot();wake()});boot();
+window.BOLA={ready:true,simP:function(xgH,xgA,presets,o){o=o||{};var m={id:0,lh:+xgH,la:+xgA,f:mkF(presets||{})};var st=initSt(m,o.seed||2026);chunk(st,o.sims||30000,{unc:o.unc==null?1:o.unc,red:o.red==null?1:o.red,gs:o.gs==null?1:o.gs});return finish(st).p}};
+})();</script>
+<script>/* Bola track record: scores archived predictions against real full-time results */(()=>{
+const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let H=null,rows=[],filt='all';
+const key=e=>e.date+'|'+e.home+'|'+e.away;
+function merge(a,b){const m=new Map();[...a,...b].forEach(e=>{const k=key(e),p=m.get(k);m.set(k,p?Object.assign({},p,e,{result:e.result||p.result}):e)});return[...m.values()]}
+async function getEntries(){let entries=[];
+ try{const j=await fetch('bola-history.json?'+Date.now()).then(r=>r.ok?r.json():null);if(j&&Array.isArray(j.entries)){entries=j.entries;H=j}}catch(e){}
+ try{const ov=JSON.parse(localStorage.getItem('nm-bola-hist')||'[]');if(Array.isArray(ov))entries=merge(entries,ov)}catch(e){}
+ return entries}
+const ready=()=>new Promise(r=>{(function c(){window.BOLA&&window.BOLA.ready?r():setTimeout(c,60)})()});
+async function build(){await ready();const es=await getEntries();
+ rows=es.map(e=>{let p=0;try{p=window.BOLA.simP(e.xg_home,e.xg_away,e.presets||{},{sims:30000,seed:2026})}catch(_){}
+  const res=(e.result&&e.result.h!=null)?{h:+e.result.h,a:+e.result.a,tot:(+e.result.h)+(+e.result.a)}:null;
+  const over=res?res.tot>=3:null,pickOver=p>=.5,correct=res?(pickOver===over):null;
+  return Object.assign({},e,{p,res,over,pickOver,correct})});
+ rows.sort((x,y)=>String(y.date||'').localeCompare(String(x.date||''))||(y.sort||0)-(x.sort||0));
+ render()}
+function render(){
+ const done=rows.filter(r=>r.res),n=done.length,corr=done.filter(r=>r.correct).length;
+ const gold=done.filter(r=>r.p>=.65),goldHit=gold.filter(r=>r.over).length;
+ const avgP=n?done.reduce((s,r)=>s+r.p,0)/n:0,avgA=n?done.filter(r=>r.over).length/n:0;
+ const brier=n?done.reduce((s,r)=>s+Math.pow(r.p-(r.over?1:0),2),0)/n:0;
+ $('#bhStats').innerHTML=[['Predictions settled',n],['Pick accuracy',n?Math.round(100*corr/n)+'%':'—'],['Gold picks (≥65%) hit',gold.length?Math.round(100*goldHit/gold.length)+'%':'—'],['Model vs real over-rate',n?Math.round(100*avgP)+'% vs '+Math.round(100*avgA)+'%':'—'],['Brier (lower better)',n?brier.toFixed(3):'—'],['Awaiting results',rows.length-n]].map(([l,v])=>`<div><b>${v}</b><span>${esc(l)}</span></div>`).join('');
+ const bands=[[0,.5,'Under 50%'],[.5,.6,'50–60%'],[.6,.7,'60–70%'],[.7,.8,'70–80%'],[.8,1.01,'80%+']];
+ $('#bhCal').innerHTML=bands.map(([lo,hi,lb])=>{const g=done.filter(r=>r.p>=lo&&r.p<hi),hit=g.length?g.filter(r=>r.over).length/g.length:0;return`<div class="bl-ln${lo>=.65?' on':''}"><span>${lb}</span><div class="bl-trk"><i style="width:${g.length?(100*hit).toFixed(0):0}%"></i></div><b>${g.length?Math.round(100*hit)+'% ('+g.length+')':'—'}</b></div>`}).join('');
+ let list=rows;if(filt==='done')list=done;if(filt==='gold')list=rows.filter(r=>r.p>=.65);
+ $('#bhTable').innerHTML='<tr><th>Date</th><th>Match</th><th>League</th><th>Model</th><th>Score</th><th>Over 2.5</th></tr>'+list.map(r=>{const bd=r.res?(r.over?'<span class="bl-tag bl-pos">Over ✓</span>':'<span class="bl-tag bl-neg">Under</span>'):'<span class="bl-tag bl-neg">pending</span>';const hm=r.res?(r.correct?' ✓':' ✗'):' ⏳';return`<tr><td>${esc(r.date||'')}</td><td style="text-align:left">${esc(r.home)} – ${esc(r.away)}</td><td style="text-align:left">${esc(r.league||'')}</td><td>${Math.round(100*r.p)}%${r.p>=.65?' ★':''}</td><td>${r.res?r.res.h+'–'+r.res.a:'—'}</td><td>${bd}${hm}</td></tr>`}).join('');
+ $('#bhNote').textContent=n?'Scored on real full-time results. ★ marks gold picks (model ≥65%).':'No results yet — the record starts with the current slate and fills in after each match is played.';
+ $('#bhMeta').textContent=(H&&H.updated?'Updated '+(new Date(H.updated).toLocaleString([],{dateStyle:'medium',timeStyle:'short'}))+' · ':'')+rows.length+' predictions tracked';
+}
+['bhAll','bhDone','bhGold'].forEach((id,i)=>{const f=['all','done','gold'][i],b=$('#'+id);if(b)b.onclick=()=>{filt=f;['bhAll','bhDone','bhGold'].forEach(x=>$('#'+x).setAttribute('aria-pressed',x===id));render()}});
+let built=false;const boot=()=>{if(location.hash==='#bola-history'&&!built){built=true;build()}};
+addEventListener('hashchange',boot);boot();
 })();</script>
 <style id="mfix">@media(max-width:430px){.backvip .bvt{display:none}}html,body{overflow-x:clip}</style>
 </body></html>
