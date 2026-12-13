@@ -1,104 +1,22 @@
 {
- "updated": "2026-12-14T01:07:00+08:00",
- "window": "Mon 2:15 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-14T03:07:00+08:00",
+ "window": "Mon 3:45 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
   {
-   "time": "Mon 2:15 AM",
-   "sort": 68,
-   "league": "Belgian Pro League",
-   "home": "Gent",
-   "away": "Sint-Truiden",
-   "xg_home": 1.75,
-   "xg_away": 1.2,
-   "book_over25": null,
-   "basis": "Update 22:07: both sides played in the Conference League on Thursday (Gent at Thun, Sint-Truiden beat Ajax 2–0), so some rotation is possible on both sides.",
-   "presets": {
-    "h": {
-     "fat": 1
-    },
-    "a": {
-     "form": 1,
-     "fat": 1
-    }
-   }
-  },
-  {
-   "time": "Mon 2:30 AM",
-   "sort": 83,
-   "league": "Bundesliga",
-   "home": "Werder Bremen",
-   "away": "Bayer Leverkusen",
-   "xg_home": 1.35,
-   "xg_away": 1.75,
-   "book_over25": null,
-   "basis": "Update 22:07: Bremen miss Njinmah and Arthur and must improvise at full-back; Leverkusen's Medina is suspended. Schick has 13 league goals for an in-form Leverkusen, Bremen are unbeaten at home (W4 D2), and Leverkusen played in the Europa League three days earlier. Their last visit to Bremen ended 3–3.",
-   "presets": {
-    "h": {
-     "def": 1
-    },
-    "a": {
-     "form": 1,
-     "def": 1,
-     "fat": 1
-    }
-   }
-  },
-  {
-   "time": "Mon 3:00 AM",
-   "sort": 113,
-   "league": "Premier League",
-   "home": "Crystal Palace",
-   "away": "Manchester United",
-   "xg_home": 1.35,
-   "xg_away": 1.5,
-   "book_over25": null,
-   "basis": "Update 00:07: Palace have conceded at least twice in 12 of their 14 league games, including each of the last eight. Tielemans is back for United and Rashford could return to the squad; Simon Hooper referees. Palace still miss Riad, Sarr and Guessand, with Mitchell and Tomiyasu doubtful. Both sit in the bottom six and both concede heavily.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "att": 1,
-     "def": 1,
-     "mot": 1
-    },
-    "a": {
-     "mot": 1
-    }
-   }
-  },
-  {
-   "time": "Mon 3:00 AM",
-   "sort": 113,
-   "league": "Eredivisie",
-   "home": "Ajax",
-   "away": "Cambuur",
-   "xg_home": 2.5,
-   "xg_away": 0.9,
-   "book_over25": null,
-   "basis": "Update 22:07: Ajax lost 2–0 at Sint-Truiden in the Conference League on Thursday after a poor display; Cambuur's Costarelli and Hamache are doubts. Ajax sit second, three points behind PSV.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "fat": 1,
-     "mot": 1
-    }
-   }
-  },
-  {
    "time": "Mon 3:45 AM",
-   "sort": 158,
+   "sort": 38,
    "league": "Serie A",
    "home": "Napoli",
    "away": "AC Milan",
    "xg_home": 1.45,
    "xg_away": 1.45,
    "book_over25": 1.79,
-   "basis": "Update 22:07: Milan are also without Saelemaekers, Gabbia, Chukwueze and Loftus-Cheek as well as Rabiot, though they rested players in Thursday's 3–0 Europa League win; Napoli have won only one of their last five league games. Napoli miss Buongiorno, Meret, Vergara and Alisson Santos; Over 2.5 near 1.79.",
+   "basis": "Update 03:07: line-ups confirmed. Napoli start De Bruyne, McTominay, Højlund, Lang and Giovane (Politano on the bench), so their attack is close to full strength, though Buongiorno and Meret are still out. Milan, chasing a sixth straight league win, start Modric, Pulisic, Hutchinson and Gonçalo Ramos with Rabiot only on the bench; Over 2.5 near 1.79.",
    "presets": {
     "h": {
      "form": -1,
-     "att": 1,
      "def": 2,
      "fat": 1
     },
@@ -111,14 +29,14 @@
   },
   {
    "time": "Mon 3:45 AM",
-   "sort": 158,
+   "sort": 38,
    "league": "Ligue 1",
    "home": "Lyon",
    "away": "Marseille",
    "xg_home": 1.6,
    "xg_away": 1.45,
    "book_over25": null,
-   "basis": "Update 01:07: Lyon have Sulc and Ouedraogo (knees), Morton (groin) and Mata (muscle) as injury worries, while Marseille are unbeaten in four with Cornelius a doubt and Emerson recovering. Rivalry game; Lyon drew 2–2 with Union SG on Thursday and have scored nine in their last four home league games, and Marseille have scored in nine straight league games.",
+   "basis": "Update 03:07: line-ups confirmed. Lyon go with Nuamah and Nakamura up front and Tolisso behind; Marseille start Gouiri as the lone striker with Harit, Paixão and Mmadi behind him. Second (OM) meets fourth (OL) in the Olympico; Lyon drew 2–2 in Europe on Thursday and Marseille have scored in nine straight league games.",
    "presets": {
     "h": {
      "att": 1,
@@ -134,31 +52,30 @@
   },
   {
    "time": "Mon 4:00 AM",
-   "sort": 173,
+   "sort": 53,
    "league": "LaLiga",
    "home": "Real Madrid",
    "away": "Osasuna",
    "xg_home": 2.4,
    "xg_away": 0.85,
    "book_over25": null,
-   "basis": "Update 17:07: Rodrygo and Raúl Asencio are out and Valverde is a doubt; Osasuna miss Bretones, Yeboah, Moi Gómez and backup keeper Aitor Fernández. Real won 4–0 at Real Sociedad and are heavy home favourites, with Mbappé on 14 league goals, but Osasuna (Budimir 10 goals) beat them 2–1 in February.",
+   "basis": "Update 03:07: line-ups confirmed. Vinícius returns and starts with Mbappé (14 league goals), Bellingham and Güler; Valverde is fit and starts at right-back, Tchouaméni is suspended and Rodrygo and Asencio are out. Osasuna (Budimir 10 goals) are missing Moi Gómez and others and have beaten Madrid twice in their last five meetings.",
    "presets": {
     "h": {
-     "form": 1,
-     "att": 1
+     "form": 1
     }
    }
   },
   {
    "time": "Mon 4:30 AM",
-   "sort": 203,
+   "sort": 83,
    "league": "Primeira Liga",
    "home": "FC Porto",
    "away": "Estrela Amadora",
    "xg_home": 2.2,
    "xg_away": 0.65,
    "book_over25": null,
-   "basis": "Update 01:07: league leaders Porto come off a 2–1 Champions League win at Liverpool and a 2–2 draw with Santa Clara, their first dropped league points, so some rotation is possible; Gabriel Mec and Prpic are available again. Porto have won every home league game so far.",
+   "basis": "League leaders Porto come off a midweek European win and a 2–2 draw with Santa Clara, their first dropped league points, so some rotation is possible; Gabriel Mec and Prpic are available again. Porto have won every home league game so far; line-ups due around 03:30 MYT.",
    "presets": {
     "h": {
      "form": 1,
