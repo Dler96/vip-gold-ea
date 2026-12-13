@@ -1,52 +1,12 @@
 {
- "updated": "2026-12-13T23:07:00+08:00",
- "window": "Sun 11:45 PM – Mon 4:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-14T00:07:00+08:00",
+ "window": "Mon 12:15 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
   {
-   "time": "Sun 11:45 PM",
-   "sort": 38,
-   "league": "Eredivisie",
-   "home": "AZ Alkmaar",
-   "away": "NEC Nijmegen",
-   "xg_home": 1.7,
-   "xg_away": 1.4,
-   "book_over25": null,
-   "basis": "Update 21:07: AZ (5th) are three league games without a win, while NEC (12th) arrive off a 3–0 win at Sparta and beat AZ twice in the league last season, though AZ won April's cup final 5–1. No confirmed absences found.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "a": {
-     "form": 1
-    }
-   }
-  },
-  {
-   "time": "Mon 12:00 AM",
-   "sort": 53,
-   "league": "Süper Lig",
-   "home": "Fenerbahçe",
-   "away": "Trabzonspor",
-   "xg_home": 1.6,
-   "xg_away": 1.3,
-   "book_over25": null,
-   "basis": "Update 15:07: both sides played in Europe midweek (Fenerbahçe at LASK on Wednesday, Trabzonspor in the Conference League on Thursday), so some rotation is possible. Title-race clash: Trabzonspor have won every league game under Thomas Reis, Fenerbahçe drew 2–2 at Başakşehir last time. Buğra Taşkınsoy referees.",
-   "presets": {
-    "h": {
-     "fat": 1
-    },
-    "a": {
-     "form": 1,
-     "fat": 1
-    },
-    "stakes": 2
-   }
-  },
-  {
    "time": "Mon 12:15 AM",
-   "sort": 68,
+   "sort": 8,
    "league": "Ligue 1",
    "home": "Rennes",
    "away": "Monaco",
@@ -65,7 +25,7 @@
   },
   {
    "time": "Mon 12:30 AM",
-   "sort": 83,
+   "sort": 23,
    "league": "Bundesliga",
    "home": "Hoffenheim",
    "away": "Bayern Munich",
@@ -85,24 +45,27 @@
   },
   {
    "time": "Mon 12:30 AM",
-   "sort": 83,
+   "sort": 23,
    "league": "Premier League",
    "home": "Coventry City",
    "away": "Aston Villa",
    "xg_home": 1.3,
    "xg_away": 1.6,
    "book_over25": null,
-   "basis": "Update 23:07: Coventry are without strikers Awoniyi and Haji Wright, plus Eccles, Woolfenden and Amenda, with Yirenkyi a doubt. Villa miss Onana (knee) and Mings is a doubt; Coventry have scored 16 and conceded 27 in 14, Villa 21 and 23 with many draws.",
+   "basis": "Update 00:07: Villa drew 1–1 with PSG in the Champions League on Wednesday, so some fatigue is possible. Coventry are without strikers Awoniyi and Haji Wright, plus Eccles, Woolfenden and Amenda, with Yirenkyi a doubt. Villa miss Onana (knee) and Mings is a doubt; Coventry have scored 16 and conceded 27 in 14, Villa 21 and 23 with many draws.",
    "presets": {
     "h": {
      "att": 2,
      "def": 1
+    },
+    "a": {
+     "fat": 1
     }
    }
   },
   {
    "time": "Mon 2:15 AM",
-   "sort": 188,
+   "sort": 128,
    "league": "Belgian Pro League",
    "home": "Gent",
    "away": "Sint-Truiden",
@@ -122,7 +85,7 @@
   },
   {
    "time": "Mon 2:30 AM",
-   "sort": 203,
+   "sort": 143,
    "league": "Bundesliga",
    "home": "Werder Bremen",
    "away": "Bayer Leverkusen",
@@ -143,14 +106,14 @@
   },
   {
    "time": "Mon 3:00 AM",
-   "sort": 233,
+   "sort": 173,
    "league": "Premier League",
    "home": "Crystal Palace",
    "away": "Manchester United",
    "xg_home": 1.35,
    "xg_away": 1.5,
    "book_over25": null,
-   "basis": "Update 22:07: Tielemans is back for United and Rashford could return to the squad; Simon Hooper referees. Palace still miss Riad, Sarr and Guessand, with Mitchell and Tomiyasu doubtful. Both sit in the bottom six and both concede heavily.",
+   "basis": "Update 00:07: Palace have conceded at least twice in 12 of their 14 league games, including each of the last eight. Tielemans is back for United and Rashford could return to the squad; Simon Hooper referees. Palace still miss Riad, Sarr and Guessand, with Mitchell and Tomiyasu doubtful. Both sit in the bottom six and both concede heavily.",
    "presets": {
     "h": {
      "form": -1,
@@ -165,7 +128,7 @@
   },
   {
    "time": "Mon 3:00 AM",
-   "sort": 233,
+   "sort": 173,
    "league": "Eredivisie",
    "home": "Ajax",
    "away": "Cambuur",
@@ -183,7 +146,7 @@
   },
   {
    "time": "Mon 3:45 AM",
-   "sort": 278,
+   "sort": 218,
    "league": "Serie A",
    "home": "Napoli",
    "away": "AC Milan",
@@ -207,7 +170,7 @@
   },
   {
    "time": "Mon 3:45 AM",
-   "sort": 278,
+   "sort": 218,
    "league": "Ligue 1",
    "home": "Lyon",
    "away": "Marseille",
@@ -224,7 +187,7 @@
   },
   {
    "time": "Mon 4:00 AM",
-   "sort": 293,
+   "sort": 233,
    "league": "LaLiga",
    "home": "Real Madrid",
    "away": "Osasuna",
@@ -241,7 +204,7 @@
   },
   {
    "time": "Mon 4:30 AM",
-   "sort": 323,
+   "sort": 263,
    "league": "Primeira Liga",
    "home": "FC Porto",
    "away": "Estrela Amadora",
