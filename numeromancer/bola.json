@@ -1,107 +1,9 @@
 {
- "updated": "2026-12-15T02:10:00+08:00",
- "window": "Tue 3:30 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-15T04:15:00+08:00",
+ "window": "Tue 4:15 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Tue 3:30 AM",
-   "sort": 29954610,
-   "league": "LaLiga 2",
-   "home": "Eldense",
-   "away": "FC Andorra",
-   "xg_home": 1.2,
-   "xg_away": 1.05,
-   "book_over25": 2,
-   "basis": "A mid-table Segunda game between two sides that mostly see unders. Andorra are on a decent run but played a home game against Mallorca on 9 Dec, so some rotation is possible.",
-   "presets": {
-    "a": {
-     "form": 1,
-     "fat": 1
-    }
-   }
-  },
-  {
-   "time": "Tue 3:45 AM",
-   "sort": 29954625,
-   "league": "Serie A",
-   "home": "Juventus",
-   "away": "Monza",
-   "xg_home": 2.0,
-   "xg_away": 0.9,
-   "book_over25": 1.69,
-   "basis": "Monza have conceded the most away goals in Serie A and taken one point on the road; top scorer Gustavo Varela (12 goals) is a doubt and Ngonge is out. Update 02:10: defenders Birindelli (ankle) and Lucchesi (knee) are also likely to miss out, forcing a reshuffled Monza back line, so Juve's xG was nudged up. Juve are still without Yildiz, the suspended Kolo Muani, Cabal, Locatelli and Thuram.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "att": 2,
-     "def": 1
-    },
-    "a": {
-     "att": 2,
-     "def": 2
-    }
-   }
-  },
-  {
-   "time": "Tue 3:45 AM",
-   "sort": 29954625,
-   "league": "Ligue 2",
-   "home": "Sochaux",
-   "away": "Montpellier",
-   "xg_home": 0.75,
-   "xg_away": 1.2,
-   "book_over25": 2,
-   "basis": "Sochaux are 15th with one win in five and score under a goal a game; Montpellier are fourth with one of the league's tightest defences, and their last two games went under 2.5. A cold, dry night in Montbéliard; bookmaker Over 2.5 about 2.00.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "a": {
-     "form": 1
-    }
-   }
-  },
-  {
-   "time": "Tue 4:00 AM",
-   "sort": 29954640,
-   "league": "Premier League",
-   "home": "Hull City",
-   "away": "Tottenham",
-   "xg_home": 1.25,
-   "xg_away": 1.25,
-   "book_over25": 1.91,
-   "basis": "Ninth hosts tenth in a low-scoring matchup (Hull 19-14, Spurs 16-13 after 14). Update 23:07: Spurs have the league's best away defence, five conceded in seven trips, and the market makes them favourites, so both sides were trimmed slightly. Hull lose suspended top scorer McBurnie plus Iroegbunam, Matazo, Stroud, Morita and Targett, but are unbeaten at home and won three of their last four; Spurs miss Simons, Odobert, Savio and Mudryk but have Tel fit. No new news at 02:10.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "att": 1
-    },
-    "a": {
-     "att": 2
-    }
-   }
-  },
-  {
-   "time": "Tue 4:00 AM",
-   "sort": 29954640,
-   "league": "LaLiga",
-   "home": "Espanyol",
-   "away": "Celta Vigo",
-   "xg_home": 1.2,
-   "xg_away": 1.0,
-   "book_over25": 2.1,
-   "basis": "Update 01:07: Espanyol lose defender Omar El Hilali to suspension after his red card at Alavés, and forward Roberto Fernández (knee) and Roger Hinojo are doubts. Two of LaLiga's tighter teams (Espanyol 16 conceded, Celta 18, and Celta have scored only 13), so expect a cagey game unless an early goal opens it up.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 1
-    },
-    "a": {
-     "form": -1
-    }
-   }
-  },
   {
    "time": "Tue 4:15 AM",
    "sort": 29954655,
@@ -127,11 +29,15 @@
    "league": "A-League",
    "home": "Adelaide United FC",
    "away": "Brisbane Roar FC",
-   "xg_home": 0.87,
-   "xg_away": 1.76,
+   "xg_home": 1.45,
+   "xg_away": 1.15,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Adelaide United FC 1.00 scored and 2.50 conceded a game over 6; Brisbane Roar FC 1.20 scored and 0.60 conceded a game over 5. League average 1.35 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 04:15: bookmakers make Adelaide clear favourites (about 1.82 home, 3.50 away), so the model's away-leaning base was flipped. Adelaide are winless in five after losing 2-1 at Melbourne Victory on Saturday; Brisbane drew 0-0 at Western Sydney the same day and recent meetings have mostly been tight (0-1, 1-1, 1-1). No fresh injury news found.",
+   "presets": {
+    "h": {
+     "form": -1
+    }
+   }
   },
   {
    "time": "Wed 2:00 AM",
@@ -289,9 +195,9 @@
    "home": "Real Zaragoza",
    "away": "Barcelona",
    "xg_home": 0.7,
-   "xg_away": 3.0,
+   "xg_away": 3.2,
    "book_over25": null,
-   "basis": "Barcelona have won five straight, including 2-1 over Manchester City, but will rotate for this round-of-32 trip. Third-tier Zaragoza are in form at home (5-0 over Burgos last round), so the model's 4.7 Barça base was cut to a cup-rotation level.",
+   "basis": "Barcelona have won five straight, including 2-1 over Manchester City. Update 04:15: Flick is reported to be taking the tie seriously and travelling with a near-full squad rather than resting players, so Barça's xG was nudged up from the cup-rotation level. Third-tier Zaragoza are in form at home (5-0 over Burgos last round).",
    "presets": {
     "h": {
      "form": 1
