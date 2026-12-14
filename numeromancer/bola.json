@@ -1,30 +1,9 @@
 {
- "updated": "2026-12-15T01:07:00+08:00",
- "window": "Tue 1:30 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-15T02:10:00+08:00",
+ "window": "Tue 3:30 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Tue 1:30 AM",
-   "sort": 29954490,
-   "league": "Serie A",
-   "home": "Atalanta",
-   "away": "Genoa",
-   "xg_home": 1.75,
-   "xg_away": 0.95,
-   "book_over25": 1.65,
-   "basis": "Update 01:07: Atalanta are again without first-choice keeper Carnesecchi plus Hien and Raspadori, so Sportiello starts in goal; Genoa lose striker Colombo (ACL) and defender Østigård, with Baldanzi a doubt. Atalanta have been open at both ends this season, while the last two league meetings produced just one goal.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 2
-    },
-    "a": {
-     "att": 1,
-     "def": 1
-    }
-   }
-  },
   {
    "time": "Tue 3:30 AM",
    "sort": 29954610,
@@ -48,10 +27,10 @@
    "league": "Serie A",
    "home": "Juventus",
    "away": "Monza",
-   "xg_home": 1.95,
+   "xg_home": 2.0,
    "xg_away": 0.9,
    "book_over25": 1.69,
-   "basis": "Monza have conceded the most away goals in Serie A and taken one point on the road; Juve beat Udinese 4-0 last time. Update 23:07: Monza top scorer Gustavo Varela (12 league goals) is a doubt on top of Ngonge's absence, so Monza's xG was cut. Juve are without Yildiz, the suspended Kolo Muani, Cabal, Locatelli and Thuram.",
+   "basis": "Monza have conceded the most away goals in Serie A and taken one point on the road; top scorer Gustavo Varela (12 goals) is a doubt and Ngonge is out. Update 02:10: defenders Birindelli (ankle) and Lucchesi (knee) are also likely to miss out, forcing a reshuffled Monza back line, so Juve's xG was nudged up. Juve are still without Yildiz, the suspended Kolo Muani, Cabal, Locatelli and Thuram.",
    "presets": {
     "h": {
      "form": 1,
@@ -59,7 +38,8 @@
      "def": 1
     },
     "a": {
-     "att": 2
+     "att": 2,
+     "def": 2
     }
    }
   },
@@ -91,7 +71,7 @@
    "xg_home": 1.25,
    "xg_away": 1.25,
    "book_over25": 1.91,
-   "basis": "Ninth hosts tenth in a low-scoring matchup (Hull 19-14, Spurs 16-13 after 14). Update 23:07: Spurs have the league's best away defence, five conceded in seven trips, and the market makes them favourites, so both sides were trimmed slightly. Hull lose suspended top scorer McBurnie and several midfielders; Spurs miss Simons, Odobert, Savio and Mudryk but have Tel fit.",
+   "basis": "Ninth hosts tenth in a low-scoring matchup (Hull 19-14, Spurs 16-13 after 14). Update 23:07: Spurs have the league's best away defence, five conceded in seven trips, and the market makes them favourites, so both sides were trimmed slightly. Hull lose suspended top scorer McBurnie plus Iroegbunam, Matazo, Stroud, Morita and Targett, but are unbeaten at home and won three of their last four; Spurs miss Simons, Odobert, Savio and Mudryk but have Tel fit. No new news at 02:10.",
    "presets": {
     "h": {
      "form": 1,
@@ -131,10 +111,12 @@
    "xg_home": 2.15,
    "xg_away": 0.95,
    "book_over25": 1.54,
-   "basis": "Benfica average almost three goals a game and have won all five recent home games; Braga arrive after three straight defeats before two wins. Bookmakers price the main total at 3.25, no absentees are reported, and a clear 12°C night is forecast in Lisbon.",
+   "basis": "Benfica are chasing a seventh straight league win and thrashed OFI Crete 6-1 in the Europa League on Thursday; Braga arrive after three straight defeats before two wins. Update 02:10: Benfica defender Tomás Araújo is suspended (fifth yellow), and the Thursday game adds some fatigue. Bookmakers price the main total at 3.25, with a clear 12°C night in Lisbon.",
    "presets": {
     "h": {
-     "form": 1
+     "form": 1,
+     "def": 1,
+     "fat": 1
     },
     "ha": 2
    }
@@ -322,14 +304,15 @@
    "league": "Coppa Italia",
    "home": "Bologna",
    "away": "Palermo",
-   "xg_home": 1.5,
-   "xg_away": 0.95,
+   "xg_home": 1.45,
+   "xg_away": 1.05,
    "book_over25": null,
-   "basis": "Round of 16. Bologna have won four of their last five at home but are without forwards Orsolini and Piccoli. Serie B side Palermo score freely in their league, though both coaches are likely to rotate.",
+   "basis": "Round of 16. Bologna have won four of their last five at home but are without forwards Orsolini and Piccoli, and defenders De Silvestri and Holm are also reported out. Serie B side Palermo score freely in their league and data models give them close to a 30% win chance, so their xG was raised; both coaches may rotate.",
    "presets": {
     "h": {
      "form": 1,
-     "att": 2
+     "att": 2,
+     "def": 2
     }
    }
   },
