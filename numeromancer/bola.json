@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:10:00+08:00",
+ "updated": "2026-12-14T22:08:00+08:00",
  "window": "Tue 1:00 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -101,7 +101,7 @@
    "xg_home": 1.35,
    "xg_away": 1.3,
    "book_over25": 1.91,
-   "basis": "Ninth hosts tenth, and both sides have low-scoring seasons (Hull 19-14, Spurs 16-13 after 14). Update 16:07: De Zerbi says Tel is fit, so Spurs are now without Simons, Odobert, Savio and Mudryk; Hull's Gelhardt is a late doubt. Hull still lose suspended top scorer McBurnie and several midfielders. The market sits close to 50/50 on the over.",
+   "basis": "Ninth hosts tenth, and both sides have low-scoring seasons (Hull 19-14, Spurs 16-13 after 14). Update 16:07: De Zerbi says Tel is fit, so Spurs are now without Simons, Odobert, Savio and Mudryk; Hull's Gelhardt was due back in full training at the weekend and could return. Hull still lose suspended top scorer McBurnie and several midfielders. The market sits close to 50/50 on the over.",
    "presets": {
     "h": {
      "form": 1,
