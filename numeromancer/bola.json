@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:07:00+08:00",
+ "updated": "2026-12-15T00:07:00+08:00",
  "window": "Tue 1:00 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -119,7 +119,7 @@
    "home": "Espanyol",
    "away": "Celta Vigo",
    "xg_home": 1.2,
-   "xg_away": 1,
+   "xg_away": 1.0,
    "book_over25": 2.1,
    "basis": "Two of LaLiga's tighter teams: Espanyol sat on 16 scored and 16 conceded after 15, Celta near the drop zone with only 13 scored. Expect a cagey game unless an early goal opens it up.",
    "presets": {
@@ -198,11 +198,18 @@
    "league": "League One",
    "home": "Barnsley",
    "away": "Milton Keynes Dons",
-   "xg_home": 1.08,
-   "xg_away": 2.09,
+   "xg_home": 1.0,
+   "xg_away": 1.95,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Barnsley 0.89 scored and 1.83 conceded a game over 18; Milton Keynes Dons 1.89 scored and 1.39 conceded a game over 18. League average 1.39 goals per team per game.",
-   "presets": {}
+   "basis": "Update 00:07: Barnsley arrive on a five-game winless run (LLLLD) with no player above four league goals, while MK Dons are unbeaten in five (WWDDD) and lean on Aaron Collins, 14 goals. Recent meetings have been high-scoring (4-4 and 3-1), but MK Dons' three straight draws keep the total from rising; no fresh injury news found.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "form": 1
+    }
+   }
   },
   {
    "time": "Wed 3:45 AM",
@@ -299,7 +306,7 @@
    "home": "Real Zaragoza",
    "away": "Barcelona",
    "xg_home": 0.7,
-   "xg_away": 3,
+   "xg_away": 3.0,
    "book_over25": null,
    "basis": "Barcelona have won five straight, including 2-1 over Manchester City, but will rotate for this round-of-32 trip. Third-tier Zaragoza are in form at home (5-0 over Burgos last round), so the model's 4.7 Barça base was cut to a cup-rotation level.",
    "presets": {
