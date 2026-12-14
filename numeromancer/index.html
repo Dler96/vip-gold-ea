@@ -1728,13 +1728,28 @@ async function getEntries(){let entries=[];
  try{const ov=JSON.parse(localStorage.getItem('nm-bola-hist')||'[]');if(Array.isArray(ov))entries=merge(entries,ov)}catch(e){}
  return entries}
 const ready=()=>new Promise(r=>{(function c(){window.BOLA&&window.BOLA.ready?r():setTimeout(c,60)})()});
-async function build(){await ready();const es=await getEntries();
+const LGC={'Premier League':'eng.1','Championship':'eng.2','League One':'eng.3','League Two':'eng.4','Bundesliga':'ger.1','2. Bundesliga':'ger.2','LaLiga':'esp.1','LaLiga 2':'esp.2','Serie A':'ita.1','Serie B':'ita.2','Ligue 1':'fra.1','Ligue 2':'fra.2','Eredivisie':'ned.1','Primeira Liga':'por.1','Süper Lig':'tur.1','Scottish Prem':'sco.1','Belgian Pro League':'bel.1','Champions League':'uefa.champions','Europa League':'uefa.europa','Conference League':'uefa.europa.conf','EFL Cup':'eng.league_cup','FA Cup':'eng.fa','Copa del Rey':'esp.copa_del_rey','Coppa Italia':'ita.coppa_italia','DFB-Pokal':'ger.dfb_pokal','Coupe de France':'fra.coupe_de_france'};
+const nrm=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\b(fc|cf|ac|afc|sc|sv|as|ssc|rc|cd|ud|1\.)\b/g,' ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const same=(a,b)=>{a=nrm(a);b=nrm(b);if(!a||!b)return false;if(a===b||a.includes(b)||b.includes(a))return true;const w=x=>x.split(' ').filter(t=>t.length>3);return w(a).some(t=>w(b).includes(t))};
+const sameT=(t,n)=>[t.displayName,t.shortDisplayName,t.name,t.location].some(x=>x&&same(x,n));
+const kickOf=e=>{if(e.kickoff)return Date.parse(e.kickoff);const d=Date.parse((e.date||'')+'T12:00:00Z');return isNaN(d)?NaN:d+(+e.sort||0)*6e4};
+async function fillResults(es){
+ const now=Date.now(),need=es.filter(e=>!(e.result&&e.result.h!=null)&&LGC[e.league]&&kickOf(e)+105*6e4<now);if(!need.length)return 0;
+ const jobs=new Map();need.forEach(e=>{const k=kickOf(e);[k,k-864e5].forEach(t=>{const d=new Date(t).toISOString().slice(0,10).replace(/-/g,'');jobs.set(LGC[e.league]+'|'+d,1)})});
+ const evs=[];await Promise.all([...jobs.keys()].map(async j=>{const[c,d]=j.split('|');try{const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${c}/scoreboard?dates=${d}`,{cache:'no-store'});if(!r.ok)return;const x=await r.json();(x.events||[]).forEach(ev=>evs.push(ev))}catch(_){}}));
+ let got=0;const store=[];
+ need.forEach(e=>{const k=kickOf(e);const ev=evs.find(ev=>{const c=ev.competitions&&ev.competitions[0];if(!c||!(ev.status&&ev.status.type&&ev.status.type.completed))return false;if(Math.abs(Date.parse(ev.date)-k)>36e5*30)return false;const h=c.competitors.find(x=>x.homeAway==='home'),a=c.competitors.find(x=>x.homeAway==='away');return h&&a&&sameT(h.team,e.home)&&sameT(a.team,e.away)});
+  if(ev){const c=ev.competitions[0],h=c.competitors.find(x=>x.homeAway==='home'),a=c.competitors.find(x=>x.homeAway==='away');e.result={h:+h.score,a:+a.score};store.push({date:e.date,home:e.home,away:e.away,result:e.result});got++}});
+ if(store.length){try{const ov=JSON.parse(localStorage.getItem('nm-bola-hist')||'[]');localStorage.setItem('nm-bola-hist',JSON.stringify(merge(Array.isArray(ov)?ov:[],store)))}catch(_){}}
+ return got}
+async function build(){await ready();const es=await getEntries();score(es);render();
+ if(await fillResults(es)){score(es);render()}}
+function score(es){
  rows=es.map(e=>{let p=0;try{p=window.BOLA.simP(e.xg_home,e.xg_away,e.presets||{},{sims:30000,seed:2026})}catch(_){}
   const res=(e.result&&e.result.h!=null)?{h:+e.result.h,a:+e.result.a,tot:(+e.result.h)+(+e.result.a)}:null;
   const over=res?res.tot>=3:null,pickOver=p>=.5,correct=res?(pickOver===over):null;
   return Object.assign({},e,{p,res,over,pickOver,correct})});
- rows.sort((x,y)=>String(y.date||'').localeCompare(String(x.date||''))||(y.sort||0)-(x.sort||0));
- render()}
+ rows.sort((x,y)=>String(y.date||'').localeCompare(String(x.date||''))||(y.sort||0)-(x.sort||0))}
 function render(){
  const done=rows.filter(r=>r.res),n=done.length,corr=done.filter(r=>r.correct).length;
  const gold=done.filter(r=>r.p>=.65),goldHit=gold.filter(r=>r.over).length;

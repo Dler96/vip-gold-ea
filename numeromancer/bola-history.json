@@ -1,0 +1,411 @@
+{
+ "updated": "2026-12-14T16:31:24.401Z",
+ "note": "Archive of Bola predictions, scored against real full-time results. Each entry keeps the model inputs; the page recomputes the predicted Over 2.5 chance with the same simulator. When a match finishes, add its result as \"result\":{\"h\":HOME_GOALS,\"a\":AWAY_GOALS}.",
+ "entries": [
+  {
+   "date": "2026-12-13",
+   "time": "Sun 9:30 PM",
+   "sort": 23,
+   "league": "Eredivisie",
+   "home": "FC Groningen",
+   "away": "Feyenoord",
+   "source": "Claude",
+   "xg_home": 1.35,
+   "xg_away": 1.5,
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "form": -2
+    }
+   },
+   "result": {
+    "h": 6,
+    "a": 5
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Sun 10:00 PM",
+   "sort": 53,
+   "league": "Premier League",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "source": "Claude",
+   "xg_home": 1.85,
+   "xg_away": 0.85,
+   "presets": {
+    "h": {
+     "form": -1,
+     "att": 1,
+     "fat": 1
+    },
+    "a": {
+     "form": -1,
+     "fat": 1
+    }
+   },
+   "result": {
+    "h": 4,
+    "a": 1
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Sun 10:00 PM",
+   "sort": 53,
+   "league": "Serie A",
+   "home": "Inter",
+   "away": "Torino",
+   "source": "Claude",
+   "xg_home": 2,
+   "xg_away": 0.9,
+   "presets": {
+    "h": {
+     "form": 1,
+     "att": 1,
+     "def": 2,
+     "fat": 1
+    },
+    "a": {
+     "form": -1,
+     "def": 1
+    }
+   },
+   "result": {
+    "h": 3,
+    "a": 3
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Sun 10:00 PM",
+   "sort": 53,
+   "league": "Ligue 1",
+   "home": "Lorient",
+   "away": "Lille",
+   "source": "Claude",
+   "xg_home": 1.1,
+   "xg_away": 1.35,
+   "presets": {
+    "a": {
+     "form": -1,
+     "att": 1,
+     "fat": 1
+    }
+   },
+   "result": {
+    "h": 2,
+    "a": 0
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Sun 10:30 PM",
+   "sort": 83,
+   "league": "Bundesliga",
+   "home": "Mainz 05",
+   "away": "SC Freiburg",
+   "source": "Claude",
+   "xg_home": 1.3,
+   "xg_away": 1.45,
+   "presets": {
+    "h": {
+     "form": -1
+    }
+   },
+   "result": {
+    "h": 1,
+    "a": 4
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Sun 11:00 PM",
+   "sort": 113,
+   "league": "Belgian Pro League",
+   "home": "Club Brugge",
+   "away": "Westerlo",
+   "source": "Claude",
+   "xg_home": 2.1,
+   "xg_away": 1,
+   "presets": {
+    "h": {
+     "fat": 1
+    }
+   },
+   "result": {
+    "h": 2,
+    "a": 1
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Sun 11:45 PM",
+   "sort": 158,
+   "league": "Eredivisie",
+   "home": "AZ Alkmaar",
+   "away": "NEC Nijmegen",
+   "source": "Claude",
+   "xg_home": 1.7,
+   "xg_away": 1.4,
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "form": 1
+    }
+   },
+   "result": {
+    "h": 0,
+    "a": 1
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 12:00 AM",
+   "sort": 173,
+   "league": "Süper Lig",
+   "home": "Fenerbahçe",
+   "away": "Trabzonspor",
+   "source": "Claude",
+   "xg_home": 1.6,
+   "xg_away": 1.3,
+   "presets": {
+    "h": {
+     "fat": 1
+    },
+    "a": {
+     "form": 1,
+     "fat": 1
+    },
+    "stakes": 2
+   },
+   "result": {
+    "h": 3,
+    "a": 1
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 12:15 AM",
+   "sort": 188,
+   "league": "Ligue 1",
+   "home": "Rennes",
+   "away": "Monaco",
+   "source": "Claude",
+   "xg_home": 1.5,
+   "xg_away": 1.5,
+   "presets": {},
+   "result": {
+    "h": 4,
+    "a": 2
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 12:30 AM",
+   "sort": 203,
+   "league": "Bundesliga",
+   "home": "Hoffenheim",
+   "away": "Bayern Munich",
+   "source": "Claude",
+   "xg_home": 1.4,
+   "xg_away": 2.5,
+   "presets": {
+    "a": {
+     "att": 1,
+     "def": 2
+    }
+   },
+   "result": {
+    "h": 3,
+    "a": 1
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 12:30 AM",
+   "sort": 203,
+   "league": "Premier League",
+   "home": "Coventry City",
+   "away": "Aston Villa",
+   "source": "Claude",
+   "xg_home": 1.3,
+   "xg_away": 1.6,
+   "presets": {},
+   "result": {
+    "h": 0,
+    "a": 6
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 2:15 AM",
+   "sort": 308,
+   "league": "Belgian Pro League",
+   "home": "Gent",
+   "away": "Sint-Truiden",
+   "source": "Claude",
+   "xg_home": 1.75,
+   "xg_away": 1.2,
+   "presets": {},
+   "result": {
+    "h": 2,
+    "a": 2
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 2:30 AM",
+   "sort": 323,
+   "league": "Bundesliga",
+   "home": "Werder Bremen",
+   "away": "Bayer Leverkusen",
+   "source": "Claude",
+   "xg_home": 1.35,
+   "xg_away": 1.75,
+   "presets": {
+    "a": {
+     "fat": 1
+    }
+   },
+   "result": {
+    "h": 0,
+    "a": 3
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 3:00 AM",
+   "sort": 353,
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "source": "Claude",
+   "xg_home": 1.35,
+   "xg_away": 1.5,
+   "presets": {
+    "h": {
+     "form": -1,
+     "att": 1,
+     "def": 1,
+     "mot": 1
+    },
+    "a": {
+     "mot": 1
+    }
+   },
+   "result": {
+    "h": 2,
+    "a": 1
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 3:00 AM",
+   "sort": 353,
+   "league": "Eredivisie",
+   "home": "Ajax",
+   "away": "Cambuur",
+   "source": "Claude",
+   "xg_home": 2.5,
+   "xg_away": 0.9,
+   "presets": {
+    "h": {
+     "mot": 1
+    }
+   },
+   "result": {
+    "h": 2,
+    "a": 1
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 3:45 AM",
+   "sort": 398,
+   "league": "Serie A",
+   "home": "Napoli",
+   "away": "AC Milan",
+   "source": "Claude",
+   "xg_home": 1.45,
+   "xg_away": 1.45,
+   "presets": {
+    "h": {
+     "att": 1,
+     "def": 2,
+     "fat": 1
+    },
+    "a": {
+     "att": 1
+    },
+    "stakes": 2
+   },
+   "result": {
+    "h": 1,
+    "a": 1
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 3:45 AM",
+   "sort": 398,
+   "league": "Ligue 1",
+   "home": "Lyon",
+   "away": "Marseille",
+   "source": "Claude",
+   "xg_home": 1.6,
+   "xg_away": 1.45,
+   "presets": {
+    "h": {
+     "fat": 1
+    },
+    "stakes": 1
+   },
+   "result": {
+    "h": 1,
+    "a": 2
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 4:00 AM",
+   "sort": 413,
+   "league": "LaLiga",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "source": "Claude",
+   "xg_home": 2.4,
+   "xg_away": 0.85,
+   "presets": {
+    "h": {
+     "form": 1,
+     "att": 1
+    }
+   },
+   "result": {
+    "h": 5,
+    "a": 0
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "Mon 4:30 AM",
+   "sort": 443,
+   "league": "Primeira Liga",
+   "home": "FC Porto",
+   "away": "Estrela Amadora",
+   "source": "Claude",
+   "xg_home": 2.2,
+   "xg_away": 0.65,
+   "presets": {},
+   "result": {
+    "h": 3,
+    "a": 2
+   }
+  }
+ ]
+}
