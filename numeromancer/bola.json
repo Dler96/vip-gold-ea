@@ -1,41 +1,25 @@
 {
- "updated": "2026-12-15T04:15:00+08:00",
- "window": "Tue 4:15 AM – Mon 4:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-15T12:12:00+08:00",
+ "window": "Tue 4:30 PM – Tue 4:45 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Tue 4:15 AM",
-   "sort": 29954655,
-   "league": "Primeira Liga",
-   "home": "Benfica",
-   "away": "SC Braga",
-   "xg_home": 2.15,
-   "xg_away": 0.95,
-   "book_over25": 1.54,
-   "basis": "Benfica are chasing a seventh straight league win and thrashed OFI Crete 6-1 in the Europa League on Thursday; Braga arrive after three straight defeats before two wins. Update 02:10: Benfica defender Tomás Araújo is suspended (fifth yellow), and the Thursday game adds some fatigue. Bookmakers price the main total at 3.25, with a clear 12°C night in Lisbon.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "def": 1,
-     "fat": 1
-    },
-    "ha": 2
-   }
-  },
   {
    "time": "Tue 4:30 PM",
    "sort": 29955390,
    "league": "A-League",
    "home": "Adelaide United FC",
    "away": "Brisbane Roar FC",
-   "xg_home": 1.45,
-   "xg_away": 1.15,
-   "book_over25": null,
-   "basis": "Researched 04:15: bookmakers make Adelaide clear favourites (about 1.82 home, 3.50 away), so the model's away-leaning base was flipped. Adelaide are winless in five after losing 2-1 at Melbourne Victory on Saturday; Brisbane drew 0-0 at Western Sydney the same day and recent meetings have mostly been tight (0-1, 1-1, 1-1). No fresh injury news found.",
+   "xg_home": 1.65,
+   "xg_away": 1.3,
+   "book_over25": 1.53,
+   "basis": "Update 12:12, recent results corrected: bottom side Adelaide have one point from six games and lost 1-0 at home to Macarthur on Friday, while Brisbane are unbeaten and won 1-0 at Central Coast on Saturday. Adelaide are without Najdovski and White but winger Dylan Pierias returns after a year out; Brisbane miss Dimitri Valkanis. Over 2.5 is priced at 1.53 and Adelaide have conceded 15 in six, so both xG figures were raised.",
    "presets": {
     "h": {
      "form": -1
+    },
+    "a": {
+     "form": 1
     }
    }
   },
@@ -45,16 +29,14 @@
    "league": "Copa del Rey",
    "home": "CE Europa",
    "away": "Málaga",
-   "xg_home": 1.35,
-   "xg_away": 1.3,
-   "book_over25": null,
-   "basis": "Third-tier CE Europa play wide-open games: their last six averaged about four goals, including a 4-4 cup draw with Rayo Vallecano. Málaga are still without a league win and concede 2.5 a game in LaLiga, though cup rotation is likely.",
+   "xg_home": 1.4,
+   "xg_away": 1.6,
+   "book_over25": 1.72,
+   "basis": "Update 12:12: Málaga lost 6-0 to Barcelona on Saturday, two days after parting with coach Juan Francisco Funes, and are winless in 16 league games. They are without Lobete and Ochoa but remain favourites at about 2.15. Third-tier Europa knocked out Rayo Vallecano after a 4-4 draw, and Over 2.5 is about 1.72.",
    "presets": {
-    "h": {
-     "form": 1
-    },
     "a": {
-     "form": -1
+     "form": -2,
+     "att": 1
     }
    }
   },
@@ -64,13 +46,16 @@
    "league": "Copa del Rey",
    "home": "Zamora CF",
    "away": "Real Betis",
-   "xg_home": 0.75,
-   "xg_away": 1.85,
-   "book_over25": null,
-   "basis": "Primera Federación side Zamora are tough at home and knocked out Valladolid 1-0 in the last round; four of their last six ended under 2.5. Betis are clear favourites but should rotate heavily, so the model's 2.3 away base was cut.",
+   "xg_home": 0.8,
+   "xg_away": 2.3,
+   "book_over25": 1.57,
+   "basis": "Update 12:12: the Betis squad is out, with Isco, Abde, Cucho Hernández and Parrott all travelling and Natan back. Antony, Lo Celso, Ceballos, Fornals and Valentín Gómez are injured and more rotation is expected. Over 2.5 is about 1.57, so the Betis xG was raised, but Zamora have kept three clean sheets in a row, which holds our number below the market.",
    "presets": {
     "h": {
      "form": 1
+    },
+    "a": {
+     "att": 2
     }
    }
   },
@@ -80,13 +65,14 @@
    "league": "League One",
    "home": "Barnsley",
    "away": "Milton Keynes Dons",
-   "xg_home": 1.0,
-   "xg_away": 1.95,
+   "xg_home": 1.2,
+   "xg_away": 1.85,
    "book_over25": null,
-   "basis": "Update 00:07: Barnsley arrive on a five-game winless run (LLLLD) with no player above four league goals, while MK Dons are unbeaten in five (WWDDD) and lean on Aaron Collins, 14 goals. Recent meetings have been high-scoring (4-4 and 3-1), but MK Dons' three straight draws keep the total from rising; no fresh injury news found.",
+   "basis": "Update 12:12: MK Dons beat Cambridge 4-1 on Saturday, are unbeaten in eight league games and have Aaron Collins on 15 goals. Bottom side Barnsley drew 0-0 at Peterborough, have one clean sheet in their last 23 games and lose defender Arley Kay to suspension. The goals estimate was raised slightly.",
    "presets": {
     "h": {
-     "form": -1
+     "form": -1,
+     "def": 1
     },
     "a": {
      "form": 1
@@ -99,14 +85,16 @@
    "league": "League One",
    "home": "Doncaster Rovers",
    "away": "Oxford United",
-   "xg_home": 1.2,
-   "xg_away": 1.45,
-   "book_over25": 1.63,
-   "basis": "Oxford score freely (31 goals in all competitions) but drew 1-1 at Peterborough last time; Doncaster won 2-1 at Reading in their last game. Data previews make 1-1 the likeliest score with Oxford slight favourites, so the model's 1.96 away figure was cut; no fresh injury news found.",
+   "xg_home": 1.25,
+   "xg_away": 1.6,
+   "book_over25": 1.62,
+   "basis": "Update 12:12: Oxford beat Blackpool 3-1 on Saturday and have lost only once in the league, while Doncaster drew 1-1 with Bromley. Oxford centre-back Michal Helik is close to returning but unlikely to feature; Will Keane could be back for Doncaster. Both xG figures were raised, with Over 2.5 about 1.62.",
    "presets": {
     "a": {
-     "trav": 1
-    }
+     "form": 1,
+     "def": 1
+    },
+    "trav": 1
    }
   },
   {
@@ -115,11 +103,18 @@
    "league": "League One",
    "home": "Peterborough United",
    "away": "Notts County",
-   "xg_home": 0.95,
-   "xg_away": 1.05,
+   "xg_home": 1.0,
+   "xg_away": 1.15,
    "book_over25": 1.83,
-   "basis": "Second-bottom Peterborough (one win in five) host 19th-placed Notts County, two of League One's lowest-scoring sides. County did score four in an FA Cup win at Guiseley on 7 Dec; no fresh injury news found for either side. Bookmaker Over 2.5 about 1.83.",
-   "presets": {}
+   "basis": "Update 12:12: Peterborough drew 0-0 with Barnsley on Saturday and are winless in five league games. Notts County beat Plymouth 1-0, creating plenty (2.37 xG), but have conceded only 16 in 16 and their last eight league games reportedly all finished under 2.5. No fresh injury news found; the last Over 2.5 price seen was about 1.83.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "form": 1
+    }
+   }
   },
   {
    "time": "Wed 3:45 AM",
@@ -127,17 +122,20 @@
    "league": "League Two",
    "home": "Colchester United",
    "away": "Port Vale",
-   "xg_home": 1.1,
+   "xg_home": 1.15,
    "xg_away": 1.4,
-   "book_over25": 1.95,
-   "basis": "Update 01:07: Colchester have lost four of their last six (including 0-1 to Mansfield in the FA Cup and 1-2 at Grimsby), while Port Vale's last four games averaged about four goals (3-2, 3-0, 2-2, 1-4). Vale also played in the EFL Trophy on 8 Dec and face a long trip; no injury news found. Bookmaker Over 2.5 about 1.95.",
+   "book_over25": 2,
+   "basis": "Update 12:12: Colchester lost 1-0 at Salford on Saturday and miss left-back Ellis Iandolo, with attacking options also short. Port Vale won 3-2 at Shrewsbury and are still without midfielders Croasdale and Craig. Vale face a long trip, and Over 2.5 has drifted to about 2.00.",
    "presets": {
     "h": {
-     "form": -1
+     "form": -1,
+     "att": 1,
+     "def": 1
     },
     "a": {
-     "trav": 1
-    }
+     "form": 1
+    },
+    "trav": 1
    }
   },
   {
@@ -146,12 +144,16 @@
    "league": "EFL Cup",
    "home": "Manchester City",
    "away": "Bradford City",
-   "xg_home": 2.5,
-   "xg_away": 0.55,
-   "book_over25": null,
-   "basis": "Quarter-final at the Etihad: bookmakers price City around 1.08 to win, so the model's league-table base was far too low and has been raised. Bradford's defence is tight (several recent 0-0s); City miss Semenyo and Nunes and will rotate.",
+   "xg_home": 3.7,
+   "xg_away": 0.6,
+   "book_over25": 1.25,
+   "basis": "Update 12:12: Over 2.5 is priced at about 1.25 and City at about 1.11 to win, so the City xG was raised sharply. Maresca will rotate: Foden and Cherki are expected to start and Haaland is likely to be rested after Saturday's 3-3 draw with Chelsea. Bradford are fifth in League One and on a long unbeaten run, but Sarcevic and Lapslie are suspended.",
    "presets": {
     "h": {
+     "att": 1
+    },
+    "a": {
+     "form": 1,
      "att": 1
     }
    }
@@ -162,13 +164,17 @@
    "league": "Copa del Rey",
    "home": "Antequera CF",
    "away": "Villarreal",
-   "xg_home": 0.8,
-   "xg_away": 1.95,
+   "xg_home": 0.85,
+   "xg_away": 2.15,
    "book_over25": null,
-   "basis": "Antequera already knocked out LaLiga side Levante 2-0 in the previous round. Villarreal have won five in a row but are in the Champions League, so a rotated side is expected.",
+   "basis": "Update 12:12: Villarreal have now won six in a row and get striker Oluwaseyi back, but Buchanan and Saliba are out and coach Íñigo Pérez will rotate. Antequera knocked out Levante 2-0 at home in the last round. Prediction markets put Over 2.5 near 62%, so both xG figures were nudged up.",
    "presets": {
     "h": {
      "form": 1
+    },
+    "a": {
+     "form": 1,
+     "att": 1
     }
    }
   },
@@ -178,13 +184,17 @@
    "league": "Copa del Rey",
    "home": "FC Cartagena",
    "away": "Sevilla",
-   "xg_home": 0.8,
-   "xg_away": 1.9,
-   "book_over25": null,
-   "basis": "Cartagena have lost four of their last five at home; Sevilla are unbeaten in five (three wins) but are likely to rotate. Sevilla won both previous cup meetings, 3-0 and 4-0.",
+   "xg_home": 1.0,
+   "xg_away": 2.0,
+   "book_over25": 1.57,
+   "basis": "Update 12:12, home form corrected: Cartagena have won seven in a row, including 4-3 over Elche in the last round. Sevilla confirm heavy rotation and seven absences, among them Isaac Romero, Kike Salas, Marcao, Carmona and Agoumé, with several academy players in the squad. Both sides look more likely to score, and Over 2.5 is about 1.57.",
    "presets": {
     "h": {
-     "form": -1
+     "form": 1
+    },
+    "a": {
+     "att": 1,
+     "def": 2
     }
    }
   },
@@ -194,13 +204,17 @@
    "league": "Copa del Rey",
    "home": "Real Zaragoza",
    "away": "Barcelona",
-   "xg_home": 0.7,
-   "xg_away": 3.2,
-   "book_over25": null,
-   "basis": "Barcelona have won five straight, including 2-1 over Manchester City. Update 04:15: Flick is reported to be taking the tie seriously and travelling with a near-full squad rather than resting players, so Barça's xG was nudged up from the cup-rotation level. Third-tier Zaragoza are in form at home (5-0 over Burgos last round).",
+   "xg_home": 0.85,
+   "xg_away": 3.3,
+   "book_over25": 1.22,
+   "basis": "Update 12:12: Flick confirmed there will be changes, and Pedri and Xavi Espart are not being risked. Barcelona have won ten straight, 6-0 at Málaga on Saturday, and average about 3.7 goals a game. Third-tier leaders Zaragoza are unbeaten in 17 and have scored in each of their last five; Over 2.5 is about 1.22.",
    "presets": {
     "h": {
      "form": 1
+    },
+    "a": {
+     "form": 2,
+     "att": 1
     }
    }
   },
@@ -210,14 +224,17 @@
    "league": "Coppa Italia",
    "home": "Bologna",
    "away": "Palermo",
-   "xg_home": 1.45,
+   "xg_home": 1.5,
    "xg_away": 1.05,
-   "book_over25": null,
-   "basis": "Round of 16. Bologna have won four of their last five at home but are without forwards Orsolini and Piccoli, and defenders De Silvestri and Holm are also reported out. Serie B side Palermo score freely in their league and data models give them close to a 30% win chance, so their xG was raised; both coaches may rotate.",
+   "book_over25": 1.8,
+   "basis": "Update 12:12: Piccoli is now in the expected Bologna line-ups, but Ferguson and Holm are out and Palladino plans heavy rotation after Saturday's 2-1 defeat at Como. Serie B leaders Palermo miss goalkeeper Joronen, Bani, Pierozzi, Strefezza and Estévez and will also rotate. Over 2.5 is about 1.80.",
    "presets": {
     "h": {
+     "def": 1
+    },
+    "a": {
      "form": 1,
-     "att": 2,
+     "att": 1,
      "def": 2
     }
    }
@@ -2728,6 +2745,90 @@
    "xg_away": 0.71,
    "book_over25": 2,
    "basis": "Model estimate from league tables (not yet researched): Santa Clara 1.43 scored and 0.86 conceded a game over 14; Vitória de Guimaraes 1.00 scored and 1.00 conceded a game over 14. League average 1.36 goals per team per game. Bookmaker Over 2.5 about 2.00.",
+   "presets": {}
+  },
+  {
+   "time": "Mon 4:00 PM",
+   "sort": 29964000,
+   "league": "A-League",
+   "home": "Macarthur FC",
+   "away": "Central Coast Mariners",
+   "xg_home": 1.65,
+   "xg_away": 0.85,
+   "book_over25": null,
+   "basis": "Model estimate (not yet researched): Macarthur have won three in a row, most recently 1-0 at Adelaide; Central Coast are winless with 6 scored and 13 conceded over 7. Macarthur's season goal totals were not confirmed, so their figure is approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Tue 1:00 AM",
+   "sort": 29964540,
+   "league": "Süper Lig",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "xg_home": 1.45,
+   "xg_away": 0.67,
+   "book_over25": null,
+   "basis": "Model estimate from league tables (not yet researched): Trabzonspor 2.13 scored and 0.73 conceded a game over 15; Kocaelispor 1.33 scored and 0.93 conceded a game over 15. League average 1.52 goals per team per game.",
+   "presets": {}
+  },
+  {
+   "time": "Tue 2:45 AM",
+   "sort": 29964645,
+   "league": "Primeira Liga",
+   "home": "Rio Ave",
+   "away": "Benfica",
+   "xg_home": 0.65,
+   "xg_away": 3.23,
+   "book_over25": null,
+   "basis": "Model estimate from league tables (not yet researched): Rio Ave 0.93 scored and 1.93 conceded a game over 14; Benfica 2.92 scored and 0.77 conceded a game over 13. League average 1.36 goals per team per game.",
+   "presets": {}
+  },
+  {
+   "time": "Tue 3:30 AM",
+   "sort": 29964690,
+   "league": "LaLiga 2",
+   "home": "Celta Fortuna",
+   "away": "Eldense",
+   "xg_home": 1.47,
+   "xg_away": 1.34,
+   "book_over25": null,
+   "basis": "Model estimate from league tables (not yet researched): Celta Fortuna 1.29 scored and 1.76 conceded a game over 17; Eldense 1.12 scored and 1.41 conceded a game over 17. League average 1.34 goals per team per game.",
+   "presets": {}
+  },
+  {
+   "time": "Tue 4:00 AM",
+   "sort": 29964720,
+   "league": "Premier League",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "xg_home": 1.85,
+   "xg_away": 1.65,
+   "book_over25": null,
+   "basis": "Model estimate from league tables (not yet researched): Chelsea 2.00 scored and 1.80 conceded a game over 15; Aston Villa 1.80 scored and 1.53 conceded a game over 15. Trimmed because both sides are scoring well above their expected goals this season.",
+   "presets": {}
+  },
+  {
+   "time": "Tue 4:00 AM",
+   "sort": 29964720,
+   "league": "LaLiga",
+   "home": "Athletic Club",
+   "away": "Real Betis",
+   "xg_home": 1.69,
+   "xg_away": 1.16,
+   "book_over25": null,
+   "basis": "Model estimate from league tables (not yet researched): Athletic Club 1.67 scored and 1.07 conceded a game over 15; Real Betis 1.75 scored and 1.44 conceded a game over 16. League average 1.53 goals per team per game.",
+   "presets": {}
+  },
+  {
+   "time": "Tue 4:45 AM",
+   "sort": 29964765,
+   "league": "Primeira Liga",
+   "home": "Famalicão",
+   "away": "FC Porto",
+   "xg_home": 0.81,
+   "xg_away": 2.23,
+   "book_over25": null,
+   "basis": "Model estimate from league tables (not yet researched): Famalicão 1.43 scored and 1.50 conceded a game over 14; FC Porto 2.43 scored and 0.64 conceded a game over 14. League average 1.36 goals per team per game.",
    "presets": {}
   }
  ]
