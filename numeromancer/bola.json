@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:09:00+08:00",
+ "updated": "2026-12-15T15:10:00+08:00",
  "window": "Tue 4:30 PM – Tue 4:45 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -48,9 +48,9 @@
    "home": "Zamora CF",
    "away": "Real Betis",
    "xg_home": 0.8,
-   "xg_away": 2.3,
+   "xg_away": 2.25,
    "book_over25": 1.62,
-   "basis": "Update 14:09: Zamora are rested, as Saturday's league game was postponed, and have their whole squad available. Over 2.5 was last seen at about 1.62. Isco, Abde, Cucho Hernández and Parrott are in the Betis squad, while Antony, Lo Celso, Ceballos, Fornals and Valentín Gómez are injured and rotation is expected. Zamora have kept three clean sheets in a row, which holds our number below the market.",
+   "basis": "Update 15:10: several previews now expect Betis to leave Isco, Abde and Cucho Hernández out of the starting side, with Morante, Fidalgo and Riquelme behind Parrott, so their figure was trimmed slightly. Zamora are rested after a postponed league game and have their whole squad available. Over 2.5 was last seen at about 1.62. Zamora have kept three clean sheets in a row, which holds our number below the market.",
    "presets": {
     "h": {
      "form": 1
@@ -89,7 +89,7 @@
    "xg_home": 1.25,
    "xg_away": 1.6,
    "book_over25": 1.62,
-   "basis": "Update 14:09: one preview now lists Will Keane as out for Doncaster, along with Clifton and Okoronkwo, so their scoring chance was trimmed; James Collins should lead the attack. Oxford are second, unbeaten in 15 league games, but miss Helik, Kent, McDonnell, Dembele and Currie. Over 2.5 was last seen at about 1.62.",
+   "basis": "Update 15:10: Doncaster's manager says Will Keane needs about another week, which confirms he is out, and reports no new injuries from Saturday's 1-1 draw with Bromley; James Collins should lead the attack. Oxford are second, unbeaten in 15 league games, but miss Helik, Kent, McDonnell, Dembele and Currie. Over 2.5 was last seen at about 1.62.",
    "presets": {
     "h": {
      "att": 1
@@ -310,11 +310,19 @@
    "league": "EFL Cup",
    "home": "Crystal Palace",
    "away": "Sunderland",
-   "xg_home": 1.54,
-   "xg_away": 1.29,
-   "book_over25": 1.95,
-   "basis": "Cup tie, model estimate (not yet researched): Crystal Palace rated from its league table; Sunderland rated from its league table. Cup sides often rotate. Bookmaker Over 2.5 about 1.95.",
-   "presets": {}
+   "xg_home": 1.65,
+   "xg_away": 1.2,
+   "book_over25": 1.91,
+   "basis": "First research, 15:10: Sunderland are without Xhaka, Ballard, Le Fée and Mundle, and forwards Isidor and Talbi are doubts with hamstring problems, so their figure was cut. Palace beat Manchester United 2-1 on Sunday but have conceded 36 league goals; Riad is out, Sarr is expected to miss out and Mitchell and Mingueza are doubtful. The sides meet again in the league on Sunday, so rotation is possible; Over 2.5 is about 1.91.",
+   "presets": {
+    "h": {
+     "att": 1
+    },
+    "a": {
+     "att": 2,
+     "def": 1
+    }
+   }
   },
   {
    "time": "Thu 4:00 AM",
@@ -322,11 +330,20 @@
    "league": "EFL Cup",
    "home": "Liverpool",
    "away": "AFC Bournemouth",
-   "xg_home": 1.49,
-   "xg_away": 0.96,
-   "book_over25": 1.71,
-   "basis": "Cup tie, model estimate (not yet researched): Liverpool rated from its league table; AFC Bournemouth rated from its league table. Cup sides often rotate. Bookmaker Over 2.5 about 1.71.",
-   "presets": {}
+   "xg_home": 1.7,
+   "xg_away": 1.15,
+   "book_over25": 1.67,
+   "basis": "First research, 15:10: Van Dijk (knee) has missed two games and is being assessed day to day, Endo, Bradley, Leoni and Ekitiké are out, and Isak may be rested with Gakpo up front; Mac Allister is back from suspension. Bournemouth have conceded nine in their last three and miss Tóth, Julián Araujo and Juanlu Sánchez. Both scoring figures were raised from the league-table estimate, though Liverpool drew 0-0 with Leeds on Saturday; Over 2.5 is about 1.67.",
+   "presets": {
+    "h": {
+     "att": 1,
+     "def": 1
+    },
+    "a": {
+     "form": -1,
+     "def": 1
+    }
+   }
   },
   {
    "time": "Thu 4:00 AM",
@@ -334,11 +351,17 @@
    "league": "Copa del Rey",
    "home": "Arosa",
    "away": "Atlético Madrid",
-   "xg_home": 0.71,
-   "xg_away": 2.75,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Arosa treated as a lower-league side; Atlético Madrid rated from its league table. Cup sides often rotate.",
-   "presets": {}
+   "xg_home": 0.8,
+   "xg_away": 3.0,
+   "book_over25": 1.41,
+   "basis": "First research, 15:10: Atlético are without Julián Álvarez, Sørloth, Lookman and Baena, and Simeone plans to give minutes to players used less often, with Musso expected in goal. They have gone four games without a win and conceded 12 in their last five. Arosa, 15th in the fourth tier, knocked out Celta but lost 1-0 at home at the weekend; Over 2.5 is about 1.41.",
+   "presets": {
+    "a": {
+     "form": -1,
+     "att": 2,
+     "def": 1
+    }
+   }
   },
   {
    "time": "Thu 4:00 AM",
@@ -346,11 +369,16 @@
    "league": "Copa del Rey",
    "home": "Mirandés",
    "away": "Deportivo",
-   "xg_home": 0.8,
+   "xg_home": 0.95,
    "xg_away": 1.75,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Mirandés treated as a lower-league side; Deportivo rated from its league table. Cup sides often rotate.",
-   "presets": {}
+   "basis": "First research, 15:10: Deportivo are without Noé Carrillo and Bright Ede and are expected to rotate, with Real Madrid visiting on Sunday; a changed side only won 3-2 at Portugalete in the last round. Mirandés knocked out Leganés 1-0 but lost to Deportivo's reserve team at the weekend, and Uzkudun may be their only absentee. Mirandés were nudged up because of Deportivo's likely changes.",
+   "presets": {
+    "a": {
+     "att": 1,
+     "def": 1
+    }
+   }
   },
   {
    "time": "Thu 4:00 AM",
@@ -358,11 +386,18 @@
    "league": "Copa del Rey",
    "home": "Rayo Majadahonda",
    "away": "Osasuna",
-   "xg_home": 0.94,
-   "xg_away": 1.48,
+   "xg_home": 0.75,
+   "xg_away": 1.7,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Rayo Majadahonda treated as a lower-league side; Osasuna rated from its league table. Cup sides often rotate.",
-   "presets": {}
+   "basis": "First research, 15:10: Rayo Majadahonda are 19th in their third-tier group with ten defeats in 14, and only about 31% of their games have had three or more goals, though they knocked out Mallorca on penalties. Osasuna lost 5-0 at Real Madrid on Sunday and are expected to use many reserves, with Bretones injured. They won their two earlier cup ties 6-0 and 3-0.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "att": 1
+    }
+   }
   },
   {
    "time": "Thu 4:00 AM",
@@ -370,11 +405,16 @@
    "league": "Copa del Rey",
    "home": "Sant Andreu",
    "away": "Valencia",
-   "xg_home": 0.78,
-   "xg_away": 1.41,
+   "xg_home": 0.9,
+   "xg_away": 1.6,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Sant Andreu treated as a lower-league side; Valencia rated from its league table. Cup sides often rotate.",
-   "presets": {}
+   "basis": "First research, 15:10: Valencia are unbeaten in six and drew 2-2 at Atlético on Sunday, but Canós, Diego López and Jesús Vázquez are injured and Dieng is a doubt; Hugo Duro should start because he is suspended for the next league game. Third-tier Sant Andreu beat Eibar 3-0 in the last round but lost 6-0 to Alcorcón on Friday. Both figures were raised and Valencia are about 1.81 to win.",
+   "presets": {
+    "a": {
+     "form": 1,
+     "att": 1
+    }
+   }
   },
   {
    "time": "Thu 4:00 AM",
@@ -382,11 +422,19 @@
    "league": "Coppa Italia",
    "home": "Napoli",
    "away": "Fiorentina",
-   "xg_home": 1.7,
-   "xg_away": 0.85,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Napoli rated from its league table; Fiorentina rated from its league table. Cup sides often rotate.",
-   "presets": {}
+   "xg_home": 1.65,
+   "xg_away": 0.95,
+   "book_over25": 1.62,
+   "basis": "First research, 15:10: Napoli are without De Bruyne, Buongiorno, Meret and Vergara, with Neres and Beukema doubtful, and Allegri is preparing changes after the 1-1 draw with Milan. Fiorentina miss Pongracic and Parisi, have Pedro Gonçalves in doubt and have not scored in their last three away games. Over 2.5 is about 1.62, shorter than our number.",
+   "presets": {
+    "h": {
+     "att": 1,
+     "def": 1
+    },
+    "a": {
+     "def": 1
+    }
+   }
   },
   {
    "time": "Fri 2:00 AM",
