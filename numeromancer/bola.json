@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:10:00+08:00",
+ "updated": "2026-12-15T22:10:00+08:00",
  "window": "Wed 2:00 AM – Tue 4:45 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -13,7 +13,7 @@
    "xg_home": 1.4,
    "xg_away": 1.6,
    "book_over25": 1.72,
-   "basis": "Update 21:10: Málaga's final 22-man squad is out. Full-back Puga and midfielder Dani Lorenzo are now confirmed out, joining Murillo, Dotor, Lobete, Ochoa and Rafita, while Larrubia and first-choice goalkeeper Herrero were also left out, so cup goalkeeper Carlos López should start. Málaga's defence was marked down again and Europa's artificial pitch is now counted, which lifts the goals estimate slightly; the last Over 2.5 price seen was about 1.72.",
+   "basis": "Checked 22:10, no further team news found: Málaga's final 22-man squad is out. Full-back Puga and midfielder Dani Lorenzo are now confirmed out, joining Murillo, Dotor, Lobete, Ochoa and Rafita, while Larrubia and first-choice goalkeeper Herrero were also left out, so cup goalkeeper Carlos López should start. Málaga's defence was marked down again and Europa's artificial pitch is now counted, which lifts the goals estimate slightly; the last Over 2.5 price seen was about 1.72.",
    "presets": {
     "a": {
      "form": -2,
@@ -32,7 +32,7 @@
    "xg_home": 0.8,
    "xg_away": 2.25,
    "book_over25": 1.62,
-   "basis": "Checked 21:10: cold and possible fog are forecast in Zamora tonight, but no delay is reported and our numbers are unchanged. Betis named 22 players with centre-back Natan back, but Antony, Fornals, Lo Celso, Ceballos and Valentín Gómez are out. Previews still expect Isco, Abde and Cucho Hernández to be rested, with Parrott up front. Zamora are rested after a postponed league game and miss only long-term absentees Dani and Losada. Over 2.5 was last seen at about 1.62. Zamora have kept three clean sheets in a row, which holds our number below the market.",
+   "basis": "Checked 22:10: cold and possible fog are forecast in Zamora tonight, but no delay is reported and our numbers are unchanged. Betis named 22 players with centre-back Natan back, but Antony, Fornals, Lo Celso, Ceballos and Valentín Gómez are out. Previews still expect Isco, Abde and Cucho Hernández to be rested, with Parrott up front. Zamora are rested after a postponed league game and miss only long-term absentees Dani and Losada. Over 2.5 was last seen at about 1.62. Zamora have kept three clean sheets in a row, which holds our number below the market.",
    "presets": {
     "h": {
      "form": 1
@@ -51,7 +51,7 @@
    "xg_home": 1.2,
    "xg_away": 1.85,
    "book_over25": null,
-   "basis": "Checked 21:10, no new team news found: Barnsley have midfielder McGeehan back from injury, with Shepherd, Larkeche, Connell and Daniel Johnson doubtful and left-back Arley Kay suspended. They are bottom and have not won in 14 games. MK Dons beat Cambridge 4-1 on Saturday and are unbeaten in eight league games, so their scoring chance was nudged up.",
+   "basis": "Checked 22:10, numbers unchanged and the game is still on tonight: Barnsley have midfielder McGeehan back from injury, with Shepherd, Larkeche, Connell and Daniel Johnson doubtful and left-back Arley Kay suspended. They are bottom and have not won in 14 games. MK Dons beat Cambridge 4-1 on Saturday and are unbeaten in eight league games, so their scoring chance was nudged up.",
    "presets": {
     "h": {
      "form": -1,
@@ -71,7 +71,7 @@
    "xg_home": 1.25,
    "xg_away": 1.6,
    "book_over25": 1.68,
-   "basis": "Checked 21:10, no new team news found: Will Keane is back in training for Doncaster but is not expected to play, so James Collins should lead the attack. Oxford are second, unbeaten in 15 league games, but miss Helik, Kent, McDonnell and Dembele, with Currie pushing to return. The latest Over 2.5 price found is about 1.68, slightly longer than before.",
+   "basis": "Checked 22:10, numbers unchanged: Doncaster's coach reports no fresh injuries and said Will Keane probably needs another week, so James Collins should lead the attack. Oxford are second, unbeaten in 15 league games, but miss Helik, Kent, McDonnell and Dembele, with Currie pushing to return. The latest Over 2.5 price found is about 1.68, slightly longer than before.",
    "presets": {
     "h": {
      "att": 1
@@ -92,7 +92,7 @@
    "xg_home": 1.0,
    "xg_away": 1.15,
    "book_over25": 1.83,
-   "basis": "Checked 21:10, no new team news found: the league's own fixture list has the game on tonight, and no postponement was reported. Peterborough are without captain and centre-back Sam Hughes (calf) and full-back Carl Johnston (concussion), and O'Connor, Garbett, Adebisi and Ormerod are also out. Notts County get Daniel Kanu back from suspension but winger Cal Roberts is set to miss out. County have conceded only 16 in 16 and their recent games have been low scoring; the last Over 2.5 price seen was about 1.83.",
+   "basis": "Checked 22:10, numbers unchanged and no postponement reported: winger Owura Edwards is fit again and could start for Peterborough. Peterborough are without captain and centre-back Sam Hughes (calf) and full-back Carl Johnston (concussion), and O'Connor, Garbett, Adebisi and Ormerod are also out. Notts County get Daniel Kanu back from suspension but winger Cal Roberts is set to miss out. County have conceded only 16 in 16 and their recent games have been low scoring; the last Over 2.5 price seen was about 1.83.",
    "presets": {
     "h": {
      "form": -1,
@@ -113,7 +113,7 @@
    "xg_home": 1.15,
    "xg_away": 1.4,
    "book_over25": 2,
-   "basis": "Update 21:10: Colchester left-back Iandolo, hurt in Saturday's warm-up, is now reported out, while defender Hunt was back in the squad at the weekend, so our numbers are unchanged. Forwards Chiwome, Kouassi, Lubala and Thorn and defender Leake are also reported out, with a sickness bug in the squad. Port Vale won 3-2 at Shrewsbury, have scored seven in their last two away games and remain without Croasdale and Craig. Matthew Russell is listed as referee and Over 2.5 is still about 2.00.",
+   "basis": "Checked 22:10, no further team news found: Colchester left-back Iandolo, hurt in Saturday's warm-up, is now reported out, while defender Hunt was back in the squad at the weekend, so our numbers are unchanged. Forwards Chiwome, Kouassi, Lubala and Thorn and defender Leake are also reported out, with a sickness bug in the squad. Port Vale won 3-2 at Shrewsbury, have scored seven in their last two away games and remain without Croasdale and Craig. Matthew Russell is listed as referee and Over 2.5 is still about 2.00.",
    "presets": {
     "h": {
      "form": -1,
@@ -135,7 +135,7 @@
    "xg_home": 3.7,
    "xg_away": 0.6,
    "book_over25": 1.25,
-   "basis": "Checked 21:10, no new team news found: coach Maresca named Foden, Cherki, Lewis and O'Reilly among those due a chance, Rulli should be in goal, Haaland is likely to be rested with Floyd Samba or Semenyo up front, and Kovacic is injured. Bradford are on a long unbeaten run but Sarcevic and Lapslie are suspended. City are about 1.08 to 1.11 to win and Over 2.5 was last seen at about 1.25.",
+   "basis": "Checked 22:10, no new team news found: coach Maresca named Foden, Cherki, Lewis and O'Reilly among those due a chance, Rulli should be in goal, Haaland is likely to be rested with Floyd Samba or Semenyo up front, and Kovacic is injured. Bradford are on a long unbeaten run but Sarcevic and Lapslie are suspended. City are about 1.08 to 1.11 to win and Over 2.5 was last seen at about 1.25.",
    "presets": {
     "h": {
      "att": 1
@@ -155,7 +155,7 @@
    "xg_home": 0.85,
    "xg_away": 2.15,
    "book_over25": null,
-   "basis": "Checked 21:10, numbers unchanged: Villarreal have won six in a row and get striker Oluwaseyi back, with Akhomach and Foyth also reported available, but Buchanan and Saliba are out and coach Íñigo Pérez will rotate. Antequera have nearly a full squad and knocked out Levante 2-0 at home in the last round. Prediction markets last put Over 2.5 near 62%.",
+   "basis": "Checked 22:10, numbers unchanged: Luiz Júnior is expected in goal for Villarreal. Villarreal have won six in a row and get striker Oluwaseyi back, with Akhomach and Foyth also reported available, but Buchanan and Saliba are out and coach Íñigo Pérez will rotate. Antequera have nearly a full squad and knocked out Levante 2-0 at home in the last round. Prediction markets last put Over 2.5 near 62%.",
    "presets": {
     "h": {
      "form": 1
@@ -175,7 +175,7 @@
    "xg_home": 1.0,
    "xg_away": 2.0,
    "book_over25": 1.55,
-   "basis": "Checked 21:10, no new team news found: Sevilla took five academy players in a 25-man squad and will rotate heavily, with Isaac Romero, Kike Salas, Marcao, Carmona and Agoumé among seven absentees. Robbie Ure, who has four cup goals, is the likeliest Sevilla striker. Cartagena are second in their third-tier group and in strong form, but centre-back Rubén Serrano is suspended, and they are also expected to rotate. Over 2.5 was last seen at about 1.55.",
+   "basis": "Checked 22:10, no new team news found: Sevilla took five academy players in a 25-man squad and will rotate heavily, with Isaac Romero, Kike Salas, Marcao, Carmona and Agoumé among seven absentees. Robbie Ure, who has four cup goals, is the likeliest Sevilla striker. Cartagena are second in their third-tier group and in strong form, but centre-back Rubén Serrano is suspended, and they are also expected to rotate. Over 2.5 was last seen at about 1.55.",
    "presets": {
     "h": {
      "form": 1,
@@ -196,7 +196,7 @@
    "xg_home": 0.85,
    "xg_away": 3.3,
    "book_over25": 1.22,
-   "basis": "Checked 21:10, no new team news found: Barcelona named the same 22 players as on Saturday. Raphinha travels but previews still expect him to be rested, with Gordon and Gabriel Jesus in attack alongside Adeyemi or academy forward Bisiwu. Lamine Yamal, De Jong, Christensen, Bardghji and Pedri are out, and full-back Espart was also left behind. Our numbers are unchanged. Barcelona have won ten straight, 6-0 at Málaga on Saturday; Zaragoza are unbeaten in 17 but miss Barrachina and may miss Tachi. Over 2.5 was last seen at about 1.22.",
+   "basis": "Checked 22:10, no new team news found: Barcelona named the same 22 players as on Saturday. Raphinha travels but previews still expect him to be rested, with Gordon and Gabriel Jesus in attack alongside Adeyemi or academy forward Bisiwu. Lamine Yamal, De Jong, Christensen, Bardghji and Pedri are out, and full-back Espart was also left behind. Our numbers are unchanged. Barcelona have won ten straight, 6-0 at Málaga on Saturday; Zaragoza are unbeaten in 17 but miss Barrachina and may miss Tachi. Over 2.5 was last seen at about 1.22.",
    "presets": {
     "h": {
      "form": 1
@@ -216,7 +216,7 @@
    "xg_home": 1.5,
    "xg_away": 1.05,
    "book_over25": 1.75,
-   "basis": "Checked 21:10, numbers unchanged: striker Piccoli is reported to have a back problem and defender Vitik is out for Bologna. Most of today's Italian previews have Palermo resting Pohjanpalo and Johnsen, with Fortin in goal and Gabrielloni up front. Bologna also rotate, with Piccoli or Dovbyk in attack and previews split on Pessina or Skorupski in goal, and coach Palladino is suspended; Ferguson, Holm and Enem are out. Palermo have scored in all 17 league games; Over 2.5 is about 1.75.",
+   "basis": "Checked 22:10, numbers unchanged: striker Piccoli is reported to have a back problem and defender Vitik is out for Bologna. Most of today's Italian previews have Palermo resting Pohjanpalo and Johnsen, with Fortin in goal and Gabrielloni up front. Bologna also rotate, with Piccoli or Dovbyk in attack and previews split on Pessina or Skorupski in goal, and coach Palladino is suspended; Ferguson, Holm and Enem are out. Palermo have scored in all 17 league games; Over 2.5 is about 1.75.",
    "presets": {
     "h": {
      "def": 1
@@ -237,7 +237,7 @@
    "xg_home": 1.75,
    "xg_away": 0.7,
    "book_over25": null,
-   "basis": "Checked 21:10: Castellón's coach confirmed he will rotate, which we had already allowed for. Albacete arrive tired and short at the back, with Dani Bernabéu suspended, Fran Gámez still out and Valverde very doubtful with a thigh problem, so their defence was marked down. Segunda leaders Castellón have conceded only six in 18 league games and won 4-1 at Córdoba, but coach Pablo Hernández started his reserves in both earlier cup ties, so their figure was cut. Albacete drew 3-3 with Almería last time and are improving under Etxeberria, so their figure was raised. Castellón won the league meeting 2-0 in September and are about 1.49 to win.",
+   "basis": "Checked 22:10, no further team news found: Castellón's coach confirmed he will rotate, which we had already allowed for. Albacete arrive tired and short at the back, with Dani Bernabéu suspended, Fran Gámez still out and Valverde very doubtful with a thigh problem, so their defence was marked down. Segunda leaders Castellón have conceded only six in 18 league games and won 4-1 at Córdoba, but coach Pablo Hernández started his reserves in both earlier cup ties, so their figure was cut. Albacete drew 3-3 with Almería last time and are improving under Etxeberria, so their figure was raised. Castellón won the league meeting 2-0 in September and are about 1.49 to win.",
    "presets": {
     "h": {
      "form": 2,
@@ -258,7 +258,7 @@
    "xg_home": 1.3,
    "xg_away": 1.4,
    "book_over25": 1.8,
-   "basis": "Checked 21:10, no new team news found: Girona are reported without striker Abel Ruiz and midfielder Van de Beek, as well as Furtado and Jastin García, so their attack was marked down. Alavés are unbeaten in seven and have scored at least twice in six straight matches, including a 3-3 draw with Levante on Saturday, so their figure was raised. They are without defender Garcés and midfielder Mikel Rodríguez, with Novoa and striker Boyé also listed as injured, though Valentini is back. Girona drew 0-0 at Granada and have winger Bryan Gil back after two months; Over 2.5 was last seen at about 1.80.",
+   "basis": "Update 22:10: Alavés defender Hugo Novoa is confirmed back, so their defence was marked up and Girona are slightly less likely to score. Girona are reported without striker Abel Ruiz and midfielder Van de Beek, as well as Furtado and Jastin García, so their attack was marked down. Alavés are unbeaten in seven and have scored at least twice in six straight matches, including a 3-3 draw with Levante on Saturday, so their figure was raised. They are without defender Garcés and midfielder Mikel Rodríguez, the coach has not decided on striker Boyé, and Valentini is also back. Girona drew 0-0 at Granada and have winger Bryan Gil back after two months; Over 2.5 was last seen at about 1.80.",
    "presets": {
     "h": {
      "att": 1
@@ -266,7 +266,7 @@
     "a": {
      "form": 1,
      "att": 1,
-     "def": 2
+     "def": 1
     }
    }
   },
@@ -277,9 +277,9 @@
    "home": "Reus FC Reddis",
    "away": "Real Sociedad",
    "xg_home": 1.0,
-   "xg_away": 2.45,
+   "xg_away": 2.35,
    "book_over25": 1.43,
-   "basis": "Checked 21:10, no new team news found: today's preview has Óskarsson and Kubo starting in a changed attack, and Oyarzabal and Soler came off exhausted on Sunday. Holders Real Sociedad beat Getafe 2-0 on Sunday after a run of four straight league defeats with 14 conceded, and six of their last seven games had three or more goals. Reus knocked out Racing Santander 3-1 and have scored in 15 straight matches, but have conceded in their last six. No squad list is out yet and rotation is likely after a Thursday and Sunday schedule; Over 2.5 is about 1.43.",
+   "basis": "Update 22:10: a news agency preview now expects an even more changed Real Sociedad, with Guedes, Dani Díaz and Zakharyan in attack and Kubo and Óskarsson not starting, so their figure was trimmed slightly. Another preview still starts both. Barrenetxea and Odriozola are out, and Reus have Calcagno doubtful. Oyarzabal and Soler came off exhausted on Sunday. Holders Real Sociedad beat Getafe 2-0 on Sunday after a run of four straight league defeats with 14 conceded, and six of their last seven games had three or more goals. Reus knocked out Racing Santander 3-1 and have scored in 15 straight matches, but have conceded in their last six. No squad list is out yet and rotation is likely after a Thursday and Sunday schedule; Over 2.5 is about 1.43.",
    "presets": {
     "h": {
      "form": 1
@@ -299,7 +299,7 @@
    "xg_home": 1.65,
    "xg_away": 1.2,
    "book_over25": 1.91,
-   "basis": "Checked 21:10, no new team news found: Palace may rest Mateta, with Strand Larsen up front. Sunderland's coach has ruled out Xhaka, Le Fée and Browne (ankle), and Ballard, Alderete and Mundle are out too; with two centre-backs missing, their defence was marked down again. Forwards Isidor and Talbi are unlikely with suspected hamstring injuries. Palace beat Manchester United 2-1 on Sunday but have conceded 36 league goals; Riad is out, Sarr is expected to miss out and Mitchell and Mingueza are doubtful. The sides meet again in the league on Sunday, so rotation is possible; Over 2.5 is about 1.91.",
+   "basis": "Checked 22:10, no new team news found: Palace may rest Mateta, with Strand Larsen up front. Sunderland's coach has ruled out Xhaka, Le Fée and Browne (ankle), and Ballard, Alderete and Mundle are out too; with two centre-backs missing, their defence was marked down again. Forwards Isidor and Talbi are unlikely with suspected hamstring injuries. Palace beat Manchester United 2-1 on Sunday but have conceded 36 league goals; Riad is out, Sarr is expected to miss out and Mitchell and Mingueza are doubtful. The sides meet again in the league on Sunday, so rotation is possible; Over 2.5 is about 1.91.",
    "presets": {
     "h": {
      "att": 1
@@ -319,11 +319,11 @@
    "xg_home": 1.7,
    "xg_away": 1.15,
    "book_over25": 1.73,
-   "basis": "Checked 21:10, no new team news found: Liverpool have scored only two goals in their last four games, so their figure was trimmed slightly; their coach speaks to the media at 9:30 PM MYT. They get winger Barcola back from suspension as well as Mac Allister, though striker Isak may be rested. Van Dijk (knee) is being assessed day to day, and Gravenberch, Endo, Bradley, Leoni and Ekitiké are out. Bournemouth have conceded nine in their last three and miss Tóth, Julián Araujo and Juanlu Sánchez. Liverpool drew 0-0 with Leeds on Saturday but made six big chances; Over 2.5 is now about 1.73.",
+   "basis": "Update 22:10: Liverpool's coach confirmed that Van Dijk (knee) and Gravenberch (heel) will both miss the game, so their defence was marked down and Bournemouth are slightly more likely to score. Liverpool have scored only two goals in their last four games. They get winger Barcola back from suspension as well as Mac Allister, though striker Isak may be rested. Endo, Bradley, Leoni and Ekitiké are also expected to miss out. Bournemouth have conceded nine in their last three and miss Tóth, Julián Araujo and Juanlu Sánchez. Liverpool drew 0-0 with Leeds on Saturday but made six big chances; Over 2.5 is about 1.73.",
    "presets": {
     "h": {
      "att": 1,
-     "def": 1
+     "def": 2
     },
     "a": {
      "form": -1,
@@ -340,7 +340,7 @@
    "xg_home": 0.8,
    "xg_away": 2.85,
    "book_over25": 1.41,
-   "basis": "Checked 21:10, no new team news found: Julián Álvarez, Sørloth, Lookman and Baena all missed Atlético's last training session before travelling and are reported out, and Grimaldo did gym work and is expected to be rested, so their figure was trimmed slightly. Today's probable line-up is heavily changed, with Musso in goal and Jonathan David partnered by academy forward Miguel Cubo. They have gone four games without a win and conceded 12 in their last five. Arosa, 15th in the fourth tier, knocked out Celta but lost 1-0 at home at the weekend; Over 2.5 is about 1.41.",
+   "basis": "Checked 22:10, no new team news found: Julián Álvarez, Sørloth, Lookman and Baena all missed Atlético's last training session before travelling and are reported out, and Grimaldo did gym work and is expected to be rested, so their figure was trimmed slightly. Today's probable line-up is heavily changed, with Musso in goal and Jonathan David partnered by academy forward Miguel Cubo. They have gone four games without a win and conceded 12 in their last five. Arosa, 15th in the fourth tier, knocked out Celta but lost 1-0 at home at the weekend; Over 2.5 is about 1.41.",
    "presets": {
     "a": {
      "form": -1,
@@ -358,7 +358,7 @@
    "xg_home": 1.05,
    "xg_away": 1.75,
    "book_over25": null,
-   "basis": "Checked 21:10, no new team news found: Deportivo's coach said there will definitely be changes and that defender Bright Ede (knee) is not expected back until after the holidays. Noé Carrillo is also out and two reserve-team players are training with the squad, with Real Madrid visiting on Sunday; a changed side only won 3-2 at Portugalete in the last round. Mirandés beat Leganés 5-4 after extra time from 3-0 down, not 1-0 as we said earlier, so their figure was raised. They lost to Deportivo's reserve team at the weekend, and Uzkudun may be their only absentee.",
+   "basis": "Checked 22:10, no new team news found: Deportivo's coach said there will definitely be changes and that defender Bright Ede (knee) is not expected back until after the holidays. Noé Carrillo is also out and two reserve-team players are training with the squad, with Real Madrid visiting on Sunday; a changed side only won 3-2 at Portugalete in the last round. Mirandés beat Leganés 5-4 after extra time from 3-0 down, not 1-0 as we said earlier, so their figure was raised. They lost to Deportivo's reserve team at the weekend, and Uzkudun may be their only absentee.",
    "presets": {
     "a": {
      "att": 1,
@@ -375,7 +375,7 @@
    "xg_home": 0.75,
    "xg_away": 1.65,
    "book_over25": null,
-   "basis": "Update 21:10: Osasuna named 22 players without winger Del Castillo, who was due to start but has a fever, so their figure was trimmed slightly. Rayo Majadahonda are 19th in their third-tier group with ten defeats in 14, and only about 31% of their games have had three or more goals, though they knocked out Mallorca on penalties. Osasuna lost 5-0 at Real Madrid on Sunday and will rotate, with Bretones, goalkeeper Aitor Fernández and Moi Gómez all out, though striker Budimir travels. They won their two earlier cup ties 6-0 and 3-0.",
+   "basis": "Checked 22:10, no further team news found: Osasuna named 22 players without winger Del Castillo, who was due to start but has a fever, so their figure was trimmed slightly. Rayo Majadahonda are 19th in their third-tier group with ten defeats in 14, and only about 31% of their games have had three or more goals, though they knocked out Mallorca on penalties. Osasuna lost 5-0 at Real Madrid on Sunday and will rotate, with Bretones, goalkeeper Aitor Fernández and Moi Gómez all out, though striker Budimir travels. They won their two earlier cup ties 6-0 and 3-0.",
    "presets": {
     "h": {
      "form": -1
@@ -394,7 +394,7 @@
    "xg_home": 0.9,
    "xg_away": 1.6,
    "book_over25": null,
-   "basis": "Update 21:10: Valencia's coach left goalkeeper Dimitrievski, defenders Gayà and Copete and midfielder Guido Rodríguez at home to rest, so their defence was marked down and Sant Andreu are slightly more likely to score. He confirmed that Hugo Duro and Sato will play. Left-back Jesús Vázquez travels, but Dieng and Diego López are out and Canós is only training in part. They are unbeaten in six and drew 2-2 at Atlético on Sunday; Hugo Duro is suspended for the next league game. Third-tier Sant Andreu beat Eibar 3-0 in the last round but lost 6-0 to Alcorcón on Friday. Valencia are about 1.81 to win.",
+   "basis": "Checked 22:10, no further team news found: Valencia's coach left goalkeeper Dimitrievski, defenders Gayà and Copete and midfielder Guido Rodríguez at home to rest, so their defence was marked down and Sant Andreu are slightly more likely to score. He confirmed that Hugo Duro and Sato will play. Left-back Jesús Vázquez travels, but Dieng and Diego López are out and Canós is only training in part. They are unbeaten in six and drew 2-2 at Atlético on Sunday; Hugo Duro is suspended for the next league game. Third-tier Sant Andreu beat Eibar 3-0 in the last round but lost 6-0 to Alcorcón on Friday. Valencia are about 1.81 to win.",
    "presets": {
     "a": {
      "form": 1,
@@ -412,7 +412,7 @@
    "xg_home": 1.55,
    "xg_away": 0.95,
    "book_over25": 1.62,
-   "basis": "Checked 21:10, no new team news found: defender Beukema (thigh) is ruled out for Napoli and not expected back until 2027; we had already allowed for his absence, so the numbers are unchanged. Most Italian reports also have De Bruyne (ankle) missing, with Anguissa likely to replace him, though a few still call him doubtful. Neres, Buongiorno, Meret and Vergara are expected to miss out too. Reports expect four to six changes but disagree on whether Højlund and Lang are rested for Lucca and Alisson Santos. Fiorentina miss Pongracic and Parisi, have Pedro Gonçalves in doubt and have not scored in their last three away games. Over 2.5 is about 1.62, shorter than our number.",
+   "basis": "Checked 22:10, no new team news found: defender Beukema (thigh) is ruled out for Napoli and not expected back until 2027; we had already allowed for his absence, so the numbers are unchanged. Most Italian reports also have De Bruyne (ankle) missing, with Anguissa likely to replace him, though a few still call him doubtful. Neres, Buongiorno, Meret and Vergara are expected to miss out too. Reports expect four to six changes but disagree on whether Højlund and Lang are rested for Lucca and Alisson Santos. Fiorentina miss Pongracic and Parisi, have Pedro Gonçalves in doubt and have not scored in their last three away games. Over 2.5 is about 1.62, shorter than our number.",
    "presets": {
     "h": {
      "att": 2,
