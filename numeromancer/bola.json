@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:12:00+08:00",
+ "updated": "2026-12-15T13:10:00+08:00",
  "window": "Tue 4:30 PM – Tue 4:45 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -13,7 +13,7 @@
    "xg_home": 1.65,
    "xg_away": 1.3,
    "book_over25": 1.53,
-   "basis": "Update 12:12, recent results corrected: bottom side Adelaide have one point from six games and lost 1-0 at home to Macarthur on Friday, while Brisbane are unbeaten and won 1-0 at Central Coast on Saturday. Adelaide are without Najdovski and White but winger Dylan Pierias returns after a year out; Brisbane miss Dimitri Valkanis. Over 2.5 is priced at 1.53 and Adelaide have conceded 15 in six, so both xG figures were raised.",
+   "basis": "Update 13:10, squads unchanged: bottom side Adelaide have one point from six games but had 23 shots in their 1-0 home defeat to Macarthur, and Dylan Pierias is back in the squad after a year out. Adelaide are without Najdovski and White; unbeaten Brisbane miss Dimitri Valkanis and play three days after a 1-0 win at Central Coast. Adelaide have conceded 15 in six and Over 2.5 is still about 1.53.",
    "presets": {
     "h": {
      "form": -1
@@ -32,11 +32,12 @@
    "xg_home": 1.4,
    "xg_away": 1.6,
    "book_over25": 1.72,
-   "basis": "Update 12:12: Málaga lost 6-0 to Barcelona on Saturday, two days after parting with coach Juan Francisco Funes, and are winless in 16 league games. They are without Lobete and Ochoa but remain favourites at about 2.15. Third-tier Europa knocked out Rayo Vallecano after a 4-4 draw, and Over 2.5 is about 1.72.",
+   "basis": "Update 13:10: Málaga's absentee list has grown to five, with defender Murillo and midfielder Dotor joining Lobete, Ochoa and Rafita, and Dani Lorenzo and Puga in doubt. Interim coach Francis Bravo will start players who had little time in Saturday's 6-0 loss to Barcelona. Europa are more likely to score and Málaga slightly less; the last Over 2.5 price seen was about 1.72.",
    "presets": {
     "a": {
      "form": -2,
-     "att": 1
+     "att": 2,
+     "def": 1
     }
    }
   },
@@ -48,8 +49,8 @@
    "away": "Real Betis",
    "xg_home": 0.8,
    "xg_away": 2.3,
-   "book_over25": 1.57,
-   "basis": "Update 12:12: the Betis squad is out, with Isco, Abde, Cucho Hernández and Parrott all travelling and Natan back. Antony, Lo Celso, Ceballos, Fornals and Valentín Gómez are injured and more rotation is expected. Over 2.5 is about 1.57, so the Betis xG was raised, but Zamora have kept three clean sheets in a row, which holds our number below the market.",
+   "book_over25": 1.62,
+   "basis": "Update 13:10: Over 2.5 is now seen at up to about 1.62, with Betis about 1.43 to win. Isco, Abde, Cucho Hernández and Parrott are in the Betis squad, while Antony, Lo Celso, Ceballos, Fornals and Valentín Gómez are injured and rotation is expected. Zamora have kept three clean sheets in a row, which holds our number below the market.",
    "presets": {
     "h": {
      "form": 1
@@ -68,11 +69,11 @@
    "xg_home": 1.2,
    "xg_away": 1.85,
    "book_over25": null,
-   "basis": "Update 12:12: MK Dons beat Cambridge 4-1 on Saturday, are unbeaten in eight league games and have Aaron Collins on 15 goals. Bottom side Barnsley drew 0-0 at Peterborough, have one clean sheet in their last 23 games and lose defender Arley Kay to suspension. The goals estimate was raised slightly.",
+   "basis": "Update 13:10: Barnsley's defence is weaker than first listed, as Jack Shepherd is out after scans and Larkeche is also away injured, on top of left-back Arley Kay's suspension. McGeehan and striker Ben Hamed Toure are back, and Luca Connell is doubtful. MK Dons beat Cambridge 4-1 on Saturday and are unbeaten in eight league games, so their scoring chance was nudged up.",
    "presets": {
     "h": {
      "form": -1,
-     "def": 1
+     "def": 2
     },
     "a": {
      "form": 1
@@ -88,11 +89,11 @@
    "xg_home": 1.25,
    "xg_away": 1.6,
    "book_over25": 1.62,
-   "basis": "Update 12:12: Oxford beat Blackpool 3-1 on Saturday and have lost only once in the league, while Doncaster drew 1-1 with Bromley. Oxford centre-back Michal Helik is close to returning but unlikely to feature; Will Keane could be back for Doncaster. Both xG figures were raised, with Over 2.5 about 1.62.",
+   "basis": "Update 13:10: Oxford have more absentees than first listed, with Helik, Kent, McDonnell and Dembele out and Jack Currie missing Saturday's win with an eye problem. Doncaster are without Clifton and Okoronkwo and Will Keane is doubtful, but James Collins is back and scored in the 1-1 draw with Bromley. Oxford won 3-1 on Saturday; Doncaster's scoring chance was nudged up, with Over 2.5 last seen at about 1.62.",
    "presets": {
     "a": {
      "form": 1,
-     "def": 1
+     "def": 2
     },
     "trav": 1
    }
@@ -106,13 +107,15 @@
    "xg_home": 1.0,
    "xg_away": 1.15,
    "book_over25": 1.83,
-   "basis": "Update 12:12: Peterborough drew 0-0 with Barnsley on Saturday and are winless in five league games. Notts County beat Plymouth 1-0, creating plenty (2.37 xG), but have conceded only 16 in 16 and their last eight league games reportedly all finished under 2.5. No fresh injury news found; the last Over 2.5 price seen was about 1.83.",
+   "basis": "Update 13:10: Peterborough lose captain and centre-back Sam Hughes (calf) and full-back Carl Johnston (concussion), and O'Connor, Garbett, Adebisi and Ormerod are also out. Notts County get Daniel Kanu back from suspension but winger Cal Roberts is set to miss out. County have conceded only 16 in 16 and their recent games have been low scoring; the last Over 2.5 price seen was about 1.83.",
    "presets": {
     "h": {
-     "form": -1
+     "form": -1,
+     "def": 2
     },
     "a": {
-     "form": 1
+     "form": 1,
+     "att": 1
     }
    }
   },
@@ -125,7 +128,7 @@
    "xg_home": 1.15,
    "xg_away": 1.4,
    "book_over25": 2,
-   "basis": "Update 12:12: Colchester lost 1-0 at Salford on Saturday and miss left-back Ellis Iandolo, with attacking options also short. Port Vale won 3-2 at Shrewsbury and are still without midfielders Croasdale and Craig. Vale face a long trip, and Over 2.5 has drifted to about 2.00.",
+   "basis": "Update 13:10: Colchester had illness as well as injuries in the squad for Saturday's 1-0 loss at Salford, and left-back Iandolo is among those out. Port Vale won 3-2 at Shrewsbury, have scored seven in their last two away games and remain without Croasdale and Craig. Matthew Russell is listed as referee and Over 2.5 is still about 2.00.",
    "presets": {
     "h": {
      "form": -1,
@@ -147,7 +150,7 @@
    "xg_home": 3.7,
    "xg_away": 0.6,
    "book_over25": 1.25,
-   "basis": "Update 12:12: Over 2.5 is priced at about 1.25 and City at about 1.11 to win, so the City xG was raised sharply. Maresca will rotate: Foden and Cherki are expected to start and Haaland is likely to be rested after Saturday's 3-3 draw with Chelsea. Bradford are fifth in League One and on a long unbeaten run, but Sarcevic and Lapslie are suspended.",
+   "basis": "Update 13:10, no major change: Maresca named Foden, Cherki, Rico Lewis and O'Reilly as players this game is a chance for, some youngsters are in the squad, Rulli should start in goal and Haaland is likely to be rested. Bradford are on a long unbeaten run but Sarcevic and Lapslie are suspended. City are about 1.08 to 1.11 to win and Over 2.5 was last seen at about 1.25.",
    "presets": {
     "h": {
      "att": 1
@@ -167,7 +170,7 @@
    "xg_home": 0.85,
    "xg_away": 2.15,
    "book_over25": null,
-   "basis": "Update 12:12: Villarreal have now won six in a row and get striker Oluwaseyi back, but Buchanan and Saliba are out and coach Íñigo Pérez will rotate. Antequera knocked out Levante 2-0 at home in the last round. Prediction markets put Over 2.5 near 62%, so both xG figures were nudged up.",
+   "basis": "Checked 13:10, no new team news found: Villarreal have won six in a row and get striker Oluwaseyi back, but Buchanan and Saliba are out and coach Íñigo Pérez will rotate. Antequera knocked out Levante 2-0 at home in the last round. Prediction markets last put Over 2.5 near 62%.",
    "presets": {
     "h": {
      "form": 1
@@ -186,11 +189,12 @@
    "away": "Sevilla",
    "xg_home": 1.0,
    "xg_away": 2.0,
-   "book_over25": 1.57,
-   "basis": "Update 12:12, home form corrected: Cartagena have won seven in a row, including 4-3 over Elche in the last round. Sevilla confirm heavy rotation and seven absences, among them Isaac Romero, Kike Salas, Marcao, Carmona and Agoumé, with several academy players in the squad. Both sides look more likely to score, and Over 2.5 is about 1.57.",
+   "book_over25": 1.55,
+   "basis": "Update 13:10: Cartagena centre-back Rubén Serrano is suspended, with Luca Lohr set to replace him, and the hosts are also expected to rotate. Sevilla have seven absences, among them Isaac Romero, Kike Salas, Marcao, Carmona and Agoumé, and may rest Vlachodimos, Castrín, Suazo and Félix Correia. Cartagena have won seven in a row; the Sevilla scoring chance was nudged up and Over 2.5 is about 1.55.",
    "presets": {
     "h": {
-     "form": 1
+     "form": 1,
+     "def": 1
     },
     "a": {
      "att": 1,
@@ -207,14 +211,14 @@
    "xg_home": 0.85,
    "xg_away": 3.3,
    "book_over25": 1.22,
-   "basis": "Update 12:12: Flick confirmed there will be changes, and Pedri and Xavi Espart are not being risked. Barcelona have won ten straight, 6-0 at Málaga on Saturday, and average about 3.7 goals a game. Third-tier leaders Zaragoza are unbeaten in 17 and have scored in each of their last five; Over 2.5 is about 1.22.",
+   "basis": "Update 13:10: Raphinha, Rodri and goalkeeper Joan García could be rested, with Gabriel Jesus, Balde and Livakovic in line for chances, so the Barcelona figure was trimmed. Lamine Yamal, De Jong, Christensen, Bardghji and Pedri are out. Barcelona have won ten straight, 6-0 at Málaga on Saturday; Zaragoza are unbeaten in 17 but miss Barrachina and may miss Tachi. Over 2.5 was last seen at about 1.22.",
    "presets": {
     "h": {
      "form": 1
     },
     "a": {
      "form": 2,
-     "att": 1
+     "att": 2
     }
    }
   },
@@ -227,7 +231,7 @@
    "xg_home": 1.5,
    "xg_away": 1.05,
    "book_over25": 1.8,
-   "basis": "Update 12:12: Piccoli is now in the expected Bologna line-ups, but Ferguson and Holm are out and Palladino plans heavy rotation after Saturday's 2-1 defeat at Como. Serie B leaders Palermo miss goalkeeper Joronen, Bani, Pierozzi, Strefezza and Estévez and will also rotate. Over 2.5 is about 1.80.",
+   "basis": "Update 13:10: defender Vitik is reported back in Bologna training, but Ferguson, Holm and Enem are out and Piccoli has a back problem, so reports differ on who leads the attack. Pessina should replace Skorupski in goal as Palladino rotates. Serie B leaders Palermo have scored in all 17 league games but miss Joronen, Bani, Pierozzi, Strefezza and Estévez. Over 2.5 was last seen at about 1.80.",
    "presets": {
     "h": {
      "def": 1
