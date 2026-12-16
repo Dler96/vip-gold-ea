@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:15:00+08:00",
+ "updated": "2026-12-16T17:10:00+08:00",
  "window": "Thu 2:00 AM – Wed 4:45 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -13,7 +13,7 @@
    "xg_home": 1.8,
    "xg_away": 0.8,
    "book_over25": 1.65,
-   "basis": "Checked 15:09, numbers unchanged: Albacete's coach has now confirmed that Valverde is out and that he will rotate too, with Javi Moreno back in the squad; Bernabéu (suspended) and Gámez are also missing. Segunda leaders Castellón have conceded only six in 18 league games but will field a second-string side without Brignani, Orozco and Nieto, so both defences are marked down. Over 2.5 was last seen at about 1.65.",
+   "basis": "Checked 17:10, numbers unchanged: Albacete's coach has said Valverde is out and that he will rotate too, with Javi Moreno back in the squad; Bernabéu (suspended) and Gámez are also missing. Segunda leaders Castellón have conceded only six in 18 league games but will field a second-string side without Brignani, Orozco and Nieto, so both defences are marked down. Over 2.5 was last seen at about 1.65.",
    "presets": {
     "h": {
      "form": 2,
@@ -35,7 +35,7 @@
    "xg_home": 1.25,
    "xg_away": 1.4,
    "book_over25": 1.8,
-   "basis": "Checked 15:09, numbers unchanged: most previews have first-choice goalkeeper Sivera starting for Alavés, who are without Garcés and Mikel Rodríguez and still have top scorer Boyé in doubt. Girona will rotate, and previews disagree on whether Stuani (ankle) and Van de Beek can start, so their attack is marked down. Alavés are unbeaten in seven and have scored at least twice in six straight matches; Over 2.5 was last seen at about 1.80.",
+   "basis": "Checked 17:10, numbers unchanged: Stuani (ankle) is now reported as all but ruled out for Girona, who will field a heavily changed side with Krapyvtsov in goal, so their attack stays marked down. Alavés are without Garcés and Mikel Rodríguez and still have top scorer Boyé in doubt, while previews disagree on whether Sivera starts in goal. Alavés are unbeaten in seven and have scored at least twice in six straight matches; Over 2.5 was last seen at about 1.80.",
    "presets": {
     "h": {
      "att": 1
@@ -56,7 +56,7 @@
    "xg_home": 1.0,
    "xg_away": 2.35,
    "book_over25": 1.44,
-   "basis": "Checked 15:09, numbers unchanged: local and agency previews expect a rotated Real Sociedad side with Marrero in goal, Yangel Herrera in midfield and Guedes up front, while Oyarzabal and Kubo travel; Soler, Barrenetxea and Odriozola are missing. Reus may field close to their strongest side, with Calcagno doubtful. They have scored in 15 straight matches but conceded in their last six; Over 2.5 is about 1.44.",
+   "basis": "Checked 17:10, numbers unchanged: Real Sociedad's 24-man squad includes Oyarzabal, Kubo, Guedes and Óskarsson, with Zubeldia back from suspension, but a rotated side with Marrero in goal is expected; Soler, Barrenetxea and Odriozola are missing. Reus may field close to their strongest side, with Calcagno doubtful. They have scored in 15 straight matches but conceded in their last six; Over 2.5 is about 1.44.",
    "presets": {
     "h": {
      "form": 1
@@ -75,7 +75,7 @@
    "xg_home": 1.65,
    "xg_away": 1.15,
    "book_over25": 1.95,
-   "basis": "Checked 16:15, numbers unchanged: today's previews again leave Riad, Mitchell and Sarr out for Palace, with Mingueza a doubt and in-form Mateta possibly rested for Strand Larsen. Sunderland are without Xhaka, Le Fée, Browne, Ballard, Alderete and Mundle, and Isidor and Talbi (hamstrings) look unlikely, though Meunier is back. The sides meet again in the league on Sunday, so rotation is likely; Over 2.5 was last seen at about 1.95.",
+   "basis": "Checked 17:10, numbers unchanged: today's previews again leave Riad, Mitchell and Sarr out for Palace, with Mingueza and Chilwell (illness) doubts and in-form Mateta possibly rested for Strand Larsen. Sunderland are without Xhaka, Le Fée, Browne, Ballard, Alderete and Mundle, and Isidor and Talbi (hamstrings) look unlikely, though Meunier is back. The sides meet again in the league on Sunday, so rotation is likely; Over 2.5 was last seen at about 1.95.",
    "presets": {
     "h": {
      "att": 1
@@ -95,7 +95,7 @@
    "xg_home": 1.65,
    "xg_away": 1.15,
    "book_over25": 1.65,
-   "basis": "Checked 16:15, numbers unchanged: Isak is still expected to be rested, with Koumas or Gakpo leading the attack, and Liverpool will not risk Van Dijk; Gravenberch, Endo, Bradley, Leoni and Ekitiké are also out, while Barcola and Mac Allister return. Bournemouth also plan to rotate, miss Tóth and Julián Araujo, and conceded nine in their last three. Over 2.5 was last seen at about 1.65.",
+   "basis": "Checked 17:10, numbers unchanged: most previews still have Isak rested and Koumas leading the attack, though one has Isak starting, and Liverpool will not risk Van Dijk; Gravenberch, Endo, Bradley, Leoni and Ekitiké are also out, while Barcola and Mac Allister return. Bournemouth also plan to rotate, miss Tóth and Julián Araujo, and conceded nine in their last three. Over 2.5 was last seen at about 1.65.",
    "presets": {
     "h": {
      "att": 1,
@@ -116,7 +116,7 @@
    "xg_home": 0.8,
    "xg_away": 2.85,
    "book_over25": 1.41,
-   "basis": "Checked 15:09, numbers unchanged: today's reports again have Julián Álvarez, Sørloth, Lookman and Baena all missing for Atlético, with Grimaldo expected to be rested and Jonathan David up front in a heavily changed side. Atlético are four games without a win. Arosa, 15th in the fourth tier, knocked out Celta without conceding; Over 2.5 was last seen at about 1.41.",
+   "basis": "Checked 17:10, numbers unchanged: today's reports again have Julián Álvarez, Sørloth, Lookman and Baena all missing for Atlético, with Grimaldo expected to be rested and Jonathan David up front in a heavily changed side. Atlético are four games without a win. Arosa, 15th in the fourth tier, knocked out Celta without conceding; Over 2.5 was last seen at about 1.41.",
    "presets": {
     "a": {
      "form": -1,
@@ -134,7 +134,7 @@
    "xg_home": 1.15,
    "xg_away": 1.75,
    "book_over25": 1.67,
-   "basis": "Checked 15:09, no further team news found and numbers unchanged: Deportivo will make many changes with Real Madrid visiting on Sunday, though Yeremay and Eddahchouri are expected in attack, and Bright Ede and Noé Carrillo are out. A changed side only won 3-2 at Portugalete in the last round, while Mirandés beat Leganés 5-4 after extra time. Over 2.5 was last seen at about 1.67.",
+   "basis": "Checked 17:10, numbers unchanged: only Giménez of Deportivo's last league side is likely to start again before Sunday's game with Real Madrid, though Yeremay and Eddahchouri are expected in attack, and Bright Ede and Noé Carrillo are out. A changed side only won 3-2 at Portugalete in the last round, while Mirandés beat Leganés 5-4 after extra time. Over 2.5 was last seen at about 1.67.",
    "presets": {
     "a": {
      "att": 1,
@@ -151,7 +151,7 @@
    "xg_home": 0.8,
    "xg_away": 1.7,
    "book_over25": 1.65,
-   "basis": "Checked 15:09, numbers unchanged: Rayo Majadahonda, second from bottom of their third-tier group, are expected to start cup goalkeeper Fuidias, and only about 31% of their games have had three or more goals. Osasuna will rotate after losing 5-0 at Real Madrid, without Del Castillo (fever), Bretones, Aitor Fernández and Moi Gómez. Over 2.5 was last seen at about 1.65, much shorter than our number.",
+   "basis": "Checked 17:10, numbers unchanged: Rayo Majadahonda, second from bottom of their third-tier group, are expected to start cup goalkeeper Fuidias, and only about 31% of their games have had three or more goals. Osasuna are expected to change their whole side after losing 5-0 at Real Madrid, without Del Castillo (fever), Bretones, Aitor Fernández and Moi Gómez. Over 2.5 was last seen at about 1.65, much shorter than our number.",
    "presets": {
     "a": {
      "att": 1
@@ -167,7 +167,7 @@
    "xg_home": 0.9,
    "xg_away": 1.6,
    "book_over25": 1.83,
-   "basis": "Checked 15:09, numbers unchanged: today's previews confirm a second-string Valencia side, with Dimitrievski, Gayà, Copete and Guido Rodríguez rested and Dieng and Diego López out, though Hugo Duro plays. Valencia are unbeaten in eight away games. Third-tier Sant Andreu beat Eibar 3-0 in the last round but then lost 6-0 to Alcorcón; Over 2.5 was last seen at about 1.83.",
+   "basis": "Checked 17:10, numbers unchanged: today's previews again have a second-string Valencia side, with Dimitrievski, Gayà, Copete and Guido Rodríguez rested and Dieng and Diego López out, though Hugo Duro plays. Valencia are unbeaten in eight away games. Third-tier Sant Andreu beat Eibar 3-0 in the last round but then lost 6-0 to Alcorcón; Over 2.5 was last seen at about 1.83.",
    "presets": {
     "a": {
      "form": 1,
@@ -182,10 +182,10 @@
    "league": "Coppa Italia",
    "home": "Napoli",
    "away": "Fiorentina",
-   "xg_home": 1.55,
+   "xg_home": 1.6,
    "xg_away": 0.95,
    "book_over25": 1.6,
-   "basis": "Checked 16:15, numbers unchanged: this morning's Corriere dello Sport joins Sky Italia in expecting about five Napoli changes with Lucca up front, though today's other previews are still split between him and Højlund, so their figure stays slightly trimmed. De Bruyne is not expected to start, and Neres, Buongiorno, Meret, Vergara and Beukema are out. Fiorentina should start Gnonto and Beto but have not scored in their last three away games; Over 2.5 is about 1.60, shorter than our number.",
+   "basis": "Checked 17:10: most of today's previews now have Højlund rather than Lucca up front for Napoli, with Politano and Lang beside him, so their figure was raised slightly; a few still expect Lucca and up to seven changes. De Bruyne is not expected to start, and Neres, Buongiorno, Meret, Vergara and Beukema are out. Fiorentina should start Gnonto and Beto but have not scored in their last three away games; Over 2.5 is about 1.60, shorter than our number.",
    "presets": {
     "h": {
      "att": 2,
@@ -205,7 +205,7 @@
    "xg_home": 1.25,
    "xg_away": 1.05,
    "book_over25": null,
-   "basis": "Checked 16:15, no squad news found and numbers unchanged; bookmakers disagree on which side is favourite. Cádiz changed their whole side in the last round and have conceded ten in five games, so their defence was marked down. Sporting have drawn their last two league games 0-0, are without Manu Rodríguez (shoulder) and gave minutes to fringe players in the last round, so their attack was marked down. Rain is likely in Cádiz on Thursday; neither squad is confirmed and no Over 2.5 price was found.",
+   "basis": "Checked 17:10, no squad news found and numbers unchanged; bookmakers disagree on which side is favourite. Cádiz changed their whole side in the last round and have conceded ten in five games, so their defence was marked down. Sporting have drawn their last two league games 0-0, are without Manu Rodríguez (shoulder) and gave minutes to fringe players in the last round, so their attack was marked down. Rain is likely in Cádiz on Thursday; neither squad is confirmed and no Over 2.5 price was found.",
    "presets": {
     "h": {
      "def": 1
@@ -225,7 +225,7 @@
    "xg_home": 1.4,
    "xg_away": 1.1,
    "book_over25": null,
-   "basis": "Checked 16:15, numbers unchanged: the tie has been moved from Andorra's usual ground to the Estadi Nacional, which also has an artificial pitch. Tenerife have six players injured and left Landázuri and Nacho Gil at home, so their attack and defence are marked down, while Andorra have won four in a row, each by one goal. The clubs meet six weeks after Tenerife forward Jesús de Miguel died following a collision in their league match, so the mood is hard to judge; no Over 2.5 price was found.",
+   "basis": "Checked 17:10, no new squad news and numbers unchanged: the tie has been moved from Andorra's usual ground to the Estadi Nacional, which also has an artificial pitch. Tenerife have six players injured and left Landázuri and Nacho Gil at home, so their attack and defence are marked down, while Andorra have won four in a row, each by one goal. The clubs meet six weeks after Tenerife forward Jesús de Miguel died following a collision in their league match, so the mood is hard to judge; no Over 2.5 price was found.",
    "presets": {
     "h": {
      "form": 1
@@ -247,7 +247,7 @@
    "xg_home": 1.45,
    "xg_away": 1.6,
    "book_over25": 1.65,
-   "basis": "First researched 16:15: no fresh injury news was found for either side. Crewe have scored in all nine home league games, eight of which saw both teams score, and seven of the last ten meetings went over 2.5, so both figures were raised slightly. Salford are second in the table; Over 2.5 was last seen at about 1.65.",
+   "basis": "Checked 17:10, numbers unchanged: no detailed injury news was found for either side. Crewe have scored in all nine home league games, eight of which saw both teams score, and seven of the last ten meetings went over 2.5, so both figures were raised slightly. Salford are second in the table; Over 2.5 was last seen at about 1.65.",
    "presets": {}
   },
   {
@@ -259,7 +259,7 @@
    "xg_home": 2.2,
    "xg_away": 0.8,
    "book_over25": 1.52,
-   "basis": "First researched 16:15: Ajax (10th) need a win to reach the top eight but miss Dolberg, Marcos Leonardo, Mokio, Wijndal and Ter Stegen, with previews split on Bounida. Getafe (25th) must win to have a chance of going through and are without Carvajal and Djené, with Terrats a major doubt, so both sides have reason to attack. Over 2.5 is about 1.52.",
+   "basis": "Checked 17:10, numbers unchanged: Ajax (10th) need a win to reach the top eight but miss Dolberg, Marcos Leonardo, Mokio, Wijndal and Ter Stegen, with previews split on Bounida. Getafe (25th) must win to have a chance of going through and are without Carvajal and Djené, with Terrats a major doubt, so both sides have reason to attack. Over 2.5 is about 1.52.",
    "presets": {
     "h": {
      "att": 2,
@@ -281,7 +281,7 @@
    "xg_home": 3.95,
    "xg_away": 0.55,
    "book_over25": 1.16,
-   "basis": "First researched 16:15: the old estimate treated Gibraltar's Lincoln as an average European side, which was far too generous. Monaco are top of the table, have won both home games without conceding and should start Balogun and Abline, with Brunner out. Lincoln have conceded 12 in five, lost their last match 4-0 and have Jolley doubtful; Over 2.5 is only about 1.16.",
+   "basis": "Checked 17:10, numbers unchanged: Monaco are top of the table and French previews expect a near full-strength side with Balogun and Abline, despite a 4-2 league defeat at Rennes at the weekend; Brunner is out. Lincoln have conceded 12 in five, lost their last match 4-0 and have Jolley doubtful; Over 2.5 is only about 1.16.",
    "presets": {
     "a": {
      "form": -1
@@ -297,10 +297,11 @@
    "xg_home": 2.85,
    "xg_away": 0.75,
    "book_over25": 1.33,
-   "basis": "First researched 16:15: Atalanta won 6-1 at Riga last week and 3-0 against Genoa at the weekend, are about 1.19 to win and are expected to start Krstovic and De Ketelaere. Mjällby's league season is over and they are hard to open up, with five scored and three conceded in five European games. No absences were reported; Over 2.5 is about 1.33.",
+   "basis": "Checked 17:10: Atalanta are without goalkeeper Carnesecchi and defender Hien, so their defence is now marked down slightly, and Raspadori is a doubt. They won 6-1 at Riga last week, are about 1.19 to win and are now expected to start Scamacca ahead of Krstovic, with De Ketelaere behind him. Mjällby's league season is over and they are hard to open up, with five scored and three conceded in five European games. Over 2.5 is about 1.33.",
    "presets": {
     "h": {
-     "form": 1
+     "form": 1,
+     "def": 1
     }
    }
   },
@@ -334,7 +335,7 @@
    "xg_home": 2.1,
    "xg_away": 0.55,
    "book_over25": null,
-   "basis": "First researched 16:15: Braga still need points to be sure of the top 24 and are about 1.20 to win, having beaten Gent 2-0 and KuPS 4-0 at home in this competition. They miss centre-backs Niakaté and Lagerbielke plus Wind and Tommy Marqués, with Barisic doubtful. Egnatia are already through and unbeaten in five but have scored once in two European away games. Only an Under 2.5 price was found, at about 1.83.",
+   "basis": "Checked 17:10, numbers unchanged: Braga still need points to be sure of the top 24 and are about 1.20 to win, having beaten Gent 2-0 and KuPS 4-0 at home in this competition. They miss centre-backs Niakaté and Lagerbielke plus Wind and Tommy Marqués, with Barisic doubtful. Egnatia are already through and unbeaten in five but have scored once in two European away games. Only an Under 2.5 price was found, at about 1.83.",
    "presets": {
     "h": {
      "att": 1,
@@ -415,10 +416,11 @@
    "xg_home": 2.9,
    "xg_away": 0.55,
    "book_over25": 1.33,
-   "basis": "First researched 16:15: KuPS are already out, bottom of the table with two goals scored and 11 conceded, and six of their players are listed as unavailable. Nordsjælland are still chasing a higher finish, won 4-0 at Hajduk last week and beat København 5-0 in the league, and play on an artificial pitch. They are about 1.15 to win and Over 2.5 is about 1.33.",
+   "basis": "Checked 17:10: Nordsjælland lost a cup tie 3-2 to Lyngby on Monday, so they are now marked as having played three days earlier. They are still chasing a higher finish, won 4-0 at Hajduk last week and play on an artificial pitch, with only Alio missing. KuPS are already out, bottom of the table with two goals scored and 11 conceded, and six of their players are listed as unavailable. They are about 1.15 to win and Over 2.5 is about 1.33.",
    "presets": {
     "h": {
      "form": 1,
+     "fat": 1,
      "mot": 1
     },
     "a": {
@@ -438,7 +440,7 @@
    "xg_home": 2.9,
    "xg_away": 0.75,
    "book_over25": 1.36,
-   "basis": "First researched 16:15: Twente are still about 1.20 to win but have eight players out, including Weghorst, Van Rooij, Adelgaard, Nijstad and goalkeeper Unnerstall, and have lost their last three games. Kairat have conceded 10 in five European games and lost 3-0 at home to Craiova last week. Over 2.5 is about 1.36, shorter than our number because of Twente's injuries.",
+   "basis": "Checked 17:10, numbers unchanged: Twente are still about 1.20 to win but have eight players out, including Weghorst, Van Rooij, Adelgaard, Nijstad and goalkeeper Unnerstall, and have lost their last three games. Kairat have conceded 10 in five European games and lost 3-0 at home to Craiova last week. Over 2.5 is about 1.36, shorter than our number because of Twente's injuries.",
    "presets": {
     "h": {
      "form": -1,
@@ -478,7 +480,7 @@
    "xg_home": 1.8,
    "xg_away": 0.65,
    "book_over25": 1.62,
-   "basis": "First researched 16:15: eight of the ten European games these two have played this season ended with two goals or fewer. Jablonec have not conceded at home in the league phase and miss joint top scorer Cedidla and Milla, while Iberia have scored only three goals in five and have Kobuladze doubtful. Both probably need a win; Over 2.5 is about 1.62, much shorter than our number.",
+   "basis": "Checked 17:10: Jablonec's weekend league match at this ground was called off because heavy snow left the pitch unplayable, so the surface is now marked as heavy; no threat to this match was reported, and about 2°C is forecast. Eight of the ten European games these two have played this season ended with two goals or fewer. Jablonec have not conceded at home in the league phase and miss joint top scorer Cedidla and Milla, while Iberia have scored only three goals in five and have Kobuladze doubtful. Both probably need a win; Over 2.5 is about 1.62, much shorter than our number.",
    "presets": {
     "h": {
      "att": 1,
@@ -487,7 +489,8 @@
     "a": {
      "att": 1,
      "mot": 1
-    }
+    },
+    "pitch": 1
    }
   },
   {
@@ -499,14 +502,15 @@
    "xg_home": 1.75,
    "xg_away": 1.25,
    "book_over25": 1.52,
-   "basis": "First researched 16:15: both sides are sure of at least the play-offs, which should make for a more open game. Gent are without Burgess, Balikwisha, Ngom and De Vlieger, while Brann have four long-term absentees including Tronstad and Opsahl, with Knutsen recovering from concussion. Brann have scored in all five league-phase games; Over 2.5 is about 1.52.",
+   "basis": "Checked 17:10: both sides are sure of at least the play-offs, but Brann are ninth and can still reach the top eight, so their motivation is now marked up. Gent are without Burgess, Balikwisha, Ngom and De Vlieger, while Brann have four long-term absentees including Tronstad and Opsahl, with Knutsen recovering from concussion. Brann have scored in all five league-phase games; Over 2.5 is about 1.52.",
    "presets": {
     "h": {
      "att": 1,
      "def": 1
     },
     "a": {
-     "def": 1
+     "def": 1,
+     "mot": 1
     }
    }
   },
@@ -519,7 +523,7 @@
    "xg_home": 0.7,
    "xg_away": 2.4,
    "book_over25": 1.56,
-   "basis": "First researched 16:15: a win sends Freiburg straight into the last 16, and they are unbeaten in over ten games after winning 4-1 at Mainz, though Scherhant is out and some rotation is expected before Sunday's game with Stuttgart. Žalgiris have conceded 14 in five European games and lost 3-1 to Egnatia last week, with their league season over. Over 2.5 was last seen at about 1.56.",
+   "basis": "Checked 17:10, no new team news and numbers unchanged: a win sends Freiburg straight into the last 16, and they are unbeaten in over ten games after winning 4-1 at Mainz, though Scherhant is out and some rotation is expected before Sunday's game with Stuttgart. Žalgiris have conceded 14 in five European games and lost 3-1 to Egnatia last week, with their league season over. Over 2.5 was last seen at about 1.56.",
    "presets": {
     "h": {
      "form": -1
@@ -539,9 +543,11 @@
    "xg_home": 1.45,
    "xg_away": 1.35,
    "book_over25": 1.58,
-   "basis": "First researched 16:15: both sides have four points and almost certainly need to win to reach the play-offs. Hearts have won five league games in a row, scoring 16 in their last five, but miss Ageu, Halkett, Kingsley, Milne and Miller, with McEntee due back. Pafos won 1-0 at Mjällby last week and 7-1 in the league at the weekend; Over 2.5 is about 1.58.",
+   "basis": "Checked 17:10: Pafos are now listed without Dragomir, Ioannou, Bruno Felipe, Jajá, Ngamaleu and goalkeeper Gorter, so both their attack and defence are marked down, which leaves the overall chance about the same. Both sides have four points and almost certainly need to win. Hearts have won five league games in a row but miss Ageu, Halkett, Kingsley, Milne and Miller, with McEntee due back. Pafos won 1-0 at Mjällby last week and 7-1 in the league at the weekend; Over 2.5 is about 1.58.",
    "presets": {
     "h": {
+     "att": 1,
+     "def": 1,
      "mot": 1
     },
     "a": {
@@ -560,7 +566,7 @@
    "xg_home": 1.15,
    "xg_away": 1.5,
    "book_over25": 1.77,
-   "basis": "First researched 16:15: a win puts either side in the top eight. Brighton have conceded only two in five European games and are without Mitoma and Ferguson, with Dunk doubtful and Wieffer and Minteh not registered. Panathinaikos lead the Greek league and have scored 12 in Europe, but Andino is out. Both coaches have been rotating; Over 2.5 is quoted between 1.73 and 1.83.",
+   "basis": "Checked 17:10, numbers unchanged: both sides are already through and want a top-eight finish, which a win would secure for Brighton. Brighton have conceded only two in five European games and are without Mitoma and Ferguson, with Dunk doubtful and Wieffer and Minteh not registered. Panathinaikos lead the Greek league and have scored 12 in Europe, but Andino is out. Both coaches have been rotating; Over 2.5 is quoted between 1.73 and 1.83.",
    "presets": {
     "h": {
      "att": 1,
@@ -581,7 +587,7 @@
    "xg_home": 1.5,
    "xg_away": 1.25,
    "book_over25": 1.6,
-   "basis": "First researched 16:15: both can still finish in the top eight. Red Star are reported without Katai, Luckassen, Ristić and Avdić, with Elšnik doubtful. Trabzonspor have a long list of injured and unavailable players, with Batagov and Yokuşlu missing at the weekend and conflicting reports on whether Salah can start. Over 2.5 is about 1.60.",
+   "basis": "Checked 17:10: Turkish reports now say Salah and Fabinho are both out for Trabzonspor, so their attack is marked down further; Batagov is not expected to be ready, Franculino will be decided after final training, and six others are not registered. Red Star are reported without Katai, Luckassen, Ristić and Avdić, with Elšnik doubtful. Both can still finish in the top eight. Over 2.5 is about 1.60.",
    "presets": {
     "h": {
      "att": 1,
@@ -590,7 +596,7 @@
     },
     "a": {
      "form": 1,
-     "att": 1,
+     "att": 2,
      "def": 1,
      "mot": 1
     }
@@ -627,7 +633,7 @@
    "xg_home": 0.75,
    "xg_away": 2.25,
    "book_over25": 1.61,
-   "basis": "First researched 16:15: Everton are winless in five but are expected to go strong for a semi-final place; Barry (ankle) is a doubt, Nørgaard is out and Moyes is banned from the touchline. League Two Fleetwood knocked out Arsenal on penalties and have conceded once in four ties, but miss Will Johnson, with Andrew and Thompson-Sommers doubtful or out. Over 2.5 is about 1.61.",
+   "basis": "Checked 17:10, numbers unchanged: Everton are winless in five but are expected to go strong for a semi-final place; Barry (ankle) is a doubt, Nørgaard is out and Moyes is banned from the touchline. League Two Fleetwood knocked out Arsenal on penalties and have conceded once in four ties, but miss Will Johnson, with Andrew and Thompson-Sommers doubtful or out. Over 2.5 is about 1.61.",
    "presets": {
     "a": {
      "form": -1,
@@ -645,11 +651,11 @@
    "xg_home": 1.05,
    "xg_away": 1.95,
    "book_over25": 1.8,
-   "basis": "First researched 16:15: Athletic are expected to rest Nico Williams, Iñaki Williams and Sancet, with Guruzeta injured and Yeray out, so their attack is marked well down despite a recent 5-0 win at Rayo. Granada have no reported injuries, should also rotate and have kept clean sheets in both cup ties, but have not scored in their last three league games. Over 2.5 is about 1.80.",
+   "basis": "Checked 17:10: reports now conflict on Athletic's attack, with one preview resting Nico Williams, Iñaki Williams and Sancet but a Granada outlet giving Nico a good chance of starting, so their attack is marked down a little less than before. Guruzeta is injured and Yeray is doubtful or out. Granada have no reported injuries, should also rotate and have kept clean sheets in both cup ties, but have not scored in their last three league games. Over 2.5 is about 1.80.",
    "presets": {
     "a": {
      "form": 1,
-     "att": 3,
+     "att": 2,
      "def": 1
     }
    }
@@ -663,7 +669,7 @@
    "xg_home": 0.5,
    "xg_away": 3.75,
    "book_over25": null,
-   "basis": "First researched 16:15: Mourinho may make up to ten changes, with Mbappé expected to be rested, Rodrygo injured and Endrick, Espí, Brahim and Diomande in line to start, though reports differ on Asencio. Madrid have just scored four against Arsenal and five against Osasuna, and 13 of their last 14 games went over 2.5. Fourth-tier Ávila beat Getafe 1-0 but miss Sarmiento, Toca and Fall; no Over 2.5 price was found.",
+   "basis": "Checked 17:10, numbers unchanged: Mourinho may make up to ten changes, with Mbappé expected to be rested, Rodrygo and probably Asencio injured, and Endrick, Espí, Brahim and Diomande in line to start. Madrid have just scored four against Arsenal and five against Osasuna, and 13 of their last 14 games went over 2.5. Fourth-tier Ávila beat Getafe 1-0 but miss Sarmiento, Toca and Fall; no Over 2.5 price was found.",
    "presets": {
     "h": {
      "def": 1
