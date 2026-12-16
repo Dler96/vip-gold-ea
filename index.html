@@ -971,7 +971,7 @@ document.getElementById('loM').innerHTML=rows.join('');
       <p class="eylead">An AI that watches gold for you.</p>
       <p class="eytx">EYES reads XAUUSD live, all week. Every 15 minutes it writes a market view, and when a setup forms it grades it with the same rules our EAs trade, then draws the entry, stop and targets.</p>
       <div class="eyst"><div><b>15 min</b><span>market view</span></div><div><b>24/5</b><span>watching gold</span></div><div><b>SS to C</b><span>setup grades</span></div></div>
-      <div class="eybt"><a class="p" href="https://dler96.github.io/EYES/" target="_blank" rel="noopener">Open EYES live ↗</a><a class="o" href="#eyesview">See the snapshot</a></div>
+      <div class="eybt"><a class="p" href="#eyesview">See what EYES reads</a></div>
     </div>
     <figure class="eyart" aria-hidden="true">
       <svg viewBox="0 0 400 400">
@@ -987,10 +987,30 @@ document.getElementById('loM').innerHTML=rows.join('');
       </svg>
     </figure>
   </div>
-  <div class="eyscr" id="eyesview">
-    <div class="eybar"><p><i></i>Live snapshot, refreshed every 10 minutes</p><a href="https://dler96.github.io/EYES/" target="_blank" rel="noopener">Open full screen ↗</a></div>
-    <div class="frame"><iframe src="https://dler96.github.io/EYES/" title="EYES live snapshot" loading="lazy"></iframe></div>
+  <div class="eyf" id="eyesview">
+    <p class="eyfh">What EYES reads, every 15 minutes</p>
+    <ul>
+      <li><b>AI market view</b><span>A written read of gold with a sticky zone, graded with the same rules our EAs trade, from SS down to C.</span></li>
+      <li><b>CME order flow</b><span>Live delta, cumulative delta and volume from the CME gold futures: absorption, trapped traders, exhaustion.</span></li>
+      <li><b>Big money <em>new</em></b><span>Single big trades and heavy volume clusters, and whether the big player defended the level or got run over.</span></li>
+      <li><b>Imbalance levels <em>new</em></b><span>Prices where aggressive buyers or sellers stepped in, tracked until they hold or break.</span></li>
+      <li><b>8-hour forecast <em>new</em></b><span>Three arrows on the live chart: the odds of reaching the level above, the level below, or neither.</span></li>
+      <li><b>Fed rate odds <em>new</em></b><span>Real-money odds for the next Fed meetings, and how fast they shift - the macro backdrop for gold.</span></li>
+      <li><b>Weekend check <em>new</em></b><span>While gold is closed, a 24/7 gold market hints at Monday's opening gap.</span></li>
+      <li><b>EYES app</b><span>Live tick chart with heat zones, push alerts for new signals, and an AI Trader that trades on paper.</span></li>
+    </ul>
+    <p class="eyfn">Live EYES is members-only while it is in beta.</p>
   </div>
+<style>
+.eyf{max-width:1080px;margin:28px auto 0;padding:0 max(5vw,16px)}
+.eyf .eyfh{font:800 13px/1.2 Nunito,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#4fa3ff;margin:0 0 14px}
+.eyf ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px}
+.eyf li{background:#0f1620;border:1px solid #1f2a36;border-radius:14px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.eyf li b{color:#e6edf3;font:800 17px/1.25 Nunito,sans-serif}
+.eyf li b em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0b1016;background:#26a69a;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+.eyf li span{color:#9aa7b5;font-size:15px;line-height:1.5}
+.eyf .eyfn{color:#7f8b99;font-size:14px;margin:14px 0 0}
+</style>
   <p class="eynote">EYES is in beta. Its views and grades are information, not financial advice or a signal to trade.</p>
 </section>
 <style>
