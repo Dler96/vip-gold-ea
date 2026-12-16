@@ -1,0 +1,16 @@
+{
+ "name": "Bola · Hero Picks",
+ "short_name": "Bola",
+ "description": "Football predictions with 100,000 simulations a match: goals, results, half-time, handicaps and correct scores for the next 7 days.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0a0e1a",
+ "theme_color": "#0a0e1a",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
