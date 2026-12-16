@@ -74,6 +74,8 @@ select,input{min-height:44px;border-radius:10px;border:1px solid var(--line);bac
 .bet .sel{font-weight:700;font-size:16px}
 .bet .need{text-align:right;font-size:12px;color:var(--mute)}
 .bet .need b{display:block;font-size:20px;color:var(--ink)}
+.vx{font-size:13px;margin-top:6px;color:#d4dcf2}.vx b{color:var(--ok)}.vx .bad{color:#ff8a8a}
+.oin{display:flex;gap:6px;align-items:center;margin-top:8px;font-size:12px;color:var(--mute)}.oin input{width:90px;min-height:38px;font-size:15px}
 .alt{font-size:13px;color:var(--mute);margin-top:6px}
 .alt b{color:var(--ink);font-weight:600}
 .add{min-width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);font-size:20px}
@@ -120,11 +122,16 @@ footer b{color:var(--gold2)}
 <div class="card cut">
 <div class="sec"><h2 id="pT">Top picks</h2></div>
 <div class="bar">
+<label>Rank picks by<select id="mode"><option value="value" selected>Best odds × win rate</option><option value="rate">Highest win rate</option></select></label>
+<label id="wrL">Minimum win rate<select id="minW"><option value="0.5">50%</option><option value="0.55">55%</option><option value="0.6" selected>60%</option><option value="0.65">65%</option><option value="0.7">70%</option><option value="0.75">75%</option></select></label>
+</div>
+<div class="bar" id="rateBar">
 <label>Minimum odds per pick<select id="minO"><option value="1.15">1.15</option><option value="1.20">1.20</option><option value="1.25" selected>1.25</option><option value="1.30">1.30</option><option value="1.35">1.35</option><option value="1.40">1.40</option><option value="1.45">1.45</option><option value="1.50">1.50</option></select></label>
 <label>Maximum odds per pick<select id="maxO"><option value="1.50">1.50</option><option value="1.65">1.65</option><option value="1.80" selected>1.80</option><option value="2.00">2.00</option><option value="2.50">2.50</option></select></label>
 <label>Show<select id="tierF"><option value="0.80">Elite only (80%+)</option><option value="0.70" selected>Strong and up (70%+)</option><option value="0.60">60% and up</option><option value="0">Every match</option><option value="claude">Claude AI picks only</option></select></label>
 </div>
-<p class="small" style="margin:8px 0 0">For each match, Bola checks every allowed 1xBet market and picks the one most likely to win with odds inside your range. The pick usually lands near your minimum odds, because a safer bet always pays less: raise the minimum for bigger odds and a lower hit rate.</p>
+<p class="small" id="modeTxt" style="margin:8px 0 0"></p>
+<p class="small" id="rateTxt" style="margin:8px 0 0">For each match, Bola checks every allowed 1xBet market and picks the one most likely to win with odds inside your range. The pick usually lands near your minimum odds, because a safer bet always pays less: raise the minimum for bigger odds and a lower hit rate.</p>
 <div id="picks" style="margin-top:8px"></div>
 </div>
 </section>
@@ -132,7 +139,7 @@ footer b{color:var(--gold2)}
 <section class="view" id="v-build">
 <div class="card cut">
 <div class="sec"><h2>Slip builder</h2></div>
-<p class="small" style="margin:0">Builds slips from this night's best picks, safest first. Each match is used once.</p>
+<p class="small" style="margin:0">Builds slips from this night's top picks (best value first, or safest first in win-rate mode). Each match is used once.</p>
 <div class="bar">
 <label>Picks per slip<select id="per"><option value="1">1 (singles)</option><option value="2" selected>2 (doubles)</option><option value="3">3 (trebles)</option></select></label>
 <label>Number of slips<select id="nS"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select></label>
@@ -234,14 +241,18 @@ async function loadTables(force){
   LS.set('bola.tables',{at:Date.now(),t});return t;
 }
 async function loadFixtures(force){
-  const c=LS.get('bola.fix',null);if(!force&&c&&Date.now()-c.at<2*36e5&&c.ev&&c.ev.length)return c;
+  const c=LS.get('bola.fix',null);if(!force&&c&&c.v===2&&Date.now()-c.at<2*36e5&&c.ev&&c.ev.length)return c;
   const now=Date.now(),dates=[];for(let k=-1;k<=8;k++)dates.push(ymd(now+k*864e5));
   const seen=new Set(),ev=[];
   await pool(dates,3,async d=>{const j=await getJ(`${ESPN}site/v2/sports/soccer/all/scoreboard?dates=${d}&limit=1000`);(j.events||[]).forEach(e=>{if(seen.has(e.id))return;seen.add(e.id);const L=LEAGUES[lgId(e)];if(!L)return;
     const c0=e.competitions&&e.competitions[0];if(!c0)return;const h=c0.competitors.find(x=>x.homeAway==='home'),a=c0.competitors.find(x=>x.homeAway==='away');if(!h||!a)return;
     let book=0;const o=(c0.odds||[])[0];if(o&&o.total&&o.total.over){for(const k of['current','close','open']){const v=o.total.over[k];if(v&&v.line==='o2.5'){book=Math.round(am2dec(v.odds)*100)/100;break}}}
-    ev.push({id:e.id,t:Date.parse(e.date),lg:lgId(e),state:e.status&&e.status.type&&e.status.type.state,h:{id:h.team.id,n:h.team.displayName},a:{id:a.team.id,n:a.team.displayName},book})})});
-  const out={at:Date.now(),ev};if(ev.length)LS.set('bola.fix',out);return out;
+    const px={};if(o){const pick=x=>x&&(x.current||x.close||x.open);const ml=o.moneyline;if(ml){['home','draw','away'].forEach(k=>{const v=pick(ml[k]);if(v&&v.odds)px[k]=Math.round(am2dec(v.odds)*100)/100})}
+      const tt=o.total;if(tt){const ov=pick(tt.over),un=pick(tt.under);if(ov&&ov.line){px.tl=parseFloat(String(ov.line).slice(1));px.to=Math.round(am2dec(ov.odds)*100)/100}if(un&&un.odds)px.tu=Math.round(am2dec(un.odds)*100)/100}
+      const sp=o.pointSpread;if(sp){const hh=pick(sp.home),aa=pick(sp.away);if(hh&&hh.line){px.hl=parseFloat(hh.line);px.ho=Math.round(am2dec(hh.odds)*100)/100}if(aa&&aa.line){px.al=parseFloat(aa.line);px.ao=Math.round(am2dec(aa.odds)*100)/100}}
+      px.by=(o.provider&&o.provider.name)||'bookmaker'}
+    ev.push({id:e.id,t:Date.parse(e.date),lg:lgId(e),state:e.status&&e.status.type&&e.status.type.state,h:{id:h.team.id,n:h.team.displayName},a:{id:a.team.id,n:a.team.displayName},book,px})})});
+  const out={at:Date.now(),v:2,ev};if(ev.length)LS.set('bola.fix',out);return out;
 }
 async function loadClaude(){try{const j=await getJ('../numeromancer/bola.json?'+Date.now());return Array.isArray(j.matches)?j:null}catch(e){return null}}
 
@@ -264,7 +275,7 @@ function buildModel(fix,tables,claude){
       const d=(t,g)=>g?`${t} rated from its ${g.lg} form`:`${t} ${kind==='E'?'rated as an average European side':'treated as a lower-league side'}`;
       basis=`${kind==='E'?'European tie':'Cup tie'}: ${d(e.h.n,G[e.h.id])}; ${d(e.a.n,G[e.a.id])}.${kind==='C'?' Cup sides often rotate.':''}`;
     }
-    const m={id:e.id,t:e.t,night:nightOf(e.t),lg:L[1],h:e.h.n,a:e.a.n,lh:Math.max(.2,xh),la:Math.max(.2,xa),book:e.book,basis,pre:{},src:'model',r:null};
+    const m={id:e.id,t:e.t,night:nightOf(e.t),lg:L[1],h:e.h.n,a:e.a.n,lh:Math.max(.2,xh),la:Math.max(.2,xa),book:e.book,px:e.px||{},basis,pre:{},src:'model',r:null};
     if(claude){const c=claude.matches.find(x=>same(x.home,m.h)&&same(x.away,m.a)&&(!(+x.sort>1e6)||Math.abs(+x.sort*6e4-m.t)<6*36e5));
       if(c){m.lh=+c.xg_home||m.lh;m.la=+c.xg_away||m.la;m.basis=c.basis||m.basis;m.pre=c.presets||{};m.src='claude';if(!m.book&&+c.book_over25)m.book=+c.book_over25}}
     m.f=mkF(m.pre);M.push(m)});
@@ -339,34 +350,51 @@ const tierOf=p=>p>=.795?['e','Elite']:p>=.695?['s','Strong']:p>=.595?['o','OK']:
 function nightPicks(){return S.M.filter(m=>m.night===S.day&&m.all).map(m=>({m,b:bestFor(m)})).filter(x=>x.b.length).sort((a,b)=>b.b[0].p-a.b[0].p)}
 const cpKey=s=>String(s||'').toLowerCase().replace(/[−–]/g,'-').replace(/\s+/g,'');
 function cpMatch(m){const cp=m.pre&&m.pre.cp;if(!cp||!m.all)return null;return m.all.find(x=>cpKey(x.c.tab)===cpKey(cp.tab)&&cpKey(x.c.lab)===cpKey(cp.sel))||null}
+const UO=LS.get('picks.odds',{});
+// candidates with a real price: the feed's bookmaker odds plus any 1xBet odds you typed
+function valueCands(m){if(!m.r)return[];const r=m.r,px=m.px||{},by=px.by||'bookmaker',out=[];
+  const one=(tab,lab,v,odds,src,k)=>{if(!(odds>1))return;if(k==null){const f=CAT.find(c=>cpKey(c.tab)===cpKey(tab)&&cpKey(c.lab)===cpKey(lab));if(f)k=f.k}const w=typeof v==='number'?v:v.w,pu=typeof v==='number'?0:v.p;out.push({c:{tab,lab,k},p:w,push:pu,fair:w>0?(1-pu)/w:0,odds,ev:w*odds+pu,src})};
+  one('1X2','W1',FTp(r,(h,a)=>h>a),px.home,by);one('1X2','X',FTp(r,(h,a)=>h===a),px.draw,by);one('1X2','W2',FTp(r,(h,a)=>a>h),px.away,by);
+  if(px.tl!=null){one('Total',`Over ${px.tl}`,ATo(r,px.tl),px.to,by);one('Total',`Under ${px.tl}`,ATu(r,px.tl),px.tu,by)}
+  if(px.hl!=null)one('Asian handicap',`Handicap 1 (${sg(px.hl)})`,AHh(r,px.hl),px.ho,by);
+  if(px.al!=null)one('Asian handicap',`Handicap 2 (${sg(px.al)})`,AHa(r,px.al),px.ao,by);
+  if(m.all)Object.entries(UO).forEach(([key,o])=>{const [id,k]=key.split('|');if(id!==m.id)return;const x=m.all[+k];if(x)one(x.c.tab,x.c.lab,{w:x.p,p:x.push},+o,'your 1xBet odds',+k)});
+  const best=new Map();out.forEach(x=>{const q=x.c.tab+x.c.lab;if(!best.has(q)||best.get(q).ev<x.ev||x.src!==by)best.set(q,x)});
+  return [...best.values()].sort((a,b)=>b.ev-a.ev)}
+function valuePicks(){const mw=+$('#minW').value;return S.M.filter(m=>m.night===S.day&&m.all).map(m=>({m,b:valueCands(m).filter(x=>x.p>=mw&&x.ev>1)})).filter(x=>x.b.length).sort((a,b)=>b.b[0].ev-a.b[0].ev)}
+const isVal=()=>$('#mode').value==='value';
 function claudeBox(m){const cp=m.pre&&m.pre.cp;if(!cp)return'';const y=cpMatch(m);const on=y&&S.mine.some(q=>q.id===m.id&&q.k===y.c.k);
-  return`<div class="ai"><div class="h">Claude AI pick${cp.conf?` · ${Math.round(100*cp.conf)}% confident`:''}</div><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><div><div class="s">${esc(cp.tab)} → ${esc(cp.sel)}</div><div class="w">${esc(cp.why||'')}</div>${y?`<div class="w">Bola simulation: ${pc0(y.p)} · take at ${y.fair.toFixed(2)}+</div>`:''}</div>${y?`<button class="add" data-add="${m.id}|${y.c.k}" aria-pressed="${on}" aria-label="Add Claude's pick to my slip">${on?'✓':'+'}</button>`:''}</div></div>`}
+  return`<div class="ai"><div class="h">Claude AI pick${cp.conf?` · ${Math.round(100*cp.conf)}% confident`:''}</div><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><div><div class="s">${esc(cp.tab)} → ${esc(cp.sel)}</div><div class="w">${esc(cp.why||'')}</div>${y?`<div class="w">Bola simulation: ${pc0(y.p)} · take at ${y.fair.toFixed(2)}+</div>`:''}</div>${y?`<button class="add" data-add="${m.id}|${y.c.k}" data-tab="${esc(y.c.tab)}" data-lab="${esc(y.c.lab)}" data-p="${y.p}" data-o="${y.fair}" aria-pressed="${on}" aria-label="Add Claude's pick to my slip">${on?'✓':'+'}</button>`:''}</div></div>`}
 function render(){
-  const tfv=$('#tierF').value,tf=tfv==='claude'?0:+tfv;let list=nightPicks().filter(x=>x.b[0].p>=tf);
+  const V=isVal();$('#rateBar').hidden=V;$('#rateTxt').hidden=V;$('#wrL').hidden=!V;
+  $('#modeTxt').textContent=V?'Finds the bet where odds × win rate is highest, using real bookmaker prices from the fixture feed and any 1xBet odds you type below a pick. Above 1.00 means the odds pay more than the risk: that is a value bet. Only picks above your minimum win rate are shown.':'';
+  const tfv=$('#tierF').value,tf=tfv==='claude'?0:+tfv;let list=V?valuePicks():nightPicks().filter(x=>x.b[0].p>=tf);
   if(tfv==='claude')list=S.M.filter(m=>m.night===S.day&&m.all&&m.pre&&m.pre.cp).map(m=>({m,b:bestFor(m).length?bestFor(m):[]})).sort((a,b)=>(b.m.pre.cp.conf||0)-(a.m.pre.cp.conf||0)).map(x=>x.b.length?x:{m:x.m,b:[]});
   const mine=new Set(S.mine.map(x=>x.id+'|'+x.k));
   $('#pT').textContent=`Top picks · ${S.day?nightLbl(S.day):''}`;
-  $('#picks').innerHTML=list.length?list.map(({m,b})=>{const x=b[0]||(cpMatch(m)?cpMatch(m):null);if(!x)return`<div class="pick"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}</div></div></div>${claudeBox(m,false)}</div>`;const [tc,tn]=tierOf(x.p),on=mine.has(m.id+'|'+x.c.k);
-    return`<div class="pick tier-${tc}"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}${m.src==='claude'?'<span class="tag r">Claude AI</span>':''}</div></div><div class="conf">${pc0(x.p)}<small>${tn}</small></div></div>
-<div class="bet"><div><div class="tab">${esc(x.c.tab)}</div><div class="sel">${esc(x.c.lab)}${x.push>0.005?` <span class="small">(refund ${pc0(x.push)})</span>`:''}</div></div><div style="display:flex;gap:8px;align-items:center"><div class="need">take at<b>${x.fair.toFixed(2)}+</b></div><button class="add" data-add="${m.id}|${x.c.k}" aria-pressed="${on}" aria-label="Add to my slip">${on?'✓':'+'}</button></div></div>
-${claudeBox(m,on)}${b.length>1?`<div class="alt">Also: ${b.slice(1,3).map(y=>`<b>${esc(y.c.tab)}: ${esc(y.c.lab)}</b> ${pc0(y.p)} @ ${y.fair.toFixed(2)}+`).join(' · ')}</div>`:''}</div>`}).join(''):`<p class="empty">${S.M.some(m=>m.night===S.day&&!m.all)?'Checking matches…':'No pick reaches this level with odds in your range. Lower the minimum odds or show more tiers.'}</p>`;
+  $('#picks').innerHTML=list.length?list.map(({m,b})=>{const x=b[0]||(cpMatch(m)?cpMatch(m):null);if(!x)return`<div class="pick"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}</div></div></div>${claudeBox(m,false)}</div>`;const [tc,tn]=tierOf(x.p),on=mine.has(m.id+'|'+(x.c.k!=null?x.c.k:x.c.tab+'|'+x.c.lab));const V=isVal()&&x.odds;
+    return`<div class="pick tier-${tc}"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}${m.src==='claude'?'<span class="tag r">Claude AI</span>':''}</div></div><div class="conf">${V?`${x.ev>=1?'+':''}${Math.round(100*(x.ev-1))}%<small>value</small>`:`${pc0(x.p)}<small>${tn}</small>`}</div></div>
+<div class="bet"><div><div class="tab">${esc(x.c.tab)}</div><div class="sel">${esc(x.c.lab)}${x.push>0.005?` <span class="small">(refund ${pc0(x.push)})</span>`:''}</div></div><div style="display:flex;gap:8px;align-items:center"><div class="need">${V?`odds<b>${x.odds.toFixed(2)}</b>`:`take at<b>${x.fair.toFixed(2)}+</b>`}</div><button class="add" data-add="${m.id}|${x.c.k!=null?x.c.k:'v'}" data-tab="${esc(x.c.tab)}" data-lab="${esc(x.c.lab)}" data-p="${x.p}" data-o="${V?x.odds:x.fair}" aria-pressed="${on}" aria-label="Add to my slip">${on?'✓':'+'}</button></div></div>
+${V?`<div class="vx">Win ${pc0(x.p)}${x.push>0.005?` (+${pc0(x.push)} refund)`:''} × odds ${x.odds.toFixed(2)} = <b class="${x.ev>1?'':'bad'}">${x.ev.toFixed(2)}</b> · ${esc(x.src)} · fair price ${x.fair.toFixed(2)}${x.ev>1.25?' · <span class="bad">big gap from the bookmaker: check team news before betting</span>':''}</div>`:''}
+${x.c.k!=null?`<div class="oin">Your 1xBet odds<input inputmode="decimal" data-uo="${m.id}|${x.c.k}" value="${UO[m.id+'|'+x.c.k]||''}" placeholder="e.g. 1.45"></div>`:''}
+${claudeBox(m,on)}${b.length>1?`<div class="alt">Also: ${b.slice(1,3).map(y=>`<b>${esc(y.c.tab)}: ${esc(y.c.lab)}</b> ${pc0(y.p)} @ ${(V?y.odds:y.fair).toFixed(2)}${V?` (= ${y.ev.toFixed(2)})`:'+'}`).join(' · ')}</div>`:''}</div>`}).join(''):`<p class="empty">${S.M.some(m=>m.night===S.day&&!m.all)?'Checking matches…':isVal()?'No value bet tonight at that win rate: no price pays more than the risk. Lower the minimum win rate, or switch to Highest win rate and type the 1xBet odds under a pick.':'No pick reaches this level with odds in your range. Lower the minimum odds or show more tiers.'}</p>`;
   build();mineR();
 }
 function build(){
   const per=+$('#per').value,n=+$('#nS').value,stake=parseFloat($('#stk').value)||0;
-  const pool=nightPicks().map(x=>({m:x.m,x:x.b[0]}));const slips=[];
+  const pool=(isVal()?valuePicks():nightPicks()).map(x=>({m:x.m,x:isVal()?{...x.b[0],fair:x.b[0].odds}:x.b[0]}));const slips=[];
   for(let i=0;i+per<=pool.length&&slips.length<n;i+=per)slips.push(pool.slice(i,i+per));
   $('#slips').innerHTML=slips.length?slips.map((s,i)=>{const p=s.reduce((a,y)=>a*y.x.p,1),o=s.reduce((a,y)=>a*y.x.fair,1);
-    return`<div class="slipc"><header><b>Slip ${i+1}</b><span><span class="tier ${tierOf(p)[0]}">${pc0(p)}</span> fair ${o.toFixed(2)}</span></header><ul>${s.map(y=>`<li>${esc(y.m.h)} – ${esc(y.m.a)}: <b>${esc(y.x.c.tab)} · ${esc(y.x.c.lab)}</b> (${pc0(y.x.p)}, take at ${y.x.fair.toFixed(2)}+)</li>`).join('')}</ul></div>`}).join(''):'<p class="empty">Not enough picks on this night for that plan. Widen the odds range or lower the slip size.</p>';
+    return`<div class="slipc"><header><b>Slip ${i+1}</b><span><span class="tier ${tierOf(p)[0]}">${pc0(p)}</span> ${isVal()?'odds':'fair'} ${o.toFixed(2)}</span></header><ul>${s.map(y=>`<li>${esc(y.m.h)} – ${esc(y.m.a)}: <b>${esc(y.x.c.tab)} · ${esc(y.x.c.lab)}</b> (${pc0(y.x.p)}, ${isVal()?'odds '+y.x.fair.toFixed(2):'take at '+y.x.fair.toFixed(2)+'+'})</li>`).join('')}</ul></div>`}).join(''):'<p class="empty">Not enough picks on this night for that plan. Widen the odds range or lower the slip size.</p>';
   if(slips.length){const ps=slips.map(s=>s.reduce((a,y)=>a*y.x.p,1)),os=slips.map(s=>s.reduce((a,y)=>a*y.x.fair,1));
     const win=os.reduce((a,o)=>a+stake*o,0),cost=stake*slips.length;
     const atLeast1=1-ps.reduce((a,p)=>a*(1-p),1),all=ps.reduce((a,p)=>a*p,1);
-    $('#bSum').innerHTML=[['Slips',slips.length],['Average slip win chance',pc0(ps.reduce((a,b)=>a+b,0)/ps.length)],['Chance every slip wins',pc0(all)],['Chance at least one wins',pc0(atLeast1)],['Staked',`RM${cost.toFixed(2)}`],['Return if every slip wins (fair odds)',`RM${win.toFixed(2)}`]].map(([l,v])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}else $('#bSum').innerHTML='';
+    $('#bSum').innerHTML=[['Slips',slips.length],['Average slip win chance',pc0(ps.reduce((a,b)=>a+b,0)/ps.length)],['Chance every slip wins',pc0(all)],['Chance at least one wins',pc0(atLeast1)],['Staked',`RM${cost.toFixed(2)}`],[isVal()?'Return if every slip wins':'Return if every slip wins (fair odds)',`RM${win.toFixed(2)}`]].map(([l,v])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}else $('#bSum').innerHTML='';
 }
 function mineR(){
-  const rows=S.mine.map(x=>{const m=S.M.find(q=>q.id===x.id);const v=m&&m.all?m.all[x.k]:null;return{...x,m,v}});
+  const rows=S.mine.map(x=>{const m=S.M.find(q=>q.id===x.id);const v=m&&m.all&&typeof x.k==='number'?m.all[x.k]:null;return{...x,m,v}});
   $('#mine').innerHTML=rows.length?rows.map((x,i)=>`<div class="pick"><div class="ph"><div><div class="m">${esc(x.name)}</div><div class="lg">${esc(x.tab)}: ${esc(x.lab)} · ${esc(x.when)}</div></div><div style="display:flex;gap:8px;align-items:center"><div class="conf" style="font-size:26px">${x.v?pc0(x.v.p):pc0(x.p)}</div><button class="add" data-rm="${i}" aria-label="Remove">✕</button></div></div></div>`).join(''):'<p class="empty">Tap + on any pick to add it here.</p>';
-  if(rows.length){const p=rows.reduce((a,x)=>a*(x.v?x.v.p:x.p),1),o=rows.reduce((a,x)=>a*(x.v?x.v.fair:x.fair),1);$('#mSum').innerHTML=[['Chance all land',pc(p)],['Fair combined odds',o.toFixed(2)],['Take the slip at',o.toFixed(2)+'+']].map(([l,v])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}else $('#mSum').innerHTML='';
+  if(rows.length){const p=rows.reduce((a,x)=>a*(x.v?x.v.p:x.p),1),o=rows.reduce((a,x)=>a*(x.fair||(x.v?x.v.fair:1)),1);$('#mSum').innerHTML=[['Chance all land',pc(p)],['Fair combined odds',o.toFixed(2)],['Take the slip at',o.toFixed(2)+'+']].map(([l,v])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}else $('#mSum').innerHTML='';
 }
 function daysR(){$('#days').innerHTML=S.days.map(d=>{const n=S.M.filter(m=>m.night===d).length;return`<button data-d="${d}" aria-pressed="${d===S.day}"><b>${esc(nightLbl(d))}</b><span>${n} match${n===1?'':'es'}</span></button>`}).join('');const a=$('#days [aria-pressed=true]');if(a)$('#days').scrollLeft=a.offsetLeft-20}
 function guide(){const tabs=[...new Set(CAT.map(c=>c.tab))];const ex={'1X2':'Full-time winner: W1 home, X draw, W2 away.','Double chance':'Two of the three results: 1X home or draw, 12 no draw, 2X away or draw.','Draw no bet':'Pick a winner; a draw refunds your stake.','Total':'Total goals by both teams, over or under the line.','Asian total':'Quarter and whole lines: on a whole line (e.g. 2) landing exactly on it refunds; on a quarter line (e.g. 2.25) half the stake is on each neighbouring line.','Asian handicap':'Goals added to or taken from a team. Whole lines refund on the exact margin; quarter lines split the stake.','Individual total 1':'Goals scored by the home team only.','Individual total 2':'Goals scored by the away team only.','Both teams to score':'Each team scores at least once.','Team 1 clean sheet':'Home team concedes nothing.','Team 2 clean sheet':'Away team concedes nothing.','1st half':'Result or goals in the first 45 minutes only.','2nd half':'Result or goals in the second half only (first-half goals do not count).','Halves comparison':'Which half has more goals.','Goal in both halves':'At least one goal before and after half-time.','Team 1 to win either half':'Home team outscores the away team in at least one half.','Team 2 to win either half':'Away team outscores the home team in at least one half.','Team 1 to score in both halves':'Home team scores in each half.','Team 2 to score in both halves':'Away team scores in each half.','Even/Odd':'Whether the total number of goals is even (0 counts as even) or odd.','Result + Total':'A result and a goals line that must both win.','Double chance + BTTS':'A double chance and both-teams-to-score that must both win.','Total + BTTS':'A goals line and both-teams-to-score that must both win.'};
@@ -385,11 +413,12 @@ async function load(force){
 }
 $$('nav.tabs button').forEach(b=>b.onclick=()=>{$$('nav.tabs button').forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','page');$$('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+b.dataset.v));scrollTo(0,0)});
 $('#days').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;S.day=b.dataset.d;daysR();render();const todo=S.M.filter(m=>m.night===S.day&&!m.all);if(todo.length)run(todo)};
-['#minO','#maxO','#tierF','#per','#nS'].forEach(s=>$(s).onchange=()=>{LS.set('picks.ui',{minO:$('#minO').value,maxO:$('#maxO').value,tierF:$('#tierF').value,per:$('#per').value,nS:$('#nS').value});render()});
+['#mode','#minW','#minO','#maxO','#tierF','#per','#nS'].forEach(s=>$(s).onchange=()=>{LS.set('picks.ui',{mode:$('#mode').value,minW:$('#minW').value,minO:$('#minO').value,maxO:$('#maxO').value,tierF:$('#tierF').value,per:$('#per').value,nS:$('#nS').value});render()});
 $('#stk').oninput=build;
 const ui=LS.get('picks.ui',{});Object.entries(ui).forEach(([k,v])=>{const el=$('#'+k);if(el)el.value=v});
-$('#picks').onclick=e=>{const b=e.target.closest('[data-add]');if(!b)return;const [id,k]=b.dataset.add.split('|');const m=S.M.find(x=>x.id===id),x=m.all[+k];const i=S.mine.findIndex(q=>q.id===id&&q.k===+k);
-  if(i>=0)S.mine.splice(i,1);else S.mine.push({id,k:+k,name:`${m.h} – ${m.a}`,when:tLbl(m.t),tab:x.c.tab,lab:x.c.lab,p:x.p,fair:x.fair});LS.set('picks.mine',S.mine);render()};
+$('#picks').onclick=e=>{const b=e.target.closest('[data-add]');if(!b)return;const [id,kk]=b.dataset.add.split('|');const m=S.M.find(x=>x.id===id);const k=kk==='v'?b.dataset.tab+'|'+b.dataset.lab:+kk;const i=S.mine.findIndex(q=>q.id===id&&q.k===k);
+  if(i>=0)S.mine.splice(i,1);else S.mine.push({id,k,name:`${m.h} – ${m.a}`,when:tLbl(m.t),tab:b.dataset.tab,lab:b.dataset.lab,p:+b.dataset.p,fair:+b.dataset.o});LS.set('picks.mine',S.mine);render()};
+$('#picks').addEventListener('change',e=>{const t=e.target.closest('[data-uo]');if(!t)return;const v=parseFloat(t.value);if(v>1)UO[t.dataset.uo]=v;else delete UO[t.dataset.uo];LS.set('picks.odds',UO);render()});
 $('#mine').onclick=e=>{const b=e.target.closest('[data-rm]');if(b){S.mine.splice(+b.dataset.rm,1);LS.set('picks.mine',S.mine);render()}};
 $('#clr').onclick=()=>{S.mine=[];LS.set('picks.mine',S.mine);render()};
 $('#fam').onclick=e=>{const b=e.target.closest('[data-fam]');if(!b)return;const f=b.dataset.fam;S.fam.has(f)?S.fam.delete(f):S.fam.add(f);if(!S.fam.size)S.fam.add(f);LS.set('picks.fam',[...S.fam]);famR();render()};

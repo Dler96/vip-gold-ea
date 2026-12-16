@@ -318,14 +318,18 @@ async function loadTables(force){
   LS.set('bola.tables',{at:Date.now(),t});return t;
 }
 async function loadFixtures(force){
-  const c=LS.get('bola.fix',null);if(!force&&c&&Date.now()-c.at<2*36e5&&c.ev&&c.ev.length)return c;
+  const c=LS.get('bola.fix',null);if(!force&&c&&c.v===2&&Date.now()-c.at<2*36e5&&c.ev&&c.ev.length)return c;
   const now=Date.now(),dates=[];for(let k=-1;k<=8;k++)dates.push(ymd(now+k*864e5));
   const seen=new Set(),ev=[];
   await pool(dates,3,async d=>{const j=await getJ(`${ESPN}site/v2/sports/soccer/all/scoreboard?dates=${d}&limit=1000`);(j.events||[]).forEach(e=>{if(seen.has(e.id))return;seen.add(e.id);const L=LEAGUES[lgId(e)];if(!L)return;
     const c0=e.competitions&&e.competitions[0];if(!c0)return;const h=c0.competitors.find(x=>x.homeAway==='home'),a=c0.competitors.find(x=>x.homeAway==='away');if(!h||!a)return;
     let book=0;const o=(c0.odds||[])[0];if(o&&o.total&&o.total.over){for(const k of['current','close','open']){const v=o.total.over[k];if(v&&v.line==='o2.5'){book=Math.round(am2dec(v.odds)*100)/100;break}}}
-    ev.push({id:e.id,t:Date.parse(e.date),lg:lgId(e),state:e.status&&e.status.type&&e.status.type.state,h:{id:h.team.id,n:h.team.displayName},a:{id:a.team.id,n:a.team.displayName},book})})});
-  const out={at:Date.now(),ev};if(ev.length)LS.set('bola.fix',out);return out;
+    const px={};if(o){const pick=x=>x&&(x.current||x.close||x.open);const ml=o.moneyline;if(ml){['home','draw','away'].forEach(k=>{const v=pick(ml[k]);if(v&&v.odds)px[k]=Math.round(am2dec(v.odds)*100)/100})}
+      const tt=o.total;if(tt){const ov=pick(tt.over),un=pick(tt.under);if(ov&&ov.line){px.tl=parseFloat(String(ov.line).slice(1));px.to=Math.round(am2dec(ov.odds)*100)/100}if(un&&un.odds)px.tu=Math.round(am2dec(un.odds)*100)/100}
+      const sp=o.pointSpread;if(sp){const hh=pick(sp.home),aa=pick(sp.away);if(hh&&hh.line){px.hl=parseFloat(hh.line);px.ho=Math.round(am2dec(hh.odds)*100)/100}if(aa&&aa.line){px.al=parseFloat(aa.line);px.ao=Math.round(am2dec(aa.odds)*100)/100}}
+      px.by=(o.provider&&o.provider.name)||'bookmaker'}
+    ev.push({id:e.id,t:Date.parse(e.date),lg:lgId(e),state:e.status&&e.status.type&&e.status.type.state,h:{id:h.team.id,n:h.team.displayName},a:{id:a.team.id,n:a.team.displayName},book,px})})});
+  const out={at:Date.now(),v:2,ev};if(ev.length)LS.set('bola.fix',out);return out;
 }
 async function loadClaude(){try{const j=await getJ('../numeromancer/bola.json?'+Date.now());return Array.isArray(j.matches)?j:null}catch(e){return null}}
 
@@ -348,7 +352,7 @@ function buildModel(fix,tables,claude){
       const d=(t,g)=>g?`${t} rated from its ${g.lg} form`:`${t} ${kind==='E'?'rated as an average European side':'treated as a lower-league side'}`;
       basis=`${kind==='E'?'European tie':'Cup tie'}: ${d(e.h.n,G[e.h.id])}; ${d(e.a.n,G[e.a.id])}.${kind==='C'?' Cup sides often rotate.':''}`;
     }
-    const m={id:e.id,t:e.t,night:nightOf(e.t),lg:L[1],h:e.h.n,a:e.a.n,lh:Math.max(.2,xh),la:Math.max(.2,xa),book:e.book,basis,pre:{},src:'model',r:null};
+    const m={id:e.id,t:e.t,night:nightOf(e.t),lg:L[1],h:e.h.n,a:e.a.n,lh:Math.max(.2,xh),la:Math.max(.2,xa),book:e.book,px:e.px||{},basis,pre:{},src:'model',r:null};
     if(claude){const c=claude.matches.find(x=>same(x.home,m.h)&&same(x.away,m.a)&&(!(+x.sort>1e6)||Math.abs(+x.sort*6e4-m.t)<6*36e5));
       if(c){m.lh=+c.xg_home||m.lh;m.la=+c.xg_away||m.la;m.basis=c.basis||m.basis;m.pre=c.presets||{};m.src='claude';if(!m.book&&+c.book_over25)m.book=+c.book_over25}}
     m.f=mkF(m.pre);M.push(m)});
