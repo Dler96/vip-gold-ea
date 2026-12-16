@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bola Picks · High-rate finder</title>
+<meta name="description" content="Finds the most likely bet setting for every football match in the next 7 days: 1X2, double chance, totals, Asian handicaps, individual totals, halves and combos, with the minimum odds worth taking.">
+<meta name="theme-color" content="#070b16">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b16;--bg2:#0c1222;--panel:#111a30;--panel2:#16213d;--line:#24345a;--ink:#eef2fb;--mute:#93a1c2;--red:#e0283c;--red2:#a3121f;--gold:#f2b705;--gold2:#ffd65a;--blue:#2f7bff;--blue2:#1446b8;--ok:#24c26a;--mid:#ff9f1a}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.02em;line-height:1;margin:0}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.small{font-size:13px;color:var(--mute)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 14px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.top{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b1d48 0%,#102a66 35%,#1a0f2a 75%,#070b16 100%);border-bottom:3px solid var(--gold);padding:calc(14px + env(safe-area-inset-top)) 0 16px}
+.top::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.4px);background-size:7px 7px;-webkit-mask-image:linear-gradient(100deg,#000,transparent 70%);mask-image:linear-gradient(100deg,#000,transparent 70%);pointer-events:none}
+.brand{display:flex;align-items:center;gap:12px;position:relative}
+.brand img{width:52px;height:52px;filter:drop-shadow(0 4px 10px rgba(47,123,255,.55))}
+.brand h1{font-size:40px;background:linear-gradient(180deg,#fff 0%,#ffe9a8 45%,var(--gold) 55%,#c98a00 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand p{margin:2px 0 0;font-size:12px;color:#cfd7ee;letter-spacing:.05em;text-transform:uppercase}
+.inst{margin-left:auto;min-height:40px;border:2px solid var(--gold);background:rgba(0,0,0,.3);color:var(--gold2);border-radius:10px;padding:0 12px;font-weight:700;display:none}
+.status{position:relative;margin-top:10px;font-size:13px;color:#cfd7ee;min-height:20px}
+.prog{position:relative;height:6px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:8px}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--gold));transition:width .15s}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(7,11,22,.96);backdrop-filter:blur(8px);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs button{border:0;background:none;min-height:62px;display:grid;place-items:center;font-size:12px;color:var(--mute);font-weight:600;letter-spacing:.03em;text-transform:uppercase}
+nav.tabs button svg{width:24px;height:24px}
+nav.tabs button[aria-current=page]{color:var(--gold)}
+.view{display:none}.view.on{display:block}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:14px}
+.card.cut{clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%);border-radius:14px 0 14px 14px}
+.card h2{font-size:30px}.card h3{font-size:24px}
+.sec{display:flex;align-items:center;gap:8px;margin:0 0 10px}
+.sec::before{content:"";width:6px;height:22px;background:linear-gradient(var(--blue),var(--gold));border-radius:2px}
+.days{display:flex;gap:8px;overflow-x:auto;padding:14px 2px 4px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.days button{flex:0 0 auto;min-width:78px;min-height:56px;border-radius:12px;border:1px solid var(--line);background:var(--panel);text-align:left;padding:6px 10px;line-height:1.1}
+.days button b{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:22px}
+.days button span{font-size:12px;color:var(--mute)}
+.days button[aria-pressed=true]{background:linear-gradient(160deg,var(--blue),var(--blue2));border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.days button[aria-pressed=true] span{color:#d6e4ff}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin-top:10px}
+.bar label{display:grid;gap:3px;font-size:12px;color:var(--mute);flex:1 1 140px}
+select,input{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 10px;color:var(--ink);font-size:16px;width:100%}
+.go{min-height:44px;border:0;border-radius:10px;background:linear-gradient(160deg,var(--blue),var(--blue2));color:#fff;font-weight:700;padding:0 18px;box-shadow:0 0 0 2px var(--gold) inset}
+.go:disabled{opacity:.55}
+.ghost{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);padding:0 14px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips button{min-height:38px;border-radius:20px;border:1px solid var(--line);background:var(--bg2);padding:0 12px;font-size:13px;font-weight:600}
+.chips button[aria-pressed=true]{background:var(--gold);color:#1a1200;border-color:var(--gold)}
+/* pick cards */
+.pick{border-top:1px solid var(--line);padding:12px 2px}
+.pick:first-child{border-top:0}
+.ph{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.ph .m{font-weight:700;line-height:1.25}
+.ph .lg{font-size:12px;color:var(--mute)}
+.conf{flex:0 0 auto;text-align:right;font-family:"Bebas Neue",Impact,sans-serif;font-size:34px;line-height:.9}
+.conf small{display:block;font-family:Barlow,sans-serif;font-size:11px;color:var(--mute);letter-spacing:.04em;text-transform:uppercase}
+.tier-e .conf{color:var(--gold2)}.tier-s .conf{color:#7fb2ff}.tier-o .conf{color:var(--ink)}
+.bet{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;margin-top:8px;background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:8px 10px}
+.tier-e .bet{border-left-color:var(--gold)}
+.bet .tab{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.bet .sel{font-weight:700;font-size:16px}
+.bet .need{text-align:right;font-size:12px;color:var(--mute)}
+.bet .need b{display:block;font-size:20px;color:var(--ink)}
+.alt{font-size:13px;color:var(--mute);margin-top:6px}
+.alt b{color:var(--ink);font-weight:600}
+.add{min-width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);font-size:20px}
+.add[aria-pressed=true]{background:var(--gold);color:#1a1200;border-color:var(--gold)}
+.tag{display:inline-block;font-size:10px;letter-spacing:.05em;text-transform:uppercase;padding:1px 6px;border-radius:5px;margin-left:6px;vertical-align:1px;background:#22304f;color:#b9c6e6}
+.tag.r{background:var(--red);color:#fff}
+.tier{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:12px;margin-right:6px}
+.tier.e{background:var(--gold);color:#1a1200}.tier.s{background:#1d3f86;color:#cfe0ff}.tier.o{background:#2a3350;color:#cfd7ee}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:10px}
+.kv div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px}
+.kv b{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:30px;line-height:1;color:var(--gold2)}
+.kv span{display:block;font-size:12px;color:var(--mute);line-height:1.3;margin-top:4px}
+.slipc{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px;margin-top:10px}
+.slipc header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.slipc header b{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:24px}
+.slipc ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.slipc li{margin:2px 0}
+.guide{width:100%;border-collapse:collapse;font-size:14px}
+.guide td,.guide th{padding:8px 6px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+.guide th{color:var(--mute);font-weight:500}
+.empty{padding:20px 4px;text-align:center;color:var(--mute)}
+footer{margin:22px 0 10px;text-align:center;font-size:12px;color:var(--mute)}
+footer b{color:var(--gold2)}
+.warn{font-size:13px;background:#2a1a05;border:1px solid #6b4a0a;color:#ffd99a;border-radius:10px;padding:10px 12px;margin-top:10px}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<div class="brand"><img src="icon-192.png" alt="" width="52" height="52"><div><h1>BOLA PICKS</h1><p>The most likely bet for every match</p></div><button class="inst" id="inst">Install app</button></div>
+<div class="status" id="status">Loading this week's fixtures…</div>
+<div class="prog"><i id="bar"></i></div>
+</div>
+</header>
+<main class="wrap">
+
+<section class="view on" id="v-picks">
+<div class="days" id="days" role="group" aria-label="Day"></div>
+<div class="card cut">
+<div class="sec"><h2 id="pT">Top picks</h2></div>
+<div class="bar">
+<label>Minimum odds per pick<select id="minO"><option value="1.15">1.15</option><option value="1.20">1.20</option><option value="1.25" selected>1.25</option><option value="1.30">1.30</option><option value="1.35">1.35</option><option value="1.40">1.40</option><option value="1.45">1.45</option><option value="1.50">1.50</option></select></label>
+<label>Maximum odds per pick<select id="maxO"><option value="1.50">1.50</option><option value="1.65">1.65</option><option value="1.80" selected>1.80</option><option value="2.00">2.00</option><option value="2.50">2.50</option></select></label>
+<label>Show<select id="tierF"><option value="0.80">Elite only (80%+)</option><option value="0.70" selected>Strong and up (70%+)</option><option value="0.60">60% and up</option><option value="0">Every match</option></select></label>
+</div>
+<p class="small" style="margin:8px 0 0">For each match, Bola checks every allowed 1xBet market and picks the one most likely to win with odds inside your range. The pick usually lands near your minimum odds, because a safer bet always pays less: raise the minimum for bigger odds and a lower hit rate.</p>
+<div id="picks" style="margin-top:8px"></div>
+</div>
+</section>
+
+<section class="view" id="v-build">
+<div class="card cut">
+<div class="sec"><h2>Slip builder</h2></div>
+<p class="small" style="margin:0">Builds slips from this night's best picks, safest first. Each match is used once.</p>
+<div class="bar">
+<label>Picks per slip<select id="per"><option value="1">1 (singles)</option><option value="2" selected>2 (doubles)</option><option value="3">3 (trebles)</option></select></label>
+<label>Number of slips<select id="nS"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select></label>
+<label>Stake per slip (RM)<input id="stk" inputmode="decimal" value="10"></label>
+</div>
+<div class="kv" id="bSum"></div>
+<div id="slips"></div>
+<div class="warn">Fair odds are Bola's own price. 1xBet's odds include a margin and are usually 5–8% lower, so only place a pick if 1xBet offers at least the "take at" price. Below that, the maths is against you even when the pick is likely.</div>
+</div>
+<div class="card"><h3>My slip</h3><div id="mine"></div><div class="kv" id="mSum"></div><button class="ghost" id="clr" style="margin-top:10px">Clear</button></div>
+</section>
+
+<section class="view" id="v-guide">
+<div class="card cut">
+<div class="sec"><h2>1xBet market guide</h2></div>
+<p class="small" style="margin:0">Where each setting sits in the 1xBet match page and what it means. "1" is the home team, "2" the away team.</p>
+<div style="overflow-x:auto"><table class="guide" id="guide"></table></div>
+</div>
+</section>
+
+<section class="view" id="v-set">
+<div class="card cut">
+<div class="sec"><h2>Settings</h2></div>
+<p class="small" style="margin:0">Markets Bola may pick from:</p>
+<div class="chips" id="fam"></div>
+<div class="bar">
+<label>Simulations per match<select id="sims"><option value="20000">20,000 (fast)</option><option value="30000" selected>30,000</option><option value="50000">50,000</option><option value="100000">100,000</option></select></label>
+<label>Blend with bookmaker odds<select id="blend"><option value="0">Off</option><option value="0.35">Light (35%)</option><option value="0.5" selected>Half (50%)</option><option value="0.75">Strong (75%)</option></select></label>
+<label>Model uncertainty<select id="unc"><option value="0">Low</option><option value="1" selected>Medium</option><option value="2">High (more cautious)</option></select></label>
+</div>
+<div class="bar"><button class="go" id="refresh">Reload fixtures</button></div>
+<p class="small" id="dataMeta"></p>
+</div>
+<div class="card"><h3>How a pick is chosen</h3>
+<ol class="small" style="padding-left:18px;line-height:1.6;margin:8px 0 0">
+<li>Every match is simulated thousands of times from league-table form, Claude's team-news research where available, and the bookmaker's goals line.</li>
+<li>Each simulated result settles about 100 different 1xBet selections, including quarter-line Asian handicaps and totals, where half the stake can be refunded.</li>
+<li>Bola keeps only the selections whose fair odds sit inside your range, then shows the one with the highest chance as the pick and the next two as alternatives.</li>
+<li><b>Elite</b> means 80%+ chance, <b>Strong</b> 70–80%, <b>OK</b> 60–70%. A high chance always comes with low odds: that's the trade-off, not a free win.</li>
+</ol></div>
+</section>
+<footer><b>BOLA PICKS</b> · by SSXDE_Dler · For analysis only, not betting advice. Only stake what you can afford to lose.</footer>
+</main>
+
+<nav class="tabs" aria-label="Sections">
+<button data-v="picks" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Picks</button>
+<button data-v="build"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>Builder</button>
+<button data-v="guide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h10a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M8 8h6M8 12h6"/></svg>Guide</button>
+<button data-v="set"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>Settings</button>
+</nav>
+
+<script src="../bola-app/engine.js"></script>
+<script>
+(()=>{
+'use strict';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const ESPN='https://site.api.espn.com/apis/';
+const TZ='Asia/Kuala_Lumpur';
+
+/* leagues: ESPN id -> [code, name, attack scale, defence scale, kind]  kind L league, C cup, E Europe */
+const LEAGUES={700:['eng.1','Premier League',1,1,'L'],3914:['eng.2','Championship',.82,1.18,'L'],3915:['eng.3','League One',.7,1.32,'L'],3916:['eng.4','League Two',.6,1.45,'L'],
+720:['ger.1','Bundesliga',1,1,'L'],3927:['ger.2','2. Bundesliga',.8,1.2,'L'],740:['esp.1','LaLiga',1,1,'L'],3921:['esp.2','LaLiga 2',.78,1.22,'L'],730:['ita.1','Serie A',1,1,'L'],3931:['ita.2','Serie B',.78,1.22,'L'],
+710:['fra.1','Ligue 1',.97,1.03,'L'],3926:['fra.2','Ligue 2',.75,1.25,'L'],725:['ned.1','Eredivisie',.85,1.15,'L'],715:['por.1','Primeira Liga',.85,1.15,'L'],3946:['tur.1','Süper Lig',.8,1.2,'L'],735:['sco.1','Scottish Prem',.75,1.25,'L'],3901:['bel.1','Belgian Pro League',.8,1.2,'L'],
+3913:['den.1','Danish Superliga',.75,1.25,'L'],3944:['sui.1','Swiss Super League',.75,1.25,'L'],3907:['aut.1','Austrian Bundesliga',.75,1.25,'L'],3955:['gre.1','Greek Super League',.75,1.25,'L'],3960:['nor.1','Eliteserien',.7,1.3,'L'],3945:['swe.1','Allsvenskan',.7,1.3,'L'],
+21231:['ksa.1','Saudi Pro League',.75,1.25,'L'],770:['usa.1','MLS',.8,1.2,'L'],630:['bra.1','Brasileirão',.85,1.15,'L'],745:['arg.1','Liga Profesional',.8,1.2,'L'],760:['mex.1','Liga MX',.8,1.2,'L'],750:['jpn.1','J1 League',.75,1.25,'L'],3906:['aus.1','A-League',.65,1.35,'L'],8340:['mys.1','Malaysia Super League',.5,1.6,'L'],
+775:['uefa.champions','Champions League',1,1,'E'],776:['uefa.europa','Europa League',1,1,'E'],20296:['uefa.europa.conf','Conference League',1,1,'E'],
+3920:['eng.league_cup','EFL Cup',1,1,'C'],3918:['eng.fa','FA Cup',1,1,'C'],3951:['esp.copa_del_rey','Copa del Rey',1,1,'C'],3956:['ita.coppa_italia','Coppa Italia',1,1,'C'],3954:['ger.dfb_pokal','DFB-Pokal',1,1,'C'],3952:['fra.coupe_de_france','Coupe de France',1,1,'C']};
+const lgId=ev=>{const m=/~l:(\d+)/.exec(ev.uid||'');return m?+m[1]:0};
+
+/* time helpers: a "football night" runs 06:00 to 06:00 Malaysia time */
+const nightOf=t=>new Date(t+2*36e5).toISOString().slice(0,10);
+const DF=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',weekday:'short',day:'numeric',month:'short'});
+const nightLbl=d=>DF.format(new Date(d+'T12:00:00Z'));
+const TF=new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'short',hour:'numeric',minute:'2-digit'});
+const tLbl=t=>TF.format(new Date(t)).replace(',','');
+const ymd=t=>new Date(t).toISOString().slice(0,10).replace(/-/g,'');
+const am2dec=a=>{a=parseFloat(a);return !isFinite(a)||a===0?0:a>0?1+a/100:1+100/-a};
+const pc=x=>(100*x).toFixed(1)+'%',pc0=x=>Math.round(100*x)+'%',fo=x=>x>0.0005?(1/x).toFixed(2):'—';
+
+/* team-name matching for Claude's picks and results */
+const nrm=s=>String(s||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\b(fc|cf|ac|afc|sc|sv|as|ssc|rc|cd|ud|1\.)\b/g,' ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const same=(a,b)=>{a=nrm(a);b=nrm(b);if(!a||!b)return false;if(a===b||a.includes(b)||b.includes(a))return true;const w=x=>x.split(' ').filter(t=>t.length>3);return w(a).some(t=>w(b).includes(t))};
+const sameT=(t,n)=>[t.displayName,t.shortDisplayName,t.name,t.location].some(x=>x&&same(x,n));
+
+async function getJ(u){const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw r.status;return r.json()}
+async function pool(items,n,fn){const out=[];let i=0;await Promise.all(Array.from({length:n},async()=>{while(i<items.length){const k=i++;try{out[k]=await fn(items[k])}catch(e){out[k]=null}}}));return out}
+
+/* ---------- data: fixtures, tables, Claude's research ---------- */
+const st={M:[],days:[],day:null,mk:'o25',sort:'p',q:'',slip:LS.get('bola.slip',[]),meta:{}};
+async function loadTables(force){
+  const c=LS.get('bola.tables',null);if(!force&&c&&Date.now()-c.at<20*36e5)return c.t;
+  const codes=Object.values(LEAGUES).filter(x=>x[4]==='L').map(x=>x[0]);
+  const t={};
+  await pool(codes,4,async code=>{const s=await getJ(`${ESPN}v2/sports/soccer/${code}/standings`);const tbl={};let gp=0,gf=0;
+    const walk=n=>{if(!n)return;(n.standings&&n.standings.entries||[]).forEach(en=>{const x={};(en.stats||[]).forEach(q=>x[q.name]=q.value);tbl[en.team.id]={gp:+x.gamesPlayed||0,f:+x.pointsFor||0,a:+x.pointsAgainst||0};gp+=+x.gamesPlayed||0;gf+=+x.pointsFor||0});(n.children||[]).forEach(walk)};walk(s);
+    t[code]={tbl,L:gp>0?gf/gp:1.35}});
+  LS.set('bola.tables',{at:Date.now(),t});return t;
+}
+async function loadFixtures(force){
+  const c=LS.get('bola.fix',null);if(!force&&c&&Date.now()-c.at<2*36e5&&c.ev&&c.ev.length)return c;
+  const now=Date.now(),dates=[];for(let k=-1;k<=8;k++)dates.push(ymd(now+k*864e5));
+  const seen=new Set(),ev=[];
+  await pool(dates,3,async d=>{const j=await getJ(`${ESPN}site/v2/sports/soccer/all/scoreboard?dates=${d}&limit=1000`);(j.events||[]).forEach(e=>{if(seen.has(e.id))return;seen.add(e.id);const L=LEAGUES[lgId(e)];if(!L)return;
+    const c0=e.competitions&&e.competitions[0];if(!c0)return;const h=c0.competitors.find(x=>x.homeAway==='home'),a=c0.competitors.find(x=>x.homeAway==='away');if(!h||!a)return;
+    let book=0;const o=(c0.odds||[])[0];if(o&&o.total&&o.total.over){for(const k of['current','close','open']){const v=o.total.over[k];if(v&&v.line==='o2.5'){book=Math.round(am2dec(v.odds)*100)/100;break}}}
+    ev.push({id:e.id,t:Date.parse(e.date),lg:lgId(e),state:e.status&&e.status.type&&e.status.type.state,h:{id:h.team.id,n:h.team.displayName},a:{id:a.team.id,n:a.team.displayName},book})})});
+  const out={at:Date.now(),ev};if(ev.length)LS.set('bola.fix',out);return out;
+}
+async function loadClaude(){try{const j=await getJ('../numeromancer/bola.json?'+Date.now());return Array.isArray(j.matches)?j:null}catch(e){return null}}
+
+function buildModel(fix,tables,claude){
+  const G={};
+  for(const [id,L] of Object.entries(LEAGUES)){if(L[4]!=='L')continue;const T=tables[L[0]];if(!T)continue;const K=4;
+    for(const [tid,x] of Object.entries(T.tbl))if(x.gp)G[tid]={att:((x.f+T.L*K)/(x.gp+K))/T.L*L[2],def:((x.a+T.L*K)/(x.gp+K))/T.L*L[3],L:T.L,lg:L[1],x}}
+  const now=Date.now(),end=Date.parse(nightOf(now)+'T06:00:00+08:00')+7*864e5;
+  const M=[];
+  fix.ev.filter(e=>e.state==='pre'&&e.t>now-5*6e4&&e.t<end).sort((a,b)=>a.t-b.t).forEach(e=>{
+    const L=LEAGUES[e.lg],kind=L[4],T=tables[L[0]];let xh,xa,basis;const K=4;
+    const per=(x)=>`${(x.f/x.gp).toFixed(2)} scored, ${(x.a/x.gp).toFixed(2)} conceded a game over ${x.gp}`;
+    if(kind==='L'&&T&&T.tbl[e.h.id]&&T.tbl[e.a.id]){
+      const s=id=>{const x=T.tbl[id];return x&&x.gp?{att:((x.f+T.L*K)/(x.gp+K))/T.L,def:((x.a+T.L*K)/(x.gp+K))/T.L}:{att:1,def:1}};
+      const sh=s(e.h.id),sa=s(e.a.id);xh=sh.att*sa.def*T.L*1.1;xa=sa.att*sh.def*T.L*.92;
+      basis=`League tables: ${e.h.n} ${T.tbl[e.h.id].gp?per(T.tbl[e.h.id]):'no games yet'}; ${e.a.n} ${T.tbl[e.a.id].gp?per(T.tbl[e.a.id]):'no games yet'}. League average ${T.L.toFixed(2)} goals per team per game.`;
+    }else{
+      const UNK=kind==='E'?{att:.85,def:1.15}:{att:.55,def:1.65},sh=G[e.h.id]||UNK,sa=G[e.a.id]||UNK;
+      xh=sh.att*sa.def*1.35*1.1;xa=sa.att*sh.def*1.35*.92;
+      const d=(t,g)=>g?`${t} rated from its ${g.lg} form`:`${t} ${kind==='E'?'rated as an average European side':'treated as a lower-league side'}`;
+      basis=`${kind==='E'?'European tie':'Cup tie'}: ${d(e.h.n,G[e.h.id])}; ${d(e.a.n,G[e.a.id])}.${kind==='C'?' Cup sides often rotate.':''}`;
+    }
+    const m={id:e.id,t:e.t,night:nightOf(e.t),lg:L[1],h:e.h.n,a:e.a.n,lh:Math.max(.2,xh),la:Math.max(.2,xa),book:e.book,basis,pre:{},src:'model',r:null};
+    if(claude){const c=claude.matches.find(x=>same(x.home,m.h)&&same(x.away,m.a)&&(!(+x.sort>1e6)||Math.abs(+x.sort*6e4-m.t)<6*36e5));
+      if(c){m.lh=+c.xg_home||m.lh;m.la=+c.xg_away||m.la;m.basis=c.basis||m.basis;m.pre=c.presets||{};m.src='claude';if(!m.book&&+c.book_over25)m.book=+c.book_over25}}
+    m.f=mkF(m.pre);M.push(m)});
+  return M;
+}
+
+/* ---------- factors ---------- */
+const T0=()=>({form:0,att:0,def:0,fat:0,mot:0});
+const mkF=p=>({h:{...T0(),...(p.h||{})},a:{...T0(),...(p.a||{})},ha:p.ha??1,wx:p.wx||0,pitch:p.pitch||0,ref:p.ref??1,stakes:p.stakes||0,trav:p.trav||0});
+
+
+/* ---------- 1xBet-style market catalogue ---------- */
+const FTp=(r,fn)=>{let s=0;for(let h=0;h<10;h++)for(let a=0;a<10;a++)if(fn(h,a))s+=r.g[h*10+a];return s};
+const HTp=(r,fn)=>{let s=0;for(let h=0;h<7;h++)for(let a=0;a<7;a++)if(fn(h,a))s+=r.hg[h*7+a];return s};
+const SHp=(r,fn)=>{let s=0;for(let h=0;h<7;h++)for(let a=0;a<7;a++)if(fn(h,a))s+=r.sg[h*7+a];return s};
+const parts=L=>Math.abs(L*4)%2===1?[L-.25,L+.25]:[L];
+// Asian line: returns win share and refund share
+const asian=(r,score)=>L=>{let w=0,p=0;const ps=parts(L);ps.forEach(l=>{for(let h=0;h<10;h++)for(let a=0;a<10;a++){const d=score(h,a,l),q=r.g[h*10+a];if(d>0)w+=q;else if(d===0)p+=q}});return{w:w/ps.length,p:p/ps.length}};
+const AHh=(r,L)=>asian(r,(h,a,l)=>h-a+l)(L),AHa=(r,L)=>asian(r,(h,a,l)=>a-h+l)(L);
+const ATo=(r,L)=>asian(r,(h,a,l)=>h+a-l)(L),ATu=(r,L)=>asian(r,(h,a,l)=>l-(h+a))(L);
+const sg=x=>x>0?'+'+x:x<0?'−'+Math.abs(x):'0';
+// [family, 1xBet tab, selection label, fn(r) -> number | {w,p}]
+const CAT=[];
+const add=(fam,tab,lab,fn)=>CAT.push({k:CAT.length,fam,tab,lab,fn});
+add('1X2','1X2','W1',r=>FTp(r,(h,a)=>h>a));add('1X2','1X2','X',r=>FTp(r,(h,a)=>h===a));add('1X2','1X2','W2',r=>FTp(r,(h,a)=>a>h));
+add('Double chance','Double chance','1X',r=>FTp(r,(h,a)=>h>=a));add('Double chance','Double chance','12',r=>FTp(r,(h,a)=>h!==a));add('Double chance','Double chance','2X',r=>FTp(r,(h,a)=>a>=h));
+add('Handicap','Draw no bet','W1',r=>AHh(r,0));add('Handicap','Draw no bet','W2',r=>AHa(r,0));
+[.5,1.5,2.5,3.5].forEach(L=>add('Total','Total',`Over ${L}`,r=>FTp(r,(h,a)=>h+a>L)));
+[1.5,2.5,3.5,4.5].forEach(L=>add('Total','Total',`Under ${L}`,r=>FTp(r,(h,a)=>h+a<L)));
+[1.75,2,2.25].forEach(L=>add('Asian total','Asian total',`Over ${L}`,r=>ATo(r,L)));
+[2.75,3,3.25,3.75].forEach(L=>add('Asian total','Asian total',`Under ${L}`,r=>ATu(r,L)));
+[-1.5,-1,-.75,-.25,.25,.75,1,1.5,2].forEach(L=>{add('Handicap','Asian handicap',`Handicap 1 (${sg(L)})`,r=>AHh(r,L));add('Handicap','Asian handicap',`Handicap 2 (${sg(L)})`,r=>AHa(r,L))});
+[.5,1.5].forEach(L=>{add('Team totals','Individual total 1',`Over ${L}`,r=>FTp(r,h=>h>L));add('Team totals','Individual total 2',`Over ${L}`,r=>FTp(r,(h,a)=>a>L))});
+[1.5,2.5].forEach(L=>{add('Team totals','Individual total 1',`Under ${L}`,r=>FTp(r,h=>h<L));add('Team totals','Individual total 2',`Under ${L}`,r=>FTp(r,(h,a)=>a<L))});
+add('BTTS','Both teams to score','Yes',r=>FTp(r,(h,a)=>h&&a));add('BTTS','Both teams to score','No',r=>FTp(r,(h,a)=>!(h&&a)));
+add('Team totals','Team 1 clean sheet','Yes',r=>FTp(r,(h,a)=>a===0));add('Team totals','Team 2 clean sheet','Yes',r=>FTp(r,h=>h===0));
+add('Halves','1st half','W1',r=>HTp(r,(h,a)=>h>a));add('Halves','1st half','X',r=>HTp(r,(h,a)=>h===a));add('Halves','1st half','W2',r=>HTp(r,(h,a)=>a>h));
+add('Halves','1st half','1X',r=>HTp(r,(h,a)=>h>=a));add('Halves','1st half','2X',r=>HTp(r,(h,a)=>a>=h));
+add('Halves','1st half','Total over 0.5',r=>HTp(r,(h,a)=>h+a>0));add('Halves','1st half','Total under 1.5',r=>HTp(r,(h,a)=>h+a<2));add('Halves','1st half','Total under 2.5',r=>HTp(r,(h,a)=>h+a<3));
+add('Halves','2nd half','W1',r=>SHp(r,(h,a)=>h>a));add('Halves','2nd half','X',r=>SHp(r,(h,a)=>h===a));add('Halves','2nd half','W2',r=>SHp(r,(h,a)=>a>h));
+add('Halves','2nd half','1X',r=>SHp(r,(h,a)=>h>=a));add('Halves','2nd half','2X',r=>SHp(r,(h,a)=>a>=h));
+add('Halves','2nd half','Total over 0.5',r=>SHp(r,(h,a)=>h+a>0));add('Halves','2nd half','Total under 1.5',r=>SHp(r,(h,a)=>h+a<2));add('Halves','2nd half','Total under 2.5',r=>SHp(r,(h,a)=>h+a<3));
+add('Halves','Halves comparison','1st half > 2nd half',r=>r.cmp[0]);add('Halves','Halves comparison','2nd half > 1st half',r=>r.cmp[2]);add('Halves','Halves comparison','1st half ≤ 2nd half',r=>r.cmp[1]+r.cmp[2]);
+add('Halves','Goal in both halves','Yes',r=>r.bh);add('Halves','Team 1 to win either half','Yes',r=>r.hEh);add('Halves','Team 2 to win either half','Yes',r=>r.aEh);
+add('Halves','Team 1 to score in both halves','Yes',r=>r.h2);add('Halves','Team 2 to score in both halves','Yes',r=>r.a2);
+add('Even/Odd','Even/Odd','Total even',r=>FTp(r,(h,a)=>(h+a)%2===0));add('Even/Odd','Even/Odd','Total odd',r=>FTp(r,(h,a)=>(h+a)%2===1));
+[['W1','Over 1.5',(h,a)=>h>a&&h+a>1],['W2','Over 1.5',(h,a)=>a>h&&h+a>1],['1X','Over 1.5',(h,a)=>h>=a&&h+a>1],['2X','Over 1.5',(h,a)=>a>=h&&h+a>1],['12','Over 1.5',(h,a)=>h!==a&&h+a>1],
+ ['1X','Under 3.5',(h,a)=>h>=a&&h+a<4],['2X','Under 3.5',(h,a)=>a>=h&&h+a<4],['1X','Under 4.5',(h,a)=>h>=a&&h+a<5],['2X','Under 4.5',(h,a)=>a>=h&&h+a<5],['W1','Under 4.5',(h,a)=>h>a&&h+a<5],['W2','Under 4.5',(h,a)=>a>h&&h+a<5]]
+ .forEach(([x,t,fn])=>add('Result + Total','Result + Total',`${x} and ${t}`,r=>FTp(r,fn)));
+[['1X','Yes',(h,a)=>h>=a&&h&&a],['2X','Yes',(h,a)=>a>=h&&h&&a],['1X','No',(h,a)=>h>=a&&!(h&&a)],['2X','No',(h,a)=>a>=h&&!(h&&a)]].forEach(([x,b,fn])=>add('Result + Total','Double chance + BTTS',`${x} and BTTS ${b}`,r=>FTp(r,fn)));
+[['Over 1.5','Yes',(h,a)=>h+a>1&&h&&a],['Under 3.5','No',(h,a)=>h+a<4&&!(h&&a)],['Under 2.5','No',(h,a)=>h+a<3&&!(h&&a)]].forEach(([t,b,fn])=>add('Result + Total','Total + BTTS',`${t} and BTTS ${b}`,r=>FTp(r,fn)));
+const FAMS=[...new Set(CAT.map(c=>c.fam))];
+const val=(c,r)=>{const v=c.fn(r);if(typeof v==='number')return{p:v,push:0,fair:v>0?1/v:0};return{p:v.w,push:v.p,fair:v.w>0?(1-v.p)/v.w:0}};
+
+/* ---------- state ---------- */
+const S={M:[],days:[],day:null,mine:LS.get('picks.mine',[]),fam:new Set(LS.get('picks.fam',FAMS))};
+const opt=()=>({sims:+$('#sims').value,unc:+$('#unc').value,red:1,gs:1,blend:+$('#blend').value});
+let worker=null,job=0;const pend=new Map();
+function getWorker(){if(worker)return worker;try{worker=new Worker('../bola-app/engine.js');worker.onmessage=e=>{const k=e.data.id+'|'+e.data.job,f=pend.get(k);if(f){pend.delete(k);f(e.data.r)}}}catch(e){worker=null}return worker}
+function simOne(m,o,j){const sc=BolaEngine.blendScale(m.lh,m.la,m.book,o.blend);m.scale=sc;const msg={id:m.id,job:j,lh:m.lh*sc,la:m.la*sc,f:m.f,o:{sims:o.sims,unc:o.unc,red:1,gs:1,seed:2026,salt:+String(m.id).slice(-6)||1}};
+  const w=getWorker();if(w)return new Promise(res=>{pend.set(m.id+'|'+j,res);w.postMessage(msg)});return new Promise(res=>setTimeout(()=>res(BolaEngine.sim(msg.lh,msg.la,msg.f,msg.o)),0))}
+async function run(list){const my=++job,o=opt();if(!list.length){render();return}const t0=performance.now();
+  for(let i=0;i<list.length;i++){const m=list[i];$('#status').textContent=`Checking ${CAT.length} markets: ${m.h} v ${m.a} · ${i+1} of ${list.length}`;$('#bar').style.width=(100*i/list.length)+'%';
+    const r=await simOne(m,o,my);if(my!==job)return;m.r=r;m.all=CAT.map(c=>({c,...val(c,r)}));if(i%5===4)render()}
+  $('#bar').style.width='100%';$('#status').textContent=`${list.length} matches checked against ${CAT.length} markets in ${((performance.now()-t0)/1000).toFixed(1)} s · ${S.line||''}`;render()}
+
+/* ---------- picking ---------- */
+const range=()=>[+$('#minO').value,+$('#maxO').value];
+function bestFor(m){if(!m.all)return[];const [lo,hi]=range();
+  return m.all.filter(x=>S.fam.has(x.c.fam)&&x.fair>=lo&&x.fair<=hi&&x.p>0).sort((a,b)=>b.p-a.p||b.fair-a.fair)}
+const tierOf=p=>p>=.795?['e','Elite']:p>=.695?['s','Strong']:p>=.595?['o','OK']:['o','Low'];
+function nightPicks(){return S.M.filter(m=>m.night===S.day&&m.all).map(m=>({m,b:bestFor(m)})).filter(x=>x.b.length).sort((a,b)=>b.b[0].p-a.b[0].p)}
+function render(){
+  const tf=+$('#tierF').value,list=nightPicks().filter(x=>x.b[0].p>=tf);
+  const mine=new Set(S.mine.map(x=>x.id+'|'+x.k));
+  $('#pT').textContent=`Top picks · ${S.day?nightLbl(S.day):''}`;
+  $('#picks').innerHTML=list.length?list.map(({m,b})=>{const x=b[0],[tc,tn]=tierOf(x.p),on=mine.has(m.id+'|'+x.c.k);
+    return`<div class="pick tier-${tc}"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}${m.src==='claude'?'<span class="tag r">researched</span>':''}</div></div><div class="conf">${pc0(x.p)}<small>${tn}</small></div></div>
+<div class="bet"><div><div class="tab">${esc(x.c.tab)}</div><div class="sel">${esc(x.c.lab)}${x.push>0.005?` <span class="small">(refund ${pc0(x.push)})</span>`:''}</div></div><div style="display:flex;gap:8px;align-items:center"><div class="need">take at<b>${x.fair.toFixed(2)}+</b></div><button class="add" data-add="${m.id}|${x.c.k}" aria-pressed="${on}" aria-label="Add to my slip">${on?'✓':'+'}</button></div></div>
+${b.length>1?`<div class="alt">Also: ${b.slice(1,3).map(y=>`<b>${esc(y.c.tab)}: ${esc(y.c.lab)}</b> ${pc0(y.p)} @ ${y.fair.toFixed(2)}+`).join(' · ')}</div>`:''}</div>`}).join(''):`<p class="empty">${S.M.some(m=>m.night===S.day&&!m.all)?'Checking matches…':'No pick reaches this level with odds in your range. Lower the minimum odds or show more tiers.'}</p>`;
+  build();mineR();
+}
+function build(){
+  const per=+$('#per').value,n=+$('#nS').value,stake=parseFloat($('#stk').value)||0;
+  const pool=nightPicks().map(x=>({m:x.m,x:x.b[0]}));const slips=[];
+  for(let i=0;i+per<=pool.length&&slips.length<n;i+=per)slips.push(pool.slice(i,i+per));
+  $('#slips').innerHTML=slips.length?slips.map((s,i)=>{const p=s.reduce((a,y)=>a*y.x.p,1),o=s.reduce((a,y)=>a*y.x.fair,1);
+    return`<div class="slipc"><header><b>Slip ${i+1}</b><span><span class="tier ${tierOf(p)[0]}">${pc0(p)}</span> fair ${o.toFixed(2)}</span></header><ul>${s.map(y=>`<li>${esc(y.m.h)} – ${esc(y.m.a)}: <b>${esc(y.x.c.tab)} · ${esc(y.x.c.lab)}</b> (${pc0(y.x.p)}, take at ${y.x.fair.toFixed(2)}+)</li>`).join('')}</ul></div>`}).join(''):'<p class="empty">Not enough picks on this night for that plan. Widen the odds range or lower the slip size.</p>';
+  if(slips.length){const ps=slips.map(s=>s.reduce((a,y)=>a*y.x.p,1)),os=slips.map(s=>s.reduce((a,y)=>a*y.x.fair,1));
+    const win=os.reduce((a,o)=>a+stake*o,0),cost=stake*slips.length;
+    const atLeast1=1-ps.reduce((a,p)=>a*(1-p),1),all=ps.reduce((a,p)=>a*p,1);
+    $('#bSum').innerHTML=[['Slips',slips.length],['Average slip win chance',pc0(ps.reduce((a,b)=>a+b,0)/ps.length)],['Chance every slip wins',pc0(all)],['Chance at least one wins',pc0(atLeast1)],['Staked',`RM${cost.toFixed(2)}`],['Return if every slip wins (fair odds)',`RM${win.toFixed(2)}`]].map(([l,v])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}else $('#bSum').innerHTML='';
+}
+function mineR(){
+  const rows=S.mine.map(x=>{const m=S.M.find(q=>q.id===x.id);const v=m&&m.all?m.all[x.k]:null;return{...x,m,v}});
+  $('#mine').innerHTML=rows.length?rows.map((x,i)=>`<div class="pick"><div class="ph"><div><div class="m">${esc(x.name)}</div><div class="lg">${esc(x.tab)}: ${esc(x.lab)} · ${esc(x.when)}</div></div><div style="display:flex;gap:8px;align-items:center"><div class="conf" style="font-size:26px">${x.v?pc0(x.v.p):pc0(x.p)}</div><button class="add" data-rm="${i}" aria-label="Remove">✕</button></div></div></div>`).join(''):'<p class="empty">Tap + on any pick to add it here.</p>';
+  if(rows.length){const p=rows.reduce((a,x)=>a*(x.v?x.v.p:x.p),1),o=rows.reduce((a,x)=>a*(x.v?x.v.fair:x.fair),1);$('#mSum').innerHTML=[['Chance all land',pc(p)],['Fair combined odds',o.toFixed(2)],['Take the slip at',o.toFixed(2)+'+']].map(([l,v])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}else $('#mSum').innerHTML='';
+}
+function daysR(){$('#days').innerHTML=S.days.map(d=>{const n=S.M.filter(m=>m.night===d).length;return`<button data-d="${d}" aria-pressed="${d===S.day}"><b>${esc(nightLbl(d))}</b><span>${n} match${n===1?'':'es'}</span></button>`}).join('');const a=$('#days [aria-pressed=true]');if(a)$('#days').scrollLeft=a.offsetLeft-20}
+function guide(){const tabs=[...new Set(CAT.map(c=>c.tab))];const ex={'1X2':'Full-time winner: W1 home, X draw, W2 away.','Double chance':'Two of the three results: 1X home or draw, 12 no draw, 2X away or draw.','Draw no bet':'Pick a winner; a draw refunds your stake.','Total':'Total goals by both teams, over or under the line.','Asian total':'Quarter and whole lines: on a whole line (e.g. 2) landing exactly on it refunds; on a quarter line (e.g. 2.25) half the stake is on each neighbouring line.','Asian handicap':'Goals added to or taken from a team. Whole lines refund on the exact margin; quarter lines split the stake.','Individual total 1':'Goals scored by the home team only.','Individual total 2':'Goals scored by the away team only.','Both teams to score':'Each team scores at least once.','Team 1 clean sheet':'Home team concedes nothing.','Team 2 clean sheet':'Away team concedes nothing.','1st half':'Result or goals in the first 45 minutes only.','2nd half':'Result or goals in the second half only (first-half goals do not count).','Halves comparison':'Which half has more goals.','Goal in both halves':'At least one goal before and after half-time.','Team 1 to win either half':'Home team outscores the away team in at least one half.','Team 2 to win either half':'Away team outscores the home team in at least one half.','Team 1 to score in both halves':'Home team scores in each half.','Team 2 to score in both halves':'Away team scores in each half.','Even/Odd':'Whether the total number of goals is even (0 counts as even) or odd.','Result + Total':'A result and a goals line that must both win.','Double chance + BTTS':'A double chance and both-teams-to-score that must both win.','Total + BTTS':'A goals line and both-teams-to-score that must both win.'};
+  $('#guide').innerHTML='<tr><th>Tab in 1xBet</th><th>What it means</th><th>Selections Bola uses</th></tr>'+tabs.map(t=>`<tr><td><b>${esc(t)}</b></td><td>${esc(ex[t]||'')}</td><td class="small">${esc(CAT.filter(c=>c.tab===t).map(c=>c.lab).join(', '))}</td></tr>`).join('')}
+function famR(){$('#fam').innerHTML=FAMS.map(f=>`<button data-fam="${esc(f)}" aria-pressed="${S.fam.has(f)}">${esc(f)}</button>`).join('')}
+
+async function load(force){
+  $('#status').textContent='Loading this week\'s fixtures…';$('#bar').style.width='8%';
+  let fix,tables,claude;
+  try{[fix,tables,claude]=await Promise.all([loadFixtures(force),loadTables(force).catch(()=>(LS.get('bola.tables',{})||{}).t||{}),loadClaude()])}catch(e){fix=LS.get('bola.fix',null);tables=(LS.get('bola.tables',{})||{}).t||{}}
+  if(!fix||!fix.ev||!fix.ev.length){$('#status').textContent='Could not reach the fixtures feed. Check your connection and tap Reload fixtures in Settings.';return}
+  S.M=buildModel(fix,tables||{},claude);S.days=[...new Set(S.M.map(m=>m.night))].sort();if(!S.days.includes(S.day))S.day=S.days[0];
+  const res=S.M.filter(m=>m.src==='claude').length;S.line=`${S.M.length} fixtures · ${res} researched by Claude`;
+  $('#dataMeta').textContent=`Fixtures fetched ${new Date(fix.at).toLocaleString([], {dateStyle:'medium',timeStyle:'short'})} · ${S.M.length} matches in the next 7 days · ${res} with Claude's research.`;
+  daysR();render();run(S.M.filter(m=>m.night===S.day));
+}
+$$('nav.tabs button').forEach(b=>b.onclick=()=>{$$('nav.tabs button').forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','page');$$('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+b.dataset.v));scrollTo(0,0)});
+$('#days').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;S.day=b.dataset.d;daysR();render();const todo=S.M.filter(m=>m.night===S.day&&!m.all);if(todo.length)run(todo)};
+['#minO','#maxO','#tierF','#per','#nS'].forEach(s=>$(s).onchange=()=>{LS.set('picks.ui',{minO:$('#minO').value,maxO:$('#maxO').value,tierF:$('#tierF').value,per:$('#per').value,nS:$('#nS').value});render()});
+$('#stk').oninput=build;
+const ui=LS.get('picks.ui',{});Object.entries(ui).forEach(([k,v])=>{const el=$('#'+k);if(el)el.value=v});
+$('#picks').onclick=e=>{const b=e.target.closest('[data-add]');if(!b)return;const [id,k]=b.dataset.add.split('|');const m=S.M.find(x=>x.id===id),x=m.all[+k];const i=S.mine.findIndex(q=>q.id===id&&q.k===+k);
+  if(i>=0)S.mine.splice(i,1);else S.mine.push({id,k:+k,name:`${m.h} – ${m.a}`,when:tLbl(m.t),tab:x.c.tab,lab:x.c.lab,p:x.p,fair:x.fair});LS.set('picks.mine',S.mine);render()};
+$('#mine').onclick=e=>{const b=e.target.closest('[data-rm]');if(b){S.mine.splice(+b.dataset.rm,1);LS.set('picks.mine',S.mine);render()}};
+$('#clr').onclick=()=>{S.mine=[];LS.set('picks.mine',S.mine);render()};
+$('#fam').onclick=e=>{const b=e.target.closest('[data-fam]');if(!b)return;const f=b.dataset.fam;S.fam.has(f)?S.fam.delete(f):S.fam.add(f);if(!S.fam.size)S.fam.add(f);LS.set('picks.fam',[...S.fam]);famR();render()};
+const SET=['sims','unc','blend'],sv=LS.get('picks.set',{});SET.forEach(k=>{if(sv[k]!=null)$('#'+k).value=sv[k];$('#'+k).onchange=()=>{const o={};SET.forEach(x=>o[x]=$('#'+x).value);LS.set('picks.set',o);S.M.forEach(m=>{m.r=null;m.all=null});run(S.M.filter(m=>m.night===S.day))}});
+$('#refresh').onclick=()=>load(true);
+let deferred=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;$('#inst').style.display='block'});
+$('#inst').onclick=async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice;deferred=null;$('#inst').style.display='none'};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+famR();guide();load(false);
+})();
+</script>
+</body>
+</html>
