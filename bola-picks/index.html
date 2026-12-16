@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bola Picks · High-rate finder</title>
+<title>Bola Picks · Powered by Claude AI</title>
 <meta name="description" content="Finds the most likely bet setting for every football match in the next 7 days: 1X2, double chance, totals, Asian handicaps, individual totals, halves and combos, with the minimum odds worth taking.">
 <meta name="theme-color" content="#070b16">
 <link rel="manifest" href="manifest.webmanifest">
@@ -78,6 +78,11 @@ select,input{min-height:44px;border-radius:10px;border:1px solid var(--line);bac
 .alt b{color:var(--ink);font-weight:600}
 .add{min-width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);font-size:20px}
 .add[aria-pressed=true]{background:var(--gold);color:#1a1200;border-color:var(--gold)}
+.ai{margin-top:10px;border-radius:12px;padding:10px 12px;background:linear-gradient(135deg,rgba(242,183,5,.14),rgba(59,123,255,.12));border:1px solid rgba(242,183,5,.55)}
+.ai .h{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.ai .s{font-weight:700;font-size:17px;margin-top:2px}
+.ai .w{font-size:13px;color:#d4dcf2;margin-top:2px}
+.tag.r{background:linear-gradient(135deg,#f2b705,#e0283c);color:#fff}
 .tag{display:inline-block;font-size:10px;letter-spacing:.05em;text-transform:uppercase;padding:1px 6px;border-radius:5px;margin-left:6px;vertical-align:1px;background:#22304f;color:#b9c6e6}
 .tag.r{background:var(--red);color:#fff}
 .tier{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:12px;margin-right:6px}
@@ -103,7 +108,7 @@ footer b{color:var(--gold2)}
 <body>
 <header class="top">
 <div class="wrap">
-<div class="brand"><img src="icon-192.png" alt="" width="52" height="52"><div><h1>BOLA PICKS</h1><p>The most likely bet for every match</p></div><button class="inst" id="inst">Install app</button></div>
+<div class="brand"><img src="icon-192.png" alt="" width="52" height="52"><div><h1>BOLA PICKS</h1><p>Powered by Claude AI · the safest bet for every match</p></div><button class="inst" id="inst">Install app</button></div>
 <div class="status" id="status">Loading this week's fixtures…</div>
 <div class="prog"><i id="bar"></i></div>
 </div>
@@ -117,7 +122,7 @@ footer b{color:var(--gold2)}
 <div class="bar">
 <label>Minimum odds per pick<select id="minO"><option value="1.15">1.15</option><option value="1.20">1.20</option><option value="1.25" selected>1.25</option><option value="1.30">1.30</option><option value="1.35">1.35</option><option value="1.40">1.40</option><option value="1.45">1.45</option><option value="1.50">1.50</option></select></label>
 <label>Maximum odds per pick<select id="maxO"><option value="1.50">1.50</option><option value="1.65">1.65</option><option value="1.80" selected>1.80</option><option value="2.00">2.00</option><option value="2.50">2.50</option></select></label>
-<label>Show<select id="tierF"><option value="0.80">Elite only (80%+)</option><option value="0.70" selected>Strong and up (70%+)</option><option value="0.60">60% and up</option><option value="0">Every match</option></select></label>
+<label>Show<select id="tierF"><option value="0.80">Elite only (80%+)</option><option value="0.70" selected>Strong and up (70%+)</option><option value="0.60">60% and up</option><option value="0">Every match</option><option value="claude">Claude AI picks only</option></select></label>
 </div>
 <p class="small" style="margin:8px 0 0">For each match, Bola checks every allowed 1xBet market and picks the one most likely to win with odds inside your range. The pick usually lands near your minimum odds, because a safer bet always pays less: raise the minimum for bigger odds and a lower hit rate.</p>
 <div id="picks" style="margin-top:8px"></div>
@@ -332,14 +337,19 @@ function bestFor(m){if(!m.all)return[];const [lo,hi]=range();
   return m.all.filter(x=>S.fam.has(x.c.fam)&&x.fair>=lo&&x.fair<=hi&&x.p>0).sort((a,b)=>b.p-a.p||b.fair-a.fair)}
 const tierOf=p=>p>=.795?['e','Elite']:p>=.695?['s','Strong']:p>=.595?['o','OK']:['o','Low'];
 function nightPicks(){return S.M.filter(m=>m.night===S.day&&m.all).map(m=>({m,b:bestFor(m)})).filter(x=>x.b.length).sort((a,b)=>b.b[0].p-a.b[0].p)}
+const cpKey=s=>String(s||'').toLowerCase().replace(/[−–]/g,'-').replace(/\s+/g,'');
+function cpMatch(m){const cp=m.pre&&m.pre.cp;if(!cp||!m.all)return null;return m.all.find(x=>cpKey(x.c.tab)===cpKey(cp.tab)&&cpKey(x.c.lab)===cpKey(cp.sel))||null}
+function claudeBox(m){const cp=m.pre&&m.pre.cp;if(!cp)return'';const y=cpMatch(m);const on=y&&S.mine.some(q=>q.id===m.id&&q.k===y.c.k);
+  return`<div class="ai"><div class="h">Claude AI pick${cp.conf?` · ${Math.round(100*cp.conf)}% confident`:''}</div><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><div><div class="s">${esc(cp.tab)} → ${esc(cp.sel)}</div><div class="w">${esc(cp.why||'')}</div>${y?`<div class="w">Bola simulation: ${pc0(y.p)} · take at ${y.fair.toFixed(2)}+</div>`:''}</div>${y?`<button class="add" data-add="${m.id}|${y.c.k}" aria-pressed="${on}" aria-label="Add Claude's pick to my slip">${on?'✓':'+'}</button>`:''}</div></div>`}
 function render(){
-  const tf=+$('#tierF').value,list=nightPicks().filter(x=>x.b[0].p>=tf);
+  const tfv=$('#tierF').value,tf=tfv==='claude'?0:+tfv;let list=nightPicks().filter(x=>x.b[0].p>=tf);
+  if(tfv==='claude')list=S.M.filter(m=>m.night===S.day&&m.all&&m.pre&&m.pre.cp).map(m=>({m,b:bestFor(m).length?bestFor(m):[]})).sort((a,b)=>(b.m.pre.cp.conf||0)-(a.m.pre.cp.conf||0)).map(x=>x.b.length?x:{m:x.m,b:[]});
   const mine=new Set(S.mine.map(x=>x.id+'|'+x.k));
   $('#pT').textContent=`Top picks · ${S.day?nightLbl(S.day):''}`;
-  $('#picks').innerHTML=list.length?list.map(({m,b})=>{const x=b[0],[tc,tn]=tierOf(x.p),on=mine.has(m.id+'|'+x.c.k);
-    return`<div class="pick tier-${tc}"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}${m.src==='claude'?'<span class="tag r">researched</span>':''}</div></div><div class="conf">${pc0(x.p)}<small>${tn}</small></div></div>
+  $('#picks').innerHTML=list.length?list.map(({m,b})=>{const x=b[0]||(cpMatch(m)?cpMatch(m):null);if(!x)return`<div class="pick"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}</div></div></div>${claudeBox(m,false)}</div>`;const [tc,tn]=tierOf(x.p),on=mine.has(m.id+'|'+x.c.k);
+    return`<div class="pick tier-${tc}"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}${m.src==='claude'?'<span class="tag r">Claude AI</span>':''}</div></div><div class="conf">${pc0(x.p)}<small>${tn}</small></div></div>
 <div class="bet"><div><div class="tab">${esc(x.c.tab)}</div><div class="sel">${esc(x.c.lab)}${x.push>0.005?` <span class="small">(refund ${pc0(x.push)})</span>`:''}</div></div><div style="display:flex;gap:8px;align-items:center"><div class="need">take at<b>${x.fair.toFixed(2)}+</b></div><button class="add" data-add="${m.id}|${x.c.k}" aria-pressed="${on}" aria-label="Add to my slip">${on?'✓':'+'}</button></div></div>
-${b.length>1?`<div class="alt">Also: ${b.slice(1,3).map(y=>`<b>${esc(y.c.tab)}: ${esc(y.c.lab)}</b> ${pc0(y.p)} @ ${y.fair.toFixed(2)}+`).join(' · ')}</div>`:''}</div>`}).join(''):`<p class="empty">${S.M.some(m=>m.night===S.day&&!m.all)?'Checking matches…':'No pick reaches this level with odds in your range. Lower the minimum odds or show more tiers.'}</p>`;
+${claudeBox(m,on)}${b.length>1?`<div class="alt">Also: ${b.slice(1,3).map(y=>`<b>${esc(y.c.tab)}: ${esc(y.c.lab)}</b> ${pc0(y.p)} @ ${y.fair.toFixed(2)}+`).join(' · ')}</div>`:''}</div>`}).join(''):`<p class="empty">${S.M.some(m=>m.night===S.day&&!m.all)?'Checking matches…':'No pick reaches this level with odds in your range. Lower the minimum odds or show more tiers.'}</p>`;
   build();mineR();
 }
 function build(){

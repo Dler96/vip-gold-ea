@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bola · Hero Picks</title>
+<title>Bola · Powered by Claude AI</title>
 <meta name="description" content="Football predictions: every match simulated up to 100,000 times. Goals, results, half-time, handicaps and correct scores for the next 7 days.">
 <meta name="theme-color" content="#0a0e1a">
 <link rel="manifest" href="manifest.webmanifest">
@@ -135,6 +135,11 @@ details .bd{padding:0 14px 12px}
 .val{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:8px;margin-top:6px}
 .edge{margin-top:8px;font-weight:700}
 .pos{color:var(--ok)}.neg{color:#ff8a8a}
+.ai{margin-top:10px;border-radius:12px;padding:10px 12px;background:linear-gradient(135deg,rgba(242,183,5,.14),rgba(59,123,255,.12));border:1px solid rgba(242,183,5,.55)}
+.ai .h{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.ai .s{font-weight:700;font-size:17px;margin-top:2px}
+.ai .w{font-size:13px;color:#d4dcf2;margin-top:2px}
+.tag.r{background:linear-gradient(135deg,#f2b705,#e0283c);color:#fff}
 .why{font-size:14px;color:#c9d2ea;background:var(--panel);border-left:4px solid var(--gold);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:10px}
 .fg{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:620px){.fg{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -175,8 +180,8 @@ footer b{color:var(--gold2)}
 <div class="wrap">
 <div class="brand">
 <img src="icon-192.png" alt="" width="52" height="52">
-<div><h1>BOLA</h1><p>Hero picks · 100,000 simulations a match</p></div>
-<a href="../bola-picks/" class="inst" style="margin-left:auto;margin-right:-4px;display:grid;place-items:center;text-decoration:none;border-color:#3b7bff;color:#cfe0ff">Picks app</a><button class="inst" id="inst">Install app</button>
+<div><h1>BOLA</h1><p>Powered by Claude AI · 100,000 simulations a match</p></div>
+<a href="../bola-picks/" class="inst" style="margin-left:auto;margin-right:-4px;white-space:nowrap;font-size:14px;display:grid;place-items:center;text-decoration:none;border-color:#3b7bff;color:#cfe0ff">Picks app</a><button class="inst" id="inst">Install app</button>
 </div>
 <div class="status" id="status">Loading this week's fixtures…</div>
 <div class="prog"><i id="bar"></i></div>
@@ -245,7 +250,7 @@ footer b{color:var(--gold2)}
 <div class="card"><h3>How Bola predicts</h3>
 <ol class="small" style="padding-left:18px;margin:8px 0 0;line-height:1.6">
 <li><b>Base goals:</b> each side's scoring and conceding this season from the league table, with home advantage. Cup ties use each club's league form; lower-league sides are rated weaker.</li>
-<li><b>Claude's research:</b> where Claude has read the team news, its expected goals and factors replace the table estimate (tagged <span class="tag r">researched</span>).</li>
+<li><b>Claude's research:</b> where Claude has read the team news, its expected goals and factors replace the table estimate (tagged <span class="tag r">Claude AI</span>), and Claude adds its own safest pick for each researched match.</li>
 <li><b>Bookmaker blend:</b> when an Over 2.5 price is known, the total goals are nudged towards what the market implies, after removing its margin. Markets are well informed, so this usually makes the model sharper.</li>
 <li><b>Simulation:</b> each match is played in six 15-minute blocks with random tempo and strength swings, red cards and game-state pressure, so half-time and full-time scores both come out of the same run.</li>
 <li><b>Every market</b> comes from that score map: goal lines, results, double chance, draw no bet, team goals, clean sheets, Asian handicaps, half-time markets, HT/FT and exact scores.</li>
@@ -410,7 +415,7 @@ function board(){
   const inSlip=new Set(st.slip.map(s=>s.id+'|'+s.mk));
   $('#board').innerHTML=list.length?list.map(m=>{const v=m.mv?m.mv[st.mk]:null,p=v?v.p:0,on=inSlip.has(m.id+'|'+st.mk);
     return`<div class="row${p>=.65?' hot':''}"><div class="t">${esc(tLbl(m.t)).replace(' ','<br>')}</div>
-<div class="n" data-open="${m.id}" role="button" tabindex="0">${esc(m.h)} – ${esc(m.a)}<div class="lg">${esc(m.lg)}${m.src==='claude'?'<span class="tag r">researched</span>':'<span class="tag">model</span>'}</div><div class="pw"><i style="width:${(100*p).toFixed(1)}%"></i></div></div>
+<div class="n" data-open="${m.id}" role="button" tabindex="0">${esc(m.h)} – ${esc(m.a)}<div class="lg">${esc(m.lg)}${m.src==='claude'?'<span class="tag r">Claude AI</span>':'<span class="tag">model</span>'}${m.pre&&m.pre.cp?`<div style="color:var(--gold2);font-size:12px">Claude: ${esc(m.pre.cp.tab)} → ${esc(m.pre.cp.sel)}</div>`:''}</div><div class="pw"><i style="width:${(100*p).toFixed(1)}%"></i></div></div>
 <div class="pct">${v?Math.round(100*p):'…'}<small>${v?'fair '+(v.fair?v.fair.toFixed(2):'—'):''}</small></div>
 <button class="add" data-add="${m.id}" aria-pressed="${on}" aria-label="Add ${esc(d?d[2]:'')} for ${esc(m.h)} v ${esc(m.a)} to slip">${on?'✓':'+'}</button></div>`}).join(''):`<p class="empty">${st.q?'No match found for that team in the next 7 days.':'No matches on this night.'}</p>`;
 }
@@ -434,12 +439,12 @@ function detail(id){
   const maxS=Math.max(...r.g);
   const sv=LS.get('bola.odds',{})[m.id]||{};
   $('#dIn').innerHTML=`<button class="close" data-close aria-label="Close">✕</button>
-<div class="small">${esc(tLbl(m.t))} MYT · ${esc(m.lg)} ${m.src==='claude'?'<span class="tag r">researched</span>':'<span class="tag">model</span>'}</div>
+<div class="small">${esc(tLbl(m.t))} MYT · ${esc(m.lg)} ${m.src==='claude'?'<span class="tag r">Claude AI</span>':'<span class="tag">model</span>'}</div>
 <h2 class="vs" id="dTitle">${esc(m.h)}<em>vs</em>${esc(m.a)}</h2>
 <div class="hero3">${[['o25','Over 2.5'],['btts','Both score'],['o35','Over 3.5']].map(([k,l])=>`<div class="${k===best?'best':''}"><b>${pc0(v[k].p)}</b><span>${l} · fair ${v[k].fair.toFixed(2)}</span></div>`).join('')}</div>
 <div class="hero3">${[['1',m.h],['x','Draw'],['2',m.a]].map(([k,l])=>`<div><b>${pc0(v[k].p)}</b><span>${esc(l)} · ${v[k].fair.toFixed(2)}</span></div>`).join('')}</div>
 <p class="small">Expected score ${eh.toFixed(2)} – ${ea.toFixed(2)} · ${r.N.toLocaleString()} simulations · red card in ${pc0(r.reds)} of runs${m.book?` · bookmaker Over 2.5 ${m.book.toFixed(2)}${m.scale&&Math.abs(m.scale-1)>.005?`, goals nudged ${m.scale>1?'up':'down'} ${Math.abs(100*(m.scale-1)).toFixed(0)}% to blend`:''}`:''}</p>
-<div class="why"><b>Why:</b> ${esc(m.basis)}</div>
+${m.pre&&m.pre.cp?`<div class="ai"><div class="h">Claude AI pick${m.pre.cp.conf?` · ${Math.round(100*m.pre.cp.conf)}% confident`:''}</div><div class="s">${esc(m.pre.cp.tab)} → ${esc(m.pre.cp.sel)}</div><div class="w">${esc(m.pre.cp.why||'')}</div></div>`:''}<div class="why"><b>${m.src==='claude'?'Claude\'s research':'Why'}:</b> ${esc(m.basis)}</div>
 <details open><summary>Goals</summary><div class="bd">${mkRows(m,['o05','o15','o25','o35','o45','o55'])}${mkRows(m,['u15','u25','u35','u45'])}${mkRows(m,['btts','bttsn','bttso25'])}</div></details>
 <details><summary>Result & double chance</summary><div class="bd">${mkRows(m,['1','x','2'])}${mkRows(m,['1x','x2','12'])}${mkRows(m,['dnb1','dnb2'])}</div></details>
 <details><summary>Team goals & clean sheets</summary><div class="bd">${mkRows(m,['h05','h15','h25'])}${mkRows(m,['a05','a15','a25'])}${mkRows(m,['hcs','acs','hwn','awn'])}</div></details>
