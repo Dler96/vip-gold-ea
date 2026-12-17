@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:10:00+08:00",
+ "updated": "2026-12-17T13:10:00+08:00",
  "window": "Fri 2:00 AM – Thu 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -13,7 +13,7 @@
    "xg_home": 1.25,
    "xg_away": 1.05,
    "book_over25": 1.82,
-   "basis": "Checked 12:10, numbers trimmed: Cádiz are now expected to be without Iuri Tabatadze and have Cristian Gutiérrez in doubt, while Sporting are reported without Gularte, Corredera, Manu Rodríguez and Konrad de la Fuente. Sporting have gone four league games without scoring, though they won 3-0 at Sabadell in the cup, and Under 2.5 is about 1.80 to 1.84. Wednesday's agency preview has Gelabert and Ferrari starting for Sporting, who are six league games without a win. A Cádiz supporters' group has asked fans to stay away, so the home crowd may be thin. Sporting have forwards Casas and Ferrari and playmaker Gelabert back from injury, though how long they will play is not known. Nine of Cádiz's last ten matches are reported to have had three or more goals, and bookmakers disagree on which side is favourite. Cádiz changed their whole side in the last round and have conceded ten in five games, so their defence was marked down. Sporting have drawn their last two league games 0-0, are without Manu Rodríguez (shoulder) and gave minutes to fringe players in the last round, so their attack was marked down. Rain is likely in Cádiz on Thursday; neither squad is confirmed, and Over 2.5 has now been found at about 1.82.",
+   "basis": "Checked 13:10, no new team news found, numbers unchanged since 12:10: Cádiz are expected to be without Iuri Tabatadze and have Cristian Gutiérrez in doubt, while Sporting are reported without Gularte, Corredera, Manu Rodríguez and Konrad de la Fuente. Sporting have gone four league games without scoring, though they won 3-0 at Sabadell in the cup, and Under 2.5 is about 1.80 to 1.84. Wednesday's agency preview has Gelabert and Ferrari starting for Sporting, who are six league games without a win. A Cádiz supporters' group has asked fans to stay away, so the home crowd may be thin. Sporting have forwards Casas and Ferrari and playmaker Gelabert back from injury, though how long they will play is not known. Nine of Cádiz's last ten matches are reported to have had three or more goals, and bookmakers disagree on which side is favourite. Cádiz changed their whole side in the last round and have conceded ten in five games, so their defence was marked down. Sporting have drawn their last two league games 0-0, are without Manu Rodríguez (shoulder) and gave minutes to fringe players in the last round, so their attack was marked down. Rain is likely in Cádiz on Thursday; neither squad is confirmed, and Over 2.5 has now been found at about 1.82.",
    "presets": {
     "h": {
      "att": 1,
@@ -41,7 +41,7 @@
    "xg_home": 1.4,
    "xg_away": 1.05,
    "book_over25": null,
-   "basis": "Checked 12:10, no new team news found, numbers unchanged; Andorra are about 2.05 to 2.15 to win and Tenerife about 3.20: Andorra played Eldense on Monday, so both sides are marked as tired. Goalkeeper Owono is suspended for Andorra, and Tenerife striker Enric Gallego is uncertain: one preview lists him as suspended, others expect him to play, with his minutes limited. The tie has been moved from Andorra's usual ground to the Estadi Nacional, which also has an artificial pitch. Tenerife have six players injured and left Landázuri and Nacho Gil at home, so their attack and defence are marked down, while Andorra have won their last three league games. The clubs meet six weeks after Tenerife forward Jesús de Miguel died following a collision in their league match, so the mood is hard to judge; both teams to score is about 1.75, but no Over 2.5 price was found. The latest agency preview has Gomis and Noel López starting up front for Tenerife without Gallego, so their expected goals were trimmed slightly.",
+   "basis": "Checked 13:10, no new team news found, numbers unchanged; Andorra are about 2.05 to 2.15 to win and Tenerife about 3.20: Andorra played Eldense on Monday, so both sides are marked as tired. Goalkeeper Owono is suspended for Andorra, and Tenerife striker Enric Gallego is uncertain: one preview lists him as suspended, others expect him to play, with his minutes limited. The tie has been moved from Andorra's usual ground to the Estadi Nacional, which also has an artificial pitch. Tenerife have six players injured and left Landázuri and Nacho Gil at home, so their attack and defence are marked down, while Andorra have won their last three league games. The clubs meet six weeks after Tenerife forward Jesús de Miguel died following a collision in their league match, so the mood is hard to judge; both teams to score is about 1.75, but no Over 2.5 price was found. The latest agency preview has Gomis and Noel López starting up front for Tenerife without Gallego, so their expected goals were trimmed slightly.",
    "presets": {
     "h": {
      "form": 1,
@@ -96,7 +96,7 @@
    "xg_home": 2.2,
    "xg_away": 0.7,
    "book_over25": 1.52,
-   "basis": "Checked 12:10, numbers unchanged: Dutch previews expect Ajax to keep the side that beat Cambuur on Sunday, with Paes in goal and Ter Stegen on the bench. Getafe's coach publicly criticised the club's squad planning after Sunday's 2-0 defeat at Real Sociedad. Ajax's coach says Ter Stegen, Marcos Leonardo, Berghuis, Janse and Caio Henrique are all fit to play, so their attack is now marked down less, though it is not known who will start. Ajax (10th) need a win to reach the top eight and miss Dolberg, Mokio, Wijndal, Blind and Edvardsen. Getafe (25th) must win to have a chance of going through and are without Carvajal and Djené, with Terrats a major doubt, so both sides have reason to attack. Ajax are about 1.46 to win and Over 2.5 is about 1.52. Getafe are reported not to have scored in any of their eight away league games, so their expected goals were trimmed.",
+   "basis": "Checked 13:10, no new team news found, numbers unchanged: Dutch previews expect Ajax to keep the side that beat Cambuur on Sunday, with Paes in goal and Ter Stegen on the bench. Getafe's coach publicly criticised the club's squad planning after Sunday's 2-0 defeat at Real Sociedad. Ajax's coach says Ter Stegen, Marcos Leonardo, Berghuis, Janse and Caio Henrique are all fit to play, so their attack is now marked down less, though it is not known who will start. Ajax (10th) need a win to reach the top eight and miss Dolberg, Mokio, Wijndal, Blind and Edvardsen. Getafe (25th) must win to have a chance of going through and are without Carvajal and Djené, with Terrats a major doubt, so both sides have reason to attack. Ajax are about 1.46 to win and Over 2.5 is about 1.52. Getafe are reported not to have scored in any of their eight away league games, so their expected goals were trimmed.",
    "presets": {
     "h": {
      "att": 1,
@@ -390,7 +390,7 @@
    "xg_home": 1.8,
    "xg_away": 0.65,
    "book_over25": 1.62,
-   "basis": "Checked 12:10, no new team news and no sign of a postponement found, numbers unchanged: Jablonec's coach says all his key players are available, including the recovered Cedidla, and the latest Czech preview has him starting, though one Dutch preview still lists him as injured. About -1°C is forecast. Their weekend league match here was called off because of snow and frost, so the pitch stays marked as heavy; no threat to this match was reported. Eight of the ten European games these two have played this season ended with two goals or fewer. Jablonec have not conceded at home in Europe this season and are without Milla, while Iberia have scored only three goals in five, miss Bartishvili and have Kobuladze and Tiboué doubtful. Both probably need a win; Jablonec are about 1.46 to win; Over 2.5 was last seen at about 1.62, much shorter than our number.",
+   "basis": "Checked 13:10, no new team news and no sign of a postponement found, numbers unchanged: Jablonec's coach says all his key players are available, including the recovered Cedidla, and the latest Czech preview has him starting, though one Dutch preview still lists him as injured. About -1°C is forecast. Their weekend league match here was called off because of snow and frost, so the pitch stays marked as heavy; no threat to this match was reported. Eight of the ten European games these two have played this season ended with two goals or fewer. Jablonec have not conceded at home in Europe this season and are without Milla, while Iberia have scored only three goals in five, miss Bartishvili and have Kobuladze and Tiboué doubtful. Both probably need a win; Jablonec are about 1.46 to win; Over 2.5 was last seen at about 1.62, much shorter than our number.",
    "presets": {
     "h": {
      "mot": 1
@@ -444,7 +444,7 @@
    "xg_home": 0.7,
    "xg_away": 2.4,
    "book_over25": 1.56,
-   "basis": "Checked 12:10, Freiburg's attack marked down further: German broadcaster SWR reports that striker Matanovic has not made the trip, with no reason given in the report. Scherhant and long-term absentee Muslija are also out, and Höler, Grifo, Goto and Irié are among the other attacking options. Žalgiris defender Kastrati is suspended after a red card last week, so their defence stays marked down. A win sends Freiburg straight into the last 16, and they are unbeaten in over ten games after winning 4-1 at Mainz, though Scherhant is out and some rotation is expected before Sunday's game with Stuttgart. Žalgiris have conceded 14 in five European games and lost 3-1 to Egnatia last week, with their league season over. Freiburg are about 1.25 to win and Over 2.5 was last seen at about 1.56.",
+   "basis": "Checked 13:10, numbers unchanged: Freiburg's coach confirmed that top scorer Matanovic is out after a blow to the foot at Mainz, and Höler may replace him, so their attack stays marked down. Scherhant and long-term absentee Muslija are also out, and Höler, Grifo, Goto and Irié are among the other attacking options. Žalgiris defender Kastrati is suspended after a red card last week, so their defence stays marked down. A win sends Freiburg straight into the last 16, and they are unbeaten in over ten games after winning 4-1 at Mainz, though Scherhant is out and some rotation is expected before Sunday's game with Stuttgart. Žalgiris have conceded 14 in five European games and lost 3-1 to Egnatia last week, with their league season over. Freiburg are about 1.25 to win and Over 2.5 was last seen at about 1.56.",
    "presets": {
     "h": {
      "form": -1,
@@ -471,7 +471,7 @@
    "xg_home": 1.45,
    "xg_away": 1.35,
    "book_over25": 1.58,
-   "basis": "Checked 12:10, no confirmed team news found, numbers unchanged: McEntee, Mato and Guendouz are expected to be available for Hearts, while reports differ on Magnusson. One preview also lists midfielder Šunjić as out for Pafos. Pafos have won all three games under new coach René Hake, so their form is now marked up. They are listed without Dragomir, Ioannou, Bruno Felipe, Jajá, Ngamaleu and goalkeeper Gorter, so both their attack and defence stay marked down. Both sides have four points and almost certainly need to win. Hearts have won five league games in a row but miss Ageu, Halkett, Kingsley, Milne and Miller, with Magnusson rated 50-50 and McEntee back for perhaps an hour, and they have lost both European away games. Pafos won 1-0 at Mjällby last week and 7-1 in the league on Monday, while Hearts have won their last three without conceding; Pafos are narrow favourites at about 2.30 and Over 2.5 is about 1.58. Mato and Guendouz are also being assessed for Hearts.",
+   "basis": "Checked 13:10, no confirmed team news found, numbers unchanged: McEntee, Mato and Guendouz are expected to be available for Hearts, while reports differ on Magnusson. One preview also lists midfielder Šunjić as out for Pafos. Pafos have won all three games under new coach René Hake, so their form is now marked up. They are listed without Dragomir, Ioannou, Bruno Felipe, Jajá, Ngamaleu and goalkeeper Gorter, so both their attack and defence stay marked down. Both sides have four points and almost certainly need to win. Hearts have won five league games in a row but miss Ageu, Halkett, Kingsley, Milne and Miller, with Magnusson rated 50-50 and McEntee back for perhaps an hour, and they have lost both European away games. Pafos won 1-0 at Mjällby last week and 7-1 in the league on Monday, while Hearts have won their last three without conceding; Pafos are narrow favourites at about 2.30 and Over 2.5 is about 1.58. Mato and Guendouz are also being assessed for Hearts.",
    "presets": {
     "h": {
      "form": 1,
@@ -501,7 +501,7 @@
    "xg_home": 1.15,
    "xg_away": 1.5,
    "book_over25": 1.8,
-   "basis": "Checked 12:10, numbers unchanged: Brighton's coach confirmed that captain Dunk has had a setback with his hip injury and misses out. Both teams have scored in all five of Panathinaikos's games in this competition, but Brighton have not scored in their last three away games. Brighton have travelled to Athens without captain Dunk, so Brighton's defence stays marked down. Both sides are already through and want a top-eight finish, which a win would secure for Brighton. Brighton are also without Mitoma, Ferguson, Yalcouye and Yohanna, with Tzimas also out, Ayari back from suspension and Wieffer and Minteh not registered. Panathinaikos lead the Greek league and have scored 12 in Europe, but Andino, Ounahi, Van Drongelen and Ingason are out. Both coaches have been rotating; Brighton are about 1.89 to win and Over 2.5 is quoted between 1.73 and 1.83.",
+   "basis": "Checked 13:10, numbers unchanged: one preview says Brighton have lost only one of their last six away games. Brighton's coach confirmed that captain Dunk has had a setback with his hip injury and misses out. Both teams have scored in all five of Panathinaikos's games in this competition, but Brighton have not scored in their last three away games. Brighton have travelled to Athens without captain Dunk, so Brighton's defence stays marked down. Both sides are already through and want a top-eight finish, which a win would secure for Brighton. Brighton are also without Mitoma, Ferguson, Yalcouye and Yohanna, with Tzimas also out, Ayari back from suspension and Wieffer and Minteh not registered. Panathinaikos lead the Greek league and have scored 12 in Europe, but Andino, Ounahi, Van Drongelen and Ingason are out. Both coaches have been rotating; Brighton are about 1.89 to win and Over 2.5 is quoted between 1.73 and 1.83.",
    "presets": {
     "h": {
      "att": 1,
@@ -588,7 +588,7 @@
    "xg_home": 0.75,
    "xg_away": 2.15,
    "book_over25": 1.61,
-   "basis": "Checked 12:10, numbers unchanged: one preview thinks Everton are unlikely to risk Barry because of his ankle, and Over 2.5 is also seen at 1.66. Fleetwood have won their last two league games and are up to ninth. Everton now say Nørgaard is their only absentee, so their attack is no longer marked down and their base figure was adjusted to match. Everton are winless in five but have promised a strong side; Barry had an ankle problem, so he or Brennan Johnson may lead the attack, and Moyes is banned from the touchline. League Two Fleetwood knocked out Arsenal on penalties and have conceded once in four ties, but miss Will Johnson, with Andrew and Thompson-Sommers doubtful or out. Everton are about 1.25 to 1.30 to win and Over 2.5 is about 1.61. Everton's assistant coach says they have 17 fit outfield players, so their options for rotation are limited.",
+   "basis": "Checked 13:10, numbers unchanged: Barry is still rated doubtful, and Fleetwood's Potter is now also listed as a doubt. One preview thinks Everton are unlikely to risk Barry because of his ankle, and Over 2.5 is also seen at 1.66. Fleetwood have won their last two league games and are up to ninth. Everton now say Nørgaard is their only absentee, so their attack is no longer marked down and their base figure was adjusted to match. Everton are winless in five but have promised a strong side; Barry had an ankle problem, so he or Brennan Johnson may lead the attack, and Moyes is banned from the touchline. League Two Fleetwood knocked out Arsenal on penalties and have conceded once in four ties, but miss Will Johnson, with Andrew and Thompson-Sommers doubtful or out. Everton are about 1.25 to 1.30 to win and Over 2.5 is about 1.61. Everton's assistant coach says they have 17 fit outfield players, so their options for rotation are limited.",
    "presets": {
     "a": {
      "form": -1,
@@ -611,7 +611,7 @@
    "xg_home": 1.0,
    "xg_away": 1.85,
    "book_over25": 1.8,
-   "basis": "Checked 12:10, numbers unchanged: Granada's coach says they will go all out, and they are reported to have lost only one of their last 13 games. One preview adds Egiluz to Athletic's absentees. The latest Spanish agency preview expects Athletic to rest the Williams brothers, Sancet and Yuri, with Padilla in goal and Maroan up front, so their expected goals were trimmed. Only Guruzeta and Yeray are unavailable, and Vivian is back. Granada are missing Rodelas and full-backs Ángelo García, Pampín and Casadesús, so their defence is now marked down, and they should also make many changes before Sunday's game at Castellón. They have kept clean sheets in both cup ties, but have not scored in their last three league games. Athletic are about 1.75 to 2.12 to win and Over 2.5 is about 1.80. Athletic's coach promised a strong side but pointed to the eleven changes he made in an earlier round.",
+   "basis": "Checked 13:10, no new team news found, numbers unchanged: Granada's coach says they will go all out, and they are reported to have lost only one of their last 13 games. One preview adds Egiluz to Athletic's absentees. The latest Spanish agency preview expects Athletic to rest the Williams brothers, Sancet and Yuri, with Padilla in goal and Maroan up front, so their expected goals were trimmed. Only Guruzeta and Yeray are unavailable, and Vivian is back. Granada are missing Rodelas and full-backs Ángelo García, Pampín and Casadesús, so their defence is now marked down, and they should also make many changes before Sunday's game at Castellón. They have kept clean sheets in both cup ties, but have not scored in their last three league games. Athletic are about 1.75 to 2.12 to win and Over 2.5 is about 1.80. Athletic's coach promised a strong side but pointed to the eleven changes he made in an earlier round.",
    "presets": {
     "h": {
      "def": 1
@@ -638,7 +638,7 @@
    "xg_home": 0.5,
    "xg_away": 3.45,
    "book_over25": null,
-   "basis": "Checked 12:10, numbers unchanged: the latest agency preview says Mbappé, Bellingham, Courtois, Valverde and Cucurella will not even be on the bench, and no report of a postponement was found. Huijsen is out for the rest of the year with a knee ligament sprain, joining Asencio and Rodrygo. Vinícius missed the last training session and is a doubt; previews disagree on whether he plays. Mourinho says players with heavy minutes or small problems will stay behind. Mbappé, Bellingham, Valverde, Cucurella and Konaté are also reported not to be travelling. He expects cold, snow, ice and a hard pitch; the pitch in Ávila was found frozen and white on Tuesday, so it stays marked as poor; no report of a postponement was found. About 0°C with possible sleet or snow is forecast. He named Lunin, Militão, Pitarch, Brahim and striker Espí as starters. Rodrygo is still about a month away. Mourinho says the eleven will all be first-team players. Madrid have just scored four against Arsenal and five against Osasuna, and 13 of their last 14 games went over 2.5. Fourth-tier Ávila beat Getafe 1-0 but miss Sarmiento, Toca and Fall; Madrid are about 1.04 to win and no Over 2.5 price was found.",
+   "basis": "Checked 13:10, numbers unchanged: today's agency preview still expects a first-team eleven, with Vinícius a doubt and Espí up front, though one report has Endrick starting instead. An earlier preview says Mbappé, Bellingham, Courtois, Valverde and Cucurella will not even be on the bench, and no report of a postponement was found. Huijsen is out for the rest of the year with a knee ligament sprain, joining Asencio and Rodrygo. Vinícius missed the last training session and is a doubt; previews disagree on whether he plays. Mourinho says players with heavy minutes or small problems will stay behind. Mbappé, Bellingham, Valverde, Cucurella and Konaté are also reported not to be travelling. He expects cold, snow, ice and a hard pitch; the pitch in Ávila was found frozen and white on Tuesday, so it stays marked as poor; no report of a postponement was found. About 0°C with possible sleet or snow is forecast. He named Lunin, Militão, Pitarch, Brahim and striker Espí as starters. Rodrygo is still about a month away. Mourinho says the eleven will all be first-team players. Madrid have just scored four against Arsenal and five against Osasuna, and 13 of their last 14 games went over 2.5. Fourth-tier Ávila beat Getafe 1-0 but miss Sarmiento, Toca and Fall; Madrid are about 1.04 to win and no Over 2.5 price was found.",
    "presets": {
     "h": {
      "def": 1
@@ -666,7 +666,7 @@
    "xg_home": 1.65,
    "xg_away": 1.0,
    "book_over25": 1.57,
-   "basis": "Researched 12:10 for the first time: Perth have not scored in their last three games, have lost all three away games and are without Kucharski, O'Shea, Lawrence, Kaltak and Sutton. Sydney have lost once in seven, won 1-0 at Auckland last week and scored eight in their last three home games, though new forward Sekine is not fully fit. Sydney are about 1.65 to 1.73 to win and Over 2.5 has been seen at about 1.57, so the league-table goal figures were raised.",
+   "basis": "Checked 13:10, numbers unchanged: Sydney have kept the squad that won at Auckland, with Walatee out and Sekine (thigh) to be assessed over the next day. Perth have not scored in their last three games, have lost all three away games and are without Kucharski, O'Shea, Lawrence, Kaltak, Sutton, Sollitt and Dench, though Ostler should return. Sydney have lost once in seven, won 1-0 at Auckland last week and scored eight in their last three home games. Sydney are about 1.65 to 1.73 to win and Over 2.5 has been seen at about 1.57, so the league-table goal figures were raised.",
    "presets": {
     "h": {
      "form": 1
@@ -690,11 +690,26 @@
    "league": "Süper Lig",
    "home": "Amed SFK",
    "away": "Goztepe",
-   "xg_home": 2.31,
-   "xg_away": 1.39,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Amed SFK 2.33 scored and 1.27 conceded a game over 15; Goztepe 1.80 scored and 1.47 conceded a game over 15. League average 1.52 goals per team per game.",
-   "presets": {}
+   "xg_home": 1.9,
+   "xg_away": 1.4,
+   "book_over25": 1.8,
+   "basis": "Researched 13:10 for the first time: Amed are fourth, have won six of eight home games (20 goals scored, seven conceded) and won 4-0 at Çorum last time out, but winger Ballet (six goals) is suspended and Krasniqi and Bülbül are doubtful or out. Furkan Soyalp and Dia Saba are back from bans. Göztepe have lost only one of eight away games and are without Miroshi, Furkan Bayır and Bayrakdar, with Anjorin doubtful. Amed are about 2.10 to 2.27 to win, so their expected goals were trimmed from the league-table figure. Over 2.5 is quoted between 1.80 and 2.00, and it has landed in 11 of Amed's 15 league games and 10 of Göztepe's 15.",
+   "presets": {
+    "h": {
+     "form": 1,
+     "att": 1
+    },
+    "a": {
+     "att": 1,
+     "def": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.79,
+     "why": "Amed's home games and Göztepe's away games both average more than three goals, and each side has a forward in good scoring form."
+    }
+   }
   },
   {
    "time": "Sat 1:00 AM",
@@ -702,11 +717,27 @@
    "league": "Süper Lig",
    "home": "Kasimpasa",
    "away": "Fenerbahce",
-   "xg_home": 1.23,
-   "xg_away": 1.67,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Kasimpasa 1.53 scored and 1.07 conceded a game over 15; Fenerbahce 2.60 scored and 1.00 conceded a game over 15. League average 1.52 goals per team per game.",
-   "presets": {}
+   "xg_home": 1.1,
+   "xg_away": 2.1,
+   "book_over25": 1.5,
+   "basis": "Researched 13:10 for the first time: Kasımpaşa are unbeaten in seven home league games but have drawn five of them, and both teams scored in six. Demirbay is suspended and Çörekçi, Frimpong and Mouanga are injured. Fenerbahçe beat Trabzonspor 3-1 on Sunday and are unbeaten in six, but Asensio and Oosterwolde are out. Lukaku trained with the team on Wednesday and is still a doubt. Fenerbahçe are about 1.42 to 1.50 to win and Over 2.5 is about 1.50, so their expected goals were raised from the league-table figure.",
+   "presets": {
+    "h": {
+     "att": 1,
+     "def": 1
+    },
+    "a": {
+     "form": 1,
+     "att": 1,
+     "def": 1
+    },
+    "cp": {
+     "tab": "Result + Total",
+     "sel": "2X and Over 1.5",
+     "conf": 0.7,
+     "why": "Fenerbahçe are unbeaten in six and have the stronger attack, while Kasımpaşa have four players out but draw often at home."
+    }
+   }
   },
   {
    "time": "Sat 1:00 AM",
@@ -714,11 +745,25 @@
    "league": "Coupe de France",
    "home": "Nice",
    "away": "Toulouse",
-   "xg_home": 1.54,
-   "xg_away": 1.15,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Nice rated from its league table; Toulouse rated from its league table. Cup sides often rotate.",
-   "presets": {}
+   "xg_home": 1.7,
+   "xg_away": 1.3,
+   "book_over25": 1.49,
+   "basis": "Researched 13:10 for the first time: Nice's assistant coach promised only a few changes and the best side to beat Toulouse. Sofiane Diop is back from an ankle injury, and only long-term absentees Abergel, Bombito and Mendy are out. Goalkeeper Boulhendi is reported to be replacing Diouf, though one preview still has Diouf starting. Nice have lost their last two league games. Toulouse are without the suspended Sigur and injured defender Nicolaisen, with McKenzie and Messali doubtful, and drew 1-1 at Auxerre last week. Nice are about 1.96 to 2.25 to win. Over 2.5 prices vary a lot, from 1.49 to 1.90, and both expected-goals figures were raised because both teams' league games have been fairly open.",
+   "presets": {
+    "h": {
+     "form": -1,
+     "def": 1
+    },
+    "a": {
+     "def": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.77,
+     "why": "Nice plan to field a strong side with Diop back, Toulouse are short of defenders, and both teams' league games have been fairly open."
+    }
+   }
   },
   {
    "time": "Sat 1:00 AM",
@@ -726,11 +771,25 @@
    "league": "Coupe de France",
    "home": "Nimes",
    "away": "AS Cannes",
-   "xg_home": 1.35,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Nimes treated as a lower-league side; AS Cannes treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
+   "xg_home": 1.05,
+   "xg_away": 1.25,
+   "book_over25": 1.96,
+   "basis": "Researched 13:10 for the first time: Nîmes lead their National 1 group and have lost once in 17 games this season, and won 5-2 last time out, but have not played since 5 December. Defender Pablo Martinez is expected to be suspended, though this is not confirmed. Cannes are fifth in Ligue 3, a division higher, with only nine goals conceded in 15 league games. They have drawn seven of those and won just two of eight away. Cannes are about 2.06 to 2.14 to win and Over 2.5 is about 1.96. No full injury list was found for either side.",
+   "presets": {
+    "h": {
+     "form": 1,
+     "def": 1
+    },
+    "a": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.77,
+     "why": "Cannes have conceded only nine goals in 15 league games, and fewer than half of both teams' recent games in this setting had three or more goals."
+    }
+   }
   },
   {
    "time": "Sat 1:30 AM",
