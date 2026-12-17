@@ -1,612 +1,9 @@
 {
- "updated": "2026-12-18T03:10:00+08:00",
- "window": "Fri 4:00 AM – Thu 1:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-18T04:09:00+08:00",
+ "window": "Fri 4:40 PM – Thu 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "League Two",
-   "home": "Crewe Alexandra",
-   "away": "Salford City",
-   "xg_home": 1.45,
-   "xg_away": 1.6,
-   "book_over25": 1.62,
-   "basis": "Checked 03:10: confirmed line-ups were not found, numbers unchanged; Salford confirmed today that Bonds is available after a three-match ban. Crewe's Lankester is expected to start after scoring as a substitute at Cheltenham, while Demetriou and Owen Taylor are out. Salford have Wiredu suspended and Molyneux listed as out. Crewe have scored in all nine home league games, eight of which saw both teams score, but have won one of their last eight in the league. Salford are level on points with the leaders, and Over 2.5 was last seen at about 1.62.",
-   "presets": {
-    "h": {
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.8,
-     "why": "Both teams have scored in eight of Crewe's nine home league games."
-    },
-    "a": {
-     "att": 1,
-     "def": 1
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Ajax Amsterdam",
-   "away": "Getafe",
-   "xg_home": 2.3,
-   "xg_away": 0.7,
-   "book_over25": 1.52,
-   "basis": "Checked 03:10: Ajax's confirmed side is a strong one, so their expected goals rise slightly. Ter Stegen is back in goal, and Kehrer, Brandt, Tsygankov, Gloukh and Arokodare all start. Getafe midfielder Terrats was a doubt after going off injured on Sunday. Ajax (10th) need a win for the top eight, and Getafe (25th) must win to stay in. Getafe are reported without a goal in eight away league games. Ajax are about 1.46 to 1.55 to win and Over 2.5 about 1.52.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "mot": 1
-    },
-    "a": {
-     "form": -1,
-     "def": 2,
-     "mot": 1
-    },
-    "cp": {
-     "tab": "Individual total 2",
-     "sel": "Under 1.5",
-     "conf": 0.8,
-     "why": "Getafe are reported without a goal in eight away league games and Ajax should have most of the ball at home."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "AS Monaco",
-   "away": "Lincoln Red Imps",
-   "xg_home": 3.95,
-   "xg_away": 0.55,
-   "book_over25": 1.17,
-   "basis": "Checked 03:10: Monaco's confirmed side has Balogun and Abline in attack, with Camara, Zakaria and Dier also starting, so the numbers are unchanged. Vanderson, Golovin and Brunner are out and Fati is not eligible. Lincoln are 34th with four defeats in five and lost their last match 4-0, although they have scored in four of their five games in this competition. Monaco are about 1.04 to win and Over 2.5 about 1.17.",
-   "presets": {
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Individual total 1",
-     "sel": "Over 2.5",
-     "conf": 0.72,
-     "why": "Balogun and Abline both start for Monaco and Lincoln have conceded 12 goals in five European games."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Atalanta",
-   "away": "Mjällby AIF",
-   "xg_home": 2.65,
-   "xg_away": 0.75,
-   "book_over25": 1.33,
-   "basis": "Checked 03:10: Atalanta's confirmed side is rotated in every area, so their expected goals are trimmed slightly. Scamacca starts up front with Zalewski, Samardžić and Rowe behind him, while De Ketelaere, Krstović and Pašalić are on the bench. Sportiello replaces injured goalkeeper Carnesecchi. Atalanta are unbeaten in eight and a win sends them straight into the last 16, but they have no clean sheet in the competition. Mjällby have scored five and conceded only three. Atalanta are about 1.19 to win and Over 2.5 about 1.33.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Individual total 1",
-     "sel": "Over 1.5",
-     "conf": 0.77,
-     "why": "Atalanta need the win, scored six last week and have 13 goals in five European games."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Borac Banja Luka",
-   "away": "Riga FC",
-   "xg_home": 1.5,
-   "xg_away": 1.1,
-   "book_over25": 1.6,
-   "basis": "Checked 03:10: numbers unchanged; one reported line-up has Pascual and Saničanin at centre-back for Borac, and a local report also lists Savić, Jakšić and Esiti as injured. Midfielder Grahovac is also reported as a doubt for Borac, who have scored in 15 home games in a row. Borac's coach has ruled out top scorer Juričić, probably for the rest of the season, so their expected goals were trimmed. Pascual and Rogan are back, so the defence is marked down less; Herrera and Meijers are suspended. Both teams have three points, so the loser goes out and a draw is no use to either. Riga are without Varslavans, and one report says captain Černomordijs has left after his contract ended; they are winless in five and lost 6-1 to Atalanta last week. Borac are about 1.95 to 2.09 to win and Over 2.5 was last seen at about 1.60.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 1,
-     "mot": 1
-    },
-    "a": {
-     "form": -1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.71,
-     "why": "Borac are at home and Riga are without a win in this competition, though Borac have lost top scorer Juričić."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Braga",
-   "away": "Egnatia",
-   "xg_home": 2.15,
-   "xg_away": 0.6,
-   "book_over25": 1.48,
-   "basis": "Checked 03:10: Fran Navarro does not start for Braga, so their expected goals are trimmed slightly; Pau Víctor, Milosevic, Ricardo Horta and Gabri Martínez do. Barisic, Lagerbielke and Niakaté are missing from the defence, where Barcia and Arrey-Mbi start, and Braga played at Benfica on Monday. They are about 1.20 to win and have won both European home games without conceding. Egnatia are unbeaten in five and Loukili starts after earlier reports said he was suspended, but Sota and Bakayoko do not start. Over 2.5 is about 1.48.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 3,
-     "fat": 1,
-     "mot": 1
-    },
-    "cp": {
-     "tab": "1X2",
-     "sel": "W1",
-     "conf": 0.72,
-     "why": "Braga still need a point, have won both European home games to nil, and Egnatia are already through."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "CSKA Sofia",
-   "away": "FC Thun",
-   "xg_home": 1.95,
-   "xg_away": 0.95,
-   "book_over25": 1.53,
-   "basis": "Checked 03:10: playmaker Sensi starts for CSKA despite earlier doubts, so their expected goals rise slightly. Pittas and Godoy start up front. Thun have not scored in either of their two away games in this competition, losing 4-0 at Ajax and 1-0 at Twente, so their expected goals stay trimmed. Thun are reported without several players, including Bamert, Dähler and Käit, so their defence stays marked down, although Roth starts. CSKA, without Léo Pereira and Cotter, should be close to their best side, and both teams need a win to have a chance of going through. Thun lost 2-1 to Lugano on Sunday; four of CSKA's five European games went over 2.5 and the price was last seen at about 1.53. CSKA are about 1.73 to win.",
-   "presets": {
-    "h": {
-     "mot": 1
-    },
-    "a": {
-     "form": -1,
-     "att": 1,
-     "def": 2,
-     "fat": 1,
-     "mot": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.83,
-     "why": "CSKA are at home with playmaker Sensi starting, while Thun have several players out and no away goals in this competition."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "FC Lugano",
-   "away": "Sint-Truidense",
-   "xg_home": 1.8,
-   "xg_away": 1.2,
-   "book_over25": 1.5,
-   "basis": "Checked 03:10: Sint-Truiden have left regulars Taniguchi, Pupe, Sissako and Mbuku on the bench, so their defence is marked down slightly. Von Ballmoos is in goal for Lugano with Steffen, Bislimi and Moncada in attack, while Sint-Truiden are without forward Soèllé and Oumar Diouf. Lugano lead the Swiss league, are unbeaten in nine home league games and need to win for a top-eight place; they are without Delcroix, with Behrens and Grgic out or doubtful. Sint-Truiden already have a top-eight place, but their coach says they are going all out to finish first. They have conceded only once in five European games, though their last two league games ended 3-3 and 2-2. Lugano are about 2.15 to 2.20 to win and Over 2.5 about 1.50.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.76,
-     "why": "Lugano are strong at home, both sides want to win, and Sint-Truiden's last two league games finished 3-3 and 2-2."
-    },
-    "a": {
-     "att": 1,
-     "def": 1
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "FC Midtjylland",
-   "away": "Hajduk Split",
-   "xg_home": 1.95,
-   "xg_away": 0.8,
-   "book_over25": 1.67,
-   "basis": "Checked 03:10: line-ups are confirmed and the numbers are unchanged. Cho and Etim start up front for Midtjylland, with Rajović, Uhre and Brumado on the bench. Midtjylland are reported to have conceded only once in their last seven matches, so Hajduk's expected goals were trimmed slightly. Hajduk striker Livaja is not in tonight's line-up or on the bench, having missed about three weeks of training with a back problem, and Bamba is also out, so their attack stays marked down. Midtjylland need only a draw to reach the play-offs and come in after a 4-0 win at Lincoln and a 3-0 cup win over København. Hajduk must win but have lost 4-0 to Nordsjælland and 2-0 to Rijeka, and are without goalkeeper Ivusic, Hadzikadunic, Sanyang, Soticek and Brajkovic. The hosts are about 1.63 to win; Over 2.5 is about 1.67.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "form": -1,
-     "att": 2,
-     "def": 2,
-     "mot": 1
-    },
-    "cp": {
-     "tab": "Individual total 2",
-     "sel": "Under 1.5",
-     "conf": 0.83,
-     "why": "Hajduk failed to score in their last two matches and are missing Livaja and several other attackers."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "FC Nordsjælland",
-   "away": "KuPS Kuopio",
-   "xg_home": 2.9,
-   "xg_away": 0.55,
-   "book_over25": 1.33,
-   "basis": "Checked 03:10: line-ups are confirmed and the numbers are unchanged, with Adel, Norheim and Boe in attack for Nordsjælland. KuPS midfielder Pennanen misses out after his red card against CSKA. Nordsjælland lost a cup tie 3-2 to Lyngby on Monday, so they are marked as having played three days earlier. They are still chasing a higher finish, won 4-0 at Hajduk last week and play on an artificial pitch, with only Alio missing. KuPS are already out, bottom of the table with two goals scored and 11 conceded, and six of their players are listed as unavailable. They are about 1.15 to win and Over 2.5 is about 1.33.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "fat": 1,
-     "mot": 1
-    },
-    "a": {
-     "att": 2,
-     "def": 1,
-     "mot": -1
-    },
-    "pitch": 2,
-    "cp": {
-     "tab": "Individual total 1",
-     "sel": "Over 1.5",
-     "conf": 0.8,
-     "why": "Nordsjælland won 4-0 last week and KuPS are already out with six players unavailable."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "FC Twente",
-   "away": "Kairat Almaty",
-   "xg_home": 2.9,
-   "xg_away": 0.7,
-   "book_over25": 1.33,
-   "basis": "Checked 03:10: numbers unchanged; Pjaca and Ørjasæter both start for Twente, with Vennegoor of Hesselink up front and Thorvaldsen not in the starting side. Kairat are reported missing several players, including Jorginho and defender Lucas Áfrico, and their coach says the squad is tired after its longest season. Twente have Thorvaldsen back in the squad but eight players injured, now also including Ünüvar, and are still without Weghorst, Van Rooij, Adelgaard, Nijstad and goalkeeper Unnerstall. They have lost three in a row, and seven of their last eight home games had three goals or fewer. Kairat travelled without top scorer Gual and have conceded 10 in five European games. Twente are about 1.15 to 1.20 to win and Over 2.5 about 1.30 to 1.33.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "att": 2,
-     "def": 3
-    },
-    "a": {
-     "att": 2,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Individual total 2",
-     "sel": "Under 1.5",
-     "conf": 0.82,
-     "why": "Kairat are tired, are without top scorer Gual and have not scored more than once in any European game."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Inter D'Escaldes",
-   "away": "AGF",
-   "xg_home": 1.05,
-   "xg_away": 1.95,
-   "book_over25": 1.55,
-   "basis": "Checked 03:10: numbers unchanged and no confirmed line-ups found; AGF's official squad includes Jacob Andersen, who had been doubtful. AGF, the Danish champions, are through already and unbeaten in five, but still want a top-eight finish; Yakob, Tingager and Poulsen are reported injured and top scorer Serra is now listed as out. The Andorran hosts have an interim coach and several injuries, and lost 4-1 at Getafe, though they did beat København 2-0 at home. AGF are about 1.57 to win and Over 2.5 is about 1.55. AGF have confirmed that goalkeeper Jesper Hansen did not travel because of a knee injury, so their defence stays marked down slightly.",
-   "presets": {
-    "h": {
-     "def": 1
-    },
-    "a": {
-     "form": 1,
-     "att": 1,
-     "mot": 1,
-     "def": 1
-    },
-    "pitch": 2,
-    "cp": {
-     "tab": "Individual total 1",
-     "sel": "Under 1.5",
-     "conf": 0.73,
-     "why": "Escaldes have several injuries and face the unbeaten Danish champions, who still want a top-eight place."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Jablonec",
-   "away": "Iberia 1999",
-   "xg_home": 1.85,
-   "xg_away": 0.65,
-   "book_over25": 1.62,
-   "basis": "Checked 01:09: the pitch is no longer marked as heavy, because today's reports say it has been cleared and is in excellent condition with no rain or snow forecast, so Jablonec's expected goals rise slightly. Iberia defender Bartishvili is out with an ankle injury. Jablonec are unbeaten in nine European home games and have kept five clean sheets in five there this season. One site lists nine Jablonec players out, while their coach says his key men are available. Iberia have scored three in five and need a win. Jablonec are about 1.44 to win and Over 2.5 about 1.62.",
-   "presets": {
-    "h": {
-     "mot": 1
-    },
-    "a": {
-     "att": 1,
-     "mot": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.73,
-     "why": "Eight of the ten European games these two have played ended with two goals or fewer, and Jablonec have not conceded at home in Europe this season."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "KAA Gent",
-   "away": "SK Brann",
-   "xg_home": 1.7,
-   "xg_away": 1.2,
-   "book_over25": 1.48,
-   "basis": "Checked 03:10: Van Der Heyden starts for Gent after earlier reports that he would be rested, so their defence is marked down less. Burgess, Ngom, Balikwisha and De Vlieger are missing, but Gent are reported unbeaten at home this season. Both teams are sure of at least a play-off place, but ninth-placed Brann still want the top eight and travelled without six injured players, including Pedersen, Lungi Sørensen and Tronstad. Gent have gone five games without a clean sheet and Brann have scored in all five league-phase games. Gent are about 1.65 to 1.68 to win and Over 2.5 about 1.48.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 1
-    },
-    "a": {
-     "def": 1,
-     "mot": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.78,
-     "why": "Gent have gone five games without a clean sheet and Brann have scored in every league-phase game."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Kauno Zalgiris",
-   "away": "SC Freiburg",
-   "xg_home": 0.7,
-   "xg_away": 2.4,
-   "book_over25": 1.56,
-   "basis": "Checked 03:10: numbers unchanged; Höler leads Freiburg's attack for the injured Matanovic, with Grifo, Suzuki and Irié behind him. Engelhardt starts although he is one booking from a ban. Scherhant and Muslija are also out for Freiburg, who won 4-1 at Mainz and go straight into the last 16 with a win. Žalgiris have full-back Kastrati suspended, Sirgedas doubtful and have conceded 14 in five European games. Freiburg are about 1.25 to win and Over 2.5 about 1.56.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "def": 1
-    },
-    "a": {
-     "form": 1,
-     "att": 2
-    },
-    "cp": {
-     "tab": "1X2",
-     "sel": "W2",
-     "conf": 0.75,
-     "why": "Striker Matanovic is out, but a win sends Freiburg straight into the last 16 and Žalgiris have conceded 14 in five European games."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Pafos",
-   "away": "Heart of Midlothian",
-   "xg_home": 1.45,
-   "xg_away": 1.4,
-   "book_over25": 1.58,
-   "basis": "Checked 03:10: line-ups are confirmed and the numbers are unchanged; the match is in Limassol, not at Pafos's own ground. David Luiz and striker Lelê, back from a European ban, start for Pafos, and Braga and Kaboré start for Hearts. Both sides have four points and a draw would very likely put both out. Pafos miss Dragomir, Ioannou, Bruno Felipe, Jajá, Ngamaleu and goalkeeper Gorter but have won all three games under new coach René Hake. Hearts have won five league games in a row but are without Halkett, Kingsley, Milne and Miller, with Ageu also listed as out. Pafos are narrow favourites at about 2.30 and Over 2.5 is about 1.58.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "att": 1,
-     "def": 1,
-     "mot": 1
-    },
-    "a": {
-     "form": 2,
-     "def": 2,
-     "mot": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.79,
-     "why": "Both teams almost certainly need to win and both are missing defenders."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Panathinaikos",
-   "away": "Brighton & Hove Albion",
-   "xg_home": 1.1,
-   "xg_away": 1.5,
-   "book_over25": 1.8,
-   "basis": "Checked 03:10: Panathinaikos have left Dessers and Tetteh on the bench, with Rastoder up front, so their expected goals are trimmed slightly. Kostoulas leads Brighton's attack with Rutter also starting, while Kadıoğlu is on the bench. Panathinaikos's defence stays marked down because defender Van Drongelen is also reported injured, with Salah-Eddine ineligible and Ounahi and Kontouris out too, so Brighton's chances rise slightly. Brighton are without captain Dunk, Mitoma, Tzimas, Ferguson, Yalcouye and Yohanna. Panathinaikos are without Andino, Ingason and Pantelidis. Both sides are already through and want a top-eight finish, which a win would secure for Brighton. Both teams have scored in all five of Panathinaikos's games in this competition, but Brighton have not scored in their last three away games. Brighton are about 1.85 to 1.89 to win and Over 2.5 is quoted between 1.73 and 1.83.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 1,
-     "mot": 1
-    },
-    "a": {
-     "att": 1,
-     "def": 1,
-     "mot": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "2X",
-     "conf": 0.75,
-     "why": "Brighton are the stronger side, a win secures their top-eight place, and Panathinaikos have lost two European games in a row."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Red Star Belgrade",
-   "away": "Trabzonspor",
-   "xg_home": 1.5,
-   "xg_away": 1.25,
-   "book_over25": 1.6,
-   "basis": "Checked 03:10: numbers unchanged; Dieng and Elšnik come into Red Star's confirmed side for Arnautovic and Ivanić, and Onuachu leads Trabzonspor's attack. Red Star miss Katai, Luckassen, Ristić and Avdić, while Salah, Fabinho, Okay and Batagov are out for Trabzonspor. A win would send Trabzonspor straight into the last 16 and Red Star can still finish in the top eight. Red Star are about 2.40 to win and Over 2.5 about 1.60.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 1,
-     "mot": 1
-    },
-    "a": {
-     "form": 1,
-     "att": 2,
-     "def": 1,
-     "mot": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.77,
-     "why": "Both sides still have a top-eight place to play for and both are missing a regular defender."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Conference League",
-   "home": "Universitatea Craiova",
-   "away": "F.C. København",
-   "xg_home": 1.2,
-   "xg_away": 1.1,
-   "book_over25": 1.91,
-   "basis": "Checked 03:10: line-ups are confirmed and the numbers are unchanged, with Al Hamlawi and Baiaram in attack for Craiova; the earlier trim stays because Craiova's coach said a virus disrupted their preparation. Defender Roux is still not recovered, and Romanchuk and Screciu are suspended, so Crețu starts in defence. København are without Cornelius, Mattsson, Sørensen and the suspended Markgraf, Delaney does not start, and they have not won in seven. A win should send Craiova straight into the last 16. They are about 2.36 to 2.57 to win and Over 2.5 was last seen at about 1.91.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "def": 2,
-     "mot": 1
-    },
-    "a": {
-     "form": -1,
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.74,
-     "why": "This is an even match with modest expected goals on both sides, and København are missing striker Cornelius, though Craiova have defenders out."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "EFL Cup",
-   "home": "Fleetwood Town",
-   "away": "Everton",
-   "xg_home": 0.75,
-   "xg_away": 2.15,
-   "book_over25": 1.61,
-   "basis": "Checked 03:10: Everton have named a strong side, with Barry passed fit to start alongside Dewsbury-Hall, Dibling and George, and Pickford in goal. Fleetwood's Potter and Neal are injured, so their defence is marked down slightly. Everton are winless in five and manager Moyes serves a touchline ban. League Two Fleetwood knocked out Arsenal on penalties and have won their last two league games. Everton are about 1.25 to 1.30 to win and Over 2.5 about 1.61.",
-   "presets": {
-    "h": {
-     "def": 1
-    },
-    "a": {
-     "form": -1,
-     "mot": 1
-    },
-    "cp": {
-     "tab": "Individual total 1",
-     "sel": "Under 1.5",
-     "conf": 0.82,
-     "why": "Fleetwood have scored fewer than two goals in five of their last six matches and Everton have named a strong side."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Copa del Rey",
-   "home": "Granada",
-   "away": "Athletic Club",
-   "xg_home": 1.0,
-   "xg_away": 1.9,
-   "book_over25": 1.8,
-   "basis": "Checked 03:10: confirmed line-ups were not found, numbers unchanged; Athletic have left forward Djaló out of the squad, so he cannot be one of the changes up front. Both Williams brothers and Sancet travelled but most previews expect them on the bench, with Canales, Navarro and Nico Serrano among those coming in. Guruzeta and Yeray are out, and Athletic are unbeaten in six away games. Granada have not scored in their last three league matches and miss Rodelas and full-backs Ángelo García, Pampín and Casadesús. Athletic were last seen between 1.75 and 2.12 and Over 2.5 at about 1.80.",
-   "presets": {
-    "h": {
-     "def": 1
-    },
-    "a": {
-     "form": 1,
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "2X",
-     "conf": 0.76,
-     "why": "Athletic are a division higher even with changes, and Granada are missing three full-backs and have not scored in their last three league games."
-    }
-   }
-  },
-  {
-   "time": "Fri 4:00 AM",
-   "sort": 29958960,
-   "league": "Copa del Rey",
-   "home": "Real Ávila",
-   "away": "Real Madrid",
-   "xg_home": 0.5,
-   "xg_away": 3.5,
-   "book_over25": null,
-   "basis": "Checked 03:10: Madrid's attack is marked down less because Vinícius, who had been a doubt, starts with Brahim, Endrick and Carlos Espí. Lunin is in goal and Tchouaméni plays in central defence beside Militão, while Mbappé, Bellingham, Courtois, Valverde, Cucurella and Konaté have been left out, and Huijsen and Rodrygo are injured. Forecasts range from about 0C to 3C with no rain or snow; one report says the pitch is in good condition, but it was frozen on Tuesday, so it stays marked as heavy. Ávila, in the relegation places of the fourth tier, knocked out Getafe in the last round but miss Sarmiento, Toca and Fall. Madrid are about 1.04 to win and no Over 2.5 price was found.",
-   "presets": {
-    "h": {
-     "def": 1
-    },
-    "a": {
-     "form": 1,
-     "att": 1
-    },
-    "pitch": 1,
-    "cp": {
-     "tab": "Asian handicap",
-     "sel": "Handicap 2 (-1.5)",
-     "conf": 0.74,
-     "why": "Madrid are three divisions higher and start Vinícius, Endrick, Brahim and Espí, though several stars are rested and the pitch may be hard."
-    }
-   }
-  },
   {
    "time": "Fri 4:40 PM",
    "sort": 29959720,
@@ -616,7 +13,7 @@
    "xg_home": 1.65,
    "xg_away": 1.0,
    "book_over25": 1.57,
-   "basis": "Checked 03:10: no new team news found, numbers unchanged; Sydney's official squad news lists only Walatee (ankle) and Sekine (quad) as unavailable, and Sekine still has a chance of a late call. They kept the squad that won 1-0 at Auckland. Perth have not scored in three games, have lost all three away games and are missing several attackers. Sydney have lost once in seven and have kept a clean sheet in their last four meetings with Perth. They are about 1.65 to 1.75 to win and Over 2.5 about 1.57.",
+   "basis": "Checked 04:09: no new team news found, numbers unchanged; Sydney's official squad news lists only Walatee (ankle) and Sekine (quad) as unavailable, and Sekine still has a chance of a late call. They kept the squad that won 1-0 at Auckland. Perth have not scored in three games, have lost all three away games and are missing several attackers. Sydney have lost once in seven and have kept a clean sheet in their last four meetings with Perth. They are about 1.65 to 1.75 to win and Over 2.5 about 1.57.",
    "presets": {
     "h": {
      "form": 1
@@ -643,7 +40,7 @@
    "xg_home": 1.9,
    "xg_away": 1.4,
    "book_over25": 1.8,
-   "basis": "Checked 02:09: no important change, numbers unchanged; Turkish reports today confirm seven Göztepe players out, including Miroshi, Furkan Bayır, Anjorin, Bayrakdar and Bekiroğlu. Amed have Ballet suspended and Krasniqi and Bülbül injured, but Dia Saba, who has six league goals, and Soyalp are back from suspension. Reports disagree on Mehmet Yeşil. Amed are fourth, have won six of eight home games and striker Orban has 14 goals, while Göztepe have lost one of eight away. Amed are about 2.10 to 2.27 to win and Over 2.5 is quoted between 1.80 and 2.00.",
+   "basis": "Checked 04:09: no important change, numbers unchanged; Turkish reports agree that seven Göztepe players are missing, including Miroshi, Furkan Bayır, Anjorin, Bayrakdar, Bekiroğlu and goalkeeper Gugeshashvili, who has been left out of the squad. Amed have Ballet suspended and Krasniqi and Bülbül injured, but Dia Saba, who has six league goals, and Soyalp are back from suspension. Reports disagree on Mehmet Yeşil. Amed are fourth, have won six of eight home games and striker Orban has 14 goals, while Göztepe have lost one of eight away. Amed are about 2.10 to 2.27 to win and Over 2.5 is quoted between 1.80 and 2.00.",
    "presets": {
     "h": {
      "form": 1,
@@ -670,7 +67,7 @@
    "xg_home": 1.1,
    "xg_away": 2.15,
    "book_over25": 1.5,
-   "basis": "Checked 01:09: numbers unchanged: one report also lists defender Oosterwolde as out, though most do not, and today's Turkish reports say Lukaku is training with the team and can play, with only Asensio and Mert Hakan Yandaş out. Coach Belözoğlu returns from a touchline ban against his former club. Fenerbahçe beat Trabzonspor 3-1 on Sunday and are unbeaten in six. Kasımpaşa are unbeaten in seven home league games but have drawn five of them, with both teams scoring in six; Demirbay is suspended and Çörekçi, Frimpong and Mouanga are injured. Fenerbahçe are about 1.42 to 1.50 to win and Over 2.5 is about 1.50.",
+   "basis": "Checked 04:09: numbers unchanged; Lukaku is back in training and expected in Fenerbahçe's squad, with Asensio and Mert Hakan Yandaş out. One report also lists defender Oosterwolde as out, though most do not. Coach Belözoğlu returns from a touchline ban against his former club. Fenerbahçe beat Trabzonspor 3-1 on Sunday and are unbeaten in six. Kasımpaşa are unbeaten in seven home league games but have drawn five of them, with both teams scoring in six; Demirbay is suspended and Çörekçi, Frimpong and Mouanga are injured. Fenerbahçe are about 1.42 to 1.50 to win and Over 2.5 is about 1.50.",
    "presets": {
     "h": {
      "att": 1,
@@ -695,10 +92,10 @@
    "league": "Coupe de France",
    "home": "Nice",
    "away": "Toulouse",
-   "xg_home": 1.7,
+   "xg_home": 1.65,
    "xg_away": 1.3,
    "book_over25": 1.8,
-   "basis": "Checked 03:10: no new team news found, numbers unchanged; a local line-up has Toulouse making several changes; the best Over 2.5 price seen is 1.80. A local report expects Toulouse defender McKenzie to play his last game before a January move, and young goalkeeper Niflore may start for them. Nice's assistant coach has confirmed that goalkeeper Boulhendi will make his first-team debut. He also promised only a few changes and the best side to beat Toulouse. Sofiane Diop is back from an ankle injury, and only long-term absentees Abergel, Bombito and Mendy are out. Nice have lost their last two league games. Toulouse are without the suspended Sigur and injured defender Nicolaisen, with Messali doubtful and other reports still unsure about McKenzie, and drew 1-1 at Auxerre last week. Nice are about 1.96 to 2.25 to win. Over 2.5 prices vary a lot, from 1.55 to 1.80 in the latest check, and both expected-goals figures were raised because both teams' league games have been fairly open.",
+   "basis": "Checked 04:09: Toulouse have named their squad, which includes McKenzie, Messali, who had been doubtful, and forwards Tengstedt, Russell-Rowe and Hidalgo. Nice's expected goals are trimmed slightly because a local predicted line-up leaves Wahi and Amoura out of the attack. Nice will rest goalkeeper Diouf, so Boulhendi starts, and Niflore may start in goal for Toulouse. Sofiane Diop is back from an ankle injury, and only long-term absentees Abergel, Bombito and Mendy are out for Nice, who promised a few changes but a strong side. Sigur is suspended and defender Nicolaisen injured for Toulouse, who drew 1-1 at Auxerre last week. Nice have lost their last two league games and were last seen at about 1.96 to 2.25 to win. Over 2.5 prices vary from 1.55 to 1.80.",
    "presets": {
     "h": {
      "form": -1,
@@ -710,8 +107,8 @@
     "cp": {
      "tab": "Total",
      "sel": "Over 1.5",
-     "conf": 0.77,
-     "why": "Nice plan to field a strong side with Diop back, Toulouse are short of defenders, and both teams' league games have been fairly open."
+     "conf": 0.76,
+     "why": "Nice plan to field a fairly strong side with Diop back, and both teams' league games have been fairly open."
     }
    }
   },
@@ -750,7 +147,7 @@
    "xg_home": 1.8,
    "xg_away": 0.9,
    "book_over25": 1.72,
-   "basis": "Checked 01:09: no new team news found, numbers unchanged; Reims and the French federation both confirm the tie was moved to Friday 18 December at 6 PM French time, which is 1:00 AM on Saturday in Malaysia. Reims are fourth in Ligue 2 and have won four of their last five with four clean sheets, while Rouen are third in the division below and have rarely lost by two goals away from home. One database lists Gbane and Sylla as injured for Reims and Gakpa for Rouen, though neither club has confirmed its squad, and some rotation is possible. Reims are about 1.62 to 1.67 to win and Over 2.5 was seen at about 1.72.",
+   "basis": "Checked 04:09: no new team news found, numbers unchanged; Reims and the French federation both confirm the tie was moved to Friday 18 December at 6 PM French time, which is 1:00 AM on Saturday in Malaysia. Reims are fourth in Ligue 2 and have won four of their last five with four clean sheets, while Rouen are third in the division below and have rarely lost by two goals away from home. One database lists Gbane and Sylla as injured for Reims and Gakpa for Rouen, though neither club has confirmed its squad, and some rotation is possible. Reims are about 1.62 to 1.67 to win and Over 2.5 was seen at about 1.72.",
    "presets": {
     "h": {
      "form": 1
@@ -772,7 +169,7 @@
    "xg_home": 1.85,
    "xg_away": 1.0,
    "book_over25": 1.57,
-   "basis": "Checked 01:09: no important change, numbers unchanged; Osnabrück get defender Fabinski back from suspension but are still without Wagner. Nürnberg's defence stays marked down slightly because reports after Thursday's press conference say centre-back Otto will probably miss out. Midfielder Becker returns to the squad after a knee operation but is likely to start on the bench. Javier Fernández and Kalogeropoulos are back from suspension, but striker Zoma is still out after shoulder surgery. Nürnberg have one point from their last four league games. Osnabrück have not won in five and have scored six in nine league games since October. Nürnberg are about 1.71 to 1.85 to win and Over 2.5 between 1.54 and 1.60.",
+   "basis": "Checked 04:09: no important change, numbers unchanged; Osnabrück get defender Fabinski back from suspension but are still without Wagner. Nürnberg's defence stays marked down slightly because reports after Thursday's press conference say centre-back Otto will probably miss out. Midfielder Becker returns to the squad after a knee operation but is likely to start on the bench. Javier Fernández and Kalogeropoulos are back from suspension, but striker Zoma is still out after shoulder surgery. Nürnberg have one point from their last four league games. Osnabrück are reported without a win in six and have scored six in nine league games since October. Nürnberg are about 1.71 to 1.85 to win and Over 2.5 between 1.54 and 1.60.",
    "presets": {
     "h": {
      "form": -1,
@@ -786,7 +183,7 @@
      "tab": "Individual total 2",
      "sel": "Under 1.5",
      "conf": 0.74,
-     "why": "Osnabrück have scored only six goals in nine league games since October and are without a win in five."
+     "why": "Osnabrück have scored only six goals in nine league games since October and are without a win in six."
     }
    }
   },
@@ -799,7 +196,7 @@
    "xg_home": 1.25,
    "xg_away": 1.72,
    "book_over25": 1.48,
-   "basis": "Checked 02:09, no new team news found, numbers unchanged. Guwara and Copado are out for Cottbus. Coach Wollitz has publicly criticised his squad after a 3-0 defeat at Dresden and announced a winter overhaul. Top scorer Engelhardt and Guttau are out. Kiel, without Tolkin, Skrzybski, Kaprálik and Nekić, have won four in a row and have not conceded in three league games, though they have scored only three in seven away league games. Kiel are about 1.92 to 2.02 to win and Over 2.5 about 1.48.",
+   "basis": "Checked 04:09: no important change, numbers unchanged. Guwara and Copado are listed as out or doubtful for Cottbus. Coach Wollitz has publicly criticised his squad after a 3-0 defeat at Dresden and announced a winter overhaul. Top scorer Engelhardt and Guttau are out. Kiel, without Tolkin, Skrzybski, Kaprálik and Nekić, have won four in a row and have not conceded in three league games, though they have scored only three in seven away league games. Kiel are about 1.92 to 2.02 to win and Over 2.5 about 1.48.",
    "presets": {
     "h": {
      "form": -1,
@@ -828,7 +225,7 @@
    "xg_home": 1.6,
    "xg_away": 2.05,
    "book_over25": 1.33,
-   "basis": "Checked 03:10: numbers unchanged, though some reports still call Zaccagni a doubt. Coach Gattuso said tests on Zaccagni's knee showed only a bruise and he has trained with little pain, so most previews have him starting, and tonight's predicted line-ups still include him. Rovella may replace Taylor in midfield. Gattuso says Marusic is available, although DAZN lists him as out along with Sutalo; left-back Pedraza is out and Nuno Tavares is expected to start. Gattuso also said the squad is tired, so Lazio's expected goals stay slightly trimmed. Lazio lead the league unbeaten and have won six of seven away games, but have the Supercoppa final with Inter on Tuesday. Frosinone are sixth and their eight home games have produced 33 goals; Monterisi is suspended and Birligea injured, and reports disagree on whether Kvernadze is fit. Lazio were last seen at about 2.15 to 2.30 and Over 2.5 at about 1.33.",
+   "basis": "Checked 04:09: numbers unchanged; reports from Lazio's final training session expect Doekhi, Provstgaard and Nuno Tavares in defence, though some still call Zaccagni and Tavares doubts. Coach Gattuso said tests on Zaccagni's knee showed only a bruise and he has trained with little pain, so most previews have him starting, and tonight's predicted line-ups still include him. Rovella may replace Taylor in midfield. Gattuso says Marusic is available, although DAZN lists him as out along with Sutalo; left-back Pedraza is out and Nuno Tavares is expected to start. Gattuso also said the squad is tired, so Lazio's expected goals stay slightly trimmed. Lazio lead the league unbeaten and have won six of seven away games, but have the Supercoppa final with Inter on Tuesday. Frosinone are sixth and their eight home games have produced 33 goals; Monterisi is suspended and Birligea injured, and reports disagree on whether Kvernadze is fit. Lazio were last seen at about 2.15 to 2.30 and Over 2.5 at about 1.33.",
    "presets": {
     "h": {
      "form": 1,
@@ -856,7 +253,7 @@
    "xg_home": 1.7,
    "xg_away": 1.1,
    "book_over25": 1.6,
-   "basis": "Checked 03:10: no new team news found, numbers unchanged; reports on Telstar conflict, with one preview saying they have a fully fit squad and expecting forward Thórisson to start. Others have him doubtful with a suspected knee injury and top scorer Owusu and Caschili out, while Valk, Seedorf and Demircan should return. Telstar have conceded 21 goals in eight home league games and are winless in five, while Willem II are winless away and miss Hoogma, Lachkar, Van Aalst and Stam. Telstar say they must win. They were last seen at about 1.70 and Over 2.5 between 1.57 and 1.62.",
+   "basis": "Checked 04:09: numbers unchanged; a Dutch report today again lists Telstar's top scorer Owusu as out. Reports conflict on forward Thórisson, who one preview expects to start but others call doubtful with a suspected knee injury, and Caschili is also out, while Valk, Seedorf and Demircan should return. Telstar have conceded 21 goals in eight home league games and are winless in five, while Willem II are winless away and miss Hoogma, Lachkar, Van Aalst and Stam. Telstar say they must win. They were last seen at about 1.70 and Over 2.5 between 1.57 and 1.62.",
    "presets": {
     "h": {
      "att": 1,
@@ -880,10 +277,10 @@
    "league": "Bundesliga",
    "home": "Bayern Munich",
    "away": "Werder Bremen",
-   "xg_home": 2.7,
+   "xg_home": 2.8,
    "xg_away": 1.35,
    "book_over25": 1.28,
-   "basis": "Checked 03:10: numbers unchanged; the club confirmed that Luis Díaz and Karl took part in the final training session and both should be available. Olise is still a doubt with his foot problem and previews disagree on whether he starts. Goalkeeper Urbig is back in full training and reported as very likely to play, though the coach would not confirm it. Werder's coach confirmed ten players are out, including the suspended captain Friedl, Stage, Weiser, Deman and Regeer, with Agu fit only for the bench. Striker Füllkrug is available and has 14 goals in 15 games this season. Kane, Musiala, Saibari, Laimer and Neuer are out, Kimmich is suspended, and Bayern have just lost 3-5 to Slavia Prague and 3-1 at Hoffenheim. Bayern were last seen at about 1.36 to win and Over 2.5 between 1.25 and 1.32.",
+   "basis": "Checked 04:09: Sky Germany reported on Thursday evening that Olise, goalkeeper Urbig and Karl are all available, so Bayern's expected goals rise slightly. Predicted line-ups have Olise and Luis Díaz starting, although coach Kompany hinted that one or two other players picked up minor problems at Hoffenheim. Werder's coach confirmed ten players are out, including the suspended captain Friedl, Stage, Weiser, Deman and Regeer, with Agu fit only for the bench. Striker Füllkrug is available and has 14 goals in 15 games this season. Kane, Musiala, Saibari, Laimer and Neuer are out, Kimmich is suspended, and Bayern have just lost 3-5 to Slavia Prague and 3-1 at Hoffenheim. Bayern were last seen at about 1.36 to win and Over 2.5 between 1.25 and 1.32.",
    "presets": {
     "h": {
      "form": -1,
@@ -898,8 +295,8 @@
     "cp": {
      "tab": "Total",
      "sel": "Over 2.5",
-     "conf": 0.73,
-     "why": "Both defences are missing regulars and Bayern should have Luis Díaz and Karl available, though Kane and Musiala are out and Olise is doubtful."
+     "conf": 0.74,
+     "why": "Both defences are missing regulars and Bayern should have Olise, Luis Díaz and Karl available, though Kane and Musiala are out."
     }
    }
   },
@@ -912,7 +309,7 @@
    "xg_home": 1.5,
    "xg_away": 1.15,
    "book_over25": 1.87,
-   "basis": "Checked 00:10: no new team news found, numbers unchanged. Verona's coach said today that striker Mosquera, who has 11 of their 25 league goals, has recovered, while Ekuban is out, Sarr and Bradaric are unlikely, and Korac and Suslov remain absent. Cremonese miss Vogliacco, Elia, Grassi, Barbieri and Djuric, and Rocchetti is now listed by one site as injured until January, but Vandeputte is expected to start behind Bonazzoli. The sides are level on 21 points and coach Baroni is under pressure. Over 2.5 was last seen at about 1.87.",
+   "basis": "Checked 04:09: no important change, numbers unchanged. Verona are also without Compagnon and Bega, while Cremonese's Licina has a slight strain and may be left on the bench. Verona's coach said on Thursday that striker Mosquera, who has 11 of their 25 league goals, has recovered, while Ekuban is out, Sarr and Bradaric are unlikely, and Korac and Suslov remain absent. Cremonese miss Vogliacco, Elia, Grassi, Barbieri and Djuric, and Rocchetti is now listed by one site as injured until January, but Vandeputte is expected to start behind Bonazzoli. The sides are level on 21 points and coach Baroni is under pressure. Over 2.5 was last seen at about 1.87.",
    "presets": {
     "h": {
      "att": 1,
@@ -939,7 +336,7 @@
    "xg_home": 1.35,
    "xg_away": 1.05,
    "book_over25": 2.25,
-   "basis": "Checked 00:10: no new team news found, numbers unchanged; forward Kaikai is back for Cambridge and could start. Centre-back Watts is still doubtful for Cambridge, who have won two of their last eight and lost 4-1 at MK Dons. Stevenage captain Piergianni is likely to miss out, with Freestone expected to replace him. Cambridge have scored in all but two league games, while Stevenage have failed to score in seven. Cambridge are about 2.10 to win and Over 2.5 has been seen as long as 2.25.",
+   "basis": "Checked 04:09: numbers unchanged; forward Kaikai was reported back for Cambridge and could start, though one injury list still has him out along with centre-back Watts. Centre-back Watts is still doubtful for Cambridge, who have won two of their last eight and lost 4-1 at MK Dons. Stevenage captain Piergianni is likely to miss out, with Freestone expected to replace him. Cambridge have scored in all but two league games, while Stevenage have failed to score in seven. Cambridge are about 2.10 to win and Over 2.5 has been seen as long as 2.25.",
    "presets": {
     "h": {
      "def": 1
@@ -964,7 +361,7 @@
    "xg_home": 0.93,
    "xg_away": 2.55,
    "book_over25": 1.4,
-   "basis": "Checked 02:09: numbers unchanged; Lecce have named an official 24-man squad that includes centre-back Gaspar but not Berisha, Pierotti or Ilić. Reports differ on whether Gaspar or Siebert starts, and one has Bastoni starting for Inter. Inter defender Bisseck is back after being left out for disciplinary reasons and could start. Thuram and Bastoni trained with the group and are expected to travel with Inter but start on the bench, with Lautaro Martínez and Pio Esposito up front. Çalhanoglu, Zielinski and Carlos Augusto are out and Diouf is reported not to be travelling. Inter have scored in every league game, have just drawn 3-3 with Torino and play the Supercoppa on Tuesday. Lecce have no home clean sheet this season, have lost six of their last eight, have not scored in seven meetings with Inter and are without Pierotti, Berisha and Ilić. Inter were last seen at about 1.31 and Over 2.5 between 1.36 and 1.41.",
+   "basis": "Checked 04:09: numbers unchanged; Lecce have named an official 24-man squad that includes centre-back Gaspar but not Berisha, Pierotti or Ilić. Reports differ on whether Gaspar or Siebert starts, and on whether Bastoni starts for Inter or is kept on the bench. Inter defender Bisseck is back after being left out for disciplinary reasons and could start. Thuram and Bastoni trained with the group and are expected to travel with Inter but start on the bench, with Lautaro Martínez and Pio Esposito up front. Çalhanoglu, Zielinski and Carlos Augusto are out and Diouf is reported not to be travelling. Inter have scored in every league game, have just drawn 3-3 with Torino and play the Supercoppa on Tuesday. Lecce have no home clean sheet this season, have lost six of their last eight, have not scored in seven meetings with Inter and are without Pierotti, Berisha and Ilić. Inter were last seen at about 1.31 and Over 2.5 between 1.36 and 1.41.",
    "presets": {
     "h": {
      "form": -1,
@@ -992,7 +389,7 @@
    "xg_home": 1.45,
    "xg_away": 1.35,
    "book_over25": 1.66,
-   "basis": "Checked 03:10: no new team news found, numbers unchanged; Antwerp's expected goals stay trimmed slightly because Somers is now listed as out by two sites, along with defender Foulon. About five OH Leuven players have had a stomach bug but were able to train, and it is still not clear whether it affects the squad. Antwerp have a caretaker coach, Coen, and have dropped former captain Busi. Leuven are also reported without Teklab, Verlinden, Damjanić, Osifo and the suspended Gil. Antwerp are 15th, winless in six, and also miss Engels. Leuven won 2-1 here in the cup on 6 December, and 11 of their last 13 games had three goals or fewer. Antwerp are about 2.45 to win and Over 2.5 is quoted between 1.66 and 1.72.",
+   "basis": "Checked 04:09: no new team news found, numbers unchanged; Antwerp's expected goals stay trimmed slightly because Somers is now listed as out by two sites, along with defender Foulon. About five OH Leuven players have had a stomach bug but were able to train, and it is still not clear whether it affects the squad. Antwerp have a caretaker coach, Coen, and have dropped former captain Busi. Leuven are also reported without Teklab, Verlinden, Damjanić, Osifo and the suspended Gil. Antwerp are 15th, winless in six, and also miss Engels. Leuven won 2-1 here in the cup on 6 December, and 11 of their last 13 games had three goals or fewer. Antwerp are about 2.45 to win and Over 2.5 is quoted between 1.66 and 1.72.",
    "presets": {
     "h": {
      "form": -1,
@@ -1019,7 +416,7 @@
    "xg_home": 0.85,
    "xg_away": 1.75,
    "book_over25": 1.85,
-   "basis": "Checked 01:09: no important change, numbers unchanged; Angers are confirmed without six players, including defenders Lefort and Biumla and forward Allevinah, with Sbaï and Kalulu uncertain. Angers are 17th in Ligue 1 and have conceded 30 in 14 league games, though they beat Strasbourg 1-0 on Saturday. Lower-division Bayonne have scored only five goals in their last five games. Angers are about 1.55 to win and Over 2.5 about 1.85.",
+   "basis": "Checked 04:09: no important change, numbers unchanged; Angers are confirmed without six players, including defenders Lefort and Biumla and forward Allevinah, with Sbaï and Kalulu uncertain. Angers are 17th in Ligue 1 and have conceded 30 in 14 league games, though they beat Strasbourg 1-0 on Saturday. Lower-division Bayonne have scored only five goals in their last five games. Angers are about 1.55 to win and Over 2.5 about 1.85.",
    "presets": {
     "h": {
      "form": 1
@@ -1046,7 +443,7 @@
    "xg_home": 1.05,
    "xg_away": 1.25,
    "book_over25": 2.0,
-   "basis": "Checked 01:09: no important change, numbers unchanged; a report today confirms six Clermont absentees, with Salmier out again with a calf problem. Pelmard is being rested and Diop, Donavin, Astic and Berkani are also missing. Both teams are in Ligue 2 and Red Star won 3-2 here in October. Clermont have drawn nine of their 15 league games. Red Star are reported without defenders Lemonnier, Escartin and Magnin, and Diawara will not play. Red Star were last seen as narrow favourites at about 2.20 and Over 2.5 at about 2.00.",
+   "basis": "Checked 04:09: no important change, numbers unchanged; a report today confirms six Clermont absentees, with Salmier out again with a calf problem. Pelmard is being rested and Diop, Donavin, Astic and Berkani are also missing. Both teams are in Ligue 2 and Red Star won 3-2 here in October. Clermont have drawn nine of their 15 league games. Red Star are reported without defenders Lemonnier, Escartin and Magnin, and Diawara will not play. Red Star were last seen as narrow favourites at about 2.20 and Over 2.5 at about 2.00.",
    "presets": {
     "h": {
      "att": 1,
@@ -1072,7 +469,7 @@
    "xg_home": 0.42,
    "xg_away": 3.4,
    "book_over25": null,
-   "basis": "Checked 01:09: no new team news found, numbers unchanged; Strasbourg are without Panichelli, Doukouré, Antwi, Essugo and Baldé, and some rotation is likely. The hosts are six divisions lower, but have nine wins and a draw this season, and the match is at Strasbourg's own stadium with more than 13,000 tickets sold. Strasbourg have lost four of their last five and have not scored in the last two. They are about 1.03 to win and no Over 2.5 price was found.",
+   "basis": "Checked 04:09: numbers unchanged; a local report says Panichelli is training with the group again, but he is still expected to miss out; Strasbourg are without Panichelli, Doukouré, Antwi, Essugo and Baldé, and some rotation is likely. The hosts are six divisions lower, but have nine wins and a draw this season, and the match is at Strasbourg's own stadium with more than 13,000 tickets sold. Strasbourg have lost four of their last five and have not scored in the last two. They are about 1.03 to win and no Over 2.5 price was found.",
    "presets": {
     "a": {
      "form": -1
@@ -1095,7 +492,7 @@
    "xg_home": 0.45,
    "xg_away": 3.2,
    "book_over25": 1.25,
-   "basis": "Checked 01:09, no new team news found, numbers unchanged. The expected goals were raised for Lorient because the hosts play in Régional 1, five divisions lower. Lorient's coach has confirmed heavy rotation to rest his regulars, and defender Adjei is out. Lorient have won their last two league games 2-0, while Stade Bordelais are unbeaten this season, lead their group and have no reported absentees. Lorient are about 1.06 to win and Over 2.5 is about 1.25.",
+   "basis": "Checked 04:09: no new team news found, numbers unchanged. The expected goals were raised for Lorient because the hosts play in Régional 1, five divisions lower. Lorient's coach has confirmed heavy rotation to rest his regulars, and defender Adjei is out. Lorient have won their last two league games 2-0, while Stade Bordelais are unbeaten this season, lead their group and have no reported absentees. Lorient are about 1.06 to win and Over 2.5 is about 1.25.",
    "presets": {
     "h": {
      "form": 1
@@ -1122,7 +519,7 @@
    "xg_home": 1.15,
    "xg_away": 1.2,
    "book_over25": 2.0,
-   "basis": "Checked 01:09: no important change, numbers unchanged. Nantes coach Poirier is banned from the bench, calls the tie 50/50 and is expected to rotate, possibly in goal too. Forward Ganago and defenders Sow and Tati are out, and Pierret, Centonze and Benhattab are doubtful. Versailles are third in the division below and beat Ligue 2 side Rodez in the cup. The match is at the Stade Charléty in Paris, so it is treated as neutral. Nantes are unbeaten in eight. They were last seen at about 2.10 to win and Over 2.5 at about 2.00.",
+   "basis": "Checked 04:09: no important change, numbers unchanged. Nantes coach Poirier is banned from the bench, calls the tie 50/50 and is expected to rotate, possibly in goal too. Forward Ganago and defenders Sow and Tati are out, and Pierret, Centonze and Benhattab are doubtful. Versailles are third in the division below and beat Ligue 2 side Rodez in the cup. The match is at the Stade Charléty in Paris, so it is treated as neutral. Nantes are unbeaten in eight. They were last seen at about 2.10 to win and Over 2.5 at about 2.00.",
    "presets": {
     "h": {
      "form": 1
@@ -1149,7 +546,7 @@
    "xg_home": 1.45,
    "xg_away": 1.15,
    "book_over25": 2.1,
-   "basis": "Checked 03:10: numbers unchanged; reports still disagree on which Sheffield United players are back. Their attack stays marked down slightly because a local report says one of Bamford, Chong and Donovan has had a setback in training and will miss out, though manager Wilder would not say which. Rothwell is expected back. The visitors won 3-0 against Burnley on Saturday, while Seriki, Doherty and Oné are missing. West Brom lost 1-0 at Stoke last time out, ending an 11-match unbeaten run. They have lost one of their last 17 home league games and have the division's best defensive record, but miss Price, Collyer, Diakité, Pereira, Galves and Townsend. Sheffield United are unbeaten in six. West Brom were last seen at about 1.91 and Over 2.5 at about 2.10.",
+   "basis": "Checked 04:09: numbers unchanged; reports still disagree on which Sheffield United players are back. Their attack stays marked down slightly because a local report says one of Bamford, Chong and Donovan has had a setback in training and will miss out, though manager Wilder would not say which. Rothwell is expected back. The visitors won 3-0 against Burnley on Saturday, while Seriki, Doherty and Oné are missing. West Brom lost 1-0 at Stoke last time out, ending an 11-match unbeaten run. They have lost one of their last 17 home league games and have the division's best defensive record, but miss Price, Collyer, Diakité, Pereira, Galves and Townsend. Sheffield United are unbeaten in six. West Brom were last seen at about 1.91 and Over 2.5 at about 2.10.",
    "presets": {
     "h": {
      "def": 2
@@ -1176,7 +573,7 @@
    "xg_home": 0.8,
    "xg_away": 2.4,
    "book_over25": null,
-   "basis": "Checked 23:10: no new team news found, numbers unchanged; Saint-Étienne are without Ferreira, Boakye, Le Cardinal and Ballo, but defenders Bernauer and Kevin Pedro are reported available. Saint-Étienne lead Ligue 2 and some rotation is expected. The tie is in Besançon, about 60 km from Pontarlier, who are two divisions lower and have scored in 13 matches in a row. Saint-Étienne were last seen at about 1.25 to win; no Over 2.5 price was found.",
+   "basis": "Checked 04:09: no new team news found, numbers unchanged; Saint-Étienne are without Ferreira, Boakye, Le Cardinal and Ballo, but defenders Bernauer and Kevin Pedro are reported available. Saint-Étienne lead Ligue 2 and some rotation is expected. The tie is in Besançon, about 60 km from Pontarlier, who are two divisions lower and have scored in 13 matches in a row. Saint-Étienne were last seen at about 1.25 to win; no Over 2.5 price was found.",
    "presets": {
     "a": {
      "att": 1,
@@ -1199,7 +596,7 @@
    "xg_home": 1.7,
    "xg_away": 1.3,
    "book_over25": 1.8,
-   "basis": "Checked 03:10: no new team news found, numbers unchanged. Auckland parted with coach Pedro Moreira on Thursday, two days before this derby, and assistant Luke Casserly is confirmed in charge. Wellington lead the league with five wins in seven and beat Western Sydney 6-1 last weekend, with no new injuries found, but they have never beaten Auckland, who won six of the seven meetings; the last one was 0-0 in November. Expected goals were cut from the league-table figures because Wellington's total is inflated by that 6-1 win, derbies tend to be tighter and forecasts are breezy with possible showers. Auckland are about 3.30 to win and Over 2.5 was last seen at about 1.80.",
+   "basis": "Checked 04:09: no new team news found, numbers unchanged. Auckland parted with coach Pedro Moreira on Thursday, two days before this derby, and assistant Luke Casserly is confirmed in charge. Wellington lead the league with five wins in seven and beat Western Sydney 6-1 last weekend, with no new injuries found, but they have never beaten Auckland, who won six of the seven meetings; the last one was 0-0 in November. Expected goals were cut from the league-table figures because Wellington's total is inflated by that 6-1 win, derbies tend to be tighter and forecasts are breezy with possible showers. Auckland are about 3.30 to win and Over 2.5 was last seen at about 1.80.",
    "presets": {
     "h": {
      "form": 1
@@ -1224,9 +621,9 @@
    "home": "Brisbane Roar FC",
    "away": "Western Sydney Wanderers FC",
    "xg_home": 1.3,
-   "xg_away": 1.2,
+   "xg_away": 1.12,
    "book_over25": null,
-   "basis": "Checked 03:10: no new team news found, numbers unchanged; Brisbane are unbeaten in six with the league's best defence and won 1-0 at both Central Coast and Adelaide in the past week, but this is their third game in eight days. Their expected goals were cut from the table figure because Western Sydney's 6-1 home defeat to Wellington came with a player sent off in the first half, and they had conceded only two in three away games. Western Sydney have created the most chances in the league (15.3 expected goals in seven games) but have Barrie suspended and Pantazopoulos injured; Dimitri Valkanis is out for Brisbane. The last two meetings finished 2-2 and 0-0, and one forecast is for 26C. Prices seen for a Brisbane win vary widely, from about 2.17 to 2.88, and no current Over 2.5 price was found.",
+   "basis": "Checked 04:09: Western Sydney's expected goals are trimmed slightly because two previews say they have scored only once in three away games; Brisbane are unbeaten in six with the league's best defence and won 1-0 at both Central Coast and Adelaide in the past week, but this is their third game in eight days. Their expected goals were cut from the table figure because Western Sydney's 6-1 home defeat to Wellington came with a player sent off in the first half, and they had conceded only two in three away games. Western Sydney have created the most chances in the league (15.3 expected goals in seven games) but have Barrie suspended and Pantazopoulos injured; Dimitri Valkanis is out for Brisbane. The last two meetings finished 2-2 and 0-0, and one forecast is for 26C. Prices seen for a Brisbane win vary widely, from about 2.17 to 2.88, and no current Over 2.5 price was found.",
    "presets": {
     "h": {
      "form": 1,
@@ -1238,7 +635,7 @@
     "cp": {
      "tab": "Total",
      "sel": "Under 3.5",
-     "conf": 0.75,
+     "conf": 0.76,
      "why": "Brisbane have the league's best defence and won their last two games 1-0, while Western Sydney have conceded only two goals in three away games."
     }
    }
@@ -1252,7 +649,7 @@
    "xg_home": 1.35,
    "xg_away": 1.15,
    "book_over25": 1.87,
-   "basis": "First researched 03:10: expected goals were cut from the league-table figures because both teams rank in the league's bottom four for shots, and four of the last five derbies had two goals or fewer. City won 1-0 at Perth last time out and have winger Mabil back from suspension, with goalkeeper Freke also returning; MacNicol, Mazzeo and Kalms are out. Victory won their last game, and October's derby finished 1-1. City are slight favourites at about 2.46, and Over 2.5 was last seen at about 1.87.",
+   "basis": "Checked 04:09: no new team news found, numbers unchanged. Expected goals were cut from the league-table figures because both teams rank in the league's bottom four for shots, and four of the last five derbies had two goals or fewer. City won 1-0 at Perth last time out and have winger Mabil back from suspension, with goalkeeper Freke also returning; MacNicol, Mazzeo and Kalms are out. Victory won their last game, and October's derby finished 1-1. City are slight favourites at about 2.46, and Over 2.5 was last seen at about 1.87.",
    "presets": {
     "stakes": 1,
     "cp": {
