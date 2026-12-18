@@ -1,325 +1,9 @@
 {
- "updated": "2026-12-19T03:15:00+08:00",
- "window": "Sat 3:30 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-19T04:10:00+08:00",
+ "window": "Sat 12:00 PM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Sat 3:30 AM",
-   "sort": 29960370,
-   "league": "Bundesliga",
-   "home": "Bayern Munich",
-   "away": "Werder Bremen",
-   "xg_home": 2.8,
-   "xg_away": 1.35,
-   "book_over25": 1.28,
-   "basis": "Checked 04:09: Sky Germany reported on Thursday evening that Olise, goalkeeper Urbig and Karl are all available, so Bayern's expected goals rise slightly. Predicted line-ups have Olise and Luis Díaz starting, although coach Kompany hinted that one or two other players picked up minor problems at Hoffenheim. Werder's coach confirmed ten players are out, including the suspended captain Friedl, Stage, Weiser, Deman and Regeer, with Agu fit only for the bench. Striker Füllkrug is available and has 14 goals in 15 games this season. Kane, Musiala, Saibari, Laimer and Neuer are out, Kimmich is suspended, and Bayern have just lost 3-5 to Slavia Prague and 3-1 at Hoffenheim. Bayern were last seen at about 1.36 to win and Over 2.5 between 1.25 and 1.32.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "att": 2,
-     "def": 1
-    },
-    "a": {
-     "form": -1,
-     "att": 1,
-     "def": 3
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 2.5",
-     "conf": 0.74,
-     "why": "Both defences are missing regulars and Bayern should have Olise, Luis Díaz and Karl available, though Kane and Musiala are out."
-    }
-   }
-  },
-  {
-   "time": "Sat 3:30 AM",
-   "sort": 29960370,
-   "league": "Serie B",
-   "home": "Hellas Verona",
-   "away": "Cremonese",
-   "xg_home": 1.5,
-   "xg_away": 1.15,
-   "book_over25": 1.87,
-   "basis": "Checked 04:09: no important change, numbers unchanged. Verona are also without Compagnon and Bega, while Cremonese's Licina has a slight strain and may be left on the bench. Verona's coach said on Thursday that striker Mosquera, who has 11 of their 25 league goals, has recovered, while Ekuban is out, Sarr and Bradaric are unlikely, and Korac and Suslov remain absent. Cremonese miss Vogliacco, Elia, Grassi, Barbieri and Djuric, and Rocchetti is now listed by one site as injured until January, but Vandeputte is expected to start behind Bonazzoli. The sides are level on 21 points and coach Baroni is under pressure. Over 2.5 was last seen at about 1.87.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 1,
-     "mot": 1
-    },
-    "a": {
-     "def": 2
-    },
-    "cp": {
-     "tab": "Individual total 1",
-     "sel": "Over 0.5",
-     "conf": 0.78,
-     "why": "Striker Mosquera is fit again, Verona have scored in eight of nine home games and Cremonese are short of defenders."
-    }
-   }
-  },
-  {
-   "time": "Sat 3:45 AM",
-   "sort": 29960385,
-   "league": "League One",
-   "home": "Cambridge United",
-   "away": "Stevenage",
-   "xg_home": 1.35,
-   "xg_away": 1.05,
-   "book_over25": 2.25,
-   "basis": "Checked 04:09: numbers unchanged; forward Kaikai was reported back for Cambridge and could start, though one injury list still has him out along with centre-back Watts. Centre-back Watts is still doubtful for Cambridge, who have won two of their last eight and lost 4-1 at MK Dons. Stevenage captain Piergianni is likely to miss out, with Freestone expected to replace him. Cambridge have scored in all but two league games, while Stevenage have failed to score in seven. Cambridge are about 2.10 to win and Over 2.5 has been seen as long as 2.25.",
-   "presets": {
-    "h": {
-     "def": 1
-    },
-    "a": {
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.76,
-     "why": "Stevenage have failed to score in seven league games and both sides' expected goals are modest."
-    }
-   }
-  },
-  {
-   "time": "Sat 3:45 AM",
-   "sort": 29960385,
-   "league": "Serie A",
-   "home": "Lecce",
-   "away": "Internazionale",
-   "xg_home": 0.93,
-   "xg_away": 2.55,
-   "book_over25": 1.4,
-   "basis": "Checked 04:09: numbers unchanged; Lecce have named an official 24-man squad that includes centre-back Gaspar but not Berisha, Pierotti or Ilić. Reports differ on whether Gaspar or Siebert starts, and on whether Bastoni starts for Inter or is kept on the bench. Inter defender Bisseck is back after being left out for disciplinary reasons and could start. Thuram and Bastoni trained with the group and are expected to travel with Inter but start on the bench, with Lautaro Martínez and Pio Esposito up front. Çalhanoglu, Zielinski and Carlos Augusto are out and Diouf is reported not to be travelling. Inter have scored in every league game, have just drawn 3-3 with Torino and play the Supercoppa on Tuesday. Lecce have no home clean sheet this season, have lost six of their last eight, have not scored in seven meetings with Inter and are without Pierotti, Berisha and Ilić. Inter were last seen at about 1.31 and Over 2.5 between 1.36 and 1.41.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "att": 1
-    },
-    "a": {
-     "form": 1,
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "1X2",
-     "sel": "W2",
-     "conf": 0.75,
-     "why": "Inter have scored in every league game, while Lecce have lost five home games in a row and have several players out."
-    }
-   }
-  },
-  {
-   "time": "Sat 3:45 AM",
-   "sort": 29960385,
-   "league": "Belgian Pro League",
-   "home": "Antwerp",
-   "away": "OH Leuven",
-   "xg_home": 1.45,
-   "xg_away": 1.35,
-   "book_over25": 1.66,
-   "basis": "Checked 04:09: no new team news found, numbers unchanged; Antwerp's expected goals stay trimmed slightly because Somers is now listed as out by two sites, along with defender Foulon. About five OH Leuven players have had a stomach bug but were able to train, and it is still not clear whether it affects the squad. Antwerp have a caretaker coach, Coen, and have dropped former captain Busi. Leuven are also reported without Teklab, Verlinden, Damjanić, Osifo and the suspended Gil. Antwerp are 15th, winless in six, and also miss Engels. Leuven won 2-1 here in the cup on 6 December, and 11 of their last 13 games had three goals or fewer. Antwerp are about 2.45 to win and Over 2.5 is quoted between 1.66 and 1.72.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "def": 1
-    },
-    "a": {
-     "att": 2,
-     "def": 2
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.77,
-     "why": "Antwerp's recent games have been open, with two goals or more conceded in most of them, and Leuven have defenders missing."
-    }
-   }
-  },
-  {
-   "time": "Sat 3:45 AM",
-   "sort": 29960385,
-   "league": "Coupe de France",
-   "home": "Bayonne",
-   "away": "Angers",
-   "xg_home": 0.85,
-   "xg_away": 1.75,
-   "book_over25": 1.85,
-   "basis": "Checked 04:09: no important change, numbers unchanged; Angers are confirmed without six players, including defenders Lefort and Biumla and forward Allevinah, with Sbaï and Kalulu uncertain. Angers are 17th in Ligue 1 and have conceded 30 in 14 league games, though they beat Strasbourg 1-0 on Saturday. Lower-division Bayonne have scored only five goals in their last five games. Angers are about 1.55 to win and Over 2.5 about 1.85.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "form": -1,
-     "att": 2,
-     "def": 2
-    },
-    "cp": {
-     "tab": "Individual total 1",
-     "sel": "Under 1.5",
-     "conf": 0.74,
-     "why": "Bayonne have scored only five goals in their last five games and face a top-flight side, though Angers have defenders missing."
-    }
-   }
-  },
-  {
-   "time": "Sat 3:45 AM",
-   "sort": 29960385,
-   "league": "Coupe de France",
-   "home": "Clermont Foot",
-   "away": "Red Star FC 93",
-   "xg_home": 1.05,
-   "xg_away": 1.25,
-   "book_over25": 2.0,
-   "basis": "Checked 04:09: no important change, numbers unchanged; a report today confirms six Clermont absentees, with Salmier out again with a calf problem. Pelmard is being rested and Diop, Donavin, Astic and Berkani are also missing. Both teams are in Ligue 2 and Red Star won 3-2 here in October. Clermont have drawn nine of their 15 league games. Red Star are reported without defenders Lemonnier, Escartin and Magnin, and Diawara will not play. Red Star were last seen as narrow favourites at about 2.20 and Over 2.5 at about 2.00.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 1
-    },
-    "a": {
-     "def": 2
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.75,
-     "why": "Clermont draw a lot of close games and only about a third of their matches have had three or more goals, though both sides are short of defenders."
-    }
-   }
-  },
-  {
-   "time": "Sat 3:45 AM",
-   "sort": 29960385,
-   "league": "Coupe de France",
-   "home": "Oberlauterbach",
-   "away": "Strasbourg",
-   "xg_home": 0.42,
-   "xg_away": 3.4,
-   "book_over25": null,
-   "basis": "Checked 04:09: numbers unchanged; a local report says Panichelli is training with the group again, but he is still expected to miss out; Strasbourg are without Panichelli, Doukouré, Antwi, Essugo and Baldé, and some rotation is likely. The hosts are six divisions lower, but have nine wins and a draw this season, and the match is at Strasbourg's own stadium with more than 13,000 tickets sold. Strasbourg have lost four of their last five and have not scored in the last two. They are about 1.03 to win and no Over 2.5 price was found.",
-   "presets": {
-    "a": {
-     "form": -1
-    },
-    "ha": 0,
-    "cp": {
-     "tab": "Individual total 2",
-     "sel": "Over 2.5",
-     "conf": 0.7,
-     "why": "Strasbourg face a side six divisions lower in their own stadium, though they are out of form, may rotate and are still without Panichelli."
-    }
-   }
-  },
-  {
-   "time": "Sat 3:45 AM",
-   "sort": 29960385,
-   "league": "Coupe de France",
-   "home": "Stade Bordelais",
-   "away": "Lorient",
-   "xg_home": 0.45,
-   "xg_away": 3.2,
-   "book_over25": 1.25,
-   "basis": "Checked 04:09: no new team news found, numbers unchanged. The expected goals were raised for Lorient because the hosts play in Régional 1, five divisions lower. Lorient's coach has confirmed heavy rotation to rest his regulars, and defender Adjei is out. Lorient have won their last two league games 2-0, while Stade Bordelais are unbeaten this season, lead their group and have no reported absentees. Lorient are about 1.06 to win and Over 2.5 is about 1.25.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "form": 1,
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Asian handicap",
-     "sel": "Handicap 2 (-1.5)",
-     "conf": 0.71,
-     "why": "Lorient are five divisions higher and in form, though they will rest most of their regulars."
-    }
-   }
-  },
-  {
-   "time": "Sat 3:45 AM",
-   "sort": 29960385,
-   "league": "Coupe de France",
-   "home": "Versailles 78",
-   "away": "Nantes",
-   "xg_home": 1.15,
-   "xg_away": 1.2,
-   "book_over25": 2.0,
-   "basis": "Checked 04:09: no important change, numbers unchanged. Nantes coach Poirier is banned from the bench, calls the tie 50/50 and is expected to rotate, possibly in goal too. Forward Ganago and defenders Sow and Tati are out, and Pierret, Centonze and Benhattab are doubtful. Versailles are third in the division below and beat Ligue 2 side Rodez in the cup. The match is at the Stade Charléty in Paris, so it is treated as neutral. Nantes are unbeaten in eight. They were last seen at about 2.10 to win and Over 2.5 at about 2.00.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "att": 1,
-     "def": 1
-    },
-    "ha": 0,
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.78,
-     "why": "This is an even tie on a neutral ground, and Nantes will rotate with several attackers and midfielders out or doubtful."
-    }
-   }
-  },
-  {
-   "time": "Sat 4:00 AM",
-   "sort": 29960400,
-   "league": "Championship",
-   "home": "West Bromwich Albion",
-   "away": "Sheffield United",
-   "xg_home": 1.45,
-   "xg_away": 1.15,
-   "book_over25": 2.1,
-   "basis": "Checked 04:09: numbers unchanged; reports still disagree on which Sheffield United players are back. Their attack stays marked down slightly because a local report says one of Bamford, Chong and Donovan has had a setback in training and will miss out, though manager Wilder would not say which. Rothwell is expected back. The visitors won 3-0 against Burnley on Saturday, while Seriki, Doherty and Oné are missing. West Brom lost 1-0 at Stoke last time out, ending an 11-match unbeaten run. They have lost one of their last 17 home league games and have the division's best defensive record, but miss Price, Collyer, Diakité, Pereira, Galves and Townsend. Sheffield United are unbeaten in six. West Brom were last seen at about 1.91 and Over 2.5 at about 2.10.",
-   "presets": {
-    "h": {
-     "def": 2
-    },
-    "a": {
-     "form": 1,
-     "att": 1,
-     "def": 2
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.71,
-     "why": "West Brom have lost one home league game all season, though Sheffield United are unbeaten in six and expect one or two attackers back."
-    }
-   }
-  },
-  {
-   "time": "Sat 4:00 AM",
-   "sort": 29960400,
-   "league": "Coupe de France",
-   "home": "Pontarlier",
-   "away": "Saint-Étienne",
-   "xg_home": 0.8,
-   "xg_away": 2.4,
-   "book_over25": null,
-   "basis": "Checked 04:09: no new team news found, numbers unchanged; Saint-Étienne are without Ferreira, Boakye, Le Cardinal and Ballo, but defenders Bernauer and Kevin Pedro are reported available. Saint-Étienne lead Ligue 2 and some rotation is expected. The tie is in Besançon, about 60 km from Pontarlier, who are two divisions lower and have scored in 13 matches in a row. Saint-Étienne were last seen at about 1.25 to win; no Over 2.5 price was found.",
-   "presets": {
-    "a": {
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "1X2",
-     "sel": "W2",
-     "conf": 0.73,
-     "why": "Saint-Étienne lead Ligue 2 and play a side two divisions lower, though some rotation is expected."
-    }
-   }
-  },
   {
    "time": "Sat 12:00 PM",
    "sort": 29960880,
@@ -1534,11 +1218,24 @@
    "league": "Scottish Prem",
    "home": "St Mirren",
    "away": "Falkirk",
-   "xg_home": 0.97,
-   "xg_away": 1.56,
+   "xg_home": 0.95,
+   "xg_away": 1.5,
    "book_over25": 1.69,
-   "basis": "Model estimate from league tables (not yet researched): St Mirren 1.11 scored and 2.00 conceded a game over 18; Falkirk 1.33 scored and 1.06 conceded a game over 18. League average 1.56 goals per team per game. Bookmaker Over 2.5 about 1.69.",
-   "presets": {}
+   "basis": "Researched 04:10: St Mirren have lost four of their last five league games (form LLLLW, home LWDLL) and concede about two a game, while Falkirk come in on WWWLD and are among the league's better defences, so St Mirren's figure was trimmed slightly. The last six meetings were split three wins each, averaging 2.3 goals, and Falkirk lead the longer head-to-head record. Kick-off is 15:00 UK time and David Dickinson is the listed referee. No confirmed team news was found. Over 2.5 about 1.69.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "2X",
+     "conf": 0.74,
+     "why": "Falkirk are in good form and defend well, while St Mirren have lost four of their last five league games."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1721,11 +1418,21 @@
    "league": "Coupe de France",
    "home": "Racing Club de France",
    "away": "Le Havre AC",
-   "xg_home": 1.08,
-   "xg_away": 1.5,
+   "xg_home": 0.95,
+   "xg_away": 1.55,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Racing Club de France treated as a lower-league side; Le Havre AC rated from its league table. Cup sides often rotate.",
-   "presets": {}
+   "basis": "Researched 04:10: Le Havre won 1-0 at Lens in Ligue 1 on 5 December after a 3-1 home defeat to Strasbourg, and have a poor recent cup record, losing to lower-division sides in each of the last two seasons. Racing Club de France, an amateur side several divisions lower, won 4-1 at Loon-Plage and 2-1 at Saint-Martin-lez-Tatinghem in earlier rounds. Le Havre's expected goals were kept moderate because they score little and may rotate. No confirmed team news or price was found.",
+   "presets": {
+    "a": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "2X",
+     "conf": 0.77,
+     "why": "Le Havre are a top-flight side facing an amateur club, though they score little and have been knocked out by lower-league teams before."
+    }
+   }
   },
   {
    "time": "Sun 1:00 AM",
