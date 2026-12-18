@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:15:00+08:00",
+ "updated": "2026-12-18T15:10:00+08:00",
  "window": "Fri 4:40 PM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -690,11 +690,21 @@
    "league": "2. Bundesliga",
    "home": "St. Pauli",
    "away": "Hertha Berlin",
-   "xg_home": 0.93,
-   "xg_away": 1.84,
+   "xg_home": 0.95,
+   "xg_away": 1.75,
    "book_over25": 1.51,
-   "basis": "Model estimate from league tables (not yet researched): St. Pauli 1.20 scored and 1.27 conceded a game over 15; Hertha Berlin 2.47 scored and 0.87 conceded a game over 15. League average 1.48 goals per team per game. Bookmaker Over 2.5 about 1.51.",
-   "presets": {}
+   "basis": "Researched 15:10: Hertha lead the division unbeaten and have conceded one goal or fewer in ten league games in a row, so their expected goals were trimmed slightly from the table figure. St. Pauli beat Heidenheim 2-1 in their last game. No confirmed injury news was found for either side. One data model makes Hertha about 67% on draw no bet and Over 3.5 only about 36%; Over 2.5 was seen at about 1.51.",
+   "presets": {
+    "a": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "2X",
+     "conf": 0.74,
+     "why": "Hertha are unbeaten and top with the division's tightest recent defence, while St. Pauli score only about 1.2 a game."
+    }
+   }
   },
   {
    "time": "Sat 8:00 PM",
@@ -702,11 +712,24 @@
    "league": "2. Bundesliga",
    "home": "VfL Wolfsburg",
    "away": "Arminia Bielefeld",
-   "xg_home": 2.03,
-   "xg_away": 1.2,
+   "xg_home": 1.8,
+   "xg_away": 1.1,
    "book_over25": 1.59,
-   "basis": "Model estimate from league tables (not yet researched): VfL Wolfsburg 2.13 scored and 1.33 conceded a game over 15; Arminia Bielefeld 1.40 scored and 1.33 conceded a game over 15. League average 1.48 goals per team per game. Bookmaker Over 2.5 about 1.59.",
-   "presets": {}
+   "basis": "Researched 15:10: Wolfsburg are third on 26 points and won 2-0 at Fürth last time out, but a German preview says they are still improvising up front, so their expected goals were trimmed slightly. Bielefeld are seventh on 20 points, drew 2-2 last week and have not won since early November; a data model notes they score well below expectation away. Wolfsburg are about 1.98 to win, about 1.47 on draw no bet, and Over 2.5 about 1.59.",
+   "presets": {
+    "h": {
+     "att": 1
+    },
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "1X",
+     "conf": 0.74,
+     "why": "Wolfsburg are third and strong at home, while Bielefeld have not won since early November."
+    }
+   }
   },
   {
    "time": "Sat 8:00 PM",
