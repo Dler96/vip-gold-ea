@@ -1,36 +1,9 @@
 {
- "updated": "2026-12-18T16:10:00+08:00",
- "window": "Fri 4:40 PM – Fri 1:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-18T17:07:00+08:00",
+ "window": "Sat 1:00 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Fri 4:40 PM",
-   "sort": 29959720,
-   "league": "A-League",
-   "home": "Sydney FC",
-   "away": "Perth Glory FC",
-   "xg_home": 1.65,
-   "xg_away": 1.0,
-   "book_over25": 1.57,
-   "basis": "Checked 04:09: no new team news found, numbers unchanged; Sydney's official squad news lists only Walatee (ankle) and Sekine (quad) as unavailable, and Sekine still has a chance of a late call. They kept the squad that won 1-0 at Auckland. Perth have not scored in three games, have lost all three away games and are missing several attackers. Sydney have lost once in seven and have kept a clean sheet in their last four meetings with Perth. They are about 1.65 to 1.75 to win and Over 2.5 about 1.57.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "form": -1,
-     "att": 3,
-     "def": 2
-    },
-    "cp": {
-     "tab": "Individual total 2",
-     "sel": "Under 1.5",
-     "conf": 0.82,
-     "why": "Perth have gone three games without a goal and are missing several attackers, while Sydney have three clean sheets in seven games."
-    }
-   }
-  },
   {
    "time": "Sat 1:00 AM",
    "sort": 29960220,
@@ -827,11 +800,21 @@
    "league": "Championship",
    "home": "Swansea City",
    "away": "Preston North End",
-   "xg_home": 2.11,
-   "xg_away": 0.91,
+   "xg_home": 1.95,
+   "xg_away": 0.95,
    "book_over25": 1.59,
-   "basis": "Model estimate from league tables (not yet researched): Swansea City 1.62 scored and 1.29 conceded a game over 21; Preston North End 1.00 scored and 1.76 conceded a game over 21. League average 1.41 goals per team per game. Bookmaker Over 2.5 about 1.59.",
-   "presets": {}
+   "basis": "Researched 17:07: expected goals trimmed slightly toward a data model's 1.9 to 0.9 projection. Swansea average about 1.8 scored and 0.8 conceded at home, while Preston average about 1.1 scored and 1.9 conceded away; Swansea have won nine of eleven league meetings at home since 2009. No confirmed team news was found for either side and Josh Smith is the listed referee. The same model makes Over 2.5 about 51%; the bookmaker price stays near 1.59.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "1X",
+     "conf": 0.78,
+     "why": "Swansea are strong at home and concede little there, while Preston score only about one a game away."
+    }
+   }
   },
   {
    "time": "Sat 8:30 PM",
@@ -1293,11 +1276,24 @@
    "league": "Championship",
    "home": "Southampton",
    "away": "Blackburn Rovers",
-   "xg_home": 1.95,
-   "xg_away": 1.11,
+   "xg_home": 1.9,
+   "xg_away": 1.15,
    "book_over25": 1.57,
-   "basis": "Model estimate from league tables (not yet researched): Southampton 1.76 scored and 1.19 conceded a game over 21; Blackburn Rovers 1.38 scored and 1.48 conceded a game over 21. League average 1.41 goals per team per game. Bookmaker Over 2.5 about 1.57.",
-   "presets": {}
+   "basis": "Researched 17:07: Southampton's defence is marked down slightly because they lost 4-1 at both Cardiff and Wolves this month, though they drew 1-1 with Burnley and beat Middlesbrough 2-0 at home. Blackburn have lost four of their last five, most recently 1-0. Southampton won 3-0 in this fixture in April. No confirmed team news was found. Over 2.5 about 1.57.",
+   "presets": {
+    "h": {
+     "def": 1
+    },
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.78,
+     "why": "Southampton's recent games have been open at both ends and Blackburn concede about one and a half a game."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
