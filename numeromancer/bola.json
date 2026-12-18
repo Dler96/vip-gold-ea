@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:10:00+08:00",
+ "updated": "2026-12-19T00:07:00+08:00",
  "window": "Sat 1:00 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -1472,11 +1472,21 @@
    "league": "League One",
    "home": "Reading",
    "away": "Leicester City",
-   "xg_home": 1.86,
-   "xg_away": 1.26,
+   "xg_home": 1.35,
+   "xg_away": 1.4,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Reading 1.89 scored and 1.26 conceded a game over 19; Leicester City 1.50 scored and 1.28 conceded a game over 18. League average 1.39 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 00:07: Reading's expected goals cut well below the table figure because they have lost four of their last five (LLLWL), including their last two at home. Leicester are ninth on 26 points with recent form DWDWL. Average odds make Reading only about 34% to win. No confirmed team news or price was found.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.74,
+     "why": "The market sees an even game, Reading are out of form and four or more goals looks unlikely."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1649,11 +1659,18 @@
    "league": "Scottish Prem",
    "home": "Dundee United",
    "away": "Kilmarnock",
-   "xg_home": 2.06,
-   "xg_away": 1.4,
+   "xg_home": 1.7,
+   "xg_away": 1.35,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Dundee United 1.47 scored and 1.76 conceded a game over 17; Kilmarnock 1.33 scored and 2.06 conceded a game over 18. League average 1.56 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 00:07: expected goals cut from the table figures toward a data model's 1.7 to 1.5 projection. Kilmarnock score about 1.2 and concede about 1.9 a game away, in line with their chances, while Dundee United average about 1.3 each way at home. Kick-off is 15:00 UK time at Tannadice and David Dickinson is the possible referee. No confirmed team news or price was found.",
+   "presets": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.79,
+     "why": "Kilmarnock concede almost two goals a game away and both sides score more than a goal a game."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -2000,28 +2017,26 @@
    }
   },
   {
-   "time": "Sun 1:30 AM",
-   "sort": 29961690,
-   "league": "LaLiga 2",
-   "home": "Burgos",
-   "away": "Girona",
-   "xg_home": 1.15,
-   "xg_away": 1.47,
-   "book_over25": 1.95,
-   "basis": "Model estimate from league tables (not yet researched): Burgos 1.39 scored and 1.33 conceded a game over 18; Girona 1.67 scored and 0.94 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 1.95.",
-   "presets": {}
-  },
-  {
    "time": "Sun 1:45 AM",
    "sort": 29961705,
    "league": "Eredivisie",
    "home": "Fortuna Sittard",
    "away": "Sparta Rotterdam",
-   "xg_home": 2.13,
-   "xg_away": 1.24,
+   "xg_home": 2.0,
+   "xg_away": 1.3,
    "book_over25": 1.57,
-   "basis": "Model estimate from league tables (not yet researched): Fortuna Sittard 1.38 scored and 1.44 conceded a game over 16; Sparta Rotterdam 1.60 scored and 2.60 conceded a game over 15. League average 1.86 goals per team per game. Bookmaker Over 2.5 about 1.57.",
-   "presets": {}
+   "basis": "Researched 00:07: kick-off confirmed for Saturday 18:45 Dutch time. Sparta concede about 2.6 goals a game and each of their last four away games had three goals or more, while Fortuna score and concede about 1.4 a game; Fortuna's expected goals were trimmed slightly from the table figure. No confirmed team news was found and Serdar Gözübüyük is the possible referee. Over 2.5 about 1.57.",
+   "presets": {
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.8,
+     "why": "Sparta concede more than two and a half goals a game and all of their last four away games had three goals or more."
+    }
+   }
   },
   {
    "time": "Sun 2:00 AM",
@@ -2053,11 +2068,24 @@
    "league": "2. Bundesliga",
    "home": "VfL Bochum",
    "away": "1. FC Magdeburg",
-   "xg_home": 1.22,
-   "xg_away": 1.6,
+   "xg_home": 1.5,
+   "xg_away": 1.4,
    "book_over25": 1.63,
-   "basis": "Model estimate from league tables (not yet researched): VfL Bochum 1.33 scored and 1.20 conceded a game over 15; 1. FC Magdeburg 2.20 scored and 1.13 conceded a game over 15. League average 1.48 goals per team per game. Bookmaker Over 2.5 about 1.63.",
-   "presets": {}
+   "basis": "Researched 00:07: Bochum have won three league games in a row, scoring nine goals, so their expected goals rise from the table figure. Magdeburg have seven more points and four straight games with three goals or more, but a German preview says their top scorer is likely to miss out, so their figure is trimmed. Bookmakers make Bochum slight favourites and both teams to score is about 1.52. Over 2.5 about 1.63.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "a": {
+     "att": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.8,
+     "why": "Bochum have scored nine in three games and Magdeburg's last four games all had three goals or more."
+    }
+   }
   },
   {
    "time": "Sun 3:45 AM",
@@ -2682,6 +2710,18 @@
    "xg_away": 1.15,
    "book_over25": null,
    "basis": "Model estimate from league tables (not yet researched): Besiktas 2.43 scored and 1.21 conceded a game over 14; Caykur Rizespor 1.47 scored and 1.40 conceded a game over 15. League average 1.52 goals per team per game.",
+   "presets": {}
+  },
+  {
+   "time": "Mon 12:00 AM",
+   "sort": 29963040,
+   "league": "LaLiga 2",
+   "home": "Burgos",
+   "away": "Girona",
+   "xg_home": 1.15,
+   "xg_away": 1.47,
+   "book_over25": 1.95,
+   "basis": "Model estimate from league tables (not yet researched): Burgos 1.39 scored and 1.33 conceded a game over 18; Girona 1.67 scored and 0.94 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 1.95. Moved from Saturday: LaLiga's own match page lists Sunday 20 December at El Plantío, and two fixture lists give 17:00 in Spain.",
    "presets": {}
   },
   {
