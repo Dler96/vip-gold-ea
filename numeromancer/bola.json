@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:07:00+08:00",
+ "updated": "2026-12-18T21:10:00+08:00",
  "window": "Sat 1:00 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -639,11 +639,21 @@
    "league": "Süper Lig",
    "home": "Konyaspor",
    "away": "Eyupspor",
-   "xg_home": 1.76,
-   "xg_away": 0.47,
+   "xg_home": 1.7,
+   "xg_away": 0.5,
    "book_over25": 1.71,
-   "basis": "Model estimate from league tables (not yet researched): Konyaspor 0.87 scored and 1.47 conceded a game over 15; Eyupspor 0.27 scored and 2.67 conceded a game over 15. League average 1.52 goals per team per game. Bookmaker Over 2.5 about 1.71.",
-   "presets": {}
+   "basis": "Researched 21:10: Eyüpspor are bottom with four goals in 15 league games and a line-up site expects them in a defensive five-man back line, while Konyaspor score less than one a game themselves. No confirmed injury or suspension news was found for either side. Over 2.5 about 1.71.",
+   "presets": {
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Draw no bet",
+     "sel": "W1",
+     "conf": 0.79,
+     "why": "Eyüpspor have scored four goals in 15 league games and concede more than two and a half a game."
+    }
+   }
   },
   {
    "time": "Sat 8:00 PM",
@@ -651,11 +661,24 @@
    "league": "2. Bundesliga",
    "home": "Karlsruher SC",
    "away": "Dynamo Dresden",
-   "xg_home": 1.37,
-   "xg_away": 1.87,
+   "xg_home": 1.3,
+   "xg_away": 1.5,
    "book_over25": 1.51,
-   "basis": "Model estimate from league tables (not yet researched): Karlsruher SC 1.13 scored and 2.20 conceded a game over 15; Dynamo Dresden 1.47 scored and 1.53 conceded a game over 15. League average 1.48 goals per team per game. Bookmaker Over 2.5 about 1.51.",
-   "presets": {}
+   "basis": "Researched 19:07: expected goals cut from the table figures because Karlsruhe have failed to score in three league games in a row and are winless in four, most recently 1-0 at home to Kiel. Dresden are unbeaten in four and drew 0-0 at Bielefeld last time out; Bobzien is their top scorer. A data model makes Karlsruhe about 42% to win, Dresden 34% and Under 4.5 about 79%. No confirmed team news was found. Over 2.5 about 1.51.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.7,
+     "why": "Karlsruhe have not scored in three league games and Dresden's last game ended 0-0, so four or more goals looks unlikely."
+    }
+   }
   },
   {
    "time": "Sat 8:00 PM",
@@ -776,11 +799,22 @@
    "league": "Championship",
    "home": "Bristol City",
    "away": "Cardiff City",
-   "xg_home": 1.4,
-   "xg_away": 1.85,
+   "xg_home": 1.35,
+   "xg_away": 1.45,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Bristol City 0.90 scored and 1.76 conceded a game over 21; Cardiff City 1.71 scored and 1.90 conceded a game over 21. League average 1.41 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 18:08: expected goals cut from the table figures toward a data model's 1.4 to 1.4 projection, which makes Under 3.5 about 69%. Bristol City have scored only 19 league goals and lost 3-0 at Derby last time out, while Cardiff (top scorer Moylan) drew 1-1 at West Brom; both teams scored in four of Cardiff's last five. This is a Severnside derby. No confirmed team news or Over 2.5 price was found.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "stakes": 1,
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.72,
+     "why": "Bristol City score little and derbies tend to be tight, though Cardiff's games often see both teams score."
+    }
+   }
   },
   {
    "time": "Sat 8:30 PM",
@@ -788,11 +822,19 @@
    "league": "Championship",
    "home": "Millwall",
    "away": "Charlton Athletic",
-   "xg_home": 1.54,
-   "xg_away": 1.13,
+   "xg_home": 1.45,
+   "xg_away": 1.0,
    "book_over25": 1.74,
-   "basis": "Model estimate from league tables (not yet researched): Millwall 1.38 scored and 1.67 conceded a game over 21; Charlton Athletic 1.00 scored and 1.43 conceded a game over 21. League average 1.41 goals per team per game. Bookmaker Over 2.5 about 1.74.",
-   "presets": {}
+   "basis": "Researched 21:10: this south London derby kicks off at 12:30 UK time, with the sides next to each other in mid-table. Charlton have not beaten Millwall in 12 meetings on record (seven Millwall wins, five draws). One data model makes Millwall about 65% to win and both teams to score No about 57%, so expected goals were trimmed slightly. No confirmed team news was found. Over 2.5 about 1.74.",
+   "presets": {
+    "stakes": 1,
+    "cp": {
+     "tab": "Double chance",
+     "sel": "1X",
+     "conf": 0.76,
+     "why": "Millwall are at home and Charlton have not beaten them in 12 meetings on record."
+    }
+   }
   },
   {
    "time": "Sat 8:30 PM",
@@ -822,11 +864,24 @@
    "league": "Championship",
    "home": "Watford",
    "away": "Bolton Wanderers",
-   "xg_home": 1.31,
-   "xg_away": 1.63,
+   "xg_home": 1.15,
+   "xg_away": 1.25,
    "book_over25": 1.74,
-   "basis": "Model estimate from league tables (not yet researched): Watford 0.90 scored and 1.71 conceded a game over 21; Bolton Wanderers 1.52 scored and 1.76 conceded a game over 21. League average 1.41 goals per team per game. Bookmaker Over 2.5 about 1.74.",
-   "presets": {}
+   "basis": "Researched 21:10: expected goals cut from the table figures toward a data model's 1.3 to 1.4 projection. Both sides sit near the bottom; Bolton have one draw and four defeats in their last five and Watford score less than a goal a game. Another model makes Watford about 42% to win, the draw 30% and Bolton 28%. Kick-off is 12:30 UK time. No confirmed team news was found. Over 2.5 about 1.74.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.77,
+     "why": "Both teams are out of form and Watford score less than a goal a game, so four or more goals looks unlikely."
+    }
+   }
   },
   {
    "time": "Sat 8:30 PM",
@@ -904,11 +959,21 @@
    "league": "Süper Lig",
    "home": "Istanbul Basaksehir",
    "away": "Erzurum BB",
-   "xg_home": 2.17,
-   "xg_away": 0.91,
+   "xg_home": 2.1,
+   "xg_away": 0.95,
    "book_over25": 1.59,
-   "basis": "Model estimate from league tables (not yet researched): Istanbul Basaksehir 2.00 scored and 1.60 conceded a game over 15; Erzurum BB 0.80 scored and 1.60 conceded a game over 15. League average 1.52 goals per team per game. Bookmaker Over 2.5 about 1.59.",
-   "presets": {}
+   "basis": "Researched 19:07: Başakşehir, sixth under Nuri Şahin, have scored at least twice in four league games in a row, and a data preview makes Over 2.5 about 65%. Erzurum are 13th and score only 0.8 a game, though Başakşehir also concede 1.6 a game. No confirmed team news was found. Over 2.5 about 1.59.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Draw no bet",
+     "sel": "W1",
+     "conf": 0.76,
+     "why": "Başakşehir have scored at least twice in four straight league games, while Erzurum score less than one a game."
+    }
+   }
   },
   {
    "time": "Sat 10:00 PM",
@@ -1214,11 +1279,21 @@
    "league": "Championship",
    "home": "Burnley",
    "away": "Stoke City",
-   "xg_home": 1.12,
-   "xg_away": 1.65,
+   "xg_home": 1.25,
+   "xg_away": 1.25,
    "book_over25": 1.83,
-   "basis": "Model estimate from league tables (not yet researched): Burnley 1.29 scored and 1.90 conceded a game over 21; Stoke City 1.38 scored and 1.05 conceded a game over 21. League average 1.41 goals per team per game. Bookmaker Over 2.5 about 1.83.",
-   "presets": {}
+   "basis": "Researched 20:10: expected goals pulled together from the table figures toward a data model's 1.3 to 1.4 projection. Burnley have not won at Turf Moor in the league this season (home form DLDDL) though they won their last game, while Stoke (DWWLL recently) have scored about a fifth fewer goals away than their chances suggest. No confirmed team news was found. Over 2.5 about 1.83.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.77,
+     "why": "Burnley struggle to win or score freely at home and Stoke score below their chances away, so four or more goals looks unlikely."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1238,11 +1313,24 @@
    "league": "Championship",
    "home": "Middlesbrough",
    "away": "Portsmouth",
-   "xg_home": 1.63,
-   "xg_away": 0.89,
+   "xg_home": 1.65,
+   "xg_away": 0.75,
    "book_over25": 1.69,
-   "basis": "Model estimate from league tables (not yet researched): Middlesbrough 1.90 scored and 1.14 conceded a game over 21; Portsmouth 1.10 scored and 1.10 conceded a game over 21. League average 1.41 goals per team per game. Bookmaker Over 2.5 about 1.69.",
-   "presets": {}
+   "basis": "Researched 18:08: Portsmouth's expected goals cut because they scored only two goals in five games up to 12 December. Middlesbrough are near the top and strong at home (WDWWW), with three of their last five home games reaching three goals. No confirmed team news was found; Andrew Kitchen is the listed referee. Over 2.5 about 1.69.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Individual total 2",
+     "sel": "Under 1.5",
+     "conf": 0.8,
+     "why": "Portsmouth have scored just twice in five games and face one of the division's best home sides."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1385,11 +1473,25 @@
    "league": "League One",
    "home": "Stockport County",
    "away": "Milton Keynes Dons",
-   "xg_home": 1.99,
-   "xg_away": 1.22,
+   "xg_home": 1.8,
+   "xg_away": 1.2,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Stockport County 1.89 scored and 0.95 conceded a game over 19; Milton Keynes Dons 1.89 scored and 1.39 conceded a game over 18. League average 1.39 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 21:10: Stockport lead League One, have won four of their last five at home and have scored in five league games in a row; MK Dons are unbeaten in five (three wins, two draws) and average almost two goals a game. MK Dons are reported without Barnett. A data model projects 1.8 goals for Stockport, makes them about 66% on draw no bet and Over 2.5 about 59%. No price was found.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "a": {
+     "form": 1
+    },
+    "stakes": 2,
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.79,
+     "why": "Both sides score close to two goals a game and Stockport have scored in five league games in a row."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1409,11 +1511,18 @@
    "league": "League One",
    "home": "Wycombe Wanderers",
    "away": "Doncaster Rovers",
-   "xg_home": 2.11,
-   "xg_away": 1.43,
+   "xg_home": 1.85,
+   "xg_away": 1.3,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Wycombe Wanderers 1.67 scored and 1.78 conceded a game over 18; Doncaster Rovers 1.24 scored and 1.71 conceded a game over 17. League average 1.39 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 21:10: expected goals trimmed from the table figures toward data models, one of which makes Over 2.5 about 65% and another Under 4.5 about 78%. Both defences concede about 1.7 a game, and Wycombe were last seen drawing 2-2 at Barnsley. No confirmed team news or price was found.",
+   "presets": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.79,
+     "why": "Both defences concede about 1.7 goals a game and Wycombe score freely at home."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1975,11 +2084,21 @@
    "league": "Belgian Pro League",
    "home": "Royal Charleroi SC",
    "away": "Racing Genk",
-   "xg_home": 1.94,
-   "xg_away": 1.33,
+   "xg_home": 1.8,
+   "xg_away": 1.35,
    "book_over25": 1.65,
-   "basis": "Model estimate from league tables (not yet researched): Royal Charleroi SC 2.00 scored and 1.29 conceded a game over 14; Racing Genk 1.71 scored and 1.43 conceded a game over 14. League average 1.58 goals per team per game. Bookmaker Over 2.5 about 1.65.",
-   "presets": {}
+   "basis": "Researched 19:07: expected goals trimmed slightly from the table figures. Charleroi have lost one of their last five at home and a data preview makes them about 54% to win. Meetings since 2018 average three goals, with both teams scoring in two thirds of them. Lothar D'hondt is the listed referee. No confirmed team news was found. Over 2.5 about 1.65.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.78,
+     "why": "Both teams score regularly and meetings between them average three goals."
+    }
+   }
   },
   {
    "time": "Sun 4:00 AM",
@@ -1987,11 +2106,24 @@
    "league": "LaLiga 2",
    "home": "Almería",
    "away": "Real Valladolid",
-   "xg_home": 2.04,
-   "xg_away": 1.11,
+   "xg_home": 1.85,
+   "xg_away": 1.05,
    "book_over25": 1.65,
-   "basis": "Model estimate from league tables (not yet researched): Almería 1.83 scored and 1.00 conceded a game over 18; Real Valladolid 1.56 scored and 1.44 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 1.65.",
-   "presets": {}
+   "basis": "Researched 20:10: expected goals trimmed slightly from the table figures. LaLiga's match page has Almería third and Valladolid 14th, with Valladolid winning two of eight away games (8 scored, 11 conceded); striker Latasa has seven goals for Valladolid. No confirmed team news was found. Over 2.5 about 1.65.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "1X",
+     "conf": 0.77,
+     "why": "Almería are third and strong at home, while Valladolid have won only two of eight away games."
+    }
+   }
   },
   {
    "time": "Sun 4:00 AM",
