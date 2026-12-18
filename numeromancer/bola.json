@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:10:00+08:00",
+ "updated": "2026-12-18T23:10:00+08:00",
  "window": "Sat 1:00 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -2012,18 +2012,6 @@
    "presets": {}
   },
   {
-   "time": "Sun 1:30 AM",
-   "sort": 29961690,
-   "league": "LaLiga 2",
-   "home": "Real Sociedad II",
-   "away": "Córdoba",
-   "xg_home": 1.63,
-   "xg_away": 2.19,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Real Sociedad II 1.17 scored and 1.78 conceded a game over 18; Córdoba 2.00 scored and 1.72 conceded a game over 18. League average 1.34 goals per team per game.",
-   "presets": {}
-  },
-  {
    "time": "Sun 1:45 AM",
    "sort": 29961705,
    "league": "Eredivisie",
@@ -2254,11 +2242,22 @@
    "league": "Serie A",
    "home": "Fiorentina",
    "away": "Bologna",
-   "xg_home": 1.2,
-   "xg_away": 1.55,
+   "xg_home": 1.3,
+   "xg_away": 1.3,
    "book_over25": 1.91,
-   "basis": "Model estimate from league tables (not yet researched): Fiorentina 1.33 scored and 2.07 conceded a game over 15; Bologna 1.27 scored and 1.13 conceded a game over 15. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.91.",
-   "presets": {}
+   "basis": "Researched 23:10: Bologna reached the Coppa Italia quarter-finals on penalties against Palermo in midweek and have Pobega suspended and Ferguson injured, so their expected goals were trimmed for fatigue and absences. Fiorentina concede about two a game. Kick-off is 12:30 in Italy. Recent meetings finished 2-1, 2-2 and 3-2. Over 2.5 about 1.91.",
+   "presets": {
+    "a": {
+     "fat": 1,
+     "att": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.72,
+     "why": "Bologna played extra time in midweek and are missing two midfielders, and Over 2.5 is priced near evens."
+    }
+   }
   },
   {
    "time": "Sun 8:00 PM",
@@ -2266,11 +2265,18 @@
    "league": "Scottish Prem",
    "home": "Aberdeen",
    "away": "Celtic",
-   "xg_home": 0.96,
-   "xg_away": 2.13,
+   "xg_home": 1.1,
+   "xg_away": 1.85,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Aberdeen 1.22 scored and 1.61 conceded a game over 18; Celtic 2.41 scored and 0.94 conceded a game over 17. League average 1.56 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 23:10: expected goals pulled toward a data model's 1.1 to 1.9 projection, which makes Celtic about 56% to win, Aberdeen 21% and the draw 23%, with Celtic's away scoring in line with their chances. Kick-off is 12:00 UK time at Pittodrie and David Dickinson is the possible referee. No confirmed team news or Over 2.5 price was found.",
+   "presets": {
+    "cp": {
+     "tab": "Double chance",
+     "sel": "2X",
+     "conf": 0.78,
+     "why": "Celtic score almost two a game away and the market makes Aberdeen only about one in five to win."
+    }
+   }
   },
   {
    "time": "Sun 8:30 PM",
@@ -2374,11 +2380,22 @@
    "league": "Eredivisie",
    "home": "Feyenoord Rotterdam",
    "away": "FC Twente",
-   "xg_home": 1.88,
-   "xg_away": 1.96,
+   "xg_home": 1.7,
+   "xg_away": 1.6,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Feyenoord Rotterdam 2.75 scored and 1.75 conceded a game over 16; FC Twente 2.33 scored and 1.07 conceded a game over 15. League average 1.86 goals per team per game. News on 15 Dec: Feyenoord coach Giovanni van Bronckhorst resigned after 11 games without a win, the last a 6-5 defeat at Groningen. Assistant Sipke Hulshoff takes charge; numbers not changed yet.",
-   "presets": {}
+   "basis": "Researched 23:10: Feyenoord are sixth on 26 points and in crisis after Van Bronckhorst resigned following 11 games without a win, the last a 6-5 defeat at Groningen; interim coach Sipke Hulshoff takes his first game. Twente's good run ended with a 3-2 defeat at Go Ahead Eagles, and they won the last meeting 2-0. Expected goals were trimmed slightly for a top-half clash under a new coach. Kick-off is 14:30 Dutch time. No confirmed team news or price was found.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "stakes": 2,
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.82,
+     "why": "Feyenoord's games average four and a half goals and Twente score more than two a game."
+    }
+   }
   },
   {
    "time": "Sun 9:30 PM",
@@ -2458,11 +2475,25 @@
    "league": "Premier League",
    "home": "Brighton & Hove Albion",
    "away": "Ipswich Town",
-   "xg_home": 2.68,
-   "xg_away": 0.71,
+   "xg_home": 2.0,
+   "xg_away": 0.75,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Brighton & Hove Albion 1.87 scored and 0.73 conceded a game over 15; Ipswich Town 1.20 scored and 2.07 conceded a game over 15. League average 1.40 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 23:10: expected goals cut well below the table figures. Brighton are third with the league's best defence (11 conceded in 15), but have drawn 0-0 twice in their last four league games and are without Mitoma, Ferguson, Dunk, Tzimas and Yalcouyé, with Chema Andrés suspended. Ipswich are 18th, have gone nine games without a win and lost 3-0 at home to Newcastle last time out. A data model makes Brighton about 74% to win; Michael Oliver is the listed referee. No Over 2.5 price was found.",
+   "presets": {
+    "h": {
+     "att": 2,
+     "def": 1
+    },
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Draw no bet",
+     "sel": "W1",
+     "conf": 0.81,
+     "why": "Brighton have the league's best defence and Ipswich have gone nine games without a win, though Brighton are missing several attackers."
+    }
+   }
   },
   {
    "time": "Sun 10:00 PM",
@@ -2542,11 +2573,22 @@
    "league": "Bundesliga",
    "home": "SC Freiburg",
    "away": "VfB Stuttgart",
-   "xg_home": 2.29,
-   "xg_away": 1.07,
+   "xg_home": 1.7,
+   "xg_away": 1.35,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): SC Freiburg 2.15 scored and 1.08 conceded a game over 13; VfB Stuttgart 1.62 scored and 1.77 conceded a game over 13. League average 1.75 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 23:10: Freiburg's expected goals cut from the table figure because one fixture site lists their last five as WWLLL with 5 scored and 9 conceded, while Stuttgart's read WLWLD with 8 scored and 8 conceded. This is a Baden-Württemberg derby and Felix Zwayer is the possible referee; Stuttgart won the last meeting, a cup semi-final in April. No confirmed team news or price was found.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "stakes": 1,
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.77,
+     "why": "Both teams have been conceding regularly and Stuttgart concede almost two a game."
+    }
+   }
   },
   {
    "time": "Sun 10:30 PM",
@@ -2614,11 +2656,21 @@
    "league": "Eredivisie",
    "home": "Go Ahead Eagles",
    "away": "Ajax Amsterdam",
-   "xg_home": 1.24,
-   "xg_away": 2.71,
+   "xg_home": 1.35,
+   "xg_away": 2.0,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Go Ahead Eagles 1.69 scored and 2.31 conceded a game over 16; Ajax Amsterdam 2.63 scored and 1.06 conceded a game over 16. League average 1.86 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 23:10: Ajax's expected goals trimmed from the table figure toward a data model that makes them about 47% to win, Go Ahead 29% and the draw 23%, with 2-1 to Ajax the likeliest winning score. Ajax beat Utrecht 4-0 in their last league game and Arokodare is their top scorer; Go Ahead beat Twente 3-2 last time out, and the last two meetings both finished 2-2. Allard Lindhout is the listed referee. No confirmed team news or price was found.",
+   "presets": {
+    "a": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.8,
+     "why": "Go Ahead concede more than two a game and Ajax score freely, so two or more goals is likely."
+    }
+   }
   },
   {
    "time": "Mon 12:00 AM",
@@ -2650,11 +2702,26 @@
    "league": "Premier League",
    "home": "Arsenal",
    "away": "Manchester United",
-   "xg_home": 2.5,
-   "xg_away": 0.79,
+   "xg_home": 2.2,
+   "xg_away": 0.85,
    "book_over25": 1.54,
-   "basis": "Model estimate from league tables (not yet researched): Arsenal 1.67 scored and 0.80 conceded a game over 15; Manchester United 1.27 scored and 2.13 conceded a game over 15. League average 1.40 goals per team per game. Bookmaker Over 2.5 about 1.54.",
-   "presets": {}
+   "basis": "Researched 23:10: Arsenal are top with 34 points (25 scored, 12 conceded in 15) and beat Bournemouth 4-1 after a midweek defeat to Real Madrid, but Saka is out with a thigh injury and Zubimendi is doubtful. United are 19th with 32 goals conceded and have lost four of Pochettino's first five league games, most recently at Crystal Palace, with their defence short of players. Expected goals were trimmed from the table figures because Arsenal's attack averages under two a game. Over 2.5 about 1.54.",
+   "presets": {
+    "h": {
+     "form": 1,
+     "att": 1
+    },
+    "a": {
+     "form": -1,
+     "def": 1
+    },
+    "cp": {
+     "tab": "1X2",
+     "sel": "W1",
+     "conf": 0.72,
+     "why": "Arsenal are top and strong at home, while United are 19th and have lost four of their last five league games."
+    }
+   }
   },
   {
    "time": "Mon 12:30 AM",
@@ -2662,11 +2729,24 @@
    "league": "Bundesliga",
    "home": "1. FC Union Berlin",
    "away": "TSG Hoffenheim",
-   "xg_home": 1.21,
-   "xg_away": 1.92,
+   "xg_home": 1.15,
+   "xg_away": 1.6,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): 1. FC Union Berlin 0.85 scored and 2.46 conceded a game over 13; TSG Hoffenheim 1.54 scored and 1.85 conceded a game over 13. League average 1.75 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 23:10: expected goals cut toward a data model that makes Hoffenheim about 44% to win, Union 31% and Over 2.5 about 56%. Union are 17th with the division's weakest attack and lost 2-1 at home to Hamburg in their last home game; Hoffenheim recently beat Bayern 3-1. No confirmed team news or price was found.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "2X",
+     "conf": 0.69,
+     "why": "Union have the league's weakest attack and Hoffenheim are in better form, though Union are at home."
+    }
+   }
   },
   {
    "time": "Mon 12:30 AM",
@@ -2768,6 +2848,18 @@
    "time": "Mon 1:30 AM",
    "sort": 29963130,
    "league": "LaLiga 2",
+   "home": "Real Sociedad II",
+   "away": "Córdoba",
+   "xg_home": 1.63,
+   "xg_away": 2.19,
+   "book_over25": null,
+   "basis": "Model estimate from league tables (not yet researched): Real Sociedad II 1.17 scored and 1.78 conceded a game over 18; Córdoba 2.00 scored and 1.72 conceded a game over 18. League average 1.34 goals per team per game. Moved from Saturday: LaLiga's own match page lists Sunday 20 December at Zubieta; the time is not confirmed, so 18:30 in Spain is kept.",
+   "presets": {}
+  },
+  {
+   "time": "Mon 1:30 AM",
+   "sort": 29963130,
+   "league": "LaLiga 2",
    "home": "FC Andorra",
    "away": "Cádiz",
    "xg_home": 1.62,
@@ -2854,11 +2946,21 @@
    "league": "LaLiga",
    "home": "Barcelona",
    "away": "Real Sociedad",
-   "xg_home": 4.85,
-   "xg_away": 1.12,
+   "xg_home": 3.6,
+   "xg_away": 1.2,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Barcelona 4.00 scored and 1.06 conceded a game over 17; Real Sociedad 1.65 scored and 2.00 conceded a game over 17. League average 1.53 goals per team per game. Moved from Saturday: LaLiga's own match page lists Sunday 20 December; the time is not confirmed (lists vary from 17:00 to 20:00 in Spain), so 20:00 is used. Pedri and Espart are expected back for Barcelona.",
-   "presets": {}
+   "basis": "Researched 23:10: Barcelona average four goals a game and coach Flick expects Pedri and Espart back for the last match of the year, while Real Sociedad concede two a game. Expected goals were cut from the table figure of almost five, which no model sustains. Sofascore and a Spanish fantasy site give 20:00 in Spain on Sunday (3:00 AM Monday in Malaysia), though one list still shows 17:00. No price was found.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Individual total 1",
+     "sel": "Over 1.5",
+     "conf": 0.84,
+     "why": "Barcelona average four goals a game and Real Sociedad concede two a game, with Pedri expected back."
+    }
+   }
   },
   {
    "time": "Mon 3:45 AM",
@@ -2878,11 +2980,22 @@
    "league": "LaLiga",
    "home": "Deportivo",
    "away": "Real Madrid",
-   "xg_home": 0.9,
-   "xg_away": 2.16,
+   "xg_home": 1.0,
+   "xg_away": 2.05,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Deportivo 1.25 scored and 1.50 conceded a game over 16; Real Madrid 2.59 scored and 0.82 conceded a game over 17. League average 1.53 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 23:10: Real Madrid have confirmed centre-back Huijsen will miss the trip with a right-knee injury, and they played a Copa del Rey tie against Real Ávila in midweek, so Deportivo's expected goals rise slightly. Deportivo have Aubameyang up front. One fantasy data model makes Madrid about 75% to win and expects around three goals. No price was found.",
+   "presets": {
+    "a": {
+     "def": 1,
+     "fat": 1
+    },
+    "cp": {
+     "tab": "Draw no bet",
+     "sel": "W2",
+     "conf": 0.82,
+     "why": "Real Madrid score more than two and a half goals a game and models make them about 75% to win despite Huijsen's absence."
+    }
+   }
   },
   {
    "time": "Mon 4:00 AM",
