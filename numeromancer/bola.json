@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T13:10:00+08:00",
- "window": "Fri 4:40 PM – Thu 1:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-18T14:15:00+08:00",
+ "window": "Fri 4:40 PM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
@@ -1036,11 +1036,25 @@
    "league": "Bundesliga",
    "home": "SV Elversberg",
    "away": "Hamburg SV",
-   "xg_home": 2.51,
-   "xg_away": 1.24,
+   "xg_home": 2.3,
+   "xg_away": 1.2,
    "book_over25": 1.57,
-   "basis": "Model estimate from league tables (not yet researched): SV Elversberg 2.00 scored and 2.08 conceded a game over 13; Hamburg SV 1.00 scored and 2.15 conceded a game over 13. League average 1.75 goals per team per game. Bookmaker Over 2.5 about 1.57.",
-   "presets": {}
+   "basis": "Researched 14:15: Elversberg won 4-1 at Paderborn last time out and are expected to name the same side, with only Campbell (ankle) a doubt; they score and concede about two a game. Hamburg lost to Schalke and are without centre-back Omari (ankle surgery), captain Remberg and Muheim, with Poulsen, Nadir and Pherai short of fitness or doubtful. Over 2.5 about 1.57.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "a": {
+     "form": -1,
+     "def": 2
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.84,
+     "why": "Elversberg's games average about four goals and Hamburg are missing two first-choice defenders."
+    }
+   }
   },
   {
    "time": "Sat 10:30 PM",
@@ -1527,11 +1541,24 @@
    "league": "LaLiga",
    "home": "Valencia",
    "away": "Espanyol",
-   "xg_home": 0.88,
-   "xg_away": 1.02,
+   "xg_home": 1.15,
+   "xg_away": 0.95,
    "book_over25": 2.05,
-   "basis": "Model estimate from league tables (not yet researched): Valencia 0.94 scored and 1.44 conceded a game over 16; Espanyol 1.07 scored and 1.07 conceded a game over 15. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 2.05.",
-   "presets": {}
+   "basis": "Researched 14:15: the sides are a point apart in mid-table. Valencia drew at Atlético last week and Danjuma has three goals in two games, but striker Hugo Duro is suspended and Diego López and Dieng are injured. Espanyol are without Moscardo and Calatrava, with top scorer cover Kike García out or doubtful. Valencia are about 2.13, the draw 3.35 and Espanyol 3.55; Over 2.5 about 2.05.",
+   "presets": {
+    "h": {
+     "att": 1
+    },
+    "a": {
+     "att": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.82,
+     "why": "Both teams score little, Valencia's home games are usually low scoring and each side is missing a forward."
+    }
+   }
   },
   {
    "time": "Sat 11:15 PM",
@@ -1552,10 +1579,21 @@
    "home": "Excelsior",
    "away": "AZ Alkmaar",
    "xg_home": 1.3,
-   "xg_away": 1.92,
+   "xg_away": 1.8,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Excelsior 1.47 scored and 2.07 conceded a game over 15; AZ Alkmaar 1.94 scored and 1.31 conceded a game over 16. League average 1.86 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 14:15: AZ's expected goals trimmed slightly because Hornkamp, Oufkir, Schouten, Smit, Resink and goalkeeper Zoet are out and Patati is doubtful. Excelsior have no confirmed absentees, though Naujoks, Garden and Widell are listed as doubts with illness or knocks. Excelsior concede about two a game; no price was found.",
+   "presets": {
+    "a": {
+     "att": 1,
+     "def": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.79,
+     "why": "Excelsior concede about two goals a game at home and AZ still score freely despite their absences."
+    }
+   }
   },
   {
    "time": "Sun 12:00 AM",
@@ -1563,11 +1601,27 @@
    "league": "Süper Lig",
    "home": "Galatasaray",
    "away": "Alanyaspor",
-   "xg_home": 2.68,
-   "xg_away": 0.8,
+   "xg_home": 2.35,
+   "xg_away": 0.75,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Galatasaray 2.47 scored and 1.27 conceded a game over 15; Alanyaspor 0.87 scored and 1.67 conceded a game over 15. League average 1.52 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 14:15: Galatasaray's expected goals cut because Osimhen (knee) and Rafael Leão (muscle) are out, with Deniz Gül expected up front; one site also lists Davinson Sánchez as suspended. Galatasaray lead with 38 points, are unbeaten at home and have won nine of the last ten meetings. Alanyaspor have one draw and four defeats in their last five (4 scored, 9 conceded) and miss Yusuf Özdemir and İbrahim Kaya. No price was found.",
+   "presets": {
+    "h": {
+     "form": 1,
+     "att": 2
+    },
+    "a": {
+     "form": -1,
+     "att": 1
+    },
+    "ha": 2,
+    "cp": {
+     "tab": "Individual total 2",
+     "sel": "Under 1.5",
+     "conf": 0.8,
+     "why": "Alanyaspor have scored four goals in their last five games and face the unbeaten home leaders."
+    }
+   }
   },
   {
    "time": "Sun 12:15 AM",
@@ -1587,11 +1641,22 @@
    "league": "Serie A",
    "home": "AC Milan",
    "away": "Como",
-   "xg_home": 1.41,
-   "xg_away": 1.09,
+   "xg_home": 1.6,
+   "xg_away": 1.25,
    "book_over25": 1.71,
-   "basis": "Model estimate from league tables (not yet researched): AC Milan 2.07 scored and 1.00 conceded a game over 15; Como 1.67 scored and 0.87 conceded a game over 15. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.71.",
-   "presets": {}
+   "basis": "Researched 14:15: expected goals raised from the table figures. Milan have won six of seven home league games, scoring 19, and drew at Napoli last week; Como are fifth but have kept no clean sheet in eight away games, and both teams scored in five of them. Como expect Douvikas up front with Nico Paz behind and Milla back on the bench; no major absences were found for either side. Milan were seen at about 2.50 to win and Over 2.5 about 1.71.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "stakes": 2,
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.76,
+     "why": "Milan score freely at home and Como have conceded in every away game this season."
+    }
+   }
   },
   {
    "time": "Sun 1:00 AM",
@@ -1671,11 +1736,26 @@
    "league": "Premier League",
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
-   "xg_home": 1.14,
-   "xg_away": 0.86,
-   "book_over25": 1.63,
-   "basis": "Model estimate from league tables (not yet researched): Liverpool 1.40 scored and 1.00 conceded a game over 15; Tottenham Hotspur 1.14 scored and 0.93 conceded a game over 14. League average 1.40 goals per team per game. Bookmaker Over 2.5 about 1.63.",
-   "presets": {}
+   "xg_home": 1.85,
+   "xg_away": 1.2,
+   "book_over25": 1.65,
+   "basis": "Researched 14:15: expected goals raised well above the table figures, in line with the market. Liverpool are fourth, beat Bournemouth 4-2 in the cup in midweek and have had over 2.5 goals in eight of their last ten, but Van Dijk is a knee doubt and Gravenberch, Leoni, Bradley, Endo and Ekitike are out. Tottenham are 12th after a 2-0 defeat at Hull; Tonali and Van Hecke are expected back, but Simons, Odobert, Savio and Mudryk are out and Tosin has a calf injury. Liverpool are about 1.78 to 1.88 and Over 2.5 about 1.61 to 1.69.",
+   "presets": {
+    "h": {
+     "att": 1,
+     "def": 1
+    },
+    "a": {
+     "form": -1,
+     "att": 2
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.8,
+     "why": "Liverpool's games have been high scoring and both defences are missing players, so two goals or more is likely."
+    }
+   }
   },
   {
    "time": "Sun 1:30 AM",
@@ -1683,11 +1763,27 @@
    "league": "Bundesliga",
    "home": "RB Leipzig",
    "away": "Borussia Dortmund",
-   "xg_home": 1.68,
-   "xg_away": 1.64,
+   "xg_home": 1.75,
+   "xg_away": 1.45,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): RB Leipzig 2.77 scored and 1.77 conceded a game over 13; Borussia Dortmund 1.77 scored and 0.85 conceded a game over 13. League average 1.75 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 14:15: Dortmund's attack is marked down because top scorer Nmecha (7 goals) is suspended, and goalkeeper Kobel is out after knee surgery along with Can, Konstantelias, Kaba and Inácio. Leipzig lost 2-0 at Köln, have Estève back but are without Lukeba, Seiwald and Ouédraogo; they average almost three goals a game. No price was found.",
+   "presets": {
+    "h": {
+     "form": -1,
+     "def": 1
+    },
+    "a": {
+     "att": 1,
+     "def": 1
+    },
+    "stakes": 2,
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.8,
+     "why": "Leipzig score and concede freely, and Dortmund are without their top scorer and first-choice goalkeeper."
+    }
+   }
   },
   {
    "time": "Sun 1:30 AM",
@@ -1695,11 +1791,27 @@
    "league": "LaLiga",
    "home": "Osasuna",
    "away": "Villarreal",
-   "xg_home": 1.04,
-   "xg_away": 1.7,
+   "xg_home": 1.2,
+   "xg_away": 1.35,
    "book_over25": 1.69,
-   "basis": "Model estimate from league tables (not yet researched): Osasuna 1.00 scored and 1.81 conceded a game over 16; Villarreal 1.63 scored and 1.25 conceded a game over 16. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.69.",
-   "presets": {}
+   "basis": "Researched 14:15: expected goals pulled toward each other. Both sides played the Copa on Wednesday and are expected to rotate back. Osasuna are 12th, have Budimir (10 goals) but miss Bretones, Aitor Fernández, Bonel and Moi Gómez. Villarreal are eighth and unbeaten in seven, without Renato Veiga, Buchanan, Saliba and Diatta. Over 2.5 about 1.69.",
+   "presets": {
+    "h": {
+     "fat": 1,
+     "def": 1
+    },
+    "a": {
+     "form": 1,
+     "fat": 1,
+     "def": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.74,
+     "why": "Both teams played in midweek and their expected goals are moderate, so four or more goals is unlikely."
+    }
+   }
   },
   {
    "time": "Sun 1:30 AM",
@@ -2827,6 +2939,42 @@
    "xg_away": 0.5,
    "book_over25": null,
    "basis": "Cup tie, model estimate (not yet researched): Galatasaray rated from its league table; Muşspor treated as a lower-league side. Cup sides often rotate.",
+   "presets": {}
+  },
+  {
+   "time": "Thu 6:00 PM",
+   "sort": 29968440,
+   "league": "Turkish Cup",
+   "home": "Gaziantep FK",
+   "away": "Balıkesirspor",
+   "xg_home": 1.5,
+   "xg_away": 0.85,
+   "book_over25": null,
+   "basis": "Cup tie, model estimate (not yet researched): Gaziantep FK rated from its league table; Balıkesirspor treated as a lower-league side. Cup sides often rotate.",
+   "presets": {}
+  },
+  {
+   "time": "Fri 12:00 AM",
+   "sort": 29968800,
+   "league": "Turkish Cup",
+   "home": "Trabzonspor",
+   "away": "Sebatspor",
+   "xg_home": 2.4,
+   "xg_away": 0.55,
+   "book_over25": null,
+   "basis": "Cup tie, model estimate (not yet researched): Trabzonspor rated from its league table; Sebatspor treated as a lower-league side. Cup sides often rotate.",
+   "presets": {}
+  },
+  {
+   "time": "Fri 1:30 AM",
+   "sort": 29968890,
+   "league": "Turkish Cup",
+   "home": "Besiktas",
+   "away": "Eskişehirspor",
+   "xg_home": 2.5,
+   "xg_away": 0.6,
+   "book_over25": null,
+   "basis": "Cup tie, model estimate (not yet researched): Besiktas rated from its league table; Eskişehirspor treated as a lower-league side. Cup sides often rotate.",
    "presets": {}
   }
  ]
