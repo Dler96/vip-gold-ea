@@ -1,138 +1,9 @@
 {
- "updated": "2026-12-19T00:07:00+08:00",
- "window": "Sat 1:00 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-19T01:10:00+08:00",
+ "window": "Sat 1:30 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Sat 1:00 AM",
-   "sort": 29960220,
-   "league": "Süper Lig",
-   "home": "Amed SFK",
-   "away": "Goztepe",
-   "xg_home": 1.9,
-   "xg_away": 1.4,
-   "book_over25": 1.8,
-   "basis": "Checked 04:09: no important change, numbers unchanged; Turkish reports agree that seven Göztepe players are missing, including Miroshi, Furkan Bayır, Anjorin, Bayrakdar, Bekiroğlu and goalkeeper Gugeshashvili, who has been left out of the squad. Amed have Ballet suspended and Krasniqi and Bülbül injured, but Dia Saba, who has six league goals, and Soyalp are back from suspension. Reports disagree on Mehmet Yeşil. Amed are fourth, have won six of eight home games and striker Orban has 14 goals, while Göztepe have lost one of eight away. Amed are about 2.10 to 2.27 to win and Over 2.5 is quoted between 1.80 and 2.00.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "att": 1
-    },
-    "a": {
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.79,
-     "why": "Amed's home games and Göztepe's away games both average more than three goals, and each side has a forward in good scoring form."
-    }
-   }
-  },
-  {
-   "time": "Sat 1:00 AM",
-   "sort": 29960220,
-   "league": "Süper Lig",
-   "home": "Kasimpasa",
-   "away": "Fenerbahce",
-   "xg_home": 1.1,
-   "xg_away": 2.15,
-   "book_over25": 1.5,
-   "basis": "Checked 04:09: numbers unchanged; Lukaku is back in training and expected in Fenerbahçe's squad, with Asensio and Mert Hakan Yandaş out. One report also lists defender Oosterwolde as out, though most do not. Coach Belözoğlu returns from a touchline ban against his former club. Fenerbahçe beat Trabzonspor 3-1 on Sunday and are unbeaten in six. Kasımpaşa are unbeaten in seven home league games but have drawn five of them, with both teams scoring in six; Demirbay is suspended and Çörekçi, Frimpong and Mouanga are injured. Fenerbahçe are about 1.42 to 1.50 to win and Over 2.5 is about 1.50.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 1
-    },
-    "a": {
-     "form": 1,
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Result + Total",
-     "sel": "2X and Over 1.5",
-     "conf": 0.7,
-     "why": "Fenerbahçe are unbeaten in six and have the stronger attack, while Kasımpaşa have four players out but draw often at home."
-    }
-   }
-  },
-  {
-   "time": "Sat 1:00 AM",
-   "sort": 29960220,
-   "league": "Coupe de France",
-   "home": "Nice",
-   "away": "Toulouse",
-   "xg_home": 1.65,
-   "xg_away": 1.3,
-   "book_over25": 1.8,
-   "basis": "Checked 04:09: Toulouse have named their squad, which includes McKenzie, Messali, who had been doubtful, and forwards Tengstedt, Russell-Rowe and Hidalgo. Nice's expected goals are trimmed slightly because a local predicted line-up leaves Wahi and Amoura out of the attack. Nice will rest goalkeeper Diouf, so Boulhendi starts, and Niflore may start in goal for Toulouse. Sofiane Diop is back from an ankle injury, and only long-term absentees Abergel, Bombito and Mendy are out for Nice, who promised a few changes but a strong side. Sigur is suspended and defender Nicolaisen injured for Toulouse, who drew 1-1 at Auxerre last week. Nice have lost their last two league games and were last seen at about 1.96 to 2.25 to win. Over 2.5 prices vary from 1.55 to 1.80.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "def": 1
-    },
-    "a": {
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.76,
-     "why": "Nice plan to field a fairly strong side with Diop back, and both teams' league games have been fairly open."
-    }
-   }
-  },
-  {
-   "time": "Sat 1:00 AM",
-   "sort": 29960220,
-   "league": "Coupe de France",
-   "home": "Nimes",
-   "away": "AS Cannes",
-   "xg_home": 1.05,
-   "xg_away": 1.25,
-   "book_over25": 1.96,
-   "basis": "Checked 01:09: no new team news found, numbers unchanged; defender Pablo Martinez is confirmed as suspended for Nîmes. They lead their National 1 group and have lost once in 17 games this season, and won 5-2 last time out, but have not played since 5 December. Cannes are fifth in Ligue 3, a division higher, with only nine goals conceded in 15 league games. They have drawn seven of those and won just two of eight away. Cannes are about 2.06 to 2.14 to win and Over 2.5 is about 1.96.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "def": 1
-    },
-    "a": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.77,
-     "why": "Cannes have conceded only nine goals in 15 league games, and fewer than half of both teams' recent games in this setting had three or more goals."
-    }
-   }
-  },
-  {
-   "time": "Sat 1:00 AM",
-   "sort": 29960220,
-   "league": "Coupe de France",
-   "home": "Stade de Reims",
-   "away": "Rouen",
-   "xg_home": 1.8,
-   "xg_away": 0.9,
-   "book_over25": 1.72,
-   "basis": "Checked 04:09: no new team news found, numbers unchanged; Reims and the French federation both confirm the tie was moved to Friday 18 December at 6 PM French time, which is 1:00 AM on Saturday in Malaysia. Reims are fourth in Ligue 2 and have won four of their last five with four clean sheets, while Rouen are third in the division below and have rarely lost by two goals away from home. One database lists Gbane and Sylla as injured for Reims and Gakpa for Rouen, though neither club has confirmed its squad, and some rotation is possible. Reims are about 1.62 to 1.67 to win and Over 2.5 was seen at about 1.72.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Draw no bet",
-     "sel": "W1",
-     "conf": 0.76,
-     "why": "Reims are a division higher, at home and have won four of their last five, though Rouen are strong in their own league."
-    }
-   }
-  },
   {
    "time": "Sat 1:30 AM",
    "sort": 29960250,
@@ -889,11 +760,19 @@
    "league": "League One",
    "home": "Barnsley",
    "away": "Huddersfield Town",
-   "xg_home": 0.73,
-   "xg_away": 2.04,
+   "xg_home": 1.05,
+   "xg_away": 1.6,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Barnsley 0.89 scored and 1.83 conceded a game over 18; Huddersfield Town 1.83 scored and 0.83 conceded a game over 18. League average 1.39 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 01:10: expected goals pulled toward each other from the table figures, toward a data model that has Barnsley averaging about 1.3 scored and 1.8 conceded and Huddersfield 1.5 scored and 1.2 conceded, with Huddersfield's away scoring in line with their chances. Joe Taylor is Huddersfield's top scorer. Kick-off is 12:30 UK time at Oakwell in this Yorkshire derby. No confirmed team news or price was found.",
+   "presets": {
+    "stakes": 1,
+    "cp": {
+     "tab": "Individual total 2",
+     "sel": "Over 0.5",
+     "conf": 0.78,
+     "why": "Huddersfield score about one and a half goals a game away and Barnsley concede almost two a game."
+    }
+   }
   },
   {
    "time": "Sat 8:30 PM",
@@ -1867,11 +1746,18 @@
    "league": "Coupe de France",
    "home": "Chateaubriant",
    "away": "Brest",
-   "xg_home": 0.73,
-   "xg_away": 2.18,
+   "xg_home": 0.75,
+   "xg_away": 2.0,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Chateaubriant treated as a lower-league side; Brest rated from its league table. Cup sides often rotate.",
-   "presets": {}
+   "basis": "Researched 01:10: a French preview expects Brest to field Ajorque, Edjouma and Chotard and notes they have no official game until 2 January, so heavy rotation looks less likely; Brest's expected goals were still trimmed slightly for a cup tie away at a lower-league side. The same preview leans to fewer than four goals. No confirmed team news or price was found.",
+   "presets": {
+    "cp": {
+     "tab": "1X2",
+     "sel": "W2",
+     "conf": 0.7,
+     "why": "Brest are several divisions higher and are expected to field regulars such as Ajorque, with no league game until January."
+    }
+   }
   },
   {
    "time": "Sun 1:00 AM",
@@ -2056,11 +1942,18 @@
    "league": "Serie B",
    "home": "Ascoli",
    "away": "Modena",
-   "xg_home": 1.08,
-   "xg_away": 1.4,
+   "xg_home": 1.2,
+   "xg_away": 1.1,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Ascoli 1.65 scored and 1.18 conceded a game over 17; Modena 1.76 scored and 0.71 conceded a game over 17. League average 1.34 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 01:10: expected goals changed from the table figures toward a data model that makes Ascoli about 41% to win, the draw 30% and Modena 29%, with Over 2.5 only about 42% and Under 3.5 about 79%. Ascoli drew 3-3 with Juve Stabia in their last game, while Modena concede about 0.7 a game. Kick-off is 19:30 in Italy. No confirmed team news or price was found.",
+   "presets": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.78,
+     "why": "Modena concede well under a goal a game and a data model makes four or more goals only about a one-in-five chance."
+    }
+   }
   },
   {
    "time": "Sun 3:30 AM",
@@ -2215,18 +2108,6 @@
      "why": "PSG face a side several divisions lower, though they are missing several first-choice attackers and will rotate."
     }
    }
-  },
-  {
-   "time": "Sun 4:30 AM",
-   "sort": 29961870,
-   "league": "Primeira Liga",
-   "home": "Arouca",
-   "away": "Casa Pia",
-   "xg_home": 1.57,
-   "xg_away": 0.53,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Arouca 1.14 scored and 0.86 conceded a game over 14; Casa Pia 0.64 scored and 1.71 conceded a game over 14. League average 1.36 goals per team per game.",
-   "presets": {}
   },
   {
    "time": "Sun 2:00 PM",
@@ -2722,6 +2603,18 @@
    "xg_away": 1.47,
    "book_over25": 1.95,
    "basis": "Model estimate from league tables (not yet researched): Burgos 1.39 scored and 1.33 conceded a game over 18; Girona 1.67 scored and 0.94 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 1.95. Moved from Saturday: LaLiga's own match page lists Sunday 20 December at El Plantío, and two fixture lists give 17:00 in Spain.",
+   "presets": {}
+  },
+  {
+   "time": "Mon 12:00 AM",
+   "sort": 29963040,
+   "league": "Primeira Liga",
+   "home": "Arouca",
+   "away": "Casa Pia",
+   "xg_home": 1.57,
+   "xg_away": 0.53,
+   "book_over25": null,
+   "basis": "Model estimate from league tables (not yet researched): Arouca 1.14 scored and 0.86 conceded a game over 14; Casa Pia 0.64 scored and 1.71 conceded a game over 14. League average 1.36 goals per team per game. Kick-off moved: two fixture sites now list Sunday 20 December at 16:00 UTC, though one older listing still shows Saturday evening.",
    "presets": {}
   },
   {
