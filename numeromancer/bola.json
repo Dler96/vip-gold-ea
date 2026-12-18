@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:09:00+08:00",
+ "updated": "2026-12-18T13:10:00+08:00",
  "window": "Fri 4:40 PM – Thu 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -726,11 +726,26 @@
    "league": "Premier League",
    "home": "Brentford",
    "away": "Newcastle United",
-   "xg_home": 1.87,
-   "xg_away": 0.9,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Brentford 1.87 scored and 0.87 conceded a game over 15; Newcastle United 1.40 scored and 1.33 conceded a game over 15. League average 1.40 goals per team per game.",
-   "presets": {}
+   "xg_home": 1.6,
+   "xg_away": 1.0,
+   "book_over25": 1.55,
+   "basis": "Researched 12:10: expected goals trimmed from the table figures because previews expect a tight game. Brentford are fourth with the second-best defence (13 conceded in 15), unbeaten in five, and won 2-0 at Fulham last time out; Henry, Hickey, Wilson and Collins are out and Ajer and Furo are doubtful. Newcastle are ninth and won 3-0 at Ipswich, but miss Livramento, the suspended Dedic and goalkeeper Jaouen, with Willock and Elanga doubtful through illness. Brentford are about 1.85 to win and Under 2.5 about 2.50, which puts Over 2.5 near 1.55.",
+   "presets": {
+    "h": {
+     "form": 1,
+     "def": 1
+    },
+    "a": {
+     "att": 1,
+     "def": 2
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "1X",
+     "conf": 0.76,
+     "why": "Brentford are unbeaten in five with one of the league's best defences, while Newcastle have a defender suspended and two attackers doubtful."
+    }
+   }
   },
   {
    "time": "Sat 8:30 PM",
@@ -834,11 +849,21 @@
    "league": "LaLiga",
    "home": "Sevilla",
    "away": "Racing Santander",
-   "xg_home": 2.58,
-   "xg_away": 1.36,
+   "xg_home": 1.95,
+   "xg_away": 1.3,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Sevilla 1.75 scored and 1.44 conceded a game over 16; Racing Santander 1.56 scored and 2.25 conceded a game over 16. League average 1.53 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 13:10: expected goals cut from the table figures toward data-model projections of about 1.8 to 1.2. Sevilla are fifth with 28 scored and 23 conceded in 16 and are unbeaten in their last five at home in the league, with Miguel Sierra and Robbie Ure their leading attackers; promoted Racing concede about 1.9 a game away but have a seven-goal striker in Zabiri. Most fixture lists confirm Saturday 14:00 in Spain, though a few still show Sunday. No confirmed injury news or Over 2.5 price was found; models make Sevilla about 46% to 71% to win.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.79,
+     "why": "Sevilla score regularly at home and Racing concede almost two a game away, while Racing's striker gives them a goal threat too."
+    }
+   }
   },
   {
    "time": "Sat 9:00 PM",
@@ -862,18 +887,6 @@
    "xg_away": 0.91,
    "book_over25": 1.59,
    "basis": "Model estimate from league tables (not yet researched): Istanbul Basaksehir 2.00 scored and 1.60 conceded a game over 15; Erzurum BB 0.80 scored and 1.60 conceded a game over 15. League average 1.52 goals per team per game. Bookmaker Over 2.5 about 1.59.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 10:00 PM",
-   "sort": 29961480,
-   "league": "Serie A",
-   "home": "Sassuolo",
-   "away": "Parma",
-   "xg_home": 1.54,
-   "xg_away": 1.11,
-   "book_over25": 1.8,
-   "basis": "Model estimate from league tables (not yet researched): Sassuolo 1.20 scored and 2.20 conceded a game over 15; Parma 0.73 scored and 1.73 conceded a game over 15. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.80.",
    "presets": {}
   },
   {
@@ -954,11 +967,21 @@
    "league": "Bundesliga",
    "home": "Bayer Leverkusen",
    "away": "Eintracht Frankfurt",
-   "xg_home": 2.72,
-   "xg_away": 1.37,
+   "xg_home": 2.55,
+   "xg_away": 1.3,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Bayer Leverkusen 2.46 scored and 1.46 conceded a game over 13; Eintracht Frankfurt 1.69 scored and 1.92 conceded a game over 13. League average 1.75 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 12:10: expected goals trimmed slightly toward a data model's 2.5 to 1.2 projection. Leverkusen are second with 32 goals in 13 games, have scored at least twice in 12 of them, won 3-0 at Bremen last time out and have won the last six or seven meetings with Frankfurt. Frankfurt are sixth but concede almost two a game. No confirmed injury list was found for either side. Leverkusen are about 1.50 to win, the draw 5.10 and Frankfurt 5.40; no Over 2.5 price was found.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "cp": {
+     "tab": "Individual total 1",
+     "sel": "Over 1.5",
+     "conf": 0.78,
+     "why": "Leverkusen have scored at least twice in 12 of 13 league games and Frankfurt concede almost two a game."
+    }
+   }
   },
   {
    "time": "Sat 10:30 PM",
@@ -966,11 +989,24 @@
    "league": "Bundesliga",
    "home": "FC Augsburg",
    "away": "SC Paderborn 07",
-   "xg_home": 2.32,
-   "xg_away": 1.4,
+   "xg_home": 2.2,
+   "xg_away": 1.35,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): FC Augsburg 2.38 scored and 1.92 conceded a game over 13; SC Paderborn 07 1.31 scored and 1.62 conceded a game over 13. League average 1.75 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 12:10: Augsburg's expected goals trimmed slightly because midfielder Kömür and Seol missed training this week with flu. Augsburg score freely at home but also concede almost two a game. Paderborn lost 4-1 at home to Elversberg last time out. No price was found.",
+   "presets": {
+    "h": {
+     "att": 1
+    },
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Draw no bet",
+     "sel": "W1",
+     "conf": 0.74,
+     "why": "Augsburg have the much stronger attack and Paderborn have just lost 4-1 at home, though Augsburg have two players with flu."
+    }
+   }
   },
   {
    "time": "Sat 10:30 PM",
@@ -978,11 +1014,21 @@
    "league": "Bundesliga",
    "home": "Mainz",
    "away": "FC Cologne",
-   "xg_home": 1.74,
-   "xg_away": 1.72,
+   "xg_home": 1.8,
+   "xg_away": 1.7,
    "book_over25": 1.53,
-   "basis": "Model estimate from league tables (not yet researched): Mainz 1.92 scored and 2.15 conceded a game over 13; FC Cologne 1.54 scored and 1.38 conceded a game over 13. League average 1.75 goals per team per game. Bookmaker Over 2.5 about 1.53.",
-   "presets": {}
+   "basis": "Researched 12:10: Köln have confirmed goalkeeper Schwäbe will miss the trip with a back problem, so Mainz's expected goals rise slightly. Mainz won 3-1 at Leipzig in their last league game but concede more than two a game, and both teams score regularly. No other confirmed absences were found. Over 2.5 is about 1.53.",
+   "presets": {
+    "a": {
+     "def": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.8,
+     "why": "Mainz concede more than two goals a game, both sides score regularly and Köln are without their first-choice goalkeeper."
+    }
+   }
   },
   {
    "time": "Sat 10:30 PM",
@@ -1050,11 +1096,27 @@
    "league": "Premier League",
    "home": "AFC Bournemouth",
    "away": "Coventry City",
-   "xg_home": 2.24,
-   "xg_away": 1.05,
+   "xg_home": 2.05,
+   "xg_away": 1.0,
    "book_over25": 1.56,
-   "basis": "Model estimate from league tables (not yet researched): AFC Bournemouth 1.40 scored and 1.40 conceded a game over 15; Coventry City 1.07 scored and 2.20 conceded a game over 15. League average 1.40 goals per team per game. Bookmaker Over 2.5 about 1.56.",
-   "presets": {}
+   "basis": "Researched 12:10: Coventry lost 6-0 at home to Aston Villa last time out, have conceded 33 in 15 and are without Awoniyi, Wright, Eccles and Woolfenden, with Yirenkyi and Amenda doubtful, so their attack is marked down. Bournemouth have lost their last two (4-1 at Arsenal, 2-0 at home to Hull) and miss Araujo, Tóth and Juanlu. The market makes Bournemouth about 70% to win, Over 2.5 about 63% (around 1.56) and both teams to score about 54%.",
+   "presets": {
+    "h": {
+     "form": -1,
+     "def": 1
+    },
+    "a": {
+     "form": -1,
+     "att": 2,
+     "def": 1
+    },
+    "cp": {
+     "tab": "Draw no bet",
+     "sel": "W1",
+     "conf": 0.8,
+     "why": "Coventry have conceded 33 goals in 15 games and are missing two strikers, while Bournemouth are at home."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1062,11 +1124,27 @@
    "league": "Premier League",
    "home": "Leeds United",
    "away": "Fulham",
-   "xg_home": 1.37,
-   "xg_away": 0.66,
+   "xg_home": 1.45,
+   "xg_away": 0.8,
    "book_over25": 1.95,
-   "basis": "Model estimate from league tables (not yet researched): Leeds United 1.27 scored and 0.80 conceded a game over 15; Fulham 1.00 scored and 1.33 conceded a game over 15. League average 1.40 goals per team per game. Bookmaker Over 2.5 about 1.95.",
-   "presets": {}
+   "basis": "Researched 12:10: Leeds are sixth with one of the league's tightest defences (12 conceded in 15) and three wins in their last five, but are without Aaronson, Okafor and Joseph. Fulham are 16th, winless in five, and miss the suspended Bassey plus Smith Rowe, Bobb, King, Larsson, Sessegnon and goalkeeper Lecomte. The market has Leeds about 54% to win and Under 2.5 about 53%, so Over 2.5 sits near 1.95.",
+   "presets": {
+    "h": {
+     "form": 1,
+     "att": 2
+    },
+    "a": {
+     "form": -1,
+     "att": 2,
+     "def": 2
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "1X",
+     "conf": 0.79,
+     "why": "Leeds are strong at home and in better form, while Fulham are winless in five with seven players out."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1074,11 +1152,26 @@
    "league": "Premier League",
    "home": "Manchester City",
    "away": "Hull City",
-   "xg_home": 1.6,
-   "xg_away": 1.21,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Manchester City 2.00 scored and 1.33 conceded a game over 15; Hull City 1.36 scored and 1.00 conceded a game over 14. League average 1.40 goals per team per game.",
-   "presets": {}
+   "xg_home": 2.25,
+   "xg_away": 0.85,
+   "book_over25": 1.35,
+   "basis": "Researched 12:10: City's expected goals raised because Hull are missing five players, mostly midfielders (Iroegbunam, Matazo, Morita, Stroud and Targett), plus forward Vaz, with Gelhardt doubtful. City report no new injuries and Haaland has 13 league goals, but they have drawn four of their last five. Hull are sixth and have won four of their last five, including 2-0 wins over Tottenham and Bournemouth. City are about 1.20 to win and Under 2.5 about 3.20, so Over 2.5 is near 1.35.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "a": {
+     "form": 1,
+     "att": 1,
+     "def": 2
+    },
+    "cp": {
+     "tab": "Individual total 1",
+     "sel": "Over 1.5",
+     "conf": 0.7,
+     "why": "City are at home against a Hull side missing several midfielders, though City have drawn four of their last five."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -2074,6 +2167,18 @@
    "xg_away": 1.59,
    "book_over25": 1.8,
    "basis": "Model estimate from league tables (not yet researched): Venezia 0.67 scored and 1.73 conceded a game over 15; Monza 1.57 scored and 2.07 conceded a game over 14. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.80.",
+   "presets": {}
+  },
+  {
+   "time": "Sun 10:00 PM",
+   "sort": 29962920,
+   "league": "Serie A",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "xg_home": 1.54,
+   "xg_away": 1.11,
+   "book_over25": 1.8,
+   "basis": "Model estimate from league tables (not yet researched): Sassuolo 1.20 scored and 2.20 conceded a game over 15; Parma 0.73 scored and 1.73 conceded a game over 15. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.80. Kick-off moved: several fixture lists (fantacalcio.it, t-online, theScore) now give Sunday 20 December at 15:00 in Italy, not Saturday.",
    "presets": {}
   },
   {
