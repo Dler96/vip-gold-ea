@@ -1,93 +1,9 @@
 {
- "updated": "2026-12-19T01:10:00+08:00",
- "window": "Sat 1:30 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-19T02:10:00+08:00",
+ "window": "Sat 3:00 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Sat 1:30 AM",
-   "sort": 29960250,
-   "league": "2. Bundesliga",
-   "home": "1. FC Nürnberg",
-   "away": "VfL Osnabruck",
-   "xg_home": 1.85,
-   "xg_away": 1.0,
-   "book_over25": 1.57,
-   "basis": "Checked 04:09: no important change, numbers unchanged; Osnabrück get defender Fabinski back from suspension but are still without Wagner. Nürnberg's defence stays marked down slightly because reports after Thursday's press conference say centre-back Otto will probably miss out. Midfielder Becker returns to the squad after a knee operation but is likely to start on the bench. Javier Fernández and Kalogeropoulos are back from suspension, but striker Zoma is still out after shoulder surgery. Nürnberg have one point from their last four league games. Osnabrück are reported without a win in six and have scored six in nine league games since October. Nürnberg are about 1.71 to 1.85 to win and Over 2.5 between 1.54 and 1.60.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "att": 1,
-     "def": 1
-    },
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Individual total 2",
-     "sel": "Under 1.5",
-     "conf": 0.74,
-     "why": "Osnabrück have scored only six goals in nine league games since October and are without a win in six."
-    }
-   }
-  },
-  {
-   "time": "Sat 1:30 AM",
-   "sort": 29960250,
-   "league": "2. Bundesliga",
-   "home": "Energie Cottbus",
-   "away": "Holstein Kiel",
-   "xg_home": 1.25,
-   "xg_away": 1.72,
-   "book_over25": 1.48,
-   "basis": "Checked 04:09: no important change, numbers unchanged. Guwara and Copado are listed as out or doubtful for Cottbus. Coach Wollitz has publicly criticised his squad after a 3-0 defeat at Dresden and announced a winter overhaul. Top scorer Engelhardt and Guttau are out. Kiel, without Tolkin, Skrzybski, Kaprálik and Nekić, have won four in a row and have not conceded in three league games, though they have scored only three in seven away league games. Kiel are about 1.92 to 2.02 to win and Over 2.5 about 1.48.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "att": 1,
-     "def": 1
-    },
-    "a": {
-     "form": 1,
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "2X",
-     "conf": 0.73,
-     "why": "Kiel have won four in a row and Cottbus are missing their top scorer, though Kiel have won only once away in the league."
-    }
-   }
-  },
-  {
-   "time": "Sat 1:30 AM",
-   "sort": 29960250,
-   "league": "Serie A",
-   "home": "Frosinone",
-   "away": "Lazio",
-   "xg_home": 1.6,
-   "xg_away": 2.05,
-   "book_over25": 1.33,
-   "basis": "Checked 04:09: numbers unchanged; reports from Lazio's final training session expect Doekhi, Provstgaard and Nuno Tavares in defence, though some still call Zaccagni and Tavares doubts. Coach Gattuso said tests on Zaccagni's knee showed only a bruise and he has trained with little pain, so most previews have him starting, and tonight's predicted line-ups still include him. Rovella may replace Taylor in midfield. Gattuso says Marusic is available, although DAZN lists him as out along with Sutalo; left-back Pedraza is out and Nuno Tavares is expected to start. Gattuso also said the squad is tired, so Lazio's expected goals stay slightly trimmed. Lazio lead the league unbeaten and have won six of seven away games, but have the Supercoppa final with Inter on Tuesday. Frosinone are sixth and their eight home games have produced 33 goals; Monterisi is suspended and Birligea injured, and reports disagree on whether Kvernadze is fit. Lazio were last seen at about 2.15 to 2.30 and Over 2.5 at about 1.33.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "def": 1
-    },
-    "a": {
-     "form": 1,
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "2X",
-     "conf": 0.72,
-     "why": "Lazio are unbeaten in 15 league games, have won six of seven away and reportedly do not plan to rotate, though Frosinone score freely at home."
-    }
-   }
-  },
   {
    "time": "Sat 3:00 AM",
    "sort": 29960340,
@@ -1191,11 +1107,21 @@
    "league": "Championship",
    "home": "Derby County",
    "away": "Lincoln City",
-   "xg_home": 1.28,
-   "xg_away": 1.16,
+   "xg_home": 1.25,
+   "xg_away": 1.1,
    "book_over25": 2,
-   "basis": "Model estimate from league tables (not yet researched): Derby County 0.90 scored and 1.71 conceded a game over 21; Lincoln City 1.00 scored and 1.71 conceded a game over 21. League average 1.41 goals per team per game. Bookmaker Over 2.5 about 2.00.",
-   "presets": {}
+   "basis": "Researched 02:10: both sides are in the bottom four, and Lincoln have not scored more than once in any of their last six league games; one data model projects only 1.2 to 1.3 goals each. Derby lost 1-0 at Blackburn last time out after a 3-0 home win over Bristol City. No confirmed team news was found. Derby are about 2.15 to win and Over 2.5 about 2.00.",
+   "presets": {
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.78,
+     "why": "Both teams are near the bottom and Lincoln have not scored more than once in six straight league games."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1454,11 +1380,19 @@
    "league": "League Two",
    "home": "Grimsby Town",
    "away": "Barnet",
-   "xg_home": 1.63,
-   "xg_away": 1.54,
+   "xg_home": 1.45,
+   "xg_away": 1.35,
    "book_over25": 1.53,
-   "basis": "Model estimate from league tables (not yet researched): Grimsby Town 1.74 scored and 1.21 conceded a game over 19; Barnet 1.94 scored and 1.17 conceded a game over 18. League average 1.36 goals per team per game. Bookmaker Over 2.5 about 1.53.",
-   "presets": {}
+   "basis": "Researched 02:10: a top-four clash, with Barnet top of League Two and Grimsby fourth, so expected goals were trimmed from the table figures. Barnet have won three of their last five and have two ten-goal forwards in Tshimanga and Kabongo; Grimsby are unbeaten in four. One data model makes Under 3.5 about 67% and another leans to fewer than three goals. No confirmed team news was found. Over 2.5 about 1.53.",
+   "presets": {
+    "stakes": 2,
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.7,
+     "why": "Top-of-the-table clashes tend to be cautious and data models make four or more goals about a one-in-three chance."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1514,11 +1448,21 @@
    "league": "League Two",
    "home": "Walsall",
    "away": "Shrewsbury Town",
-   "xg_home": 2.27,
-   "xg_away": 0.85,
+   "xg_home": 1.85,
+   "xg_away": 1.0,
    "book_over25": 1.63,
-   "basis": "Model estimate from league tables (not yet researched): Walsall 1.56 scored and 0.89 conceded a game over 18; Shrewsbury Town 1.26 scored and 1.95 conceded a game over 19. League average 1.36 goals per team per game. Bookmaker Over 2.5 about 1.63.",
-   "presets": {}
+   "basis": "Researched 02:10: Walsall's expected goals cut from the table figure toward a data model's 1.9 to 1.1 projection. Walsall are in the top five with two league defeats all season, though they lost 2-0 at home to Crawley last time out; Shrewsbury are in the bottom half with four defeats in their last five (form LWLLL) and lost 4-1 at York. No confirmed team news was found. Walsall are about 1.86 to win and Over 2.5 about 1.63.",
+   "presets": {
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "1X",
+     "conf": 0.78,
+     "why": "Walsall have lost only twice in the league all season and Shrewsbury have lost four of their last five."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1576,11 +1520,18 @@
    "league": "Scottish Prem",
    "home": "Motherwell",
    "away": "Dundee",
-   "xg_home": 1.5,
-   "xg_away": 1.18,
+   "xg_home": 1.45,
+   "xg_away": 1.1,
    "book_over25": 1.63,
-   "basis": "Model estimate from league tables (not yet researched): Motherwell 1.11 scored and 1.56 conceded a game over 18; Dundee 1.22 scored and 1.83 conceded a game over 18. League average 1.56 goals per team per game. Bookmaker Over 2.5 about 1.63.",
-   "presets": {}
+   "basis": "Researched 02:10: expected goals trimmed slightly toward a data model's 1.5 to 1.1 projection, which notes Dundee score about 14% fewer away than predicted. Dundee are a place or two above Motherwell and have won the last two meetings 2-1; another model makes Motherwell about 42% to win. Kick-off is 15:00 UK time at Fir Park. No confirmed team news was found. Over 2.5 about 1.63.",
+   "presets": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.76,
+     "why": "Neither side scores freely, Dundee score below their chances away and recent meetings have had three goals or fewer."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1813,11 +1764,18 @@
    "league": "Belgian Pro League",
    "home": "Cercle Brugge KSV",
    "away": "Zulte-Waregem",
-   "xg_home": 1.59,
-   "xg_away": 1.53,
+   "xg_home": 1.5,
+   "xg_away": 1.3,
    "book_over25": 1.63,
-   "basis": "Model estimate from league tables (not yet researched): Cercle Brugge KSV 1.29 scored and 1.86 conceded a game over 14; Zulte-Waregem 1.43 scored and 1.71 conceded a game over 14. League average 1.58 goals per team per game. Bookmaker Over 2.5 about 1.63.",
-   "presets": {}
+   "basis": "Researched 02:10: kick-off confirmed by Sporza for Saturday 18:15 Belgian time. A data model makes Cercle about 45% to win, the draw 25% and Zulte 30%, with Under 4.5 about 79%, so expected goals were trimmed slightly. Cercle beat Mechelen 3-1 and Zulte won 1-0 at Lommel in their last league games; the two August meetings finished 3-3 and 2-2. No confirmed team news was found. Over 2.5 about 1.63.",
+   "presets": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.77,
+     "why": "Both defences concede well over a goal and a half a game and recent meetings have been high scoring."
+    }
+   }
   },
   {
    "time": "Sun 1:30 AM",
