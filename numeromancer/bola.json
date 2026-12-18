@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:10:00+08:00",
+ "updated": "2026-12-18T16:10:00+08:00",
  "window": "Fri 4:40 PM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -776,11 +776,26 @@
    "league": "Championship",
    "home": "Birmingham City",
    "away": "West Ham United",
-   "xg_home": 1.79,
-   "xg_away": 1.47,
+   "xg_home": 1.5,
+   "xg_away": 1.5,
    "book_over25": 1.65,
-   "basis": "Model estimate from league tables (not yet researched): Birmingham City 1.76 scored and 1.14 conceded a game over 21; West Ham United 2.00 scored and 1.33 conceded a game over 21. League average 1.41 goals per team per game. Bookmaker Over 2.5 about 1.65.",
-   "presets": {}
+   "basis": "Researched 16:10: expected goals pulled toward each other from the table figures because this is a meeting of two promotion contenders and data models make it close (about 40% Birmingham, 37% West Ham). Birmingham are at or near the top of the table and have won four of their last five at home; West Ham have scored the most goals of the pair (38 in 17) but are without Laird, Leonard and Lamadrid. Best prices seen: Birmingham 2.70, draw 3.55, West Ham 2.36, and Over 2.5 about 1.65.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "a": {
+     "def": 1,
+     "att": 1
+    },
+    "stakes": 2,
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.77,
+     "why": "Both teams score regularly, West Ham average more than two goals a game and their defence is missing a regular."
+    }
+   }
   },
   {
    "time": "Sat 8:30 PM",
@@ -1252,11 +1267,25 @@
    "league": "Championship",
    "home": "Norwich City",
    "away": "Wolverhampton Wanderers",
-   "xg_home": 1.55,
-   "xg_away": 1.67,
+   "xg_home": 1.35,
+   "xg_away": 1.3,
    "book_over25": 1.71,
-   "basis": "Model estimate from league tables (not yet researched): Norwich City 1.95 scored and 1.52 conceded a game over 21; Wolverhampton Wanderers 1.76 scored and 1.00 conceded a game over 21. League average 1.41 goals per team per game. Bookmaker Over 2.5 about 1.71.",
-   "presets": {}
+   "basis": "Researched 16:10: expected goals cut from the table figures. Wolves are top of the division but have scored about a fifth fewer goals away than their chances suggest, while Norwich have conceded one goal or fewer in five league games in a row. No confirmed injury news was found for either side. Over 2.5 was last seen at about 1.71.",
+   "presets": {
+    "h": {
+     "form": 1
+    },
+    "a": {
+     "form": 1
+    },
+    "stakes": 2,
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.77,
+     "why": "Norwich have conceded one or fewer in five straight league games and Wolves score less freely away from home."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1914,11 +1943,23 @@
    "league": "Serie A",
    "home": "AS Roma",
    "away": "Juventus",
-   "xg_home": 2.09,
-   "xg_away": 1.03,
+   "xg_home": 1.5,
+   "xg_away": 1.25,
    "book_over25": 1.69,
-   "basis": "Model estimate from league tables (not yet researched): AS Roma 2.73 scored and 0.93 conceded a game over 15; Juventus 1.64 scored and 1.07 conceded a game over 14. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.69.",
-   "presets": {}
+   "basis": "Researched 16:10: Roma's expected goals cut well below the table figure because they lost their last two league games, to Bologna and in the derby with Lazio, and a top clash tends to be tighter. Captain Mancini is out with a torn ankle ligament and Molina is also out, so Balerdi is expected in the back three; Rensch is close to returning. Juventus' figure rises slightly against the weakened defence. Most fixture lists confirm Saturday 20:45 in Rome, though one Italian site still shows Sunday. Over 2.5 about 1.69.",
+   "presets": {
+    "h": {
+     "form": -1,
+     "def": 2
+    },
+    "stakes": 2,
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.76,
+     "why": "Big games between these two are usually tight and Roma have lost their last two, though their defence is missing its captain."
+    }
+   }
   },
   {
    "time": "Sun 3:45 AM",
@@ -1942,18 +1983,6 @@
    "xg_away": 1.33,
    "book_over25": 1.65,
    "basis": "Model estimate from league tables (not yet researched): Royal Charleroi SC 2.00 scored and 1.29 conceded a game over 14; Racing Genk 1.71 scored and 1.43 conceded a game over 14. League average 1.58 goals per team per game. Bookmaker Over 2.5 about 1.65.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 4:00 AM",
-   "sort": 29961840,
-   "league": "LaLiga",
-   "home": "Barcelona",
-   "away": "Real Sociedad",
-   "xg_home": 4.85,
-   "xg_away": 1.12,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Barcelona 4.00 scored and 1.06 conceded a game over 17; Real Sociedad 1.65 scored and 2.00 conceded a game over 17. League average 1.53 goals per team per game.",
    "presets": {}
   },
   {
@@ -1986,11 +2015,22 @@
    "league": "Coupe de France",
    "home": "Saint-Pierre Milizac",
    "away": "Paris Saint-Germain",
-   "xg_home": 0.57,
-   "xg_away": 2.79,
+   "xg_home": 0.6,
+   "xg_away": 2.6,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Saint-Pierre Milizac treated as a lower-league side; Paris Saint-Germain rated from its league table. Cup sides often rotate.",
-   "presets": {}
+   "basis": "Researched 16:10: PSG's expected goals trimmed slightly because injury lists have Doué and Kvaratskhelia out with knee ligament injuries and Dembélé, Marquinhos, Mendes and goalkeeper Longoni out with thigh problems, and rotation is likely. Milizac are a fourth-tier side from Brittany who won 3-2 against Stade Pontivyen in the last round. German listings confirm Saturday 21:00 in France. No price was found.",
+   "presets": {
+    "a": {
+     "att": 2,
+     "def": 1
+    },
+    "cp": {
+     "tab": "Asian handicap",
+     "sel": "Handicap 2 (-1.5)",
+     "conf": 0.72,
+     "why": "PSG face a side several divisions lower, though they are missing several first-choice attackers and will rotate."
+    }
+   }
   },
   {
    "time": "Sun 4:30 AM",
@@ -2638,6 +2678,18 @@
    "xg_away": 0.77,
    "book_over25": null,
    "basis": "Model estimate from league tables (not yet researched): PSV Eindhoven 3.38 scored and 1.13 conceded a game over 16; PEC Zwolle 1.06 scored and 1.75 conceded a game over 16. League average 1.86 goals per team per game.",
+   "presets": {}
+  },
+  {
+   "time": "Mon 3:00 AM",
+   "sort": 29963220,
+   "league": "LaLiga",
+   "home": "Barcelona",
+   "away": "Real Sociedad",
+   "xg_home": 4.85,
+   "xg_away": 1.12,
+   "book_over25": null,
+   "basis": "Model estimate from league tables (not yet researched): Barcelona 4.00 scored and 1.06 conceded a game over 17; Real Sociedad 1.65 scored and 2.00 conceded a game over 17. League average 1.53 goals per team per game. Moved from Saturday: LaLiga's own match page lists Sunday 20 December; the time is not confirmed (lists vary from 17:00 to 20:00 in Spain), so 20:00 is used. Pedri and Espart are expected back for Barcelona.",
    "presets": {}
   },
   {
