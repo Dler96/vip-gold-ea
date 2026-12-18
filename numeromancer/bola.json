@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:10:00+08:00",
+ "updated": "2026-12-18T22:10:00+08:00",
  "window": "Sat 1:00 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -901,11 +901,22 @@
    "league": "League One",
    "home": "Sheffield Wednesday",
    "away": "Luton Town",
-   "xg_home": 1.76,
-   "xg_away": 1.48,
+   "xg_home": 1.6,
+   "xg_away": 1.45,
    "book_over25": 1.53,
-   "basis": "Model estimate from league tables (not yet researched): Sheffield Wednesday 1.53 scored and 1.21 conceded a game over 19; Luton Town 1.89 scored and 1.50 conceded a game over 18. League average 1.39 goals per team per game. Bookmaker Over 2.5 about 1.53.",
-   "presets": {}
+   "basis": "Researched 22:10: Sheffield Wednesday are sixth and Luton fourth in League One, so this is a meeting of promotion contenders, kicking off at 12:30 UK time. Luton have scored in ten league games in a row and about a sixth more away than their chances suggest; a data model projects 1.7 to 1.5 goals. Expected goals were trimmed slightly from the table figures. No confirmed team news was found. Over 2.5 about 1.53.",
+   "presets": {
+    "a": {
+     "form": 1
+    },
+    "stakes": 2,
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.79,
+     "why": "Luton have scored in ten straight league games and both sides average well over a goal a game."
+    }
+   }
   },
   {
    "time": "Sat 8:30 PM",
@@ -1650,11 +1661,18 @@
    "league": "Scottish Prem",
    "home": "Hibernian",
    "away": "St Johnstone",
-   "xg_home": 1.65,
-   "xg_away": 1.52,
+   "xg_home": 1.45,
+   "xg_away": 1.35,
    "book_over25": 1.63,
-   "basis": "Model estimate from league tables (not yet researched): Hibernian 1.18 scored and 1.65 conceded a game over 17; St Johnstone 1.59 scored and 1.94 conceded a game over 17. League average 1.56 goals per team per game. Bookmaker Over 2.5 about 1.63.",
-   "presets": {}
+   "basis": "Researched 22:10: expected goals trimmed toward a data model that has both sides scoring about 1.3 to 1.5 and conceding about 1.3 a game, with St Johnstone's away scoring in line with their chances. Kick-off is 15:00 UK time and David Dickinson is listed as a possible referee. No confirmed team news was found. Over 2.5 about 1.63.",
+   "presets": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.75,
+     "why": "Both teams score around a goal and a half a game and neither defence is especially tight."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1786,11 +1804,22 @@
    "league": "Serie B",
    "home": "Empoli",
    "away": "Sampdoria",
-   "xg_home": 1.32,
-   "xg_away": 1.55,
+   "xg_home": 1.2,
+   "xg_away": 1.3,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Empoli 1.06 scored and 2.00 conceded a game over 17; Sampdoria 1.18 scored and 1.47 conceded a game over 17. League average 1.34 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 22:10: kick-off confirmed for Saturday 17:15 in Italy. Sampdoria have won their last two at home, against Modena and Vicenza, with Insigne their top scorer, but Mbabu and Ravanelli are fitness worries. Empoli drew 1-1 at Entella last time out; they have scored 15 goals all season and Sampdoria 18, so expected goals were trimmed from the table figures. No price was found.",
+   "presets": {
+    "a": {
+     "form": 1,
+     "def": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.79,
+     "why": "Both teams have scored fewer than 20 league goals this season, so four or more goals looks unlikely."
+    }
+   }
   },
   {
    "time": "Sun 1:00 AM",
@@ -2131,11 +2160,22 @@
    "league": "Eredivisie",
    "home": "FC Utrecht",
    "away": "Heerenveen",
-   "xg_home": 1.38,
-   "xg_away": 2.63,
+   "xg_home": 1.45,
+   "xg_away": 2.35,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): FC Utrecht 1.75 scored and 2.75 conceded a game over 16; Heerenveen 2.13 scored and 1.19 conceded a game over 16. League average 1.86 goals per team per game.",
-   "presets": {}
+   "basis": "Researched 22:10: kick-off confirmed for Saturday 21:00 Dutch time. Utrecht are near the bottom and concede about 2.75 a game, while Heerenveen are mid-table and score over two a game; expected goals were pulled slightly toward each other because Utrecht are at home and need points. No confirmed team news or price was found.",
+   "presets": {
+    "h": {
+     "form": -1,
+     "mot": 1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.83,
+     "why": "Utrecht's games average more than four goals and Heerenveen score over two a game."
+    }
+   }
   },
   {
    "time": "Sun 4:00 AM",
