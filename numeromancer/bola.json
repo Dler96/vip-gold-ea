@@ -1,36 +1,9 @@
 {
- "updated": "2026-12-19T02:10:00+08:00",
- "window": "Sat 3:00 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
+ "updated": "2026-12-19T03:15:00+08:00",
+ "window": "Sat 3:30 AM – Fri 1:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Sat 3:00 AM",
-   "sort": 29960340,
-   "league": "Eredivisie",
-   "home": "Telstar",
-   "away": "Willem II",
-   "xg_home": 1.7,
-   "xg_away": 1.1,
-   "book_over25": 1.6,
-   "basis": "Checked 04:09: numbers unchanged; a Dutch report today again lists Telstar's top scorer Owusu as out. Reports conflict on forward Thórisson, who one preview expects to start but others call doubtful with a suspected knee injury, and Caschili is also out, while Valk, Seedorf and Demircan should return. Telstar have conceded 21 goals in eight home league games and are winless in five, while Willem II are winless away and miss Hoogma, Lachkar, Van Aalst and Stam. Telstar say they must win. They were last seen at about 1.70 and Over 2.5 between 1.57 and 1.62.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "mot": 1
-    },
-    "a": {
-     "form": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.76,
-     "why": "Telstar's eight home league games have produced 35 goals and both sides need the points, though Willem II's recent matches have been tighter."
-    }
-   }
-  },
   {
    "time": "Sat 3:30 AM",
    "sort": 29960370,
@@ -978,11 +951,19 @@
    "league": "Coupe de France",
    "home": "Montpellier",
    "away": "La Tamponnaise",
-   "xg_home": 1.82,
-   "xg_away": 0.57,
+   "xg_home": 2.2,
+   "xg_away": 0.55,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Montpellier rated from its league table; La Tamponnaise treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
+   "basis": "Researched 03:15: Montpellier, now in Ligue 2, host La Tamponnaise from Réunion at the Mosson at 15:30 in France. Montpellier's league form is mixed (a 1-1 draw with Nantes and a 1-0 defeat at Laval), but they beat Balagne 5-0 and Mende 2-1 in earlier rounds; La Tamponnaise are a lower-league side who beat Angoulême 2-1 last round. Montpellier's expected goals were raised for the gap in level. No confirmed team news or price was found.",
+   "presets": {
+    "trav": 1,
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.76,
+     "why": "Montpellier are several divisions higher and scored seven goals in their last two cup ties, while their visitors have travelled from Réunion."
+    }
+   }
   },
   {
    "time": "Sat 10:30 PM",
@@ -1205,11 +1186,18 @@
    "league": "Championship",
    "home": "Wrexham",
    "away": "Queens Park Rangers",
-   "xg_home": 1.1,
-   "xg_away": 1.06,
+   "xg_home": 1.4,
+   "xg_away": 1.0,
    "book_over25": 2.1,
-   "basis": "Model estimate from league tables (not yet researched): Wrexham 1.14 scored and 1.10 conceded a game over 21; Queens Park Rangers 1.43 scored and 1.14 conceded a game over 21. League average 1.41 goals per team per game. Bookmaker Over 2.5 about 2.10.",
-   "presets": {}
+   "basis": "Researched 03:15: expected goals moved toward a data model that projects 1.5 to 1.0 and makes Wrexham about 47% to win, the draw 26% and QPR 27%, with Over 2.5 only about 45%. QPR have become play-off contenders but score about a fifth fewer goals away than their chances suggest. Kick-off is 15:00 UK time at the Racecourse and Andrew Kitchen is the possible referee. No confirmed team news was found. Over 2.5 about 2.10.",
+   "presets": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.79,
+     "why": "Both teams score modestly, QPR score below their chances away, and a data model makes Over 2.5 less likely than not."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1368,11 +1356,18 @@
    "league": "League Two",
    "home": "Gillingham",
    "away": "Cheltenham Town",
-   "xg_home": 1.96,
-   "xg_away": 1.56,
+   "xg_home": 1.55,
+   "xg_away": 1.3,
    "book_over25": 1.83,
-   "basis": "Model estimate from league tables (not yet researched): Gillingham 1.42 scored and 1.47 conceded a game over 19; Cheltenham Town 1.63 scored and 1.79 conceded a game over 19. League average 1.36 goals per team per game. Bookmaker Over 2.5 about 1.83.",
-   "presets": {}
+   "basis": "Researched 03:15: expected goals cut from the table figures toward a data model's 1.6 to 1.4 projection. Gillingham are seventh and Cheltenham 13th; both average about 1.3 scored and 1.8 conceded a game, and Cheltenham score about 15% more away than predicted. Gillingham are about 2.01, the draw 3.40 and Cheltenham 3.20, and one model makes Under 2.5 about 55%. No confirmed team news was found. Over 2.5 about 1.83.",
+   "presets": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.76,
+     "why": "Both defences concede about 1.8 goals a game and Cheltenham score well away from home."
+    }
+   }
   },
   {
    "time": "Sat 11:00 PM",
@@ -1551,11 +1546,21 @@
    "league": "Belgian Pro League",
    "home": "Waasland-Beveren",
    "away": "KV Mechelen",
-   "xg_home": 1.92,
-   "xg_away": 1.13,
+   "xg_home": 1.5,
+   "xg_away": 1.1,
    "book_over25": 1.61,
-   "basis": "Model estimate from league tables (not yet researched): Waasland-Beveren 1.21 scored and 1.64 conceded a game over 14; KV Mechelen 1.07 scored and 2.29 conceded a game over 14. League average 1.58 goals per team per game. Bookmaker Over 2.5 about 1.61.",
-   "presets": {}
+   "basis": "Researched 03:15: expected goals cut from the table figures toward a data model's 1.6 to 1.0 projection, which notes Mechelen score about a sixth fewer goals away than predicted. Beveren are 12th and Mechelen 15th, Beveren have lost four of their last five, and another model makes it close (35% Beveren, 28% draw). Both defences concede about 1.8 to 2.0 a game. Kick-off is 16:00 Belgian time. No confirmed team news was found. Over 2.5 about 1.61.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.73,
+     "why": "Both defences concede close to two goals a game, though neither attack is strong."
+    }
+   }
   },
   {
    "time": "Sat 11:15 PM",
@@ -1581,18 +1586,6 @@
      "why": "Both teams score little, Valencia's home games are usually low scoring and each side is missing a forward."
     }
    }
-  },
-  {
-   "time": "Sat 11:15 PM",
-   "sort": 29961555,
-   "league": "LaLiga 2",
-   "home": "Ceuta",
-   "away": "Eibar",
-   "xg_home": 0.88,
-   "xg_away": 2.06,
-   "book_over25": 1.74,
-   "basis": "Model estimate from league tables (not yet researched): Ceuta 0.89 scored and 2.28 conceded a game over 18; Eibar 1.44 scored and 1.06 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 1.74.",
-   "presets": {}
   },
   {
    "time": "Sat 11:30 PM",
@@ -1968,11 +1961,21 @@
    "league": "Belgian Pro League",
    "home": "Lommel SK",
    "away": "RAAL La Louvière",
-   "xg_home": 1.77,
-   "xg_away": 0.98,
+   "xg_home": 1.7,
+   "xg_away": 0.85,
    "book_over25": 1.69,
-   "basis": "Model estimate from league tables (not yet researched): Lommel SK 1.21 scored and 1.21 conceded a game over 14; RAAL La Louvière 1.21 scored and 2.07 conceded a game over 14. League average 1.58 goals per team per game. Bookmaker Over 2.5 about 1.69.",
-   "presets": {}
+   "basis": "Researched 03:15: La Louvière's expected goals trimmed toward a data model's 1.7 to 0.8 projection. Lommel are sixth and La Louvière 17th, having lost 14 of their last 20 and failed to score in nine of them; another model makes Lommel about 64% to win, the draw 25% and La Louvière 11%. Kick-off is 20:45 Belgian time. No confirmed team news was found. Over 2.5 about 1.69.",
+   "presets": {
+    "a": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Draw no bet",
+     "sel": "W1",
+     "conf": 0.8,
+     "why": "Lommel are sixth and at home against a side near the bottom that has failed to score in nine of its last 20 games."
+    }
+   }
   },
   {
    "time": "Sun 3:45 AM",
@@ -2818,6 +2821,28 @@
    "book_over25": 1.59,
    "basis": "Model estimate from league tables (not yet researched): Schalke 04 0.69 scored and 1.62 conceded a game over 13; Borussia Mönchengladbach 1.38 scored and 2.62 conceded a game over 13. League average 1.75 goals per team per game. Bookmaker Over 2.5 about 1.59.",
    "presets": {}
+  },
+  {
+   "time": "Mon 3:00 AM",
+   "sort": 29963220,
+   "league": "LaLiga 2",
+   "home": "Ceuta",
+   "away": "Eibar",
+   "xg_home": 0.95,
+   "xg_away": 1.45,
+   "book_over25": 1.74,
+   "basis": "Researched 03:15: moved from Saturday because Foot Mercato, Fussballtransfers and two other fixture sites now list Sunday 20 December at 20:00 in Spain, though two prediction sites still show Saturday. Ceuta are bottom and winless in five league games (most recently 3-3 at Leganés), while Eibar are fifth; a data model projects 1.0 to 1.5 goals and another makes Eibar about 50% to win and the draw 28%. No confirmed team news was found. Over 2.5 about 1.74.",
+   "presets": {
+    "h": {
+     "form": -1
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "2X",
+     "conf": 0.75,
+     "why": "Eibar are fifth, while Ceuta are bottom and winless in five league games."
+    }
+   }
   },
   {
    "time": "Mon 3:00 AM",
