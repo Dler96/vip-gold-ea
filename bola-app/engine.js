@@ -18,7 +18,7 @@ function pois(R,l){if(l<=0)return 0;const L=Math.exp(-l);let k=0,p=1;do{k++;p*=R
 // one match: returns full-time grid (10x10), half-time grid (7x7), HT/FT (3x3), red-card share
 function sim(lh,la,f,o){
   const e=eff(lh,la,f),R=rngF((o.seed||2026)+(o.salt||0)*7919),[kT,kS]=UNC[o.unc==null?1:o.unc],N=o.sims||50000;
-  const g=new Float64Array(100),hg=new Float64Array(49),hf=new Float64Array(9),sg=new Float64Array(49);let reds=0,bh=0,h2=0,a2=0,hEh=0,aEh=0,c1=0,c0=0,c2=0;
+  const g=new Float64Array(100),hg=new Float64Array(49),hf=new Float64Array(9),sg=new Float64Array(49);let reds=0,bh=0,h2=0,a2=0,hEh=0,aEh=0,c1=0,c0=0,c2=0,bb=0;const hs=new Float64Array(9);
   const rs=x=>x>0?0:x===0?1:2;
   for(let i=0;i<N;i++){
     const gT=gamma(R,kT)/kT,mh0=e.H*gT*gamma(R,kS)/kS,ma0=e.A*gT*gamma(R,kS)/kS;
@@ -31,10 +31,10 @@ function sim(lh,la,f,o){
       h+=pois(R,mh0*w*mh);a+=pois(R,ma0*w*ma);
     }
     g[(h>9?9:h)*10+(a>9?9:a)]++;hg[(hh>6?6:hh)*7+(ha>6?6:ha)]++;hf[rs(hh-ha)*3+rs(h-a)]++;if(rh||ra)reds++;
-    const sh=h-hh,sa=a-ha;sg[(sh>6?6:sh)*7+(sa>6?6:sa)]++;if(hh+ha>0&&sh+sa>0)bh++;if(hh>0&&sh>0)h2++;if(ha>0&&sa>0)a2++;if(hh>ha||sh>sa)hEh++;if(ha>hh||sa>sh)aEh++;const t1=hh+ha,t2=sh+sa;if(t1>t2)c1++;else if(t1===t2)c0++;else c2++;
+    const sh=h-hh,sa=a-ha;sg[(sh>6?6:sh)*7+(sa>6?6:sa)]++;if(hh+ha>0&&sh+sa>0)bh++;if(hh>0&&sh>0)h2++;if(ha>0&&sa>0)a2++;if(hh>ha||sh>sa)hEh++;if(ha>hh||sa>sh)aEh++;hs[rs(hh-ha)*3+rs(sh-sa)]++;if(hh>0&&ha>0&&sh>0&&sa>0)bb++;const t1=hh+ha,t2=sh+sa;if(t1>t2)c1++;else if(t1===t2)c0++;else c2++;
   }
-  for(let i=0;i<100;i++)g[i]/=N;for(let i=0;i<49;i++)hg[i]/=N;for(let i=0;i<9;i++)hf[i]/=N;for(let i=0;i<49;i++)sg[i]/=N;
-  return {N,g:[...g],hg:[...hg],hf:[...hf],sg:[...sg],bh:bh/N,h2:h2/N,a2:a2/N,hEh:hEh/N,aEh:aEh/N,cmp:[c1/N,c0/N,c2/N],reds:reds/N,eH:e.H,eA:e.A};
+  for(let i=0;i<100;i++)g[i]/=N;for(let i=0;i<49;i++)hg[i]/=N;for(let i=0;i<9;i++)hf[i]/=N;for(let i=0;i<49;i++)sg[i]/=N;for(let i=0;i<9;i++)hs[i]/=N;
+  return {N,g:[...g],hg:[...hg],hf:[...hf],sg:[...sg],bh:bh/N,h2:h2/N,a2:a2/N,hEh:hEh/N,aEh:aEh/N,cmp:[c1/N,c0/N,c2/N],hs:[...hs],bb:bb/N,reds:reds/N,eH:e.H,eA:e.A};
 }
 // quick analytic P(total>2) for a Poisson total, used for bookmaker blending
 const pOver25=l=>1-Math.exp(-l)*(1+l+l*l/2);

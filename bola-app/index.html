@@ -181,7 +181,7 @@ footer b{color:var(--gold2)}
 <div class="brand">
 <img src="icon-192.png" alt="" width="52" height="52">
 <div><h1>BOLA</h1><p>Powered by Claude AI · 100,000 simulations a match</p></div>
-<a href="../bola-picks/" class="inst" style="margin-left:auto;margin-right:-4px;white-space:nowrap;font-size:14px;display:grid;place-items:center;text-decoration:none;border-color:#3b7bff;color:#cfe0ff">Picks app</a><button class="inst" id="inst">Install app</button>
+<a href="../bola-picks/" class="inst" style="margin-left:auto;flex:0 0 auto;white-space:nowrap;font-size:14px;padding:0 10px;display:grid;place-items:center;text-decoration:none;border-color:#3b7bff;color:#cfe0ff">Picks app</a><button class="inst" id="inst">Install app</button>
 </div>
 <div class="status" id="status">Loading this week's fixtures…</div>
 <div class="prog"><i id="bar"></i></div>
@@ -220,8 +220,9 @@ footer b{color:var(--gold2)}
 
 <!-- RECORD -->
 <section class="view" id="v-record" aria-labelledby="rcT">
+<div class="card cut"><div class="sec"><h2>Pick history</h2></div><p class="small" style="margin:0 0 6px">Every Claude AI pick and every pick you add to your slip, with the final score and whether it won. Shared with Bola Picks.</p><div id="hx"></div></div>
 <div class="card cut">
-<div class="sec"><h2 id="rcT">Track record</h2></div>
+<div class="sec"><h2 id="rcT">Over 2.5 track record</h2></div>
 <p class="small" id="rcMeta">Loading…</p>
 <div class="kv" id="rcStats"></div>
 </div>
@@ -262,13 +263,14 @@ footer b{color:var(--gold2)}
 <nav class="tabs" aria-label="Sections">
 <button data-v="matches" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>Matches</button>
 <button data-v="slip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span>Slip<span class="badge" id="slipN" hidden>0</span></span></button>
-<button data-v="record"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Record</button>
+<button data-v="record"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>History</button>
 <button data-v="set"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button>
 </nav>
 
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="dTitle"><div class="in" id="dIn"></div></div>
 
 <script src="engine.js"></script>
+<script src="history.js"></script>
 <script>
 (()=>{
 'use strict';
@@ -402,7 +404,7 @@ async function run(list){
     const r=await simOne(m,o,my);if(my!==job)return;m.r=r;m.mv=allMk(r);if(i%4===3||i===list.length-1)board()}
   $('#bar').style.width='100%';$('#run').disabled=false;
   $('#status').textContent=`${list.length} matches × ${o.sims.toLocaleString()} simulations in ${((performance.now()-t0)/1000).toFixed(1)} s · ${st.meta.line||''}`;
-  archive(list);board();if(openId!=null)detail(openId);
+  archive(list);hxClaude(list);board();if(openId!=null)detail(openId);
 }
 
 /* ---------- views ---------- */
@@ -480,7 +482,20 @@ function slipR(){
   const o=parseFloat($('#bodds').value),stake=parseFloat($('#stake').value)||0;
   $('#slEdge').innerHTML=legs.length&&o>1?`Expected return RM${(stake*p*o).toFixed(2)} on RM${stake.toFixed(2)} · <span class="${p*o>1?'pos':'neg'}">${p*o>1?'+':''}${(100*(p*o-1)).toFixed(1)}% edge</span>`:'';
 }
-function toggleSlip(m){const k=st.slip.findIndex(s=>s.id===m.id&&s.mk===st.mk);if(k>=0)st.slip.splice(k,1);else st.slip.push({id:m.id,mk:st.mk,name:`${m.h} – ${m.a}`,when:tLbl(m.t),p:m.mv?m.mv[st.mk].p:0});LS.set('bola.slip',st.slip);slipR();board()}
+function toggleSlip(m){const k=st.slip.findIndex(s=>s.id===m.id&&s.mk===st.mk);const hx=typeof BolaHistory!=='undefined'?hxMine(m,st.mk):null;if(hx){if(k>=0)BolaHistory.remove(BolaHistory.keyOf(hx));else BolaHistory.add([hx])}if(k>=0)st.slip.splice(k,1);else st.slip.push({id:m.id,mk:st.mk,name:`${m.h} – ${m.a}`,when:tLbl(m.t),p:m.mv?m.mv[st.mk].p:0});LS.set('bola.slip',st.slip);slipR();board()}
+
+/* ---------- pick history (1xBet terms) ---------- */
+const XB={o05:['Total','Over 0.5'],o15:['Total','Over 1.5'],o25:['Total','Over 2.5'],o35:['Total','Over 3.5'],o45:['Total','Over 4.5'],o55:['Total','Over 5.5'],
+ u15:['Total','Under 1.5'],u25:['Total','Under 2.5'],u35:['Total','Under 3.5'],u45:['Total','Under 4.5'],btts:['Both teams to score','Yes'],bttsn:['Both teams to score','No'],bttso25:['Total + BTTS','Over 2.5 and BTTS Yes'],
+ '1':['1X2','W1'],x:['1X2','X'],'2':['1X2','W2'],'1x':['Double chance','1X'],x2:['Double chance','2X'],'12':['Double chance','12'],dnb1:['Draw no bet','W1'],dnb2:['Draw no bet','W2'],
+ h05:['Individual total 1','Over 0.5'],h15:['Individual total 1','Over 1.5'],h25:['Individual total 1','Over 2.5'],a05:['Individual total 2','Over 0.5'],a15:['Individual total 2','Over 1.5'],a25:['Individual total 2','Over 2.5'],
+ hcs:['Team 1 clean sheet','Yes'],acs:['Team 2 clean sheet','Yes'],hwn:['Win to nil','Team 1'],awn:['Win to nil','Team 2'],
+ 'h-25':['Handicap','Handicap 1 (−2.5)'],'h-2':['Handicap','Handicap 1 (−2)'],'h-15':['Handicap','Handicap 1 (−1.5)'],'h-1':['Handicap','Handicap 1 (−1)'],'h+1':['Handicap','Handicap 1 (+1)'],'h+15':['Handicap','Handicap 1 (+1.5)'],
+ 'a-25':['Handicap','Handicap 2 (−2.5)'],'a-2':['Handicap','Handicap 2 (−2)'],'a-15':['Handicap','Handicap 2 (−1.5)'],'a-1':['Handicap','Handicap 2 (−1)'],'a+1':['Handicap','Handicap 2 (+1)'],'a+15':['Handicap','Handicap 2 (+1.5)'],
+ ho05:['1st half','Total over 0.5'],ho15:['1st half','Total over 1.5'],hu15:['1st half','Total under 1.5'],hbtts:['1st half','Both score'],ht1:['1st half','W1'],htx:['1st half','X'],ht2:['1st half','W2'],
+ ...Object.fromEntries(['1/1','1/X','1/2','X/1','X/X','X/2','2/1','2/X','2/2'].map((k,i)=>['hf'+i,['HT/FT',k]]))};
+const hxMine=(m,mk)=>{const x=XB[mk];if(!x)return null;const v=m.mv?m.mv[mk]:null;return{mid:m.id,t:m.t,lg:m.lg,h:m.h,a:m.a,src:'mine',tab:x[0],sel:x[1],p:v?v.p:0,odds:v?+v.fair.toFixed(2):0,ok:'fair'}};
+function hxClaude(list){if(typeof BolaHistory==='undefined')return;BolaHistory.add(list.filter(m=>m.pre&&m.pre.cp&&m.t>Date.now()).map(m=>({mid:m.id,t:m.t,lg:m.lg,h:m.h,a:m.a,src:'claude',slot:'cp',tab:m.pre.cp.tab,sel:m.pre.cp.sel,p:+m.pre.cp.conf||0,why:m.pre.cp.why||''})))}
 
 /* ---------- track record ---------- */
 function archive(list){
@@ -530,7 +545,7 @@ async function load(force){
   daysR();board();slipR();run(inNight());
 }
 // events
-$$('nav.tabs button').forEach(b=>b.onclick=()=>{$$('nav.tabs button').forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','page');$$('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+b.dataset.v));scrollTo(0,0);if(b.dataset.v==='record')record();if(b.dataset.v==='slip')slipR()});
+$$('nav.tabs button').forEach(b=>b.onclick=()=>{$$('nav.tabs button').forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','page');$$('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+b.dataset.v));scrollTo(0,0);if(b.dataset.v==='record'){record();if(typeof BolaHistory!=='undefined')BolaHistory.open($('#hx'))}if(b.dataset.v==='slip')slipR()});
 $('#days').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;st.day=b.dataset.d;st.q='';$('#q').value='';daysR();board();const todo=inNight().filter(m=>!m.r);if(todo.length)run(todo)};
 $('#mkSel').onchange=()=>{st.mk=$('#mkSel').value;LS.set('bola.mk',st.mk);board()};
 $('#sP').onclick=()=>{st.sort='p';$('#sP').setAttribute('aria-pressed','true');$('#sK').setAttribute('aria-pressed','false');board()};
