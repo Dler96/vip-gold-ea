@@ -44,6 +44,20 @@ function blendScale(lh,la,book,w){
   let lo=.2,hi=9;for(let i=0;i<50;i++){const m=(lo+hi)/2;pOver25(m)<pt?lo=m:hi=m}
   return ((lo+hi)/2)/lam;
 }
-return {sim,blendScale};
+// ---- read the bookmaker: turn 1X2 odds and the goals line into each team's expected goals
+const pk=(l,k)=>{let p=Math.exp(-l),s=[p];for(let i=1;i<=k;i++){p*=l/i;s.push(p)}return s};
+function overEff(lam,L){const ps=Math.abs(L*4)%2===1?[L-.25,L+.25]:[L],d=pk(lam,14);let w=0,pu=0;ps.forEach(l=>{d.forEach((q,t)=>{if(t>l)w+=q;else if(t===l)pu+=q});w+=Math.max(0,1-d.reduce((a,b)=>a+b,0))});w/=ps.length;pu/=ps.length;return pu<1?w/(1-pu):.5}
+function diffHA(lh,la){const a=pk(lh,12),b=pk(la,12);let H=0,A=0;for(let i=0;i<=12;i++)for(let j=0;j<=12;j++){if(i>j)H+=a[i]*b[j];else if(j>i)A+=a[i]*b[j]}return H-A}
+function marketFit(px,total0){if(!px)return null;const has3=px.home>1&&px.draw>1&&px.away>1,hasT=px.tl!=null&&(px.to>1||px.tu>1);if(!has3)return null;
+  let lam=total0||2.7;
+  if(hasT){let po;if(px.to>1&&px.tu>1){const a=1/px.to,b=1/px.tu;po=a/(a+b)}else po=px.to>1?(1/px.to)/1.05:1-(1/px.tu)/1.05;po=Math.min(.97,Math.max(.03,po));let lo=.3,hi=9;for(let i=0;i<40;i++){const m=(lo+hi)/2;overEff(m,px.tl)<po?lo=m:hi=m}lam=(lo+hi)/2}
+  const s3=1/px.home+1/px.draw+1/px.away,target=(1/px.home-1/px.away)/s3;let lo=.03,hi=.97;for(let i=0;i<40;i++){const m=(lo+hi)/2;diffHA(lam*m,lam*(1-m))<target?lo=m:hi=m}
+  const s=(lo+hi)/2;return{lh:lam*s,la:lam*(1-s),total:hasT}}
+// blend the model with the market. Table-only estimates lean harder on the market; unknown (lower-league) sides almost fully.
+function mix(m,w){w=+w||0;const fit=marketFit(m.px,m.lh+m.la);
+  if(fit){let k=w;if(w>0&&m.src!=='claude')k=Math.max(k,.75);if(m.weak)k=Math.max(k,.9);
+    const lh=Math.pow(m.lh,1-k)*Math.pow(fit.lh,k),la=Math.pow(m.la,1-k)*Math.pow(fit.la,k);return{lh,la,fit:true,k,scale:(lh+la)/(m.lh+m.la)}}
+  const sc=blendScale(m.lh,m.la,m.book,w);return{lh:m.lh*sc,la:m.la*sc,fit:false,k:m.book>1?w:0,scale:sc}}
+return {sim,blendScale,marketFit,mix};
 })();
 if(typeof self!=='undefined'&&typeof window==='undefined'){self.onmessage=e=>{const j=e.data;const r=BolaEngine.sim(j.lh,j.la,j.f,j.o);self.postMessage({id:j.id,job:j.job,r})}}

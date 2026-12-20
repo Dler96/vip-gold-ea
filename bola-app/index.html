@@ -254,7 +254,7 @@ footer b{color:var(--gold2)}
 <ol class="small" style="padding-left:18px;margin:8px 0 0;line-height:1.6">
 <li><b>Base goals:</b> each side's scoring and conceding this season from the league table, with home advantage. Cup ties use each club's league form; lower-league sides are rated weaker.</li>
 <li><b>Claude's research:</b> where Claude has read the team news, its expected goals and factors replace the table estimate (tagged <span class="tag r">Claude AI</span>), and Claude adds its own safest pick for each researched match.</li>
-<li><b>Bookmaker blend:</b> when an Over 2.5 price is known, the total goals are nudged towards what the market implies, after removing its margin. Markets are well informed, so this usually makes the model sharper.</li>
+<li><b>Reading the bookmaker:</b> the 1X2 odds and goals line are turned into each team's expected goals, then blended with the model (half and half for matches Claude researched, mostly market otherwise). Bookmakers are well informed, so this keeps the model honest, above all in cup ties against lower-league sides.</li>
 <li><b>Simulation:</b> each match is played in six 15-minute blocks with random tempo and strength swings, red cards and game-state pressure, so half-time and full-time scores both come out of the same run.</li>
 <li><b>Every market</b> comes from that score map: goal lines, results, double chance, draw no bet, team goals, clean sheets, Asian handicaps, half-time markets, HT/FT and exact scores.</li>
 </ol></div>
@@ -344,19 +344,19 @@ function buildModel(fix,tables,claude){
   const now=Date.now(),end=Date.parse(nightOf(now)+'T06:00:00+08:00')+7*864e5;
   const M=[];
   fix.ev.filter(e=>e.state==='pre'&&e.t>now-5*6e4&&e.t<end).sort((a,b)=>a.t-b.t).forEach(e=>{
-    const L=LEAGUES[e.lg],kind=L[4],T=tables[L[0]];let xh,xa,basis;const K=4;
+    const L=LEAGUES[e.lg],kind=L[4],T=tables[L[0]];let xh,xa,basis,weak=false;const K=4;
     const per=(x)=>`${(x.f/x.gp).toFixed(2)} scored, ${(x.a/x.gp).toFixed(2)} conceded a game over ${x.gp}`;
     if(kind==='L'&&T&&T.tbl[e.h.id]&&T.tbl[e.a.id]){
       const s=id=>{const x=T.tbl[id];return x&&x.gp?{att:((x.f+T.L*K)/(x.gp+K))/T.L,def:((x.a+T.L*K)/(x.gp+K))/T.L}:{att:1,def:1}};
       const sh=s(e.h.id),sa=s(e.a.id);xh=sh.att*sa.def*T.L*1.1;xa=sa.att*sh.def*T.L*.92;
       basis=`League tables: ${e.h.n} ${T.tbl[e.h.id].gp?per(T.tbl[e.h.id]):'no games yet'}; ${e.a.n} ${T.tbl[e.a.id].gp?per(T.tbl[e.a.id]):'no games yet'}. League average ${T.L.toFixed(2)} goals per team per game.`;
     }else{
-      const UNK=kind==='E'?{att:.85,def:1.15}:{att:.55,def:1.65},sh=G[e.h.id]||UNK,sa=G[e.a.id]||UNK;
+      const UNK=kind==='E'?{att:.85,def:1.15}:{att:.55,def:1.65},sh=G[e.h.id]||UNK,sa=G[e.a.id]||UNK;weak=!G[e.h.id]||!G[e.a.id];
       xh=sh.att*sa.def*1.35*1.1;xa=sa.att*sh.def*1.35*.92;
       const d=(t,g)=>g?`${t} rated from its ${g.lg} form`:`${t} ${kind==='E'?'rated as an average European side':'treated as a lower-league side'}`;
       basis=`${kind==='E'?'European tie':'Cup tie'}: ${d(e.h.n,G[e.h.id])}; ${d(e.a.n,G[e.a.id])}.${kind==='C'?' Cup sides often rotate.':''}`;
     }
-    const m={id:e.id,t:e.t,night:nightOf(e.t),lg:L[1],h:e.h.n,a:e.a.n,lh:Math.max(.2,xh),la:Math.max(.2,xa),book:e.book,px:e.px||{},basis,pre:{},src:'model',r:null};
+    const m={id:e.id,t:e.t,night:nightOf(e.t),lg:L[1],h:e.h.n,a:e.a.n,lh:Math.max(.2,xh),la:Math.max(.2,xa),book:e.book,px:e.px||{},weak,basis,pre:{},src:'model',r:null};
     if(claude){const c=claude.matches.find(x=>same(x.home,m.h)&&same(x.away,m.a)&&(!(+x.sort>1e6)||Math.abs(+x.sort*6e4-m.t)<6*36e5));
       if(c){m.lh=+c.xg_home||m.lh;m.la=+c.xg_away||m.la;m.basis=c.basis||m.basis;m.pre=c.presets||{};m.src='claude';if(!m.book&&+c.book_over25)m.book=+c.book_over25}}
     m.f=mkF(m.pre);M.push(m)});
@@ -397,7 +397,7 @@ const allMk=r=>{const o={};MK.forEach(d=>o[d[1]]=mv(r,d[1]));return o};
 /* ---------- simulation through a worker ---------- */
 let worker=null,job=0,pend=new Map();
 function getWorker(){if(worker)return worker;try{worker=new Worker('engine.js');worker.onmessage=e=>{const p=pend.get(e.data.id+'|'+e.data.job);if(p){pend.delete(e.data.id+'|'+e.data.job);p(e.data.r)}}}catch(e){worker=null}return worker}
-function simOne(m,o,j){const sc=BolaEngine.blendScale(m.lh*1,m.la*1,m.book,o.blend);const msg={id:m.id,job:j,lh:m.lh*sc,la:m.la*sc,f:m.f,o:{sims:o.sims,unc:o.unc,red:o.red,gs:o.gs,seed:2026,salt:+String(m.id).slice(-6)||1}};m.scale=sc;
+function simOne(m,o,j){const mx=BolaEngine.mix(m,o.blend),sc=mx.scale;m.fit=mx.fit;const msg={id:m.id,job:j,lh:mx.lh,la:mx.la,f:m.f,o:{sims:o.sims,unc:o.unc,red:o.red,gs:o.gs,seed:2026,salt:+String(m.id).slice(-6)||1}};m.scale=sc;
   const w=getWorker();if(w)return new Promise(res=>{pend.set(m.id+'|'+j,res);w.postMessage(msg)});
   return new Promise(res=>setTimeout(()=>res(BolaEngine.sim(msg.lh,msg.la,msg.f,msg.o)),0))}
 async function run(list){
@@ -451,7 +451,7 @@ function detail(id){
 <h2 class="vs" id="dTitle">${esc(m.h)}<em>vs</em>${esc(m.a)}</h2>
 <div class="hero3">${[['o25','Over 2.5'],['btts','Both score'],['o35','Over 3.5']].map(([k,l])=>`<div class="${k===best?'best':''}"><b>${pc0(v[k].p)}</b><span>${l} · fair ${v[k].fair.toFixed(2)}</span></div>`).join('')}</div>
 <div class="hero3">${[['1',m.h],['x','Draw'],['2',m.a]].map(([k,l])=>`<div><b>${pc0(v[k].p)}</b><span>${esc(l)} · ${v[k].fair.toFixed(2)}</span></div>`).join('')}</div>
-<p class="small">Expected score ${eh.toFixed(2)} – ${ea.toFixed(2)} · ${r.N.toLocaleString()} simulations · red card in ${pc0(r.reds)} of runs${m.book?` · bookmaker Over 2.5 ${m.book.toFixed(2)}${m.scale&&Math.abs(m.scale-1)>.005?`, goals nudged ${m.scale>1?'up':'down'} ${Math.abs(100*(m.scale-1)).toFixed(0)}% to blend`:''}`:''}</p>
+<p class="small">Expected score ${eh.toFixed(2)} – ${ea.toFixed(2)} · ${r.N.toLocaleString()} simulations · red card in ${pc0(r.reds)} of runs${m.book?` · bookmaker Over 2.5 ${m.book.toFixed(2)}${m.fit?', blended with the bookmaker\'s 1X2 and goals line':''}`:''}</p>
 ${m.pre&&m.pre.cp?`<div class="ai"><div class="h">Claude AI pick${m.pre.cp.conf?` · ${Math.round(100*m.pre.cp.conf)}% confident`:''}</div><div class="s">${esc(m.pre.cp.tab)} → ${esc(m.pre.cp.sel)}</div><div class="w">${esc(m.pre.cp.why||'')}</div></div>`:''}<div class="why"><b>${m.src==='claude'?'Claude\'s research':'Why'}:</b> ${esc(m.basis)}</div>
 <details open><summary>Goals</summary><div class="bd">${mkRows(m,['o05','o15','o25','o35','o45','o55'])}${mkRows(m,['u15','u25','u35','u45'])}${mkRows(m,['btts','bttsn','bttso25'])}</div></details>
 <details><summary>Result & double chance</summary><div class="bd">${mkRows(m,['1','x','2'])}${mkRows(m,['1x','x2','12'])}${mkRows(m,['dnb1','dnb2'])}</div></details>
