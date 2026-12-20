@@ -173,6 +173,8 @@ details .bd{padding:0 14px 12px}
 footer{margin:22px 0 10px;text-align:center;font-size:12px;color:var(--mute)}
 footer b{color:var(--gold2)}
 .empty{padding:20px 4px;text-align:center;color:var(--mute)}
+.trial{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;color:#1a1200;background:#f2b705;border-radius:6px;padding:2px 6px;margin-left:6px;vertical-align:middle}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:#2a1a05;border:1px solid #6b4a0a;color:#ffd99a;padding:10px 14px;border-radius:10px;font-size:14px;z-index:99;max-width:90%;text-align:center}
 </style>
 </head>
 <body>
@@ -476,13 +478,16 @@ function closeSheet(){$('#sheet').classList.remove('on');openId=null}
 function slipR(){
   const legs=st.slip.map(s=>({...s,m:st.M.find(x=>x.id===s.id)}));
   $('#slipN').hidden=!legs.length;$('#slipN').textContent=legs.length;
+  {let w=document.getElementById('slTrial');if(!w){w=document.createElement('p');w.id='slTrial';w.className='small';w.style.color='#ffd99a';$('#slip').before(w)}w.innerHTML=legs.length?`${legs.length} / ${MAXG} games${legs.length>3?'<span class="trial">TRIAL MODE</span> More than 3 games: each extra game cuts the chance the whole slip lands. Use small stakes.':''}`:''}
   $('#slip').innerHTML=legs.length?legs.map((s,i)=>{const v=s.m&&s.m.mv?s.m.mv[s.mk]:null;return`<div><div><b>${esc(s.name)}</b><div class="small">${esc(MKI[s.mk]?MKI[s.mk][2]:s.mk)} · ${esc(s.when)}</div></div><b>${v?pc0(v.p):s.p?pc0(s.p):'—'}</b><button class="add" data-rm="${i}" aria-label="Remove">✕</button></div>`}).join(''):'<p class="empty">Nothing yet. Tap + next to a match.</p>';
   const ps=legs.map(s=>s.m&&s.m.mv?s.m.mv[s.mk].p:s.p||0),p=ps.reduce((a,b)=>a*b,1);
   $('#cp').textContent=legs.length?pc(p):'—';$('#co').textContent=legs.length?fo(p):'—';$('#cb').textContent=legs.length?fo(p)+'+':'—';
   const o=parseFloat($('#bodds').value),stake=parseFloat($('#stake').value)||0;
   $('#slEdge').innerHTML=legs.length&&o>1?`Expected return RM${(stake*p*o).toFixed(2)} on RM${stake.toFixed(2)} · <span class="${p*o>1?'pos':'neg'}">${p*o>1?'+':''}${(100*(p*o-1)).toFixed(1)}% edge</span>`:'';
 }
-function toggleSlip(m){const k=st.slip.findIndex(s=>s.id===m.id&&s.mk===st.mk);const hx=typeof BolaHistory!=='undefined'?hxMine(m,st.mk):null;if(hx){if(k>=0)BolaHistory.remove(BolaHistory.keyOf(hx));else BolaHistory.add([hx])}if(k>=0)st.slip.splice(k,1);else st.slip.push({id:m.id,mk:st.mk,name:`${m.h} – ${m.a}`,when:tLbl(m.t),p:m.mv?m.mv[st.mk].p:0});LS.set('bola.slip',st.slip);slipR();board()}
+const MAXG=10;   // max games per bet slip; above 3 = trial mode
+function toast(t){let e=document.querySelector('.toast');if(!e){e=document.createElement('div');e.className='toast';document.body.appendChild(e)}e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,2600)}
+function toggleSlip(m){const k=st.slip.findIndex(s=>s.id===m.id&&s.mk===st.mk);if(k<0&&st.slip.length>=MAXG){toast(`A bet slip holds up to ${MAXG} games. Remove one first.`);return}const hx=typeof BolaHistory!=='undefined'?hxMine(m,st.mk):null;if(hx){if(k>=0)BolaHistory.remove(BolaHistory.keyOf(hx));else BolaHistory.add([hx])}if(k>=0)st.slip.splice(k,1);else st.slip.push({id:m.id,mk:st.mk,name:`${m.h} – ${m.a}`,when:tLbl(m.t),p:m.mv?m.mv[st.mk].p:0});LS.set('bola.slip',st.slip);slipR();board()}
 
 /* ---------- pick history (1xBet terms) ---------- */
 const XB={o05:['Total','Over 0.5'],o15:['Total','Over 1.5'],o25:['Total','Over 2.5'],o35:['Total','Over 3.5'],o45:['Total','Over 4.5'],o55:['Total','Over 5.5'],
