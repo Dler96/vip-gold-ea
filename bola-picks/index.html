@@ -65,6 +65,10 @@ select,input{min-height:44px;border-radius:10px;border:1px solid var(--line);bac
 .ph{display:flex;justify-content:space-between;gap:10px;align-items:start}
 .ph .m{font-weight:700;line-height:1.25}
 .ph .lg{font-size:12px;color:var(--mute)}
+.ph .sc{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.ph .sc span{font-size:11px;font-weight:500;padding:1px 6px;border-radius:5px;background:#182238;color:#b9c6e6;white-space:nowrap}
+.ph .sc span.top{background:#2a2410;color:var(--gold2)}
+.ph .sc b{font-weight:700}
 .conf{flex:0 0 auto;text-align:right;font-family:"Bebas Neue",Impact,sans-serif;font-size:34px;line-height:.9}
 .conf small{display:block;font-family:Barlow,sans-serif;font-size:11px;color:var(--mute);letter-spacing:.04em;text-transform:uppercase}
 .tier-e .conf{color:var(--gold2)}.tier-s .conf{color:#7fb2ff}.tier-o .conf{color:var(--ink)}
@@ -299,6 +303,8 @@ const mkF=p=>({h:{...T0(),...(p.h||{})},a:{...T0(),...(p.a||{})},ha:p.ha??1,wx:p
 
 
 /* ---------- 1xBet-style market catalogue ---------- */
+/* v10: the three most likely final scores (home–away) with their chance */
+function topCS(r,n){const c=[];for(let h=0;h<10;h++)for(let a=0;a<10;a++)c.push([h,a,r.g[h*10+a]]);return c.sort((p,q)=>q[2]-p[2]).slice(0,n)}
 const FTp=(r,fn)=>{let s=0;for(let h=0;h<10;h++)for(let a=0;a<10;a++)if(fn(h,a))s+=r.g[h*10+a];return s};
 const HTp=(r,fn)=>{let s=0;for(let h=0;h<7;h++)for(let a=0;a<7;a++)if(fn(h,a))s+=r.hg[h*7+a];return s};
 const SHp=(r,fn)=>{let s=0;for(let h=0;h<7;h++)for(let a=0;a<7;a++)if(fn(h,a))s+=r.sg[h*7+a];return s};
@@ -437,7 +443,7 @@ function render(){
   const mine=new Set(S.mine.map(x=>x.id+'|'+x.k));
   $('#pT').textContent=`Top picks · ${S.day?nightLbl(S.day):''}`;
   $('#picks').innerHTML=(fb?'<p class="warn" style="margin-top:0">No bookmaker price pays more than the risk tonight, so here are the safest picks instead. Type the 1xBet odds under a pick: if odds × win rate goes above 1.00 it becomes a value bet.</p>':'')+(list.length?list.map(({m,b})=>{const x=b[0]||(cpMatch(m)?cpMatch(m):null);if(!x)return`<div class="pick"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}</div></div></div>${claudeBox(m,false)}</div>`;const [tc,tn]=tierOf(x.p),on=mine.has(m.id+'|'+(x.c.k!=null?x.c.k:x.c.tab+'|'+x.c.lab));const V=isVal()&&x.odds;
-    return`<div class="pick tier-${tc}"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}${m.src==='claude'?'<span class="tag r">Claude AI</span>':''}</div></div><div class="conf">${V?`${x.ev>=1?'+':''}${Math.round(100*(x.ev-1))}%<small>value</small>`:`${pc0(x.p)}<small>${tn}</small>`}</div></div>
+    return`<div class="pick tier-${tc}"><div class="ph"><div><div class="m">${esc(m.h)} – ${esc(m.a)}</div><div class="lg">${esc(tLbl(m.t))} · ${esc(m.lg)}${m.src==='claude'?'<span class="tag r">Claude AI</span>':''}</div>${m.r?`<div class="sc" title="Most likely final scores">${topCS(m.r,3).map(([h,g,q],i)=>`<span${i?'':' class="top"'}><b>${h}–${g}</b> ${Math.round(100*q)}%</span>`).join('')}</div>`:''}</div><div class="conf">${V?`${x.ev>=1?'+':''}${Math.round(100*(x.ev-1))}%<small>value</small>`:`${pc0(x.p)}<small>${tn}</small>`}</div></div>
 <div class="bet"><div><div class="tab">${esc(x.c.tab)}</div><div class="sel">${esc(x.c.lab)}${x.push>0.005?` <span class="small">(refund ${pc0(x.push)})</span>`:''}</div></div><div style="display:flex;gap:8px;align-items:center"><div class="need">${V?`odds<b>${x.odds.toFixed(2)}</b>`:`take at<b>${x.fair.toFixed(2)}+</b>`}</div><button class="add" data-add="${m.id}|${x.c.k!=null?x.c.k:'v'}" data-tab="${esc(x.c.tab)}" data-lab="${esc(x.c.lab)}" data-p="${x.p}" data-o="${V?x.odds:x.fair}" aria-pressed="${on}" aria-label="Add to my slip">${on?'✓':'+'}</button></div></div>
 ${V?`<div class="vx">Win ${pc0(x.p)}${x.push>0.005?` (+${pc0(x.push)} refund)`:''} × odds ${x.odds.toFixed(2)} = <b class="${x.ev>1?'':'bad'}">${x.ev.toFixed(2)}</b> · ${esc(x.src)} · fair price ${x.fair.toFixed(2)}${x.ev>1.25?' · <span class="bad">big gap from the bookmaker: check team news before betting</span>':''}</div>`:''}
 ${x.c.k!=null?`<div class="oin">Your 1xBet odds<input inputmode="decimal" data-uo="${m.id}|${x.c.k}" value="${UO[m.id+'|'+x.c.k]||''}" placeholder="e.g. 1.45"></div>`:''}

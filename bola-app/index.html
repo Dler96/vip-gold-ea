@@ -81,6 +81,10 @@ select,input[type=number],input[inputmode]{min-height:44px;border-radius:10px;bo
 .row .t{font-size:12px;color:var(--mute);line-height:1.2;text-align:center}
 .row .n{font-weight:600;line-height:1.25;cursor:pointer}
 .row .lg{font-size:12px;color:var(--mute)}
+.row .sc{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 2px}
+.row .sc span{font-size:11px;font-weight:500;padding:1px 6px;border-radius:5px;background:#182238;color:#b9c6e6;white-space:nowrap}
+.row .sc span.top{background:#2a2410;color:var(--gold2)}
+.row .sc b{font-weight:700}
 .pw{height:7px;border-radius:5px;background:#0b1122;margin-top:6px;overflow:hidden}
 .pw i{display:block;height:100%;background:linear-gradient(90deg,#3b7bff,#6aa0ff)}
 .row.hot .pw i{background:linear-gradient(90deg,var(--red),var(--gold))}
@@ -416,6 +420,8 @@ function daysR(){
   $('#run').textContent=`Run ${st.day?nightLbl(st.day):'day'} (${inNight().length})`;
   const a=$('#days [aria-pressed=true]');if(a)$('#days').scrollLeft=a.offsetLeft-20;
 }
+/* v9: the three most likely final scores (home–away) with their chance */
+function topCS(r,n){const c=[];for(let h=0;h<10;h++)for(let a=0;a<10;a++)c.push([h,a,r.g[h*10+a]]);return c.sort((p,q)=>q[2]-p[2]).slice(0,n)}
 function board(){
   const d=MKI[st.mk];$('#rankT').textContent=d?d[2]:'';
   let list=inNight();if(st.q){const q=nrm(st.q);list=st.M.filter(m=>nrm(m.h+' '+m.a+' '+m.lg).includes(q))}
@@ -423,7 +429,7 @@ function board(){
   const inSlip=new Set(st.slip.map(s=>s.id+'|'+s.mk));
   $('#board').innerHTML=list.length?list.map(m=>{const v=m.mv?m.mv[st.mk]:null,p=v?v.p:0,on=inSlip.has(m.id+'|'+st.mk);
     return`<div class="row${p>=.65?' hot':''}"><div class="t">${esc(tLbl(m.t)).replace(' ','<br>')}</div>
-<div class="n" data-open="${m.id}" role="button" tabindex="0">${esc(m.h)} – ${esc(m.a)}<div class="lg">${esc(m.lg)}${m.src==='claude'?'<span class="tag r">Claude AI</span>':'<span class="tag">model</span>'}${m.pre&&m.pre.cp?`<div style="color:var(--gold2);font-size:12px">Claude: ${esc(m.pre.cp.tab)} → ${esc(m.pre.cp.sel)}</div>`:''}</div><div class="pw"><i style="width:${(100*p).toFixed(1)}%"></i></div></div>
+<div class="n" data-open="${m.id}" role="button" tabindex="0">${esc(m.h)} – ${esc(m.a)}<div class="lg">${esc(m.lg)}${m.src==='claude'?'<span class="tag r">Claude AI</span>':'<span class="tag">model</span>'}${m.pre&&m.pre.cp?`<div style="color:var(--gold2);font-size:12px">Claude: ${esc(m.pre.cp.tab)} → ${esc(m.pre.cp.sel)}</div>`:''}</div>${m.r?`<div class="sc" title="Most likely final scores">${topCS(m.r,3).map(([h,g,q],i)=>`<span${i?'':' class="top"'}><b>${h}–${g}</b> ${Math.round(100*q)}%</span>`).join('')}</div>`:''}<div class="pw"><i style="width:${(100*p).toFixed(1)}%"></i></div></div>
 <div class="pct">${v?Math.round(100*p):'…'}<small>${v?'fair '+(v.fair?v.fair.toFixed(2):'—'):''}</small></div>
 <button class="add" data-add="${m.id}" aria-pressed="${on}" aria-label="Add ${esc(d?d[2]:'')} for ${esc(m.h)} v ${esc(m.a)} to slip">${on?'✓':'+'}</button></div>`}).join(''):`<p class="empty">${st.q?'No match found for that team in the next 7 days.':'No matches on this night.'}</p>`;
 }
