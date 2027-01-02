@@ -1,152 +1,9 @@
 {
- "updated": "2027-01-03T01:07:00+08:00",
- "window": "Sun 1:30 AM – Sat 3:30 AM (MYT) · hourly update by Claude",
+ "updated": "2027-01-03T02:07:00+08:00",
+ "window": "Sun 7:30 PM – Sat 3:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Sun 1:30 AM",
-   "sort": 29981850,
-   "league": "Premier League",
-   "home": "AFC Bournemouth",
-   "away": "Aston Villa",
-   "xg_home": 1.45,
-   "xg_away": 1.4,
-   "book_over25": 1.62,
-   "basis": "Checked 5:12 PM MYT, 1 Jan (kick-off 17:30 UK, 2 Jan, as most listings now show): Bournemouth are without Alex Tóth (hamstring) and Juanlu Sánchez (ankle), while Alex Scott is fit after an eye knock. Villa, with the league's best away attack, get João Gomes back from suspension and Lindelöf is due back. Previews expect goals for both (BTTS about 58%, Over 2.5 about 55-61%). Latest prices have Bournemouth about 2.25, draw 3.40, Villa 3.00 and Over 2.5 about 1.62, so Villa's xG is trimmed slightly. Rechecked 8:07 PM MYT: one preview now tips Villa draw no bet at about 2.25 and a 1-2 away win, while a form-only model is much lower on goals (Over 2.5 about 29%), so the figures are left as they are. Rechecked 12:07 AM MYT, 2 Jan: Squawka tips Villa draw no bet at 5/4 and a 1-2 away win, and one model gives Bournemouth 33%, draw 25%, Villa 42%; no new injuries, so figures and pick are unchanged. Rechecked 2:07 AM MYT: Tóth and Juanlu remain Bournemouth's only absentees and Villa arrive unbeaten in 12; no change. Rechecked 11:07 PM MYT: Sports Mole's preview still tips 1-2 to Villa and no new absences are reported; no change. Rechecked 12:07 AM MYT, 3 Jan: Sports Mole says Villa must replace centre-back Tyrone Mings and may switch back to a 4-2-3-1, so a Villa defender-missing flag is added; the xGenius model now has the result level (37% each, 2-1 the likeliest score) with prices about 2.20, 3.50, 3.00. Pick unchanged. Rechecked 1:07 AM MYT, 3 Jan: Sports Mole still lists kick-off at 17:30 UK on 2 Jan and no new absences are reported; no change.",
-   "presets": {
-    "h": {
-     "def": 1
-    },
-    "a": {
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.79,
-     "why": "Both sides score and concede regularly and Villa have the league's best away attack."
-    }
-   }
-  },
-  {
-   "time": "Sun 1:30 AM",
-   "sort": 29981850,
-   "league": "La Liga",
-   "home": "Real Sociedad",
-   "away": "Osasuna",
-   "xg_home": 1.55,
-   "xg_away": 1.0,
-   "book_over25": null,
-   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 18:30 Spanish time, 2 Jan; a few listings still show 3 Jan): Real Sociedad have lost four of their last five and keep conceding, while Osasuna's Ante Budimir has nine goals. Models lean slightly to the home side; no confirmed team news yet. Rechecked 11:07 PM MYT, 2 Jan (kick-off 17:30 UK): Sports Mole rules out Barrenetxea, Carlos Soler and Job Ochieng for Real Sociedad, with no other issues. Bookmakers have firmed on the home side (about 1.62, draw 4.20, Osasuna 5.00) and several previews tip 2-1, while one model has 1-1 the likeliest score (home 55%); Under 2.5 is about 2.30. Real Sociedad's xG is raised, the poor-form flag is replaced by an attacker-missing flag, and the pick's confidence is trimmed slightly.",
-   "presets": {
-    "h": {
-     "att": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.76,
-     "why": "Osasuna score little away and previews expect a 2-1 or 1-1, so four or more goals would be unusual."
-    }
-   }
-  },
-  {
-   "time": "Sun 4:00 AM",
-   "sort": 29982000,
-   "league": "La Liga",
-   "home": "Espanyol",
-   "away": "Barcelona",
-   "xg_home": 1.05,
-   "xg_away": 2.1,
-   "book_over25": null,
-   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 21:00 Spanish time, 2 Jan): champions Barcelona have about 71 league goals in 18 games and won the last five meetings 15-4 on aggregate, though Espanyol have not conceded two or more in four home games. Models put Over 2.5 at about 60-72% and Barcelona to score first at about 71%. Derby intensity is flagged. Rechecked 9:08 PM MYT: left-back Gerard Martín is suspended for Barcelona, who usually field near-full-strength sides in this derby; the xGenius model forecasts 1-2 with Espanyol about 13% to win. Rechecked 10:07 PM MYT: Espanyol are without midfielder Edu Expósito and Barcelona are chasing a 13th straight win; figures and pick unchanged. Rechecked 11:07 PM MYT: Espanyol arrive on five straight league wins (2-0 over Valencia last time) and this is the first derby since 2010-11 with both sides in La Liga's top five; Lamine Yamal and goalkeeper Joan García trained and are set to play for Barcelona. Espanyol's xG is nudged up and the pick's confidence trimmed. Rechecked 2:07 AM MYT, 2 Jan: no new absences beyond Gerard Martín's suspension and Edu Expósito; one model still has Barcelona 71% to score first, so figures and pick are unchanged. Rechecked 4:07 AM MYT: no new team news; no change. Rechecked 3:07 PM MYT: Espanyol striker Kike García is training fully after hamstring surgery and may make the squad; figures and pick unchanged. Rechecked 6:07 PM MYT: Sports Mole's latest preview lists Kike García (hamstring), Moscardó, Edu Expósito and Calatrava as confirmed absentees for Espanyol, while Barcelona miss De Jong (calf), Bardghji and the suspended Gerard Martín but Lamine Yamal is set to start after a hamstring absence; an Espanyol attack-missing flag is added, pick unchanged. Rechecked 11:07 PM MYT: Sports Mole's team news is unchanged and it still expects Espanyol to score but Barcelona to win; no change.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "att": 1
-    },
-    "a": {
-     "form": 1
-    },
-    "stakes": 1,
-    "cp": {
-     "tab": "1X2",
-     "sel": "W2",
-     "conf": 0.62,
-     "why": "Barcelona have won the last five meetings and Espanyol have not beaten them at home in the league since 2007."
-    }
-   }
-  },
-  {
-   "time": "Sun 4:00 AM",
-   "sort": 29982000,
-   "league": "Ligue 1",
-   "home": "Monaco",
-   "away": "Nice",
-   "xg_home": 1.55,
-   "xg_away": 1.15,
-   "book_over25": null,
-   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 21:00 French time, 2 Jan): 5th-placed Monaco lost 4-2 at Rennes last time, while 11th-placed Nice lost 2-1 at home to Lens and have conceded in four straight games. Monaco are unbeaten at home (three wins, three draws); previews tip 2-1. Rechecked 4:07 AM MYT, 2 Jan: Golovin (calf) is a doubt and Brunner is out after hamstring surgery, but Vanderson is back from suspension; bet365 prices Monaco 1.73, draw 3.90, Nice 4.20, and WinDrawWin tips a 2-0 home win, so the pick's confidence is nudged up.",
-   "presets": {
-    "stakes": 1,
-    "h": {
-     "att": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.77,
-     "why": "Monaco are unbeaten at home and Nice have lost their last game and conceded in four straight."
-    }
-   }
-  },
-  {
-   "time": "Sun 4:00 AM",
-   "sort": 29982000,
-   "league": "Ligue 1",
-   "home": "Troyes",
-   "away": "Rennes",
-   "xg_home": 1.1,
-   "xg_away": 1.6,
-   "book_over25": null,
-   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 21:00 French time, 2 Jan): Walid Regragui's first league game for Rennes, who are on a four-game winning run (6-0 in the cup) but have conceded in six straight league games and are without first-choice goalkeeper Samba. Promoted Troyes are just above the drop zone. Bookmakers have Rennes at about 1.73; models put Over 2.5 at about 56%. Rechecked 11:07 PM MYT, 2 Jan (kick-off 20:00 UK): 14th-placed Troyes are missing seven players, including Jérémy Le Douaron, while sixth-placed Rennes have three out; prices are about Troyes 3.30, draw 3.60, Rennes 1.95, and most previews tip a 1-2 away win with Lepaul leading Rennes' attack. A Troyes attacker-missing flag is added.",
-   "presets": {
-    "h": {
-     "mot": 1,
-     "att": 2
-    },
-    "a": {
-     "form": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.77,
-     "why": "Rennes are scoring well but have conceded in six straight league games and miss their first-choice keeper."
-    }
-   }
-  },
-  {
-   "time": "Sun 4:30 AM",
-   "sort": 29982030,
-   "league": "Primeira Liga",
-   "home": "Sporting CP",
-   "away": "Santa Clara",
-   "xg_home": 1.95,
-   "xg_away": 1.0,
-   "book_over25": null,
-   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 20:30 Lisbon time, 2 Jan): Sporting scored 14 and conceded five in their last five and have won 14 of the last 18 meetings, while Santa Clara have won one of their last five and four of their last five away games had two goals or fewer. No confirmed injuries found. Rechecked 9:08 PM MYT: Oddspedia lists kick-off at 20:30 UTC on 2 Jan and rates Sporting 62% to win with 2-0 the likeliest score; Luis Suárez has nine league goals. Rechecked 11:07 PM MYT, 2 Jan: the table is closer than first read, with Sporting third on 33 points and Santa Clara fourth on 29; Sporting lost 3-1 at Benfica on 29 Dec and miss three players, Santa Clara one. Prices are about 1.33, draw 4.60, Santa Clara 8.00 and previews tip 2-1 or 3-1, so Santa Clara's poor-form flag is removed and their xG raised.",
-   "presets": {
-    "cp": {
-     "tab": "1X2",
-     "sel": "W1",
-     "conf": 0.72,
-     "why": "Sporting are strong at home and have won 14 of the last 18 meetings."
-    }
-   }
-  },
   {
    "time": "Sun 7:30 PM",
    "sort": 29982930,
@@ -156,7 +13,7 @@
    "xg_home": 2.3,
    "xg_away": 0.95,
    "book_over25": null,
-   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 11:30 UK, 3 Jan): Inter top Serie A, scoring about 2.9 a game and conceding 1.3, while 14th-placed Sassuolo score about 1.5 and concede about 2.0 a game; Inter won the last meeting 5-0. No confirmed absences found yet, so Inter's xG is raised. No Over 2.5 price found. Rechecked 4:07 PM MYT: Inter are about 1.22 to win (too short for a pick) and have scored at least twice in each of their last eight home league games, while Sassuolo have won only three of their last 21 away; the pick moves to Inter scoring twice. Rechecked 5:07 PM MYT: Inter's official site confirms kick-off at 12:30 CET (11:30 UK) on 3 Jan, and notes Sassuolo arrive on back-to-back wins over Lecce and Parma, so Sassuolo's poor-form flag is removed and the pick's confidence trimmed slightly.",
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 11:30 UK, 3 Jan): Inter top Serie A, scoring about 2.9 a game and conceding 1.3, while 14th-placed Sassuolo score about 1.5 and concede about 2.0 a game; Inter won the last meeting 5-0. No confirmed absences found yet, so Inter's xG is raised. No Over 2.5 price found. Rechecked 4:07 PM MYT: Inter are about 1.22 to win (too short for a pick) and have scored at least twice in each of their last eight home league games, while Sassuolo have won only three of their last 21 away; the pick moves to Inter scoring twice. Rechecked 5:07 PM MYT: Inter's official site confirms kick-off at 12:30 CET (11:30 UK) on 3 Jan, and notes Sassuolo arrive on back-to-back wins over Lecce and Parma, so Sassuolo's poor-form flag is removed and the pick's confidence trimmed slightly. Rechecked 2:07 AM MYT, 3 Jan: no new absences reported for either side; no change.",
    "presets": {
     "cp": {
      "tab": "Individual total 1",
@@ -175,7 +32,7 @@
    "xg_home": 1.45,
    "xg_away": 1.3,
    "book_over25": null,
-   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 12:00 UK, 3 Jan, Ibrox): Rangers ended 2026 with a 4-1 win over Hearts; Sports Mole's models lean to Rangers (about 41-51% to win, 2-1 the likeliest score, draw 23-37%). No confirmed team news found yet. Old Firm derbies are often tight and card-heavy, so Celtic's xG is trimmed slightly and the derby flag stays. Rechecked 3:07 PM MYT: Sports Mole's model still leans Rangers (about 41% win, 37% draw) and most listings confirm 12:00 UK on 3 Jan; no confirmed team news yet, so no change. Rechecked 5:07 PM MYT: Rangers won both Old Firm games in September (3-0 in the League Cup, 1-0 at Celtic Park); still no confirmed team news, so no change. Rechecked 6:07 PM MYT: Sky Sports says Rangers lead Celtic by four points at the top and are on a 21-game unbeaten run; figures and pick unchanged. Rechecked 7:07 PM MYT: Sky Sports confirms 12:00 UK kick-off and Sports Mole's model still has Rangers 41%, draw 37%, Celtic 22%; no confirmed team news, so no change. Rechecked 9:07 PM MYT: Squawka backs Rangers at Ibrox, where they lead by four points; still no confirmed team news, so no change. Rechecked 10:07 PM MYT: Sky Sports again confirms 12:00 UK kick-off; still no team news, so no change.",
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 12:00 UK, 3 Jan, Ibrox): Rangers ended 2026 with a 4-1 win over Hearts; Sports Mole's models lean to Rangers (about 41-51% to win, 2-1 the likeliest score, draw 23-37%). No confirmed team news found yet. Old Firm derbies are often tight and card-heavy, so Celtic's xG is trimmed slightly and the derby flag stays. Rechecked 3:07 PM MYT: Sports Mole's model still leans Rangers (about 41% win, 37% draw) and most listings confirm 12:00 UK on 3 Jan; no confirmed team news yet, so no change. Rechecked 5:07 PM MYT: Rangers won both Old Firm games in September (3-0 in the League Cup, 1-0 at Celtic Park); still no confirmed team news, so no change. Rechecked 6:07 PM MYT: Sky Sports says Rangers lead Celtic by four points at the top and are on a 21-game unbeaten run; figures and pick unchanged. Rechecked 7:07 PM MYT: Sky Sports confirms 12:00 UK kick-off and Sports Mole's model still has Rangers 41%, draw 37%, Celtic 22%; no confirmed team news, so no change. Rechecked 9:07 PM MYT: Squawka backs Rangers at Ibrox, where they lead by four points; still no confirmed team news, so no change. Rechecked 10:07 PM MYT: Sky Sports again confirms 12:00 UK kick-off; still no team news, so no change. Rechecked 2:07 AM MYT, 3 Jan: Sports Mole's model still has Rangers 41%, draw 37%, Celtic 22%, with 2-1 and 1-1 the likeliest scores; no confirmed team news, so no change.",
    "presets": {
     "h": {
      "form": 1
@@ -198,7 +55,7 @@
    "xg_home": 1.65,
    "xg_away": 1.5,
    "book_over25": null,
-   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 14:00 UK, 3 Jan): 10th-placed Chelsea (LWWDL) have scored 19 and conceded 15 in nine home games; João Pedro hit a hat-trick in the 3-1 win at Coventry. 8th-placed Newcastle have the league's best away points and Harvey Barnes is in top form, though they lost 2-1 at Man City on Boxing Day. One model projects 1.83 v 2.05 xG with BTTS 73% and Over 2.5 74%; SoccerNews tips Newcastle or draw at 1.98 (1xBet), so Newcastle's xG is raised. Rechecked 5:07 PM MYT: Chelsea are still without Reece James, Jorrel Hato and striker Emmanuel Emegha, with João Pedro expected to start; Squawka's model has Chelsea 46% and Newcastle 31%, so figures and pick are unchanged. Rechecked 8:07 PM MYT: WinDrawWin lists Newcastle's Dan Burn suspended after a red card, with Tino Livramento and Ewen Jaouen injured, so a Newcastle defender-missing flag is added; Chelsea arrive off a 4-0 win at Ipswich and the pick stays Over 1.5. Rechecked 10:07 PM MYT: BritBrief lists Emegha, Palestra, James, Hato and Anselmino injured with Welbeck a doubt and João Pedro set to start; Newcastle have scored in every away game this season, so no change. Rechecked 1:07 AM MYT, 3 Jan: Squawka now tips Chelsea to edge a goal-heavy game, though its predicted Newcastle XI still includes Dan Burn, so his reported suspension is not confirmed; the defender flag stays and the pick is unchanged.",
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 14:00 UK, 3 Jan): 10th-placed Chelsea (LWWDL) have scored 19 and conceded 15 in nine home games; João Pedro hit a hat-trick in the 3-1 win at Coventry. 8th-placed Newcastle have the league's best away points and Harvey Barnes is in top form, though they lost 2-1 at Man City on Boxing Day. One model projects 1.83 v 2.05 xG with BTTS 73% and Over 2.5 74%; SoccerNews tips Newcastle or draw at 1.98 (1xBet), so Newcastle's xG is raised. Rechecked 5:07 PM MYT: Chelsea are still without Reece James, Jorrel Hato and striker Emmanuel Emegha, with João Pedro expected to start; Squawka's model has Chelsea 46% and Newcastle 31%, so figures and pick are unchanged. Rechecked 8:07 PM MYT: WinDrawWin lists Newcastle's Dan Burn suspended after a red card, with Tino Livramento and Ewen Jaouen injured, so a Newcastle defender-missing flag is added; Chelsea arrive off a 4-0 win at Ipswich and the pick stays Over 1.5. Rechecked 10:07 PM MYT: BritBrief lists Emegha, Palestra, James, Hato and Anselmino injured with Welbeck a doubt and João Pedro set to start; Newcastle have scored in every away game this season, so no change. Rechecked 1:07 AM MYT, 3 Jan: Squawka now tips Chelsea to edge a goal-heavy game, though its predicted Newcastle XI still includes Dan Burn, so his reported suspension is not confirmed; the defender flag stays and the pick is unchanged. Rechecked 2:07 AM MYT, 3 Jan: one preview quotes Newcastle's coach calling Burn's ankle a big question mark, so he is a doubt through injury rather than confirmed suspended; the defender flag stays and the pick is unchanged.",
    "presets": {
     "a": {
      "def": 1
@@ -217,10 +74,10 @@
    "league": "Serie A",
    "home": "Udinese",
    "away": "Atalanta",
-   "xg_home": 0.9,
-   "xg_away": 1.55,
+   "xg_home": 1.0,
+   "xg_away": 1.6,
    "book_over25": null,
-   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 14:00 UK, 3 Jan): Udinese are bottom (form LLDLL, lost all of their last five at home), scoring about 0.6 and conceding 2.4 a game over their last five. Atalanta (WLDDL) are priced about 1.95, draw 3.60, Udinese 3.50; Udinese have won only one of 17 meetings since 2018, which averaged 3.2 goals. Krstović has seven goals for Atalanta. No confirmed absences found.",
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 14:00 UK, 3 Jan): Udinese are bottom (form LLDLL, lost all of their last five at home), scoring about 0.6 and conceding 2.4 a game over their last five. Atalanta (WLDDL) are priced about 1.95, draw 3.60, Udinese 3.50; Udinese have won only one of 17 meetings since 2018, which averaged 3.2 goals. Krstović has seven goals for Atalanta. No confirmed absences found. Rechecked 2:07 AM MYT, 3 Jan: Squawka says 18th-placed Udinese have lost six of eight at home and are shipping goals, Atalanta are unbeaten in five and Krstović now has 11 goals; it tips a 1-2 away win with chances at both ends, so both xG figures are nudged up and the pick's confidence raised slightly.",
    "presets": {
     "h": {
      "form": -2
@@ -228,7 +85,7 @@
     "cp": {
      "tab": "Double chance",
      "sel": "2X",
-     "conf": 0.75,
+     "conf": 0.76,
      "why": "Bottom side Udinese have lost five straight at home and have won only one of 17 meetings with Atalanta since 2018."
     }
    }
@@ -305,7 +162,7 @@
    "xg_home": 1.15,
    "xg_away": 1.6,
    "book_over25": null,
-   "basis": "Checked 2:07 PM MYT, 2 Jan (kick-off 17:30 UK / 18:30 CET, 3 Jan, U-Power Stadium, per most listings; a few sites still show 2 Jan, so the time may change): promoted Monza have won back-to-back home games and striker Gustavo Varela has 13 league goals in 15, while leaders Milan have won the last three meetings 6-1 on aggregate and eight of nine overall. The xGenius model forecasts 1-2 (Monza 26%, draw 25%, Milan 49%) and SoccerNews tips both teams to score at about 1.73 (1xBet), so Monza's xG is raised from the model figure. No confirmed absences found.",
+   "basis": "Checked 2:07 PM MYT, 2 Jan (kick-off 17:30 UK / 18:30 CET, 3 Jan, U-Power Stadium, per most listings; a few sites still show 2 Jan, so the time may change): promoted Monza have won back-to-back home games and striker Gustavo Varela has 13 league goals in 15, while leaders Milan have won the last three meetings 6-1 on aggregate and eight of nine overall. The xGenius model forecasts 1-2 (Monza 26%, draw 25%, Milan 49%) and SoccerNews tips both teams to score at about 1.73 (1xBet), so Monza's xG is raised from the model figure. No confirmed absences found. Rechecked 2:07 AM MYT, 3 Jan: prices are about Monza 4.60, draw 3.75, Milan 1.73, and one preview says Milan have seven players out and Monza three, with a 1-2 tipped; Sports Mole and some betting sites list kick-off at 19:45 UK on 2 Jan instead, so the time is uncertain. Figures and pick unchanged.",
    "presets": {
     "a": {
      "form": 1
@@ -325,10 +182,10 @@
    "league": "Serie A",
    "home": "Fiorentina",
    "away": "Lazio",
-   "xg_home": 1.15,
-   "xg_away": 1.45,
-   "book_over25": null,
-   "basis": "Checked 2:07 PM MYT, 2 Jan (kick-off 17:30 UK, 3 Jan, Artemio Franchi): Doc's Sports lists Lazio well clear of a struggling Fiorentina in the standings, with US prices of Lazio about 1.82 and Fiorentina about 2.02 and the goals line set high at 3, so the total is raised and tilted towards Lazio. Fiorentina won three straight meetings 2-1 before last season's 2-2 draw. Standings data on the sites found look inconsistent and no confirmed team news was found, so figures stay moderate.",
+   "xg_home": 1.2,
+   "xg_away": 1.6,
+   "book_over25": 1.6,
+   "basis": "Checked 2:07 PM MYT, 2 Jan (kick-off 17:30 UK, 3 Jan, Artemio Franchi): Doc's Sports lists Lazio well clear of a struggling Fiorentina in the standings, with US prices of Lazio about 1.82 and Fiorentina about 2.02 and the goals line set high at 3, so the total is raised and tilted towards Lazio. Fiorentina won three straight meetings 2-1 before last season's 2-2 draw. Standings data on the sites found look inconsistent and no confirmed team news was found, so figures stay moderate. Rechecked 2:07 AM MYT, 3 Jan: leaders Lazio are unbeaten (13 wins, 3 draws, 40 scored, 15 conceded) while Fiorentina are 17th (21 scored, 34 conceded, form LLWLL) and miss Sottil; prices are about Fiorentina 3.45, draw 3.80, Lazio 2.00, Over 2.5 about 1.60 and BTTS Yes about 1.51, with 1-2 the common tip. Both xG figures are raised and the pick's confidence too. Sports Mole and several betting sites list kick-off at 14:00 UK on 2 Jan, so this game may already have been played; check the time before betting.",
    "presets": {
     "h": {
      "form": -1
@@ -339,7 +196,7 @@
     "cp": {
      "tab": "Total",
      "sel": "Over 1.5",
-     "conf": 0.76,
+     "conf": 0.78,
      "why": "Bookmakers set the goals line at 3 and recent meetings have all had at least two goals."
     }
    }
@@ -350,10 +207,10 @@
    "league": "Ligue 1",
    "home": "Lens",
    "away": "Paris Saint-Germain",
-   "xg_home": 1.0,
+   "xg_home": 1.1,
    "xg_away": 1.7,
    "book_over25": null,
-   "basis": "Checked 4:07 PM MYT, 2 Jan (kick-off 19:45 UK, 3 Jan, Stade Bollaert-Delelis): leaders PSG are nine points clear and unbeaten away, while Lens' last five read LLWDL with Florian Thauvin their main threat. Best prices are about Lens 4.78, draw 4.63, PSG 1.70, and Squawka tips a 1-2 away win. No confirmed absences found yet, so Lens' xG is trimmed and PSG's nudged up from the model figure.",
+   "basis": "Checked 4:07 PM MYT, 2 Jan (kick-off 19:45 UK, 3 Jan, Stade Bollaert-Delelis): leaders PSG are nine points clear and unbeaten away, while Lens' last five read LLWDL with Florian Thauvin their main threat. Best prices are about Lens 4.78, draw 4.63, PSG 1.70, and Squawka tips a 1-2 away win. No confirmed absences found yet, so Lens' xG is trimmed and PSG's nudged up from the model figure. Rechecked 2:07 AM MYT, 3 Jan: scores24 notes at least three goals in 10 of Lens' 14 league games and expects PSG to start Safonov, Hakimi, Marquinhos, Vitinha and Dembélé; Squawka still tips 1-2 with both teams scoring, so Lens' xG is nudged back up. Pick unchanged.",
    "presets": {
     "h": {
      "form": -1
