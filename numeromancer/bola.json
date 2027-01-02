@@ -1,2959 +1,747 @@
 {
- "updated": "2026-12-19T04:10:00+08:00",
- "window": "Sat 12:00 PM – Fri 1:30 AM (MYT) · hourly update by Claude",
+ "updated": "2027-01-02T23:07:00+08:00",
+ "window": "Sat 11:15 PM – Sat 3:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
   {
-   "time": "Sat 12:00 PM",
-   "sort": 29960880,
-   "league": "A-League",
-   "home": "Wellington Phoenix",
-   "away": "Auckland FC",
-   "xg_home": 1.7,
-   "xg_away": 1.3,
-   "book_over25": 1.8,
-   "basis": "Checked 04:09: no new team news found, numbers unchanged. Auckland parted with coach Pedro Moreira on Thursday, two days before this derby, and assistant Luke Casserly is confirmed in charge. Wellington lead the league with five wins in seven and beat Western Sydney 6-1 last weekend, with no new injuries found, but they have never beaten Auckland, who won six of the seven meetings; the last one was 0-0 in November. Expected goals were cut from the league-table figures because Wellington's total is inflated by that 6-1 win, derbies tend to be tighter and forecasts are breezy with possible showers. Auckland are about 3.30 to win and Over 2.5 was last seen at about 1.80.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "form": -1
-    },
-    "wx": 2,
-    "stakes": 1,
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.72,
-     "why": "Wellington are top and at home while Auckland have just lost their coach, though Auckland have a very strong record in this derby."
-    }
-   }
-  },
-  {
-   "time": "Sat 2:00 PM",
-   "sort": 29961000,
-   "league": "A-League",
-   "home": "Brisbane Roar FC",
-   "away": "Western Sydney Wanderers FC",
-   "xg_home": 1.3,
-   "xg_away": 1.12,
-   "book_over25": null,
-   "basis": "Checked 04:09: Western Sydney's expected goals are trimmed slightly because two previews say they have scored only once in three away games; Brisbane are unbeaten in six with the league's best defence and won 1-0 at both Central Coast and Adelaide in the past week, but this is their third game in eight days. Their expected goals were cut from the table figure because Western Sydney's 6-1 home defeat to Wellington came with a player sent off in the first half, and they had conceded only two in three away games. Western Sydney have created the most chances in the league (15.3 expected goals in seven games) but have Barrie suspended and Pantazopoulos injured; Dimitri Valkanis is out for Brisbane. The last two meetings finished 2-2 and 0-0, and one forecast is for 26C. Prices seen for a Brisbane win vary widely, from about 2.17 to 2.88, and no current Over 2.5 price was found.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "fat": 1
-    },
-    "a": {
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.76,
-     "why": "Brisbane have the league's best defence and won their last two games 1-0, while Western Sydney have conceded only two goals in three away games."
-    }
-   }
-  },
-  {
-   "time": "Sat 4:40 PM",
-   "sort": 29961160,
-   "league": "A-League",
-   "home": "Melbourne City FC",
-   "away": "Melbourne Victory",
-   "xg_home": 1.35,
-   "xg_away": 1.15,
-   "book_over25": 1.87,
-   "basis": "Checked 04:09: no new team news found, numbers unchanged. Expected goals were cut from the league-table figures because both teams rank in the league's bottom four for shots, and four of the last five derbies had two goals or fewer. City won 1-0 at Perth last time out and have winger Mabil back from suspension, with goalkeeper Freke also returning; MacNicol, Mazzeo and Kalms are out. Victory won their last game, and October's derby finished 1-1. City are slight favourites at about 2.46, and Over 2.5 was last seen at about 1.87.",
-   "presets": {
-    "stakes": 1,
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.75,
-     "why": "Both teams create few shots and four of the last five derbies had two goals or fewer."
-    }
-   }
-  },
-  {
-   "time": "Sat 6:30 PM",
-   "sort": 29961270,
-   "league": "Süper Lig",
-   "home": "Konyaspor",
-   "away": "Eyupspor",
-   "xg_home": 1.7,
-   "xg_away": 0.5,
-   "book_over25": 1.71,
-   "basis": "Researched 21:10: Eyüpspor are bottom with four goals in 15 league games and a line-up site expects them in a defensive five-man back line, while Konyaspor score less than one a game themselves. No confirmed injury or suspension news was found for either side. Over 2.5 about 1.71.",
-   "presets": {
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Draw no bet",
-     "sel": "W1",
-     "conf": 0.79,
-     "why": "Eyüpspor have scored four goals in 15 league games and concede more than two and a half a game."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:00 PM",
-   "sort": 29961360,
-   "league": "2. Bundesliga",
-   "home": "Karlsruher SC",
-   "away": "Dynamo Dresden",
-   "xg_home": 1.3,
-   "xg_away": 1.5,
-   "book_over25": 1.51,
-   "basis": "Researched 19:07: expected goals cut from the table figures because Karlsruhe have failed to score in three league games in a row and are winless in four, most recently 1-0 at home to Kiel. Dresden are unbeaten in four and drew 0-0 at Bielefeld last time out; Bobzien is their top scorer. A data model makes Karlsruhe about 42% to win, Dresden 34% and Under 4.5 about 79%. No confirmed team news was found. Over 2.5 about 1.51.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "a": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.7,
-     "why": "Karlsruhe have not scored in three league games and Dresden's last game ended 0-0, so four or more goals looks unlikely."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:00 PM",
-   "sort": 29961360,
-   "league": "2. Bundesliga",
-   "home": "St. Pauli",
-   "away": "Hertha Berlin",
-   "xg_home": 0.95,
-   "xg_away": 1.75,
-   "book_over25": 1.51,
-   "basis": "Researched 15:10: Hertha lead the division unbeaten and have conceded one goal or fewer in ten league games in a row, so their expected goals were trimmed slightly from the table figure. St. Pauli beat Heidenheim 2-1 in their last game. No confirmed injury news was found for either side. One data model makes Hertha about 67% on draw no bet and Over 3.5 only about 36%; Over 2.5 was seen at about 1.51.",
-   "presets": {
-    "a": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "2X",
-     "conf": 0.74,
-     "why": "Hertha are unbeaten and top with the division's tightest recent defence, while St. Pauli score only about 1.2 a game."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:00 PM",
-   "sort": 29961360,
-   "league": "2. Bundesliga",
-   "home": "VfL Wolfsburg",
-   "away": "Arminia Bielefeld",
-   "xg_home": 1.8,
-   "xg_away": 1.1,
-   "book_over25": 1.59,
-   "basis": "Researched 15:10: Wolfsburg are third on 26 points and won 2-0 at Fürth last time out, but a German preview says they are still improvising up front, so their expected goals were trimmed slightly. Bielefeld are seventh on 20 points, drew 2-2 last week and have not won since early November; a data model notes they score well below expectation away. Wolfsburg are about 1.98 to win, about 1.47 on draw no bet, and Over 2.5 about 1.59.",
-   "presets": {
-    "h": {
-     "att": 1
-    },
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.74,
-     "why": "Wolfsburg are third and strong at home, while Bielefeld have not won since early November."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:00 PM",
-   "sort": 29961360,
-   "league": "Coupe de France",
-   "home": "Les Ulis",
-   "away": "St-Ouen L'Aumone",
-   "xg_home": 1.35,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Les Ulis treated as a lower-league side; St-Ouen L'Aumone treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 8:30 PM",
-   "sort": 29961390,
-   "league": "Premier League",
-   "home": "Brentford",
-   "away": "Newcastle United",
-   "xg_home": 1.6,
-   "xg_away": 1.0,
-   "book_over25": 1.55,
-   "basis": "Researched 12:10: expected goals trimmed from the table figures because previews expect a tight game. Brentford are fourth with the second-best defence (13 conceded in 15), unbeaten in five, and won 2-0 at Fulham last time out; Henry, Hickey, Wilson and Collins are out and Ajer and Furo are doubtful. Newcastle are ninth and won 3-0 at Ipswich, but miss Livramento, the suspended Dedic and goalkeeper Jaouen, with Willock and Elanga doubtful through illness. Brentford are about 1.85 to win and Under 2.5 about 2.50, which puts Over 2.5 near 1.55.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "def": 1
-    },
-    "a": {
-     "att": 1,
-     "def": 2
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.76,
-     "why": "Brentford are unbeaten in five with one of the league's best defences, while Newcastle have a defender suspended and two attackers doubtful."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:30 PM",
-   "sort": 29961390,
-   "league": "Championship",
-   "home": "Birmingham City",
-   "away": "West Ham United",
-   "xg_home": 1.5,
-   "xg_away": 1.5,
-   "book_over25": 1.65,
-   "basis": "Researched 16:10: expected goals pulled toward each other from the table figures because this is a meeting of two promotion contenders and data models make it close (about 40% Birmingham, 37% West Ham). Birmingham are at or near the top of the table and have won four of their last five at home; West Ham have scored the most goals of the pair (38 in 17) but are without Laird, Leonard and Lamadrid. Best prices seen: Birmingham 2.70, draw 3.55, West Ham 2.36, and Over 2.5 about 1.65.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "def": 1,
-     "att": 1
-    },
-    "stakes": 2,
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.77,
-     "why": "Both teams score regularly, West Ham average more than two goals a game and their defence is missing a regular."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:30 PM",
-   "sort": 29961390,
-   "league": "Championship",
-   "home": "Bristol City",
-   "away": "Cardiff City",
-   "xg_home": 1.35,
-   "xg_away": 1.45,
-   "book_over25": null,
-   "basis": "Researched 18:08: expected goals cut from the table figures toward a data model's 1.4 to 1.4 projection, which makes Under 3.5 about 69%. Bristol City have scored only 19 league goals and lost 3-0 at Derby last time out, while Cardiff (top scorer Moylan) drew 1-1 at West Brom; both teams scored in four of Cardiff's last five. This is a Severnside derby. No confirmed team news or Over 2.5 price was found.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "stakes": 1,
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.72,
-     "why": "Bristol City score little and derbies tend to be tight, though Cardiff's games often see both teams score."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:30 PM",
-   "sort": 29961390,
-   "league": "Championship",
-   "home": "Millwall",
-   "away": "Charlton Athletic",
-   "xg_home": 1.45,
-   "xg_away": 1.0,
-   "book_over25": 1.74,
-   "basis": "Researched 21:10: this south London derby kicks off at 12:30 UK time, with the sides next to each other in mid-table. Charlton have not beaten Millwall in 12 meetings on record (seven Millwall wins, five draws). One data model makes Millwall about 65% to win and both teams to score No about 57%, so expected goals were trimmed slightly. No confirmed team news was found. Over 2.5 about 1.74.",
-   "presets": {
-    "stakes": 1,
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.76,
-     "why": "Millwall are at home and Charlton have not beaten them in 12 meetings on record."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:30 PM",
-   "sort": 29961390,
-   "league": "Championship",
-   "home": "Swansea City",
-   "away": "Preston North End",
-   "xg_home": 1.95,
-   "xg_away": 0.95,
-   "book_over25": 1.59,
-   "basis": "Researched 17:07: expected goals trimmed slightly toward a data model's 1.9 to 0.9 projection. Swansea average about 1.8 scored and 0.8 conceded at home, while Preston average about 1.1 scored and 1.9 conceded away; Swansea have won nine of eleven league meetings at home since 2009. No confirmed team news was found for either side and Josh Smith is the listed referee. The same model makes Over 2.5 about 51%; the bookmaker price stays near 1.59.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.78,
-     "why": "Swansea are strong at home and concede little there, while Preston score only about one a game away."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:30 PM",
-   "sort": 29961390,
-   "league": "Championship",
-   "home": "Watford",
-   "away": "Bolton Wanderers",
-   "xg_home": 1.15,
-   "xg_away": 1.25,
-   "book_over25": 1.74,
-   "basis": "Researched 21:10: expected goals cut from the table figures toward a data model's 1.3 to 1.4 projection. Both sides sit near the bottom; Bolton have one draw and four defeats in their last five and Watford score less than a goal a game. Another model makes Watford about 42% to win, the draw 30% and Bolton 28%. Kick-off is 12:30 UK time. No confirmed team news was found. Over 2.5 about 1.74.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.77,
-     "why": "Both teams are out of form and Watford score less than a goal a game, so four or more goals looks unlikely."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:30 PM",
-   "sort": 29961390,
-   "league": "League One",
-   "home": "Barnsley",
-   "away": "Huddersfield Town",
-   "xg_home": 1.05,
-   "xg_away": 1.6,
-   "book_over25": null,
-   "basis": "Researched 01:10: expected goals pulled toward each other from the table figures, toward a data model that has Barnsley averaging about 1.3 scored and 1.8 conceded and Huddersfield 1.5 scored and 1.2 conceded, with Huddersfield's away scoring in line with their chances. Joe Taylor is Huddersfield's top scorer. Kick-off is 12:30 UK time at Oakwell in this Yorkshire derby. No confirmed team news or price was found.",
-   "presets": {
-    "stakes": 1,
-    "cp": {
-     "tab": "Individual total 2",
-     "sel": "Over 0.5",
-     "conf": 0.78,
-     "why": "Huddersfield score about one and a half goals a game away and Barnsley concede almost two a game."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:30 PM",
-   "sort": 29961390,
-   "league": "League One",
-   "home": "Sheffield Wednesday",
-   "away": "Luton Town",
-   "xg_home": 1.6,
-   "xg_away": 1.45,
-   "book_over25": 1.53,
-   "basis": "Researched 22:10: Sheffield Wednesday are sixth and Luton fourth in League One, so this is a meeting of promotion contenders, kicking off at 12:30 UK time. Luton have scored in ten league games in a row and about a sixth more away than their chances suggest; a data model projects 1.7 to 1.5 goals. Expected goals were trimmed slightly from the table figures. No confirmed team news was found. Over 2.5 about 1.53.",
-   "presets": {
-    "a": {
-     "form": 1
-    },
-    "stakes": 2,
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.79,
-     "why": "Luton have scored in ten straight league games and both sides average well over a goal a game."
-    }
-   }
-  },
-  {
-   "time": "Sat 8:30 PM",
-   "sort": 29961390,
-   "league": "League Two",
-   "home": "Northampton Town",
-   "away": "Exeter City",
-   "xg_home": 0.55,
-   "xg_away": 0.67,
-   "book_over25": 2.3,
-   "basis": "Model estimate from league tables (not yet researched): Northampton Town 0.74 scored and 1.00 conceded a game over 19; Exeter City 0.84 scored and 0.68 conceded a game over 19. League average 1.36 goals per team per game. Bookmaker Over 2.5 about 2.30.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 9:00 PM",
-   "sort": 29961420,
-   "league": "LaLiga",
-   "home": "Sevilla",
-   "away": "Racing Santander",
-   "xg_home": 1.95,
-   "xg_away": 1.3,
-   "book_over25": null,
-   "basis": "Researched 13:10: expected goals cut from the table figures toward data-model projections of about 1.8 to 1.2. Sevilla are fifth with 28 scored and 23 conceded in 16 and are unbeaten in their last five at home in the league, with Miguel Sierra and Robbie Ure their leading attackers; promoted Racing concede about 1.9 a game away but have a seven-goal striker in Zabiri. Most fixture lists confirm Saturday 14:00 in Spain, though a few still show Sunday. No confirmed injury news or Over 2.5 price was found; models make Sevilla about 46% to 71% to win.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.79,
-     "why": "Sevilla score regularly at home and Racing concede almost two a game away, while Racing's striker gives them a goal threat too."
-    }
-   }
-  },
-  {
-   "time": "Sat 9:00 PM",
-   "sort": 29961420,
-   "league": "LaLiga 2",
-   "home": "CD Sabadell",
-   "away": "Las Palmas",
-   "xg_home": 1.15,
-   "xg_away": 0.98,
-   "book_over25": 2,
-   "basis": "Model estimate from league tables (not yet researched): CD Sabadell 0.83 scored and 0.89 conceded a game over 18; Las Palmas 1.50 scored and 1.56 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 2.00.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 9:00 PM",
-   "sort": 29961420,
-   "league": "Süper Lig",
-   "home": "Istanbul Basaksehir",
-   "away": "Erzurum BB",
-   "xg_home": 2.1,
-   "xg_away": 0.95,
-   "book_over25": 1.59,
-   "basis": "Researched 19:07: Başakşehir, sixth under Nuri Şahin, have scored at least twice in four league games in a row, and a data preview makes Over 2.5 about 65%. Erzurum are 13th and score only 0.8 a game, though Başakşehir also concede 1.6 a game. No confirmed team news was found. Over 2.5 about 1.59.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Draw no bet",
-     "sel": "W1",
-     "conf": 0.76,
-     "why": "Başakşehir have scored at least twice in four straight league games, while Erzurum score less than one a game."
-    }
-   }
-  },
-  {
-   "time": "Sat 10:00 PM",
-   "sort": 29961480,
-   "league": "Serie B",
-   "home": "Benevento",
-   "away": "Pisa",
-   "xg_home": 1.6,
-   "xg_away": 1.25,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Benevento 1.53 scored and 1.24 conceded a game over 17; Pisa 1.47 scored and 1.29 conceded a game over 17. League average 1.34 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 10:00 PM",
-   "sort": 29961480,
-   "league": "Serie B",
-   "home": "Carrarese",
-   "away": "US Avellino",
-   "xg_home": 1.15,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Carrarese 1.18 scored and 1.00 conceded a game over 17; US Avellino 1.59 scored and 1.12 conceded a game over 17. League average 1.34 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 10:00 PM",
-   "sort": 29961480,
-   "league": "Serie B",
-   "home": "Juve Stabia",
-   "away": "Mantova",
-   "xg_home": 1.19,
-   "xg_away": 1.52,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Juve Stabia 1.24 scored and 1.41 conceded a game over 17; Mantova 1.65 scored and 1.12 conceded a game over 17. League average 1.34 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 10:00 PM",
-   "sort": 29961480,
-   "league": "Serie B",
-   "home": "Padova",
-   "away": "Cesena",
-   "xg_home": 1.1,
-   "xg_away": 1.25,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Padova 1.00 scored and 1.47 conceded a game over 17; Cesena 1.24 scored and 1.24 conceded a game over 17. League average 1.34 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 10:00 PM",
-   "sort": 29961480,
-   "league": "Serie B",
-   "home": "Vicenza",
-   "away": "Sudtirol",
-   "xg_home": 1.15,
-   "xg_away": 1.53,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Vicenza 1.18 scored and 2.06 conceded a game over 17; Sudtirol 1.12 scored and 1.12 conceded a game over 17. League average 1.34 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 29961510,
-   "league": "Coupe de France",
-   "home": "ES Thaon",
-   "away": "US Quevilly",
-   "xg_home": 1.35,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): ES Thaon treated as a lower-league side; US Quevilly treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 29961510,
-   "league": "Bundesliga",
-   "home": "Bayer Leverkusen",
-   "away": "Eintracht Frankfurt",
-   "xg_home": 2.55,
-   "xg_away": 1.3,
-   "book_over25": null,
-   "basis": "Researched 12:10: expected goals trimmed slightly toward a data model's 2.5 to 1.2 projection. Leverkusen are second with 32 goals in 13 games, have scored at least twice in 12 of them, won 3-0 at Bremen last time out and have won the last six or seven meetings with Frankfurt. Frankfurt are sixth but concede almost two a game. No confirmed injury list was found for either side. Leverkusen are about 1.50 to win, the draw 5.10 and Frankfurt 5.40; no Over 2.5 price was found.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Individual total 1",
-     "sel": "Over 1.5",
-     "conf": 0.78,
-     "why": "Leverkusen have scored at least twice in 12 of 13 league games and Frankfurt concede almost two a game."
-    }
-   }
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 29961510,
-   "league": "Bundesliga",
-   "home": "FC Augsburg",
-   "away": "SC Paderborn 07",
-   "xg_home": 2.2,
-   "xg_away": 1.35,
-   "book_over25": null,
-   "basis": "Researched 12:10: Augsburg's expected goals trimmed slightly because midfielder Kömür and Seol missed training this week with flu. Augsburg score freely at home but also concede almost two a game. Paderborn lost 4-1 at home to Elversberg last time out. No price was found.",
-   "presets": {
-    "h": {
-     "att": 1
-    },
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Draw no bet",
-     "sel": "W1",
-     "conf": 0.74,
-     "why": "Augsburg have the much stronger attack and Paderborn have just lost 4-1 at home, though Augsburg have two players with flu."
-    }
-   }
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 29961510,
-   "league": "Bundesliga",
-   "home": "Mainz",
-   "away": "FC Cologne",
-   "xg_home": 1.8,
-   "xg_away": 1.7,
-   "book_over25": 1.53,
-   "basis": "Researched 12:10: Köln have confirmed goalkeeper Schwäbe will miss the trip with a back problem, so Mainz's expected goals rise slightly. Mainz won 3-1 at Leipzig in their last league game but concede more than two a game, and both teams score regularly. No other confirmed absences were found. Over 2.5 is about 1.53.",
-   "presets": {
-    "a": {
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.8,
-     "why": "Mainz concede more than two goals a game, both sides score regularly and Köln are without their first-choice goalkeeper."
-    }
-   }
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 29961510,
-   "league": "Bundesliga",
-   "home": "SV Elversberg",
-   "away": "Hamburg SV",
-   "xg_home": 2.3,
-   "xg_away": 1.2,
-   "book_over25": 1.57,
-   "basis": "Researched 14:15: Elversberg won 4-1 at Paderborn last time out and are expected to name the same side, with only Campbell (ankle) a doubt; they score and concede about two a game. Hamburg lost to Schalke and are without centre-back Omari (ankle surgery), captain Remberg and Muheim, with Poulsen, Nadir and Pherai short of fitness or doubtful. Over 2.5 about 1.57.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "form": -1,
-     "def": 2
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.84,
-     "why": "Elversberg's games average about four goals and Hamburg are missing two first-choice defenders."
-    }
-   }
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 29961510,
-   "league": "Coupe de France",
-   "home": "FC Chambly",
-   "away": "Epinal",
-   "xg_home": 1.35,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): FC Chambly treated as a lower-league side; Epinal treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 29961510,
-   "league": "Coupe de France",
-   "home": "FC Limonest",
-   "away": "Annecy",
-   "xg_home": 1.19,
-   "xg_away": 1.67,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): FC Limonest treated as a lower-league side; Annecy rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 29961510,
-   "league": "Coupe de France",
-   "home": "Montpellier",
-   "away": "La Tamponnaise",
-   "xg_home": 2.2,
-   "xg_away": 0.55,
-   "book_over25": null,
-   "basis": "Researched 03:15: Montpellier, now in Ligue 2, host La Tamponnaise from Réunion at the Mosson at 15:30 in France. Montpellier's league form is mixed (a 1-1 draw with Nantes and a 1-0 defeat at Laval), but they beat Balagne 5-0 and Mende 2-1 in earlier rounds; La Tamponnaise are a lower-league side who beat Angoulême 2-1 last round. Montpellier's expected goals were raised for the gap in level. No confirmed team news or price was found.",
-   "presets": {
-    "trav": 1,
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.76,
-     "why": "Montpellier are several divisions higher and scored seven goals in their last two cup ties, while their visitors have travelled from Réunion."
-    }
-   }
-  },
-  {
-   "time": "Sat 10:30 PM",
-   "sort": 29961510,
-   "league": "Coupe de France",
-   "home": "Saint-Pryvé Saint Hilaire",
-   "away": "Orléans",
-   "xg_home": 1.35,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Saint-Pryvé Saint Hilaire treated as a lower-league side; Orléans treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Premier League",
-   "home": "AFC Bournemouth",
-   "away": "Coventry City",
-   "xg_home": 2.05,
-   "xg_away": 1.0,
-   "book_over25": 1.56,
-   "basis": "Researched 12:10: Coventry lost 6-0 at home to Aston Villa last time out, have conceded 33 in 15 and are without Awoniyi, Wright, Eccles and Woolfenden, with Yirenkyi and Amenda doubtful, so their attack is marked down. Bournemouth have lost their last two (4-1 at Arsenal, 2-0 at home to Hull) and miss Araujo, Tóth and Juanlu. The market makes Bournemouth about 70% to win, Over 2.5 about 63% (around 1.56) and both teams to score about 54%.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "def": 1
-    },
-    "a": {
-     "form": -1,
-     "att": 2,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Draw no bet",
-     "sel": "W1",
-     "conf": 0.8,
-     "why": "Coventry have conceded 33 goals in 15 games and are missing two strikers, while Bournemouth are at home."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Premier League",
-   "home": "Leeds United",
-   "away": "Fulham",
-   "xg_home": 1.45,
-   "xg_away": 0.8,
-   "book_over25": 1.95,
-   "basis": "Researched 12:10: Leeds are sixth with one of the league's tightest defences (12 conceded in 15) and three wins in their last five, but are without Aaronson, Okafor and Joseph. Fulham are 16th, winless in five, and miss the suspended Bassey plus Smith Rowe, Bobb, King, Larsson, Sessegnon and goalkeeper Lecomte. The market has Leeds about 54% to win and Under 2.5 about 53%, so Over 2.5 sits near 1.95.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "att": 2
-    },
-    "a": {
-     "form": -1,
-     "att": 2,
-     "def": 2
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.79,
-     "why": "Leeds are strong at home and in better form, while Fulham are winless in five with seven players out."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Premier League",
-   "home": "Manchester City",
-   "away": "Hull City",
-   "xg_home": 2.25,
-   "xg_away": 0.85,
-   "book_over25": 1.35,
-   "basis": "Researched 12:10: City's expected goals raised because Hull are missing five players, mostly midfielders (Iroegbunam, Matazo, Morita, Stroud and Targett), plus forward Vaz, with Gelhardt doubtful. City report no new injuries and Haaland has 13 league goals, but they have drawn four of their last five. Hull are sixth and have won four of their last five, including 2-0 wins over Tottenham and Bournemouth. City are about 1.20 to win and Under 2.5 about 3.20, so Over 2.5 is near 1.35.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "a": {
-     "form": 1,
-     "att": 1,
-     "def": 2
-    },
-    "cp": {
-     "tab": "Individual total 1",
-     "sel": "Over 1.5",
-     "conf": 0.7,
-     "why": "City are at home against a Hull side missing several midfielders, though City have drawn four of their last five."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Championship",
-   "home": "Burnley",
-   "away": "Stoke City",
-   "xg_home": 1.25,
-   "xg_away": 1.25,
-   "book_over25": 1.83,
-   "basis": "Researched 20:10: expected goals pulled together from the table figures toward a data model's 1.3 to 1.4 projection. Burnley have not won at Turf Moor in the league this season (home form DLDDL) though they won their last game, while Stoke (DWWLL recently) have scored about a fifth fewer goals away than their chances suggest. No confirmed team news was found. Over 2.5 about 1.83.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.77,
-     "why": "Burnley struggle to win or score freely at home and Stoke score below their chances away, so four or more goals looks unlikely."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Championship",
-   "home": "Derby County",
-   "away": "Lincoln City",
-   "xg_home": 1.25,
-   "xg_away": 1.1,
-   "book_over25": 2,
-   "basis": "Researched 02:10: both sides are in the bottom four, and Lincoln have not scored more than once in any of their last six league games; one data model projects only 1.2 to 1.3 goals each. Derby lost 1-0 at Blackburn last time out after a 3-0 home win over Bristol City. No confirmed team news was found. Derby are about 2.15 to win and Over 2.5 about 2.00.",
-   "presets": {
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.78,
-     "why": "Both teams are near the bottom and Lincoln have not scored more than once in six straight league games."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Championship",
-   "home": "Middlesbrough",
-   "away": "Portsmouth",
-   "xg_home": 1.65,
-   "xg_away": 0.75,
-   "book_over25": 1.69,
-   "basis": "Researched 18:08: Portsmouth's expected goals cut because they scored only two goals in five games up to 12 December. Middlesbrough are near the top and strong at home (WDWWW), with three of their last five home games reaching three goals. No confirmed team news was found; Andrew Kitchen is the listed referee. Over 2.5 about 1.69.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Individual total 2",
-     "sel": "Under 1.5",
-     "conf": 0.8,
-     "why": "Portsmouth have scored just twice in five games and face one of the division's best home sides."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Championship",
-   "home": "Norwich City",
-   "away": "Wolverhampton Wanderers",
-   "xg_home": 1.35,
-   "xg_away": 1.3,
-   "book_over25": 1.71,
-   "basis": "Researched 16:10: expected goals cut from the table figures. Wolves are top of the division but have scored about a fifth fewer goals away than their chances suggest, while Norwich have conceded one goal or fewer in five league games in a row. No confirmed injury news was found for either side. Over 2.5 was last seen at about 1.71.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "form": 1
-    },
-    "stakes": 2,
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.77,
-     "why": "Norwich have conceded one or fewer in five straight league games and Wolves score less freely away from home."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Championship",
-   "home": "Southampton",
-   "away": "Blackburn Rovers",
-   "xg_home": 1.9,
-   "xg_away": 1.15,
-   "book_over25": 1.57,
-   "basis": "Researched 17:07: Southampton's defence is marked down slightly because they lost 4-1 at both Cardiff and Wolves this month, though they drew 1-1 with Burnley and beat Middlesbrough 2-0 at home. Blackburn have lost four of their last five, most recently 1-0. Southampton won 3-0 in this fixture in April. No confirmed team news was found. Over 2.5 about 1.57.",
-   "presets": {
-    "h": {
-     "def": 1
-    },
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.78,
-     "why": "Southampton's recent games have been open at both ends and Blackburn concede about one and a half a game."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Championship",
-   "home": "Wrexham",
-   "away": "Queens Park Rangers",
-   "xg_home": 1.4,
-   "xg_away": 1.0,
-   "book_over25": 2.1,
-   "basis": "Researched 03:15: expected goals moved toward a data model that projects 1.5 to 1.0 and makes Wrexham about 47% to win, the draw 26% and QPR 27%, with Over 2.5 only about 45%. QPR have become play-off contenders but score about a fifth fewer goals away than their chances suggest. Kick-off is 15:00 UK time at the Racecourse and Andrew Kitchen is the possible referee. No confirmed team news was found. Over 2.5 about 2.10.",
-   "presets": {
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.79,
-     "why": "Both teams score modestly, QPR score below their chances away, and a data model makes Over 2.5 less likely than not."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League One",
-   "home": "AFC Wimbledon",
-   "away": "Oxford United",
-   "xg_home": 0.83,
-   "xg_away": 1.82,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): AFC Wimbledon 0.83 scored and 1.56 conceded a game over 18; Oxford United 1.89 scored and 1.06 conceded a game over 18. League average 1.39 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League One",
-   "home": "Blackpool",
-   "away": "Burton Albion",
-   "xg_home": 1.62,
-   "xg_away": 1.52,
-   "book_over25": 1.61,
-   "basis": "Model estimate from league tables (not yet researched): Blackpool 1.11 scored and 1.67 conceded a game over 18; Burton Albion 1.42 scored and 1.84 conceded a game over 19. League average 1.39 goals per team per game. Bookmaker Over 2.5 about 1.61.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League One",
-   "home": "Bromley",
-   "away": "Bradford City",
-   "xg_home": 0.75,
-   "xg_away": 1.6,
-   "book_over25": 1.71,
-   "basis": "Model estimate from league tables (not yet researched): Bromley 1.00 scored and 2.22 conceded a game over 18; Bradford City 1.11 scored and 0.78 conceded a game over 18. League average 1.39 goals per team per game. Bookmaker Over 2.5 about 1.71.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League One",
-   "home": "Leyton Orient",
-   "away": "Notts County",
-   "xg_home": 1.32,
-   "xg_away": 0.76,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Leyton Orient 1.59 scored and 1.06 conceded a game over 17; Notts County 0.94 scored and 1.00 conceded a game over 16. League average 1.39 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League One",
-   "home": "Plymouth Argyle",
-   "away": "Mansfield Town",
-   "xg_home": 1.39,
-   "xg_away": 1.22,
-   "book_over25": 1.57,
-   "basis": "Model estimate from league tables (not yet researched): Plymouth Argyle 1.26 scored and 1.47 conceded a game over 19; Mansfield Town 1.24 scored and 1.35 conceded a game over 17. League average 1.39 goals per team per game. Bookmaker Over 2.5 about 1.57.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League One",
-   "home": "Reading",
-   "away": "Leicester City",
-   "xg_home": 1.35,
-   "xg_away": 1.4,
-   "book_over25": null,
-   "basis": "Researched 00:07: Reading's expected goals cut well below the table figure because they have lost four of their last five (LLLWL), including their last two at home. Leicester are ninth on 26 points with recent form DWDWL. Average odds make Reading only about 34% to win. No confirmed team news or price was found.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.74,
-     "why": "The market sees an even game, Reading are out of form and four or more goals looks unlikely."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League One",
-   "home": "Stockport County",
-   "away": "Milton Keynes Dons",
-   "xg_home": 1.8,
-   "xg_away": 1.2,
-   "book_over25": null,
-   "basis": "Researched 21:10: Stockport lead League One, have won four of their last five at home and have scored in five league games in a row; MK Dons are unbeaten in five (three wins, two draws) and average almost two goals a game. MK Dons are reported without Barnett. A data model projects 1.8 goals for Stockport, makes them about 66% on draw no bet and Over 2.5 about 59%. No price was found.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "a": {
-     "form": 1
-    },
-    "stakes": 2,
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.79,
-     "why": "Both sides score close to two goals a game and Stockport have scored in five league games in a row."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League One",
-   "home": "Wigan Athletic",
-   "away": "Peterborough United",
-   "xg_home": 1.34,
-   "xg_away": 0.92,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Wigan Athletic 1.05 scored and 1.42 conceded a game over 19; Peterborough United 0.89 scored and 1.56 conceded a game over 18. League average 1.39 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League One",
-   "home": "Wycombe Wanderers",
-   "away": "Doncaster Rovers",
-   "xg_home": 1.85,
-   "xg_away": 1.3,
-   "book_over25": null,
-   "basis": "Researched 21:10: expected goals trimmed from the table figures toward data models, one of which makes Over 2.5 about 65% and another Under 4.5 about 78%. Both defences concede about 1.7 a game, and Wycombe were last seen drawing 2-2 at Barnsley. No confirmed team news or price was found.",
-   "presets": {
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.79,
-     "why": "Both defences concede about 1.7 goals a game and Wycombe score freely at home."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League Two",
-   "home": "Accrington Stanley",
-   "away": "Chesterfield",
-   "xg_home": 1.45,
-   "xg_away": 1.54,
-   "book_over25": 1.67,
-   "basis": "Model estimate from league tables (not yet researched): Accrington Stanley 1.53 scored and 1.32 conceded a game over 19; Chesterfield 1.79 scored and 1.16 conceded a game over 19. League average 1.36 goals per team per game. Bookmaker Over 2.5 about 1.67.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League Two",
-   "home": "Gillingham",
-   "away": "Cheltenham Town",
-   "xg_home": 1.55,
-   "xg_away": 1.3,
-   "book_over25": 1.83,
-   "basis": "Researched 03:15: expected goals cut from the table figures toward a data model's 1.6 to 1.4 projection. Gillingham are seventh and Cheltenham 13th; both average about 1.3 scored and 1.8 conceded a game, and Cheltenham score about 15% more away than predicted. Gillingham are about 2.01, the draw 3.40 and Cheltenham 3.20, and one model makes Under 2.5 about 55%. No confirmed team news was found. Over 2.5 about 1.83.",
-   "presets": {
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.76,
-     "why": "Both defences concede about 1.8 goals a game and Cheltenham score well away from home."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League Two",
-   "home": "Grimsby Town",
-   "away": "Barnet",
-   "xg_home": 1.45,
-   "xg_away": 1.35,
-   "book_over25": 1.53,
-   "basis": "Researched 02:10: a top-four clash, with Barnet top of League Two and Grimsby fourth, so expected goals were trimmed from the table figures. Barnet have won three of their last five and have two ten-goal forwards in Tshimanga and Kabongo; Grimsby are unbeaten in four. One data model makes Under 3.5 about 67% and another leans to fewer than three goals. No confirmed team news was found. Over 2.5 about 1.53.",
-   "presets": {
-    "stakes": 2,
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.7,
-     "why": "Top-of-the-table clashes tend to be cautious and data models make four or more goals about a one-in-three chance."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League Two",
-   "home": "Newport County",
-   "away": "Oldham Athletic",
-   "xg_home": 1.82,
-   "xg_away": 1.02,
-   "book_over25": 1.87,
-   "basis": "Model estimate from league tables (not yet researched): Newport County 1.58 scored and 1.37 conceded a game over 19; Oldham Athletic 1.05 scored and 1.47 conceded a game over 19. League average 1.36 goals per team per game. Bookmaker Over 2.5 about 1.87.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League Two",
-   "home": "Port Vale",
-   "away": "Rotherham United",
-   "xg_home": 1.81,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Port Vale 1.39 scored and 1.28 conceded a game over 18; Rotherham United 1.28 scored and 1.67 conceded a game over 18. League average 1.36 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League Two",
-   "home": "Rochdale",
-   "away": "Bristol Rovers",
-   "xg_home": 1.65,
-   "xg_away": 1.37,
-   "book_over25": 1.74,
-   "basis": "Model estimate from league tables (not yet researched): Rochdale 1.32 scored and 1.84 conceded a game over 19; Bristol Rovers 1.11 scored and 1.58 conceded a game over 19. League average 1.36 goals per team per game. Bookmaker Over 2.5 about 1.74.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League Two",
-   "home": "Swindon Town",
-   "away": "Tranmere Rovers",
-   "xg_home": 0.9,
-   "xg_away": 1.48,
-   "book_over25": 1.63,
-   "basis": "Model estimate from league tables (not yet researched): Swindon Town 0.84 scored and 1.47 conceded a game over 19; Tranmere Rovers 1.53 scored and 1.16 conceded a game over 19. League average 1.36 goals per team per game. Bookmaker Over 2.5 about 1.63.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League Two",
-   "home": "Walsall",
-   "away": "Shrewsbury Town",
-   "xg_home": 1.85,
-   "xg_away": 1.0,
-   "book_over25": 1.63,
-   "basis": "Researched 02:10: Walsall's expected goals cut from the table figure toward a data model's 1.9 to 1.1 projection. Walsall are in the top five with two league defeats all season, though they lost 2-0 at home to Crawley last time out; Shrewsbury are in the bottom half with four defeats in their last five (form LWLLL) and lost 4-1 at York. No confirmed team news was found. Walsall are about 1.86 to win and Over 2.5 about 1.63.",
-   "presets": {
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "1X",
-     "conf": 0.78,
-     "why": "Walsall have lost only twice in the league all season and Shrewsbury have lost four of their last five."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "League Two",
-   "home": "York City",
-   "away": "Crawley Town",
-   "xg_home": 1.89,
-   "xg_away": 1.06,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): York City 1.63 scored and 1.42 conceded a game over 19; Crawley Town 1.06 scored and 1.50 conceded a game over 18. League average 1.36 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Scottish Prem",
-   "home": "Dundee United",
-   "away": "Kilmarnock",
-   "xg_home": 1.7,
-   "xg_away": 1.35,
-   "book_over25": null,
-   "basis": "Researched 00:07: expected goals cut from the table figures toward a data model's 1.7 to 1.5 projection. Kilmarnock score about 1.2 and concede about 1.9 a game away, in line with their chances, while Dundee United average about 1.3 each way at home. Kick-off is 15:00 UK time at Tannadice and David Dickinson is the possible referee. No confirmed team news or price was found.",
-   "presets": {
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.79,
-     "why": "Kilmarnock concede almost two goals a game away and both sides score more than a goal a game."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Scottish Prem",
-   "home": "Hibernian",
-   "away": "St Johnstone",
-   "xg_home": 1.45,
-   "xg_away": 1.35,
-   "book_over25": 1.63,
-   "basis": "Researched 22:10: expected goals trimmed toward a data model that has both sides scoring about 1.3 to 1.5 and conceding about 1.3 a game, with St Johnstone's away scoring in line with their chances. Kick-off is 15:00 UK time and David Dickinson is listed as a possible referee. No confirmed team news was found. Over 2.5 about 1.63.",
-   "presets": {
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.75,
-     "why": "Both teams score around a goal and a half a game and neither defence is especially tight."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Scottish Prem",
-   "home": "Motherwell",
-   "away": "Dundee",
-   "xg_home": 1.45,
-   "xg_away": 1.1,
-   "book_over25": 1.63,
-   "basis": "Researched 02:10: expected goals trimmed slightly toward a data model's 1.5 to 1.1 projection, which notes Dundee score about 14% fewer away than predicted. Dundee are a place or two above Motherwell and have won the last two meetings 2-1; another model makes Motherwell about 42% to win. Kick-off is 15:00 UK time at Fir Park. No confirmed team news was found. Over 2.5 about 1.63.",
-   "presets": {
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.76,
-     "why": "Neither side scores freely, Dundee score below their chances away and recent meetings have had three goals or fewer."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Scottish Prem",
-   "home": "St Mirren",
-   "away": "Falkirk",
-   "xg_home": 0.95,
-   "xg_away": 1.5,
-   "book_over25": 1.69,
-   "basis": "Researched 04:10: St Mirren have lost four of their last five league games (form LLLLW, home LWDLL) and concede about two a game, while Falkirk come in on WWWLD and are among the league's better defences, so St Mirren's figure was trimmed slightly. The last six meetings were split three wins each, averaging 2.3 goals, and Falkirk lead the longer head-to-head record. Kick-off is 15:00 UK time and David Dickinson is the listed referee. No confirmed team news was found. Over 2.5 about 1.69.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "a": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "2X",
-     "conf": 0.74,
-     "why": "Falkirk are in good form and defend well, while St Mirren have lost four of their last five league games."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:00 PM",
-   "sort": 29961540,
-   "league": "Belgian Pro League",
-   "home": "Waasland-Beveren",
-   "away": "KV Mechelen",
-   "xg_home": 1.5,
-   "xg_away": 1.1,
-   "book_over25": 1.61,
-   "basis": "Researched 03:15: expected goals cut from the table figures toward a data model's 1.6 to 1.0 projection, which notes Mechelen score about a sixth fewer goals away than predicted. Beveren are 12th and Mechelen 15th, Beveren have lost four of their last five, and another model makes it close (35% Beveren, 28% draw). Both defences concede about 1.8 to 2.0 a game. Kick-off is 16:00 Belgian time. No confirmed team news was found. Over 2.5 about 1.61.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.73,
-     "why": "Both defences concede close to two goals a game, though neither attack is strong."
-    }
-   }
-  },
-  {
    "time": "Sat 11:15 PM",
-   "sort": 29961555,
-   "league": "LaLiga",
-   "home": "Valencia",
-   "away": "Espanyol",
-   "xg_home": 1.15,
-   "xg_away": 0.95,
-   "book_over25": 2.05,
-   "basis": "Researched 14:15: the sides are a point apart in mid-table. Valencia drew at Atlético last week and Danjuma has three goals in two games, but striker Hugo Duro is suspended and Diego López and Dieng are injured. Espanyol are without Moscardo and Calatrava, with top scorer cover Kike García out or doubtful. Valencia are about 2.13, the draw 3.35 and Espanyol 3.55; Over 2.5 about 2.05.",
+   "sort": 29981715,
+   "league": "La Liga",
+   "home": "Levante",
+   "away": "Valencia",
+   "xg_home": 1.2,
+   "xg_away": 1.15,
+   "book_over25": null,
+   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 16:15 Spanish time, 2 Jan; a few listings still show 3 Jan): Valencia derby between 18th-placed Levante and 15th-placed Valencia, four points apart. Models see an even game; Levante keep clean sheets only about a quarter of the time. No confirmed team news yet. Rechecked 11:07 PM MYT, 2 Jan: Sports Mole lists 15:15 UK on 2 Jan and tips 1-2 to Valencia (who have dominated this derby and just signed Ilias Akhomach on loan), though Sofascore and a few Spanish listings still show 3 Jan, so the date may change; Levante's Diego López Noguerol is out with a knee injury. Figures and pick unchanged.",
    "presets": {
-    "h": {
-     "att": 1
-    },
-    "a": {
-     "att": 1
-    },
+    "stakes": 1,
     "cp": {
      "tab": "Total",
      "sel": "Under 3.5",
-     "conf": 0.82,
-     "why": "Both teams score little, Valencia's home games are usually low scoring and each side is missing a forward."
-    }
-   }
-  },
-  {
-   "time": "Sat 11:30 PM",
-   "sort": 29961570,
-   "league": "Eredivisie",
-   "home": "Excelsior",
-   "away": "AZ Alkmaar",
-   "xg_home": 1.3,
-   "xg_away": 1.8,
-   "book_over25": null,
-   "basis": "Researched 14:15: AZ's expected goals trimmed slightly because Hornkamp, Oufkir, Schouten, Smit, Resink and goalkeeper Zoet are out and Patati is doubtful. Excelsior have no confirmed absentees, though Naujoks, Garden and Widell are listed as doubts with illness or knocks. Excelsior concede about two a game; no price was found.",
-   "presets": {
-    "a": {
-     "att": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.79,
-     "why": "Excelsior concede about two goals a game at home and AZ still score freely despite their absences."
+     "conf": 0.78,
+     "why": "An evenly matched derby between two struggling sides is more likely to be tight than wide open."
     }
    }
   },
   {
    "time": "Sun 12:00 AM",
-   "sort": 29961600,
-   "league": "Süper Lig",
-   "home": "Galatasaray",
-   "away": "Alanyaspor",
-   "xg_home": 2.35,
-   "xg_away": 0.75,
+   "sort": 29981760,
+   "league": "Ligue 1",
+   "home": "Brest",
+   "away": "Marseille",
+   "xg_home": 1.3,
+   "xg_away": 1.5,
    "book_over25": null,
-   "basis": "Researched 14:15: Galatasaray's expected goals cut because Osimhen (knee) and Rafael Leão (muscle) are out, with Deniz Gül expected up front; one site also lists Davinson Sánchez as suspended. Galatasaray lead with 38 points, are unbeaten at home and have won nine of the last ten meetings. Alanyaspor have one draw and four defeats in their last five (4 scored, 9 conceded) and miss Yusuf Özdemir and İbrahim Kaya. No price was found.",
+   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 17:00 French time, 2 Jan): Brest are near the top and Marseille are chasing Europe; prices are about Brest 2.83, draw 3.60, Marseille 2.65, and one model projects 1.4 v 1.5 goals. Ajorque (six goals) leads Brest's attack; no confirmed absences after the winter break. Rechecked 11:07 PM MYT, 2 Jan (kick-off 16:00 UK): Brest lose the suspended Pathé Mboup, Diambou is out or doubtful and Balde and Doumbia carry knocks, while Marseille miss defender Derek Cornelius. Prices are about 2.50, 3.40, 2.50 and several previews tip a 1-2 away win, with Marseille on 29 scored to Brest's 23, so Marseille's xG is nudged up and Brest's trimmed.",
    "presets": {
-    "h": {
-     "form": 1,
-     "att": 2
-    },
-    "a": {
-     "form": -1,
-     "att": 1
-    },
-    "ha": 2,
-    "cp": {
-     "tab": "Individual total 2",
-     "sel": "Under 1.5",
-     "conf": 0.8,
-     "why": "Alanyaspor have scored four goals in their last five games and face the unbeaten home leaders."
-    }
-   }
-  },
-  {
-   "time": "Sun 12:15 AM",
-   "sort": 29961615,
-   "league": "Serie B",
-   "home": "Empoli",
-   "away": "Sampdoria",
-   "xg_home": 1.2,
-   "xg_away": 1.3,
-   "book_over25": null,
-   "basis": "Researched 22:10: kick-off confirmed for Saturday 17:15 in Italy. Sampdoria have won their last two at home, against Modena and Vicenza, with Insigne their top scorer, but Mbabu and Ravanelli are fitness worries. Empoli drew 1-1 at Entella last time out; they have scored 15 goals all season and Sampdoria 18, so expected goals were trimmed from the table figures. No price was found.",
-   "presets": {
-    "a": {
-     "form": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.79,
-     "why": "Both teams have scored fewer than 20 league goals this season, so four or more goals looks unlikely."
-    }
-   }
-  },
-  {
-   "time": "Sun 1:00 AM",
-   "sort": 29961660,
-   "league": "Serie A",
-   "home": "AC Milan",
-   "away": "Como",
-   "xg_home": 1.6,
-   "xg_away": 1.25,
-   "book_over25": 1.71,
-   "basis": "Researched 14:15: expected goals raised from the table figures. Milan have won six of seven home league games, scoring 19, and drew at Napoli last week; Como are fifth but have kept no clean sheet in eight away games, and both teams scored in five of them. Como expect Douvikas up front with Nico Paz behind and Milla back on the bench; no major absences were found for either side. Milan were seen at about 2.50 to win and Over 2.5 about 1.71.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "stakes": 2,
     "cp": {
      "tab": "Total",
      "sel": "Over 1.5",
      "conf": 0.76,
-     "why": "Milan score freely at home and Como have conceded in every away game this season."
-    }
-   }
-  },
-  {
-   "time": "Sun 1:00 AM",
-   "sort": 29961660,
-   "league": "Coupe de France",
-   "home": "Chateaubriant",
-   "away": "Brest",
-   "xg_home": 0.75,
-   "xg_away": 2.0,
-   "book_over25": null,
-   "basis": "Researched 01:10: a French preview expects Brest to field Ajorque, Edjouma and Chotard and notes they have no official game until 2 January, so heavy rotation looks less likely; Brest's expected goals were still trimmed slightly for a cup tie away at a lower-league side. The same preview leans to fewer than four goals. No confirmed team news or price was found.",
-   "presets": {
-    "cp": {
-     "tab": "1X2",
-     "sel": "W2",
-     "conf": 0.7,
-     "why": "Brest are several divisions higher and are expected to field regulars such as Ajorque, with no league game until January."
-    }
-   }
-  },
-  {
-   "time": "Sun 1:00 AM",
-   "sort": 29961660,
-   "league": "Coupe de France",
-   "home": "Lannion",
-   "away": "Le Mans",
-   "xg_home": 0.96,
-   "xg_away": 1.73,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Lannion treated as a lower-league side; Le Mans rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 1:00 AM",
-   "sort": 29961660,
-   "league": "Coupe de France",
-   "home": "Racing Club de France",
-   "away": "Le Havre AC",
-   "xg_home": 0.95,
-   "xg_away": 1.55,
-   "book_over25": null,
-   "basis": "Researched 04:10: Le Havre won 1-0 at Lens in Ligue 1 on 5 December after a 3-1 home defeat to Strasbourg, and have a poor recent cup record, losing to lower-division sides in each of the last two seasons. Racing Club de France, an amateur side several divisions lower, won 4-1 at Loon-Plage and 2-1 at Saint-Martin-lez-Tatinghem in earlier rounds. Le Havre's expected goals were kept moderate because they score little and may rotate. No confirmed team news or price was found.",
-   "presets": {
-    "a": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "2X",
-     "conf": 0.77,
-     "why": "Le Havre are a top-flight side facing an amateur club, though they score little and have been knocked out by lower-league teams before."
-    }
-   }
-  },
-  {
-   "time": "Sun 1:00 AM",
-   "sort": 29961660,
-   "league": "Coupe de France",
-   "home": "St Paul en Jarez",
-   "away": "Troyes",
-   "xg_home": 0.96,
-   "xg_away": 1.42,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): St Paul en Jarez treated as a lower-league side; Troyes rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 1:00 AM",
-   "sort": 29961660,
-   "league": "Coupe de France",
-   "home": "Union Cosnoise",
-   "away": "AJ Auxerre",
-   "xg_home": 1.12,
-   "xg_away": 1.65,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Union Cosnoise treated as a lower-league side; AJ Auxerre rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 1:15 AM",
-   "sort": 29961675,
-   "league": "Belgian Pro League",
-   "home": "Cercle Brugge KSV",
-   "away": "Zulte-Waregem",
-   "xg_home": 1.5,
-   "xg_away": 1.3,
-   "book_over25": 1.63,
-   "basis": "Researched 02:10: kick-off confirmed by Sporza for Saturday 18:15 Belgian time. A data model makes Cercle about 45% to win, the draw 25% and Zulte 30%, with Under 4.5 about 79%, so expected goals were trimmed slightly. Cercle beat Mechelen 3-1 and Zulte won 1-0 at Lommel in their last league games; the two August meetings finished 3-3 and 2-2. No confirmed team news was found. Over 2.5 about 1.63.",
-   "presets": {
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.77,
-     "why": "Both defences concede well over a goal and a half a game and recent meetings have been high scoring."
+     "why": "Two attacking sides near the top, with a model projecting close to three goals."
     }
    }
   },
   {
    "time": "Sun 1:30 AM",
-   "sort": 29961690,
+   "sort": 29981850,
    "league": "Premier League",
-   "home": "Liverpool",
-   "away": "Tottenham Hotspur",
-   "xg_home": 1.85,
-   "xg_away": 1.2,
-   "book_over25": 1.65,
-   "basis": "Researched 14:15: expected goals raised well above the table figures, in line with the market. Liverpool are fourth, beat Bournemouth 4-2 in the cup in midweek and have had over 2.5 goals in eight of their last ten, but Van Dijk is a knee doubt and Gravenberch, Leoni, Bradley, Endo and Ekitike are out. Tottenham are 12th after a 2-0 defeat at Hull; Tonali and Van Hecke are expected back, but Simons, Odobert, Savio and Mudryk are out and Tosin has a calf injury. Liverpool are about 1.78 to 1.88 and Over 2.5 about 1.61 to 1.69.",
-   "presets": {
-    "h": {
-     "att": 1,
-     "def": 1
-    },
-    "a": {
-     "form": -1,
-     "att": 2
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.8,
-     "why": "Liverpool's games have been high scoring and both defences are missing players, so two goals or more is likely."
-    }
-   }
-  },
-  {
-   "time": "Sun 1:30 AM",
-   "sort": 29961690,
-   "league": "Bundesliga",
-   "home": "RB Leipzig",
-   "away": "Borussia Dortmund",
-   "xg_home": 1.75,
-   "xg_away": 1.45,
-   "book_over25": null,
-   "basis": "Researched 14:15: Dortmund's attack is marked down because top scorer Nmecha (7 goals) is suspended, and goalkeeper Kobel is out after knee surgery along with Can, Konstantelias, Kaba and Inácio. Leipzig lost 2-0 at Köln, have Estève back but are without Lukeba, Seiwald and Ouédraogo; they average almost three goals a game. No price was found.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "def": 1
-    },
-    "a": {
-     "att": 1,
-     "def": 1
-    },
-    "stakes": 2,
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.8,
-     "why": "Leipzig score and concede freely, and Dortmund are without their top scorer and first-choice goalkeeper."
-    }
-   }
-  },
-  {
-   "time": "Sun 1:30 AM",
-   "sort": 29961690,
-   "league": "LaLiga",
-   "home": "Osasuna",
-   "away": "Villarreal",
-   "xg_home": 1.2,
-   "xg_away": 1.35,
-   "book_over25": 1.69,
-   "basis": "Researched 14:15: expected goals pulled toward each other. Both sides played the Copa on Wednesday and are expected to rotate back. Osasuna are 12th, have Budimir (10 goals) but miss Bretones, Aitor Fernández, Bonel and Moi Gómez. Villarreal are eighth and unbeaten in seven, without Renato Veiga, Buchanan, Saliba and Diatta. Over 2.5 about 1.69.",
-   "presets": {
-    "h": {
-     "fat": 1,
-     "def": 1
-    },
-    "a": {
-     "form": 1,
-     "fat": 1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.74,
-     "why": "Both teams played in midweek and their expected goals are moderate, so four or more goals is unlikely."
-    }
-   }
-  },
-  {
-   "time": "Sun 1:45 AM",
-   "sort": 29961705,
-   "league": "Eredivisie",
-   "home": "Fortuna Sittard",
-   "away": "Sparta Rotterdam",
-   "xg_home": 2.0,
-   "xg_away": 1.3,
-   "book_over25": 1.57,
-   "basis": "Researched 00:07: kick-off confirmed for Saturday 18:45 Dutch time. Sparta concede about 2.6 goals a game and each of their last four away games had three goals or more, while Fortuna score and concede about 1.4 a game; Fortuna's expected goals were trimmed slightly from the table figure. No confirmed team news was found and Serdar Gözübüyük is the possible referee. Over 2.5 about 1.57.",
-   "presets": {
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.8,
-     "why": "Sparta concede more than two and a half goals a game and all of their last four away games had three goals or more."
-    }
-   }
-  },
-  {
-   "time": "Sun 2:00 AM",
-   "sort": 29961720,
-   "league": "Primeira Liga",
-   "home": "Alverca",
-   "away": "Gil Vicente",
-   "xg_home": 1.28,
-   "xg_away": 1.03,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Alverca 1.50 scored and 1.43 conceded a game over 14; Gil Vicente 1.00 scored and 1.00 conceded a game over 14. League average 1.36 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 2:30 AM",
-   "sort": 29961750,
-   "league": "Serie B",
-   "home": "Ascoli",
-   "away": "Modena",
-   "xg_home": 1.2,
-   "xg_away": 1.1,
-   "book_over25": null,
-   "basis": "Researched 01:10: expected goals changed from the table figures toward a data model that makes Ascoli about 41% to win, the draw 30% and Modena 29%, with Over 2.5 only about 42% and Under 3.5 about 79%. Ascoli drew 3-3 with Juve Stabia in their last game, while Modena concede about 0.7 a game. Kick-off is 19:30 in Italy. No confirmed team news or price was found.",
-   "presets": {
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.78,
-     "why": "Modena concede well under a goal a game and a data model makes four or more goals only about a one-in-five chance."
-    }
-   }
-  },
-  {
-   "time": "Sun 3:30 AM",
-   "sort": 29961810,
-   "league": "2. Bundesliga",
-   "home": "VfL Bochum",
-   "away": "1. FC Magdeburg",
-   "xg_home": 1.5,
+   "home": "AFC Bournemouth",
+   "away": "Aston Villa",
+   "xg_home": 1.45,
    "xg_away": 1.4,
-   "book_over25": 1.63,
-   "basis": "Researched 00:07: Bochum have won three league games in a row, scoring nine goals, so their expected goals rise from the table figure. Magdeburg have seven more points and four straight games with three goals or more, but a German preview says their top scorer is likely to miss out, so their figure is trimmed. Bookmakers make Bochum slight favourites and both teams to score is about 1.52. Over 2.5 about 1.63.",
+   "book_over25": 1.62,
+   "basis": "Checked 5:12 PM MYT, 1 Jan (kick-off 17:30 UK, 2 Jan, as most listings now show): Bournemouth are without Alex Tóth (hamstring) and Juanlu Sánchez (ankle), while Alex Scott is fit after an eye knock. Villa, with the league's best away attack, get João Gomes back from suspension and Lindelöf is due back. Previews expect goals for both (BTTS about 58%, Over 2.5 about 55-61%). Latest prices have Bournemouth about 2.25, draw 3.40, Villa 3.00 and Over 2.5 about 1.62, so Villa's xG is trimmed slightly. Rechecked 8:07 PM MYT: one preview now tips Villa draw no bet at about 2.25 and a 1-2 away win, while a form-only model is much lower on goals (Over 2.5 about 29%), so the figures are left as they are. Rechecked 12:07 AM MYT, 2 Jan: Squawka tips Villa draw no bet at 5/4 and a 1-2 away win, and one model gives Bournemouth 33%, draw 25%, Villa 42%; no new injuries, so figures and pick are unchanged. Rechecked 2:07 AM MYT: Tóth and Juanlu remain Bournemouth's only absentees and Villa arrive unbeaten in 12; no change. Rechecked 11:07 PM MYT: Sports Mole's preview still tips 1-2 to Villa and no new absences are reported; no change.",
    "presets": {
     "h": {
-     "form": 1
+     "def": 1
     },
-    "a": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.79,
+     "why": "Both sides score and concede regularly and Villa have the league's best away attack."
+    }
+   }
+  },
+  {
+   "time": "Sun 1:30 AM",
+   "sort": 29981850,
+   "league": "La Liga",
+   "home": "Real Sociedad",
+   "away": "Osasuna",
+   "xg_home": 1.55,
+   "xg_away": 1.0,
+   "book_over25": null,
+   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 18:30 Spanish time, 2 Jan; a few listings still show 3 Jan): Real Sociedad have lost four of their last five and keep conceding, while Osasuna's Ante Budimir has nine goals. Models lean slightly to the home side; no confirmed team news yet. Rechecked 11:07 PM MYT, 2 Jan (kick-off 17:30 UK): Sports Mole rules out Barrenetxea, Carlos Soler and Job Ochieng for Real Sociedad, with no other issues. Bookmakers have firmed on the home side (about 1.62, draw 4.20, Osasuna 5.00) and several previews tip 2-1, while one model has 1-1 the likeliest score (home 55%); Under 2.5 is about 2.30. Real Sociedad's xG is raised, the poor-form flag is replaced by an attacker-missing flag, and the pick's confidence is trimmed slightly.",
+   "presets": {
+    "h": {
      "att": 1
     },
     "cp": {
      "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.8,
-     "why": "Bochum have scored nine in three games and Magdeburg's last four games all had three goals or more."
-    }
-   }
-  },
-  {
-   "time": "Sun 3:45 AM",
-   "sort": 29961825,
-   "league": "Serie A",
-   "home": "AS Roma",
-   "away": "Juventus",
-   "xg_home": 1.5,
-   "xg_away": 1.25,
-   "book_over25": 1.69,
-   "basis": "Researched 16:10: Roma's expected goals cut well below the table figure because they lost their last two league games, to Bologna and in the derby with Lazio, and a top clash tends to be tighter. Captain Mancini is out with a torn ankle ligament and Molina is also out, so Balerdi is expected in the back three; Rensch is close to returning. Juventus' figure rises slightly against the weakened defence. Most fixture lists confirm Saturday 20:45 in Rome, though one Italian site still shows Sunday. Over 2.5 about 1.69.",
-   "presets": {
-    "h": {
-     "form": -1,
-     "def": 2
-    },
-    "stakes": 2,
-    "cp": {
-     "tab": "Total",
      "sel": "Under 3.5",
      "conf": 0.76,
-     "why": "Big games between these two are usually tight and Roma have lost their last two, though their defence is missing its captain."
-    }
-   }
-  },
-  {
-   "time": "Sun 3:45 AM",
-   "sort": 29961825,
-   "league": "Belgian Pro League",
-   "home": "Lommel SK",
-   "away": "RAAL La Louvière",
-   "xg_home": 1.7,
-   "xg_away": 0.85,
-   "book_over25": 1.69,
-   "basis": "Researched 03:15: La Louvière's expected goals trimmed toward a data model's 1.7 to 0.8 projection. Lommel are sixth and La Louvière 17th, having lost 14 of their last 20 and failed to score in nine of them; another model makes Lommel about 64% to win, the draw 25% and La Louvière 11%. Kick-off is 20:45 Belgian time. No confirmed team news was found. Over 2.5 about 1.69.",
-   "presets": {
-    "a": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Draw no bet",
-     "sel": "W1",
-     "conf": 0.8,
-     "why": "Lommel are sixth and at home against a side near the bottom that has failed to score in nine of its last 20 games."
-    }
-   }
-  },
-  {
-   "time": "Sun 3:45 AM",
-   "sort": 29961825,
-   "league": "Belgian Pro League",
-   "home": "Royal Charleroi SC",
-   "away": "Racing Genk",
-   "xg_home": 1.8,
-   "xg_away": 1.35,
-   "book_over25": 1.65,
-   "basis": "Researched 19:07: expected goals trimmed slightly from the table figures. Charleroi have lost one of their last five at home and a data preview makes them about 54% to win. Meetings since 2018 average three goals, with both teams scoring in two thirds of them. Lothar D'hondt is the listed referee. No confirmed team news was found. Over 2.5 about 1.65.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.78,
-     "why": "Both teams score regularly and meetings between them average three goals."
+     "why": "Osasuna score little away and previews expect a 2-1 or 1-1, so four or more goals would be unusual."
     }
    }
   },
   {
    "time": "Sun 4:00 AM",
-   "sort": 29961840,
-   "league": "LaLiga 2",
-   "home": "Almería",
-   "away": "Real Valladolid",
-   "xg_home": 1.85,
-   "xg_away": 1.05,
-   "book_over25": 1.65,
-   "basis": "Researched 20:10: expected goals trimmed slightly from the table figures. LaLiga's match page has Almería third and Valladolid 14th, with Valladolid winning two of eight away games (8 scored, 11 conceded); striker Latasa has seven goals for Valladolid. No confirmed team news was found. Over 2.5 about 1.65.",
+   "sort": 29982000,
+   "league": "La Liga",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "xg_home": 1.05,
+   "xg_away": 2.1,
+   "book_over25": null,
+   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 21:00 Spanish time, 2 Jan): champions Barcelona have about 71 league goals in 18 games and won the last five meetings 15-4 on aggregate, though Espanyol have not conceded two or more in four home games. Models put Over 2.5 at about 60-72% and Barcelona to score first at about 71%. Derby intensity is flagged. Rechecked 9:08 PM MYT: left-back Gerard Martín is suspended for Barcelona, who usually field near-full-strength sides in this derby; the xGenius model forecasts 1-2 with Espanyol about 13% to win. Rechecked 10:07 PM MYT: Espanyol are without midfielder Edu Expósito and Barcelona are chasing a 13th straight win; figures and pick unchanged. Rechecked 11:07 PM MYT: Espanyol arrive on five straight league wins (2-0 over Valencia last time) and this is the first derby since 2010-11 with both sides in La Liga's top five; Lamine Yamal and goalkeeper Joan García trained and are set to play for Barcelona. Espanyol's xG is nudged up and the pick's confidence trimmed. Rechecked 2:07 AM MYT, 2 Jan: no new absences beyond Gerard Martín's suspension and Edu Expósito; one model still has Barcelona 71% to score first, so figures and pick are unchanged. Rechecked 4:07 AM MYT: no new team news; no change. Rechecked 3:07 PM MYT: Espanyol striker Kike García is training fully after hamstring surgery and may make the squad; figures and pick unchanged. Rechecked 6:07 PM MYT: Sports Mole's latest preview lists Kike García (hamstring), Moscardó, Edu Expósito and Calatrava as confirmed absentees for Espanyol, while Barcelona miss De Jong (calf), Bardghji and the suspended Gerard Martín but Lamine Yamal is set to start after a hamstring absence; an Espanyol attack-missing flag is added, pick unchanged. Rechecked 11:07 PM MYT: Sports Mole's team news is unchanged and it still expects Espanyol to score but Barcelona to win; no change.",
    "presets": {
     "h": {
-     "form": 1
+     "form": 1,
+     "att": 1
     },
     "a": {
-     "form": -1
+     "form": 1
+    },
+    "stakes": 1,
+    "cp": {
+     "tab": "1X2",
+     "sel": "W2",
+     "conf": 0.62,
+     "why": "Barcelona have won the last five meetings and Espanyol have not beaten them at home in the league since 2007."
+    }
+   }
+  },
+  {
+   "time": "Sun 4:00 AM",
+   "sort": 29982000,
+   "league": "Ligue 1",
+   "home": "Monaco",
+   "away": "Nice",
+   "xg_home": 1.55,
+   "xg_away": 1.15,
+   "book_over25": null,
+   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 21:00 French time, 2 Jan): 5th-placed Monaco lost 4-2 at Rennes last time, while 11th-placed Nice lost 2-1 at home to Lens and have conceded in four straight games. Monaco are unbeaten at home (three wins, three draws); previews tip 2-1. Rechecked 4:07 AM MYT, 2 Jan: Golovin (calf) is a doubt and Brunner is out after hamstring surgery, but Vanderson is back from suspension; bet365 prices Monaco 1.73, draw 3.90, Nice 4.20, and WinDrawWin tips a 2-0 home win, so the pick's confidence is nudged up.",
+   "presets": {
+    "stakes": 1,
+    "h": {
+     "att": 1
     },
     "cp": {
      "tab": "Double chance",
      "sel": "1X",
      "conf": 0.77,
-     "why": "Almería are third and strong at home, while Valladolid have won only two of eight away games."
+     "why": "Monaco are unbeaten at home and Nice have lost their last game and conceded in four straight."
     }
    }
   },
   {
    "time": "Sun 4:00 AM",
-   "sort": 29961840,
-   "league": "Eredivisie",
-   "home": "FC Utrecht",
-   "away": "Heerenveen",
-   "xg_home": 1.45,
-   "xg_away": 2.35,
+   "sort": 29982000,
+   "league": "Ligue 1",
+   "home": "Troyes",
+   "away": "Rennes",
+   "xg_home": 1.1,
+   "xg_away": 1.6,
    "book_over25": null,
-   "basis": "Researched 22:10: kick-off confirmed for Saturday 21:00 Dutch time. Utrecht are near the bottom and concede about 2.75 a game, while Heerenveen are mid-table and score over two a game; expected goals were pulled slightly toward each other because Utrecht are at home and need points. No confirmed team news or price was found.",
+   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 21:00 French time, 2 Jan): Walid Regragui's first league game for Rennes, who are on a four-game winning run (6-0 in the cup) but have conceded in six straight league games and are without first-choice goalkeeper Samba. Promoted Troyes are just above the drop zone. Bookmakers have Rennes at about 1.73; models put Over 2.5 at about 56%. Rechecked 11:07 PM MYT, 2 Jan (kick-off 20:00 UK): 14th-placed Troyes are missing seven players, including Jérémy Le Douaron, while sixth-placed Rennes have three out; prices are about Troyes 3.30, draw 3.60, Rennes 1.95, and most previews tip a 1-2 away win with Lepaul leading Rennes' attack. A Troyes attacker-missing flag is added.",
    "presets": {
     "h": {
-     "form": -1,
-     "mot": 1
+     "mot": 1,
+     "att": 2
+    },
+    "a": {
+     "form": 1,
+     "def": 1
     },
     "cp": {
      "tab": "Total",
      "sel": "Over 1.5",
-     "conf": 0.83,
-     "why": "Utrecht's games average more than four goals and Heerenveen score over two a game."
+     "conf": 0.77,
+     "why": "Rennes are scoring well but have conceded in six straight league games and miss their first-choice keeper."
     }
    }
   },
   {
-   "time": "Sun 4:00 AM",
-   "sort": 29961840,
-   "league": "Coupe de France",
-   "home": "Saint-Pierre Milizac",
-   "away": "Paris Saint-Germain",
-   "xg_home": 0.6,
-   "xg_away": 2.6,
+   "time": "Sun 4:30 AM",
+   "sort": 29982030,
+   "league": "Primeira Liga",
+   "home": "Sporting CP",
+   "away": "Santa Clara",
+   "xg_home": 1.95,
+   "xg_away": 1.0,
    "book_over25": null,
-   "basis": "Researched 16:10: PSG's expected goals trimmed slightly because injury lists have Doué and Kvaratskhelia out with knee ligament injuries and Dembélé, Marquinhos, Mendes and goalkeeper Longoni out with thigh problems, and rotation is likely. Milizac are a fourth-tier side from Brittany who won 3-2 against Stade Pontivyen in the last round. German listings confirm Saturday 21:00 in France. No price was found.",
+   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 20:30 Lisbon time, 2 Jan): Sporting scored 14 and conceded five in their last five and have won 14 of the last 18 meetings, while Santa Clara have won one of their last five and four of their last five away games had two goals or fewer. No confirmed injuries found. Rechecked 9:08 PM MYT: Oddspedia lists kick-off at 20:30 UTC on 2 Jan and rates Sporting 62% to win with 2-0 the likeliest score; Luis Suárez has nine league goals. Rechecked 11:07 PM MYT, 2 Jan: the table is closer than first read, with Sporting third on 33 points and Santa Clara fourth on 29; Sporting lost 3-1 at Benfica on 29 Dec and miss three players, Santa Clara one. Prices are about 1.33, draw 4.60, Santa Clara 8.00 and previews tip 2-1 or 3-1, so Santa Clara's poor-form flag is removed and their xG raised.",
    "presets": {
-    "a": {
-     "att": 2,
-     "def": 1
-    },
     "cp": {
-     "tab": "Asian handicap",
-     "sel": "Handicap 2 (-1.5)",
+     "tab": "1X2",
+     "sel": "W1",
      "conf": 0.72,
-     "why": "PSG face a side several divisions lower, though they are missing several first-choice attackers and will rotate."
+     "why": "Sporting are strong at home and have won 14 of the last 18 meetings."
     }
    }
-  },
-  {
-   "time": "Sun 2:00 PM",
-   "sort": 29962440,
-   "league": "A-League",
-   "home": "Adelaide United FC",
-   "away": "Newcastle Jets",
-   "xg_home": 1.59,
-   "xg_away": 1.61,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Adelaide United FC 1.00 scored and 2.50 conceded a game over 6; Newcastle Jets 1.00 scored and 2.00 conceded a game over 5. League average 1.35 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 6:30 PM",
-   "sort": 29962710,
-   "league": "Süper Lig",
-   "home": "Genclerbirligi",
-   "away": "Çorum FK",
-   "xg_home": 1.65,
-   "xg_away": 1.56,
-   "book_over25": 1.83,
-   "basis": "Model estimate from league tables (not yet researched): Genclerbirligi 1.00 scored and 1.73 conceded a game over 15; Çorum FK 1.53 scored and 2.20 conceded a game over 15. League average 1.52 goals per team per game. Bookmaker Over 2.5 about 1.83.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 7:15 PM",
-   "sort": 29962755,
-   "league": "Eredivisie",
-   "home": "NEC Nijmegen",
-   "away": "ADO Den Haag",
-   "xg_home": 1.99,
-   "xg_away": 1.15,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): NEC Nijmegen 1.56 scored and 1.63 conceded a game over 16; ADO Den Haag 1.27 scored and 2.13 conceded a game over 15. League average 1.86 goals per team per game.",
-   "presets": {}
   },
   {
    "time": "Sun 7:30 PM",
-   "sort": 29962770,
+   "sort": 29982930,
    "league": "Serie A",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "xg_home": 1.3,
-   "xg_away": 1.3,
-   "book_over25": 1.91,
-   "basis": "Researched 23:10: Bologna reached the Coppa Italia quarter-finals on penalties against Palermo in midweek and have Pobega suspended and Ferguson injured, so their expected goals were trimmed for fatigue and absences. Fiorentina concede about two a game. Kick-off is 12:30 in Italy. Recent meetings finished 2-1, 2-2 and 3-2. Over 2.5 about 1.91.",
+   "home": "Inter",
+   "away": "Sassuolo",
+   "xg_home": 2.3,
+   "xg_away": 0.95,
+   "book_over25": null,
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 11:30 UK, 3 Jan): Inter top Serie A, scoring about 2.9 a game and conceding 1.3, while 14th-placed Sassuolo score about 1.5 and concede about 2.0 a game; Inter won the last meeting 5-0. No confirmed absences found yet, so Inter's xG is raised. No Over 2.5 price found. Rechecked 4:07 PM MYT: Inter are about 1.22 to win (too short for a pick) and have scored at least twice in each of their last eight home league games, while Sassuolo have won only three of their last 21 away; the pick moves to Inter scoring twice. Rechecked 5:07 PM MYT: Inter's official site confirms kick-off at 12:30 CET (11:30 UK) on 3 Jan, and notes Sassuolo arrive on back-to-back wins over Lecce and Parma, so Sassuolo's poor-form flag is removed and the pick's confidence trimmed slightly.",
    "presets": {
-    "a": {
-     "fat": 1,
-     "att": 1
-    },
     "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.72,
-     "why": "Bologna played extra time in midweek and are missing two midfielders, and Over 2.5 is priced near evens."
+     "tab": "Individual total 1",
+     "sel": "Over 1.5",
+     "conf": 0.73,
+     "why": "Inter have scored at least twice in each of their last eight home league games."
     }
    }
   },
   {
    "time": "Sun 8:00 PM",
-   "sort": 29962800,
-   "league": "Scottish Prem",
-   "home": "Aberdeen",
+   "sort": 29982960,
+   "league": "Scottish Premiership",
+   "home": "Rangers",
    "away": "Celtic",
-   "xg_home": 1.1,
-   "xg_away": 1.85,
+   "xg_home": 1.45,
+   "xg_away": 1.3,
    "book_over25": null,
-   "basis": "Researched 23:10: expected goals pulled toward a data model's 1.1 to 1.9 projection, which makes Celtic about 56% to win, Aberdeen 21% and the draw 23%, with Celtic's away scoring in line with their chances. Kick-off is 12:00 UK time at Pittodrie and David Dickinson is the possible referee. No confirmed team news or Over 2.5 price was found.",
-   "presets": {
-    "cp": {
-     "tab": "Double chance",
-     "sel": "2X",
-     "conf": 0.78,
-     "why": "Celtic score almost two a game away and the market makes Aberdeen only about one in five to win."
-    }
-   }
-  },
-  {
-   "time": "Sun 8:30 PM",
-   "sort": 29962830,
-   "league": "2. Bundesliga",
-   "home": "1. FC Heidenheim 1846",
-   "away": "TSV Eintracht Braunschweig",
-   "xg_home": 1.9,
-   "xg_away": 1.79,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): 1. FC Heidenheim 1846 1.73 scored and 2.00 conceded a game over 15; TSV Eintracht Braunschweig 1.53 scored and 1.53 conceded a game over 15. League average 1.48 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 8:30 PM",
-   "sort": 29962830,
-   "league": "2. Bundesliga",
-   "home": "Hannover 96",
-   "away": "Kaiserslautern",
-   "xg_home": 1.08,
-   "xg_away": 1.26,
-   "book_over25": 1.54,
-   "basis": "Model estimate from league tables (not yet researched): Hannover 96 1.20 scored and 1.73 conceded a game over 15; Kaiserslautern 1.13 scored and 1.07 conceded a game over 15. League average 1.48 goals per team per game. Bookmaker Over 2.5 about 1.54.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 8:30 PM",
-   "sort": 29962830,
-   "league": "2. Bundesliga",
-   "home": "SV Darmstadt 98",
-   "away": "SpVgg Greuther Fürth",
-   "xg_home": 1.31,
-   "xg_away": 1.17,
-   "book_over25": 1.74,
-   "basis": "Model estimate from league tables (not yet researched): SV Darmstadt 98 0.93 scored and 1.67 conceded a game over 15; SpVgg Greuther Fürth 1.07 scored and 1.73 conceded a game over 15. League average 1.48 goals per team per game. Bookmaker Over 2.5 about 1.74.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 8:30 PM",
-   "sort": 29962830,
-   "league": "Belgian Pro League",
-   "home": "Standard Liege",
-   "away": "Anderlecht",
-   "xg_home": 1.23,
-   "xg_away": 1.29,
-   "book_over25": 1.54,
-   "basis": "Model estimate from league tables (not yet researched): Standard Liege 1.79 scored and 1.57 conceded a game over 14; Anderlecht 1.36 scored and 0.86 conceded a game over 14. League average 1.58 goals per team per game. Bookmaker Over 2.5 about 1.54.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 9:00 PM",
-   "sort": 29962860,
-   "league": "League Two",
-   "home": "Colchester United",
-   "away": "Fleetwood Town",
-   "xg_home": 0.99,
-   "xg_away": 1.2,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Colchester United 1.00 scored and 1.39 conceded a game over 18; Fleetwood Town 1.26 scored and 1.11 conceded a game over 19. League average 1.36 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 9:00 PM",
-   "sort": 29962860,
-   "league": "LaLiga",
-   "home": "Rayo Vallecano",
-   "away": "Málaga",
-   "xg_home": 2,
-   "xg_away": 1.04,
-   "book_over25": 1.69,
-   "basis": "Model estimate from league tables (not yet researched): Rayo Vallecano 1.13 scored and 1.88 conceded a game over 16; Málaga 0.81 scored and 2.50 conceded a game over 16. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.69.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 9:00 PM",
-   "sort": 29962860,
-   "league": "LaLiga 2",
-   "home": "Albacete",
-   "away": "Mallorca",
-   "xg_home": 0.73,
-   "xg_away": 1.2,
-   "book_over25": 1.95,
-   "basis": "Model estimate from league tables (not yet researched): Albacete 1.17 scored and 1.56 conceded a game over 18; Mallorca 1.11 scored and 0.61 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 1.95.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 9:00 PM",
-   "sort": 29962860,
-   "league": "Süper Lig",
-   "home": "Samsunspor",
-   "away": "Gaziantep FK",
-   "xg_home": 1.59,
-   "xg_away": 1.2,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Samsunspor 1.27 scored and 2.40 conceded a game over 15; Gaziantep FK 0.71 scored and 1.71 conceded a game over 14. League average 1.52 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 9:30 PM",
-   "sort": 29962890,
-   "league": "Eredivisie",
-   "home": "Feyenoord Rotterdam",
-   "away": "FC Twente",
-   "xg_home": 1.7,
-   "xg_away": 1.6,
-   "book_over25": null,
-   "basis": "Researched 23:10: Feyenoord are sixth on 26 points and in crisis after Van Bronckhorst resigned following 11 games without a win, the last a 6-5 defeat at Groningen; interim coach Sipke Hulshoff takes his first game. Twente's good run ended with a 3-2 defeat at Go Ahead Eagles, and they won the last meeting 2-0. Expected goals were trimmed slightly for a top-half clash under a new coach. Kick-off is 14:30 Dutch time. No confirmed team news or price was found.",
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 12:00 UK, 3 Jan, Ibrox): Rangers ended 2026 with a 4-1 win over Hearts; Sports Mole's models lean to Rangers (about 41-51% to win, 2-1 the likeliest score, draw 23-37%). No confirmed team news found yet. Old Firm derbies are often tight and card-heavy, so Celtic's xG is trimmed slightly and the derby flag stays. Rechecked 3:07 PM MYT: Sports Mole's model still leans Rangers (about 41% win, 37% draw) and most listings confirm 12:00 UK on 3 Jan; no confirmed team news yet, so no change. Rechecked 5:07 PM MYT: Rangers won both Old Firm games in September (3-0 in the League Cup, 1-0 at Celtic Park); still no confirmed team news, so no change. Rechecked 6:07 PM MYT: Sky Sports says Rangers lead Celtic by four points at the top and are on a 21-game unbeaten run; figures and pick unchanged. Rechecked 7:07 PM MYT: Sky Sports confirms 12:00 UK kick-off and Sports Mole's model still has Rangers 41%, draw 37%, Celtic 22%; no confirmed team news, so no change. Rechecked 9:07 PM MYT: Squawka backs Rangers at Ibrox, where they lead by four points; still no confirmed team news, so no change. Rechecked 10:07 PM MYT: Sky Sports again confirms 12:00 UK kick-off; still no team news, so no change.",
    "presets": {
     "h": {
-     "form": -1
+     "form": 1
     },
-    "stakes": 2,
+    "stakes": 1,
     "cp": {
      "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.82,
-     "why": "Feyenoord's games average four and a half goals and Twente score more than two a game."
+     "sel": "Under 3.5",
+     "conf": 0.72,
+     "why": "Models make 2-1 and 1-1 the likeliest scores, and tense derbies rarely run to four goals."
     }
    }
-  },
-  {
-   "time": "Sun 9:30 PM",
-   "sort": 29962890,
-   "league": "Eredivisie",
-   "home": "SC Cambuur",
-   "away": "FC Groningen",
-   "xg_home": 2.65,
-   "xg_away": 2.38,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): SC Cambuur 2.00 scored and 2.19 conceded a game over 16; FC Groningen 2.38 scored and 2.38 conceded a game over 16. League average 1.86 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 9:45 PM",
-   "sort": 29962905,
-   "league": "Coupe de France",
-   "home": "Castanet",
-   "away": "Marseille",
-   "xg_home": 0.76,
-   "xg_away": 2.63,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Castanet treated as a lower-league side; Marseille rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 9:45 PM",
-   "sort": 29962905,
-   "league": "Coupe de France",
-   "home": "Lyon",
-   "away": "AS Nancy Lorraine",
-   "xg_home": 1.05,
-   "xg_away": 0.71,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Lyon rated from its league table; AS Nancy Lorraine rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 9:45 PM",
-   "sort": 29962905,
-   "league": "Coupe de France",
-   "home": "Paris FC",
-   "away": "Sochaux",
-   "xg_home": 1.74,
-   "xg_away": 0.43,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Paris FC rated from its league table; Sochaux rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 9:45 PM",
-   "sort": 29962905,
-   "league": "Coupe de France",
-   "home": "Sablé FC",
-   "away": "Stade Rennais",
-   "xg_home": 1.15,
-   "xg_away": 2.86,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Sablé FC treated as a lower-league side; Stade Rennais rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 9:45 PM",
-   "sort": 29962905,
-   "league": "Coupe de France",
-   "home": "Valenciennes",
-   "away": "Lille",
-   "xg_home": 0.6,
-   "xg_away": 1.65,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Valenciennes treated as a lower-league side; Lille rated from its league table. Cup sides often rotate.",
-   "presets": {}
   },
   {
    "time": "Sun 10:00 PM",
-   "sort": 29962920,
+   "sort": 29983080,
    "league": "Premier League",
-   "home": "Brighton & Hove Albion",
-   "away": "Ipswich Town",
-   "xg_home": 2.0,
-   "xg_away": 0.75,
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "xg_home": 1.65,
+   "xg_away": 1.5,
    "book_over25": null,
-   "basis": "Researched 23:10: expected goals cut well below the table figures. Brighton are third with the league's best defence (11 conceded in 15), but have drawn 0-0 twice in their last four league games and are without Mitoma, Ferguson, Dunk, Tzimas and Yalcouyé, with Chema Andrés suspended. Ipswich are 18th, have gone nine games without a win and lost 3-0 at home to Newcastle last time out. A data model makes Brighton about 74% to win; Michael Oliver is the listed referee. No Over 2.5 price was found.",
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 14:00 UK, 3 Jan): 10th-placed Chelsea (LWWDL) have scored 19 and conceded 15 in nine home games; João Pedro hit a hat-trick in the 3-1 win at Coventry. 8th-placed Newcastle have the league's best away points and Harvey Barnes is in top form, though they lost 2-1 at Man City on Boxing Day. One model projects 1.83 v 2.05 xG with BTTS 73% and Over 2.5 74%; SoccerNews tips Newcastle or draw at 1.98 (1xBet), so Newcastle's xG is raised. Rechecked 5:07 PM MYT: Chelsea are still without Reece James, Jorrel Hato and striker Emmanuel Emegha, with João Pedro expected to start; Squawka's model has Chelsea 46% and Newcastle 31%, so figures and pick are unchanged. Rechecked 8:07 PM MYT: WinDrawWin lists Newcastle's Dan Burn suspended after a red card, with Tino Livramento and Ewen Jaouen injured, so a Newcastle defender-missing flag is added; Chelsea arrive off a 4-0 win at Ipswich and the pick stays Over 1.5. Rechecked 10:07 PM MYT: BritBrief lists Emegha, Palestra, James, Hato and Anselmino injured with Welbeck a doubt and João Pedro set to start; Newcastle have scored in every away game this season, so no change.",
    "presets": {
-    "h": {
-     "att": 2,
+    "a": {
      "def": 1
     },
+    "cp": {
+     "tab": "Total",
+     "sel": "Over 1.5",
+     "conf": 0.8,
+     "why": "Chelsea's home games average close to four goals and Newcastle score well away."
+    }
+   }
+  },
+  {
+   "time": "Sun 10:00 PM",
+   "sort": 29983080,
+   "league": "Serie A",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "xg_home": 0.9,
+   "xg_away": 1.55,
+   "book_over25": null,
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 14:00 UK, 3 Jan): Udinese are bottom (form LLDLL, lost all of their last five at home), scoring about 0.6 and conceding 2.4 a game over their last five. Atalanta (WLDDL) are priced about 1.95, draw 3.60, Udinese 3.50; Udinese have won only one of 17 meetings since 2018, which averaged 3.2 goals. Krstović has seven goals for Atalanta. No confirmed absences found.",
+   "presets": {
+    "h": {
+     "form": -2
+    },
+    "cp": {
+     "tab": "Double chance",
+     "sel": "2X",
+     "conf": 0.75,
+     "why": "Bottom side Udinese have lost five straight at home and have won only one of 17 meetings with Atalanta since 2018."
+    }
+   }
+  },
+  {
+   "time": "Sun 11:15 PM",
+   "sort": 29983155,
+   "league": "La Liga",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "xg_home": 2.4,
+   "xg_away": 0.5,
+   "book_over25": null,
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 16:15 Spanish time, 3 Jan, per ESPN and other listings; moved from 16:00 UK): 2nd-placed Madrid have 47 scored and 14 conceded in 18, while 16th-placed Getafe have scored only 9 and conceded 26 in 17. Madrid have won 16 straight home games against Getafe and the xGenius model forecasts 3-0 with Madrid 85% to win. Mario Martín is a doubt for Getafe. Madrid's xG is raised.",
+   "presets": {
     "a": {
      "form": -1
     },
     "cp": {
-     "tab": "Draw no bet",
-     "sel": "W1",
-     "conf": 0.81,
-     "why": "Brighton have the league's best defence and Ipswich have gone nine games without a win, though Brighton are missing several attackers."
+     "tab": "Individual total 1",
+     "sel": "Over 1.5",
+     "conf": 0.77,
+     "why": "Madrid average over 2.5 goals a game and Getafe concede regularly while scoring almost nothing."
     }
    }
   },
   {
-   "time": "Sun 10:00 PM",
-   "sort": 29962920,
+   "time": "Mon 12:30 AM",
+   "sort": 29983230,
    "league": "Premier League",
-   "home": "Nottingham Forest",
-   "away": "Everton",
-   "xg_home": 1.19,
-   "xg_away": 1.05,
-   "book_over25": 2.05,
-   "basis": "Model estimate from league tables (not yet researched): Nottingham Forest 1.00 scored and 1.33 conceded a game over 15; Everton 1.13 scored and 1.40 conceded a game over 15. League average 1.40 goals per team per game. Bookmaker Over 2.5 about 2.05.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 10:00 PM",
-   "sort": 29962920,
-   "league": "Premier League",
-   "home": "Sunderland",
-   "away": "Crystal Palace",
-   "xg_home": 1.59,
-   "xg_away": 1.33,
-   "book_over25": 1.95,
-   "basis": "Model estimate from league tables (not yet researched): Sunderland 0.80 scored and 1.53 conceded a game over 15; Crystal Palace 1.33 scored and 2.40 conceded a game over 15. League average 1.40 goals per team per game. Bookmaker Over 2.5 about 1.95.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 10:00 PM",
-   "sort": 29962920,
-   "league": "Serie A",
-   "home": "Torino",
-   "away": "Cagliari",
-   "xg_home": 1.46,
-   "xg_away": 0.89,
-   "book_over25": 2.1,
-   "basis": "Model estimate from league tables (not yet researched): Torino 1.40 scored and 1.67 conceded a game over 15; Cagliari 0.73 scored and 1.40 conceded a game over 15. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 2.10.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 10:00 PM",
-   "sort": 29962920,
-   "league": "Serie A",
-   "home": "Venezia",
-   "away": "Monza",
-   "xg_home": 1.19,
-   "xg_away": 1.59,
-   "book_over25": 1.8,
-   "basis": "Model estimate from league tables (not yet researched): Venezia 0.67 scored and 1.73 conceded a game over 15; Monza 1.57 scored and 2.07 conceded a game over 14. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.80.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 10:00 PM",
-   "sort": 29962920,
-   "league": "Serie A",
-   "home": "Sassuolo",
-   "away": "Parma",
-   "xg_home": 1.54,
-   "xg_away": 1.11,
-   "book_over25": 1.8,
-   "basis": "Model estimate from league tables (not yet researched): Sassuolo 1.20 scored and 2.20 conceded a game over 15; Parma 0.73 scored and 1.73 conceded a game over 15. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.80. Kick-off moved: several fixture lists (fantacalcio.it, t-online, theScore) now give Sunday 20 December at 15:00 in Italy, not Saturday.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 10:00 PM",
-   "sort": 29962920,
-   "league": "Serie B",
-   "home": "Catanzaro",
-   "away": "Arezzo",
-   "xg_home": 1.76,
-   "xg_away": 1.04,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Catanzaro 1.35 scored and 1.71 conceded a game over 17; Arezzo 0.82 scored and 1.65 conceded a game over 17. League average 1.34 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 10:30 PM",
-   "sort": 29962950,
-   "league": "Bundesliga",
-   "home": "SC Freiburg",
-   "away": "VfB Stuttgart",
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
    "xg_home": 1.7,
-   "xg_away": 1.35,
+   "xg_away": 0.9,
    "book_over25": null,
-   "basis": "Researched 23:10: Freiburg's expected goals cut from the table figure because one fixture site lists their last five as WWLLL with 5 scored and 9 conceded, while Stuttgart's read WLWLD with 8 scored and 8 conceded. This is a Baden-Württemberg derby and Felix Zwayer is the possible referee; Stuttgart won the last meeting, a cup semi-final in April. No confirmed team news or price was found.",
+   "basis": "Checked 1:07 PM MYT, 2 Jan (kick-off 16:30 UK, 3 Jan; referee listed as Michael Oliver): City drew 0-0 at Everton on 29 Dec and report no fresh team news, with Haaland on 16 goals in 18; Spurs cannot use Omar Marmoush, on loan from City, and still have a long injury list, though they concede little away. Models make City 55-64% to win, one projecting 1.61 v 0.85 xG with Over 2.5 at only 44% and another tipping 1-0, so the goal estimate is trimmed from the earlier model figure. No Over 2.5 price found yet. Rechecked 7:07 PM MYT: BritBrief lists only Kovačić as injured for Enzo Maresca's City, and Sports Mole's model gives City about 64% to score first and 51% to lead at half-time; figures and pick unchanged. Rechecked 9:07 PM MYT: Squawka's preview expects a tight, low-scoring afternoon and one model still has City 55%, draw 25%, Spurs 20%; no new absences, so no change.",
    "presets": {
-    "h": {
-     "form": -1
+    "a": {
+     "att": 1
+    },
+    "cp": {
+     "tab": "Draw no bet",
+     "sel": "W1",
+     "conf": 0.72,
+     "why": "Models make City clear home favourites and Spurs are without loanee Marmoush and several injured players."
+    }
+   }
+  },
+  {
+   "time": "Mon 1:00 AM",
+   "sort": 29983260,
+   "league": "Serie A",
+   "home": "Parma",
+   "away": "Napoli",
+   "xg_home": 0.9,
+   "xg_away": 1.25,
+   "book_over25": null,
+   "basis": "Checked 1:07 PM MYT, 2 Jan (kick-off 17:00 UTC, 3 Jan, Stadio Tardini; time now confirmed by several listings): Napoli, now managed by Massimiliano Allegri, are favourites but Parma create few chances (chance-creation score 5.9 v Napoli's 10.1) and keep clean sheets only about a fifth of the time. WinDrawWin tips a 1-1 draw (Parma 28%, draw 34%, Napoli 38%) and the last meeting ended 1-1; De Bruyne has four goals for Napoli. No confirmed absences found, so the goal estimate is lowered.",
+   "presets": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.82,
+     "why": "Parma create few chances and previews expect a tight game, with 1-1 the tipped score."
+    }
+   }
+  },
+  {
+   "time": "Mon 1:30 AM",
+   "sort": 29983290,
+   "league": "Serie A",
+   "home": "Monza",
+   "away": "AC Milan",
+   "xg_home": 1.15,
+   "xg_away": 1.6,
+   "book_over25": null,
+   "basis": "Checked 2:07 PM MYT, 2 Jan (kick-off 17:30 UK / 18:30 CET, 3 Jan, U-Power Stadium, per most listings; a few sites still show 2 Jan, so the time may change): promoted Monza have won back-to-back home games and striker Gustavo Varela has 13 league goals in 15, while leaders Milan have won the last three meetings 6-1 on aggregate and eight of nine overall. The xGenius model forecasts 1-2 (Monza 26%, draw 25%, Milan 49%) and SoccerNews tips both teams to score at about 1.73 (1xBet), so Monza's xG is raised from the model figure. No confirmed absences found.",
+   "presets": {
+    "a": {
+     "form": 1
     },
     "stakes": 1,
     "cp": {
      "tab": "Total",
      "sel": "Over 1.5",
      "conf": 0.77,
-     "why": "Both teams have been conceding regularly and Stuttgart concede almost two a game."
+     "why": "Monza's Varela is scoring freely at home and Milan have scored at least twice in their last three wins over Monza."
     }
    }
   },
   {
-   "time": "Sun 10:30 PM",
-   "sort": 29962950,
-   "league": "Scottish Prem",
-   "home": "Rangers",
-   "away": "Heart of Midlothian",
-   "xg_home": 1.9,
-   "xg_away": 1.5,
+   "time": "Mon 1:30 AM",
+   "sort": 29983290,
+   "league": "Serie A",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "xg_home": 1.15,
+   "xg_away": 1.45,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Rangers 1.94 scored and 0.82 conceded a game over 17; Heart of Midlothian 2.88 scored and 1.41 conceded a game over 17. League average 1.56 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 11:00 PM",
-   "sort": 29962980,
-   "league": "Belgian Pro League",
-   "home": "Sint-Truidense",
-   "away": "KV Kortrijk",
-   "xg_home": 2.53,
-   "xg_away": 0.85,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Sint-Truidense 2.07 scored and 2.07 conceded a game over 14; KV Kortrijk 0.50 scored and 1.93 conceded a game over 14. League average 1.58 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 11:15 PM",
-   "sort": 29962995,
-   "league": "LaLiga",
-   "home": "Celta Vigo",
-   "away": "Atlético Madrid",
-   "xg_home": 0.97,
-   "xg_away": 1.57,
-   "book_over25": 1.91,
-   "basis": "Model estimate from league tables (not yet researched): Celta Vigo 0.87 scored and 1.20 conceded a game over 15; Atlético Madrid 2.18 scored and 1.29 conceded a game over 17. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.91.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 11:15 PM",
-   "sort": 29962995,
-   "league": "LaLiga 2",
-   "home": "Tenerife",
-   "away": "Real Oviedo",
-   "xg_home": 1.36,
-   "xg_away": 1.22,
-   "book_over25": 2.2,
-   "basis": "Model estimate from league tables (not yet researched): Tenerife 1.17 scored and 1.33 conceded a game over 18; Real Oviedo 1.33 scored and 1.39 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 2.20.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 11:30 PM",
-   "sort": 29963010,
-   "league": "Primeira Liga",
-   "home": "C.D. Nacional",
-   "away": "Moreirense",
-   "xg_home": 1.52,
-   "xg_away": 1.38,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): C.D. Nacional 1.00 scored and 1.71 conceded a game over 14; Moreirense 1.21 scored and 1.86 conceded a game over 14. League average 1.36 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Sun 11:45 PM",
-   "sort": 29963025,
-   "league": "Eredivisie",
-   "home": "Go Ahead Eagles",
-   "away": "Ajax Amsterdam",
-   "xg_home": 1.35,
-   "xg_away": 2.0,
-   "book_over25": null,
-   "basis": "Researched 23:10: Ajax's expected goals trimmed from the table figure toward a data model that makes them about 47% to win, Go Ahead 29% and the draw 23%, with 2-1 to Ajax the likeliest winning score. Ajax beat Utrecht 4-0 in their last league game and Arokodare is their top scorer; Go Ahead beat Twente 3-2 last time out, and the last two meetings both finished 2-2. Allard Lindhout is the listed referee. No confirmed team news or price was found.",
+   "basis": "Checked 2:07 PM MYT, 2 Jan (kick-off 17:30 UK, 3 Jan, Artemio Franchi): Doc's Sports lists Lazio well clear of a struggling Fiorentina in the standings, with US prices of Lazio about 1.82 and Fiorentina about 2.02 and the goals line set high at 3, so the total is raised and tilted towards Lazio. Fiorentina won three straight meetings 2-1 before last season's 2-2 draw. Standings data on the sites found look inconsistent and no confirmed team news was found, so figures stay moderate.",
    "presets": {
+    "h": {
+     "form": -1
+    },
     "a": {
      "form": 1
     },
     "cp": {
      "tab": "Total",
      "sel": "Over 1.5",
-     "conf": 0.8,
-     "why": "Go Ahead concede more than two a game and Ajax score freely, so two or more goals is likely."
-    }
-   }
-  },
-  {
-   "time": "Mon 12:00 AM",
-   "sort": 29963040,
-   "league": "Süper Lig",
-   "home": "Besiktas",
-   "away": "Caykur Rizespor",
-   "xg_home": 2.29,
-   "xg_away": 1.15,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Besiktas 2.43 scored and 1.21 conceded a game over 14; Caykur Rizespor 1.47 scored and 1.40 conceded a game over 15. League average 1.52 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 12:00 AM",
-   "sort": 29963040,
-   "league": "LaLiga 2",
-   "home": "Burgos",
-   "away": "Girona",
-   "xg_home": 1.15,
-   "xg_away": 1.47,
-   "book_over25": 1.95,
-   "basis": "Model estimate from league tables (not yet researched): Burgos 1.39 scored and 1.33 conceded a game over 18; Girona 1.67 scored and 0.94 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 1.95. Moved from Saturday: LaLiga's own match page lists Sunday 20 December at El Plantío, and two fixture lists give 17:00 in Spain.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 12:00 AM",
-   "sort": 29963040,
-   "league": "Primeira Liga",
-   "home": "Arouca",
-   "away": "Casa Pia",
-   "xg_home": 1.57,
-   "xg_away": 0.53,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Arouca 1.14 scored and 0.86 conceded a game over 14; Casa Pia 0.64 scored and 1.71 conceded a game over 14. League average 1.36 goals per team per game. Kick-off moved: two fixture sites now list Sunday 20 December at 16:00 UTC, though one older listing still shows Saturday evening.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 12:15 AM",
-   "sort": 29963055,
-   "league": "Serie B",
-   "home": "Palermo",
-   "away": "Virtus Entella",
-   "xg_home": 2.29,
-   "xg_away": 0.84,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Palermo 2.24 scored and 1.24 conceded a game over 17; Virtus Entella 0.88 scored and 1.35 conceded a game over 17. League average 1.34 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 12:30 AM",
-   "sort": 29963070,
-   "league": "Premier League",
-   "home": "Arsenal",
-   "away": "Manchester United",
-   "xg_home": 2.2,
-   "xg_away": 0.85,
-   "book_over25": 1.54,
-   "basis": "Researched 23:10: Arsenal are top with 34 points (25 scored, 12 conceded in 15) and beat Bournemouth 4-1 after a midweek defeat to Real Madrid, but Saka is out with a thigh injury and Zubimendi is doubtful. United are 19th with 32 goals conceded and have lost four of Pochettino's first five league games, most recently at Crystal Palace, with their defence short of players. Expected goals were trimmed from the table figures because Arsenal's attack averages under two a game. Over 2.5 about 1.54.",
-   "presets": {
-    "h": {
-     "form": 1,
-     "att": 1
-    },
-    "a": {
-     "form": -1,
-     "def": 1
-    },
-    "cp": {
-     "tab": "1X2",
-     "sel": "W1",
-     "conf": 0.72,
-     "why": "Arsenal are top and strong at home, while United are 19th and have lost four of their last five league games."
-    }
-   }
-  },
-  {
-   "time": "Mon 12:30 AM",
-   "sort": 29963070,
-   "league": "Bundesliga",
-   "home": "1. FC Union Berlin",
-   "away": "TSG Hoffenheim",
-   "xg_home": 1.15,
-   "xg_away": 1.6,
-   "book_over25": null,
-   "basis": "Researched 23:10: expected goals cut toward a data model that makes Hoffenheim about 44% to win, Union 31% and Over 2.5 about 56%. Union are 17th with the division's weakest attack and lost 2-1 at home to Hamburg in their last home game; Hoffenheim recently beat Bayern 3-1. No confirmed team news or price was found.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "a": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "2X",
-     "conf": 0.69,
-     "why": "Union have the league's weakest attack and Hoffenheim are in better form, though Union are at home."
-    }
-   }
-  },
-  {
-   "time": "Mon 12:30 AM",
-   "sort": 29963070,
-   "league": "Coupe de France",
-   "home": "Bressuire",
-   "away": "Anglet Genets",
-   "xg_home": 1.35,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Bressuire treated as a lower-league side; Anglet Genets treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 12:30 AM",
-   "sort": 29963070,
-   "league": "Coupe de France",
-   "home": "FC Fleury 91",
-   "away": "Concarneau",
-   "xg_home": 1.35,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): FC Fleury 91 treated as a lower-league side; Concarneau treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 12:30 AM",
-   "sort": 29963070,
-   "league": "Coupe de France",
-   "home": "Pays de Saint-Omer",
-   "away": "Racing Besancon",
-   "xg_home": 1.35,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Pays de Saint-Omer treated as a lower-league side; Racing Besancon treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 12:30 AM",
-   "sort": 29963070,
-   "league": "Coupe de France",
-   "home": "Riviera",
-   "away": "AS Monaco",
-   "xg_home": 0.76,
-   "xg_away": 2.03,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Riviera treated as a lower-league side; AS Monaco rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 12:30 AM",
-   "sort": 29963070,
-   "league": "Coupe de France",
-   "home": "US Marseille Endoume",
-   "away": "Bourg-Peronnas",
-   "xg_home": 1.35,
-   "xg_away": 1.13,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): US Marseille Endoume treated as a lower-league side; Bourg-Peronnas treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 1:00 AM",
-   "sort": 29963100,
-   "league": "Serie A",
-   "home": "Genoa",
-   "away": "Udinese",
-   "xg_home": 1.73,
-   "xg_away": 1.09,
-   "book_over25": 2.2,
-   "basis": "Model estimate from league tables (not yet researched): Genoa 1.07 scored and 1.57 conceded a game over 14; Udinese 1.07 scored and 2.20 conceded a game over 15. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 2.20.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 1:30 AM",
-   "sort": 29963130,
-   "league": "LaLiga",
-   "home": "Alavés",
-   "away": "Elche",
-   "xg_home": 1.8,
-   "xg_away": 1.05,
-   "book_over25": 1.87,
-   "basis": "Model estimate from league tables (not yet researched): Alavés 1.56 scored and 1.50 conceded a game over 16; Elche 1.06 scored and 1.63 conceded a game over 16. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 1.87.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 1:30 AM",
-   "sort": 29963130,
-   "league": "LaLiga",
-   "home": "Getafe",
-   "away": "Levante",
-   "xg_home": 0.92,
-   "xg_away": 1.36,
-   "book_over25": 2.15,
-   "basis": "Model estimate from league tables (not yet researched): Getafe 0.50 scored and 1.63 conceded a game over 16; Levante 1.38 scored and 1.88 conceded a game over 16. League average 1.53 goals per team per game. Bookmaker Over 2.5 about 2.15.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 1:30 AM",
-   "sort": 29963130,
-   "league": "LaLiga 2",
-   "home": "Real Sociedad II",
-   "away": "Córdoba",
-   "xg_home": 1.63,
-   "xg_away": 2.19,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Real Sociedad II 1.17 scored and 1.78 conceded a game over 18; Córdoba 2.00 scored and 1.72 conceded a game over 18. League average 1.34 goals per team per game. Moved from Saturday: LaLiga's own match page lists Sunday 20 December at Zubieta; the time is not confirmed, so 18:30 in Spain is kept.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 1:30 AM",
-   "sort": 29963130,
-   "league": "LaLiga 2",
-   "home": "FC Andorra",
-   "away": "Cádiz",
-   "xg_home": 1.62,
-   "xg_away": 1.69,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): FC Andorra 1.29 scored and 1.82 conceded a game over 17; Cádiz 1.44 scored and 1.56 conceded a game over 18. League average 1.34 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 1:30 AM",
-   "sort": 29963130,
-   "league": "LaLiga 2",
-   "home": "Sporting Gijón",
-   "away": "Leganés",
-   "xg_home": 1.28,
-   "xg_away": 0.91,
-   "book_over25": 2,
-   "basis": "Model estimate from league tables (not yet researched): Sporting Gijón 0.89 scored and 1.11 conceded a game over 18; Leganés 1.11 scored and 1.67 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 2.00.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 1:30 AM",
-   "sort": 29963130,
-   "league": "Belgian Pro League",
-   "home": "Union St.-Gilloise",
-   "away": "Club Brugge",
-   "xg_home": 1.94,
-   "xg_away": 1.06,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Union St.-Gilloise 2.71 scored and 0.57 conceded a game over 14; Club Brugge 2.50 scored and 1.00 conceded a game over 14. League average 1.58 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 2:00 AM",
-   "sort": 29963160,
-   "league": "Primeira Liga",
-   "home": "Estrela",
-   "away": "Maritimo",
-   "xg_home": 2.33,
-   "xg_away": 1.28,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Estrela 1.50 scored and 1.86 conceded a game over 14; Maritimo 1.00 scored and 2.15 conceded a game over 13. League average 1.36 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 2:15 AM",
-   "sort": 29963175,
-   "league": "Belgian Pro League",
-   "home": "KVC Westerlo",
-   "away": "KAA Gent",
-   "xg_home": 1.31,
-   "xg_away": 2.18,
-   "book_over25": 1.63,
-   "basis": "Model estimate from league tables (not yet researched): KVC Westerlo 1.93 scored and 2.50 conceded a game over 14; KAA Gent 1.64 scored and 0.86 conceded a game over 14. League average 1.58 goals per team per game. Bookmaker Over 2.5 about 1.63.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 2:30 AM",
-   "sort": 29963190,
-   "league": "Bundesliga",
-   "home": "Schalke 04",
-   "away": "Borussia Mönchengladbach",
-   "xg_home": 1.43,
-   "xg_away": 1.27,
-   "book_over25": 1.59,
-   "basis": "Model estimate from league tables (not yet researched): Schalke 04 0.69 scored and 1.62 conceded a game over 13; Borussia Mönchengladbach 1.38 scored and 2.62 conceded a game over 13. League average 1.75 goals per team per game. Bookmaker Over 2.5 about 1.59.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 3:00 AM",
-   "sort": 29963220,
-   "league": "LaLiga 2",
-   "home": "Ceuta",
-   "away": "Eibar",
-   "xg_home": 0.95,
-   "xg_away": 1.45,
-   "book_over25": 1.74,
-   "basis": "Researched 03:15: moved from Saturday because Foot Mercato, Fussballtransfers and two other fixture sites now list Sunday 20 December at 20:00 in Spain, though two prediction sites still show Saturday. Ceuta are bottom and winless in five league games (most recently 3-3 at Leganés), while Eibar are fifth; a data model projects 1.0 to 1.5 goals and another makes Eibar about 50% to win and the draw 28%. No confirmed team news was found. Over 2.5 about 1.74.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "cp": {
-     "tab": "Double chance",
-     "sel": "2X",
-     "conf": 0.75,
-     "why": "Eibar are fifth, while Ceuta are bottom and winless in five league games."
-    }
-   }
-  },
-  {
-   "time": "Mon 3:00 AM",
-   "sort": 29963220,
-   "league": "Eredivisie",
-   "home": "PSV Eindhoven",
-   "away": "PEC Zwolle",
-   "xg_home": 3.22,
-   "xg_away": 0.77,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): PSV Eindhoven 3.38 scored and 1.13 conceded a game over 16; PEC Zwolle 1.06 scored and 1.75 conceded a game over 16. League average 1.86 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 3:00 AM",
-   "sort": 29963220,
-   "league": "LaLiga",
-   "home": "Barcelona",
-   "away": "Real Sociedad",
-   "xg_home": 3.6,
-   "xg_away": 1.2,
-   "book_over25": null,
-   "basis": "Researched 23:10: Barcelona average four goals a game and coach Flick expects Pedri and Espart back for the last match of the year, while Real Sociedad concede two a game. Expected goals were cut from the table figure of almost five, which no model sustains. Sofascore and a Spanish fantasy site give 20:00 in Spain on Sunday (3:00 AM Monday in Malaysia), though one list still shows 17:00. No price was found.",
-   "presets": {
-    "h": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Individual total 1",
-     "sel": "Over 1.5",
-     "conf": 0.84,
-     "why": "Barcelona average four goals a game and Real Sociedad concede two a game, with Pedri expected back."
+     "conf": 0.76,
+     "why": "Bookmakers set the goals line at 3 and recent meetings have all had at least two goals."
     }
    }
   },
   {
    "time": "Mon 3:45 AM",
-   "sort": 29963265,
-   "league": "Serie A",
-   "home": "Atalanta",
-   "away": "Napoli",
-   "xg_home": 1.45,
-   "xg_away": 1.52,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Atalanta 1.79 scored and 1.93 conceded a game over 14; Napoli 1.33 scored and 1.07 conceded a game over 15. League average 1.53 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 4:00 AM",
-   "sort": 29963280,
-   "league": "LaLiga",
-   "home": "Deportivo",
-   "away": "Real Madrid",
+   "sort": 29983425,
+   "league": "Ligue 1",
+   "home": "Lens",
+   "away": "Paris Saint-Germain",
    "xg_home": 1.0,
-   "xg_away": 2.05,
+   "xg_away": 1.7,
    "book_over25": null,
-   "basis": "Researched 23:10: Real Madrid have confirmed centre-back Huijsen will miss the trip with a right-knee injury, and they played a Copa del Rey tie against Real Ávila in midweek, so Deportivo's expected goals rise slightly. Deportivo have Aubameyang up front. One fantasy data model makes Madrid about 75% to win and expects around three goals. No price was found.",
+   "basis": "Checked 4:07 PM MYT, 2 Jan (kick-off 19:45 UK, 3 Jan, Stade Bollaert-Delelis): leaders PSG are nine points clear and unbeaten away, while Lens' last five read LLWDL with Florian Thauvin their main threat. Best prices are about Lens 4.78, draw 4.63, PSG 1.70, and Squawka tips a 1-2 away win. No confirmed absences found yet, so Lens' xG is trimmed and PSG's nudged up from the model figure.",
    "presets": {
+    "h": {
+     "form": -1
+    },
     "a": {
-     "def": 1,
-     "fat": 1
+     "form": 1
     },
     "cp": {
-     "tab": "Draw no bet",
-     "sel": "W2",
-     "conf": 0.82,
-     "why": "Real Madrid score more than two and a half goals a game and models make them about 75% to win despite Huijsen's absence."
+     "tab": "Double chance",
+     "sel": "2X",
+     "conf": 0.79,
+     "why": "PSG are unbeaten away and nine points clear, and Lens have won just one of their last five."
     }
    }
   },
   {
-   "time": "Mon 4:00 AM",
-   "sort": 29963280,
-   "league": "LaLiga 2",
-   "home": "Castellón",
-   "away": "Granada",
-   "xg_home": 1.56,
-   "xg_away": 0.49,
-   "book_over25": 1.65,
-   "basis": "Model estimate from league tables (not yet researched): Castellón 1.89 scored and 0.33 conceded a game over 18; Granada 1.39 scored and 1.00 conceded a game over 18. League average 1.34 goals per team per game. Bookmaker Over 2.5 about 1.65.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 4:00 AM",
-   "sort": 29963280,
-   "league": "Coupe de France",
-   "home": "Lens",
-   "away": "Reipertswiller",
-   "xg_home": 2.79,
-   "xg_away": 0.69,
+   "time": "Mon 3:45 AM",
+   "sort": 29983425,
+   "league": "Serie A",
+   "home": "Bologna",
+   "away": "Juventus",
+   "xg_home": 1.1,
+   "xg_away": 1.1,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Lens rated from its league table; Reipertswiller treated as a lower-league side. Cup sides often rotate.",
+   "basis": "Checked 4:07 PM MYT, 2 Jan (kick-off 19:45 UK, 3 Jan, Renato Dall'Ara, confirmed by Fox Sports and other listings): third-placed Bologna host 10th-placed Juventus, but Bologna have not beaten Juve at home this century and recent meetings have been tight and low-scoring. WinDrawWin tips a 1-1 draw (Bologna 33%, draw 38%, Juve 29%) and another model leans slightly to Juve. No confirmed team news yet, so both xG figures are trimmed. Rechecked 9:07 PM MYT: TuttoMercatoWeb confirms kick-off at 20:45 Italian time on 3 Jan with Maresca refereeing, and expects Woltemade as Juve's lone striker with Yildiz pushing Nico González for a place; no absences reported, so no change.",
+   "presets": {
+    "cp": {
+     "tab": "Total",
+     "sel": "Under 3.5",
+     "conf": 0.8,
+     "why": "Meetings between these sides are usually tight and the models tip a 1-1 draw."
+    }
+   }
+  },
+  {
+   "time": "Tue 4:00 AM",
+   "sort": 29984880,
+   "league": "La Liga",
+   "home": "Real Betis",
+   "away": "Deportivo Alavés",
+   "xg_home": 1.6,
+   "xg_away": 0.95,
+   "book_over25": null,
+   "basis": "4 Jan, 20:00 UK time (some listings still show 3 Jan, so the date may change). Model estimate (not yet researched): Betis are a top-half side who score well at home; Alavés score few away. Figures are approximate.",
    "presets": {}
   },
   {
-   "time": "Mon 4:30 AM",
-   "sort": 29963310,
+   "time": "Tue 4:15 AM",
+   "sort": 29984895,
    "league": "Primeira Liga",
-   "home": "Santa Clara",
-   "away": "Vitória de Guimaraes",
-   "xg_home": 1.23,
-   "xg_away": 0.71,
-   "book_over25": 2,
-   "basis": "Model estimate from league tables (not yet researched): Santa Clara 1.43 scored and 0.86 conceded a game over 14; Vitória de Guimaraes 1.00 scored and 1.00 conceded a game over 14. League average 1.36 goals per team per game. Bookmaker Over 2.5 about 2.00.",
-   "presets": {}
-  },
-  {
-   "time": "Mon 4:00 PM",
-   "sort": 29964000,
-   "league": "A-League",
-   "home": "Macarthur FC",
-   "away": "Central Coast Mariners",
-   "xg_home": 1.65,
-   "xg_away": 0.85,
-   "book_over25": null,
-   "basis": "Model estimate (not yet researched): Macarthur have won three in a row, most recently 1-0 at Adelaide; Central Coast are winless with 6 scored and 13 conceded over 7. Macarthur's season goal totals were not confirmed, so their figure is approximate.",
-   "presets": {}
-  },
-  {
-   "time": "Tue 1:00 AM",
-   "sort": 29964540,
-   "league": "Süper Lig",
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
+   "home": "Estoril Praia",
+   "away": "Marítimo",
    "xg_home": 1.45,
-   "xg_away": 0.67,
+   "xg_away": 1.0,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Trabzonspor 2.13 scored and 0.73 conceded a game over 15; Kocaelispor 1.33 scored and 0.93 conceded a game over 15. League average 1.52 goals per team per game.",
+   "basis": "4 Jan, 20:15 UK time. Model estimate (not yet researched): Estoril are mid-table and open at home; Marítimo are among the weaker sides. Figures are approximate.",
    "presets": {}
   },
   {
-   "time": "Tue 2:45 AM",
-   "sort": 29964645,
-   "league": "Primeira Liga",
-   "home": "Rio Ave",
-   "away": "Benfica",
-   "xg_home": 0.65,
-   "xg_away": 3.23,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Rio Ave 0.93 scored and 1.93 conceded a game over 14; Benfica 2.92 scored and 0.77 conceded a game over 13. League average 1.36 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Tue 3:30 AM",
-   "sort": 29964690,
-   "league": "LaLiga 2",
-   "home": "Celta Fortuna",
-   "away": "Eldense",
-   "xg_home": 1.47,
-   "xg_away": 1.34,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Celta Fortuna 1.29 scored and 1.76 conceded a game over 17; Eldense 1.12 scored and 1.41 conceded a game over 17. League average 1.34 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Tue 4:00 AM",
-   "sort": 29964720,
+   "time": "Wed 3:30 AM",
+   "sort": 29986290,
    "league": "Premier League",
-   "home": "Chelsea",
-   "away": "Aston Villa",
+   "home": "Arsenal",
+   "away": "Brentford",
    "xg_home": 1.85,
-   "xg_away": 1.65,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Chelsea 2.00 scored and 1.80 conceded a game over 15; Aston Villa 1.80 scored and 1.53 conceded a game over 15. Trimmed because both sides are scoring well above their expected goals this season.",
-   "presets": {}
-  },
-  {
-   "time": "Tue 4:00 AM",
-   "sort": 29964720,
-   "league": "LaLiga",
-   "home": "Athletic Club",
-   "away": "Real Betis",
-   "xg_home": 1.69,
-   "xg_away": 1.16,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Athletic Club 1.67 scored and 1.07 conceded a game over 15; Real Betis 1.75 scored and 1.44 conceded a game over 16. League average 1.53 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Tue 4:45 AM",
-   "sort": 29964765,
-   "league": "Primeira Liga",
-   "home": "Famalicão",
-   "away": "FC Porto",
-   "xg_home": 0.81,
-   "xg_away": 2.23,
-   "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Famalicão 1.43 scored and 1.50 conceded a game over 14; FC Porto 2.43 scored and 0.64 conceded a game over 14. League average 1.36 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Tue 7:30 PM",
-   "sort": 29965650,
-   "league": "Turkish Cup",
-   "home": "Konyaspor",
-   "away": "Ümraniyespor",
-   "xg_home": 1.3,
    "xg_away": 0.95,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Konyaspor rated from its league table; Ümraniyespor treated as a lower-league side. Cup sides often rotate.",
+   "basis": "5 Jan, 19:30 UK time, model estimate (not yet researched): leaders Arsenal have about 29 scored and 15 conceded in 17; Brentford score freely (29) but rarely concede many. Figures are approximate.",
    "presets": {}
   },
   {
-   "time": "Tue 9:30 PM",
-   "sort": 29965770,
-   "league": "Turkish Cup",
-   "home": "Kasimpasa",
-   "away": "Malatya Yeşilyurt",
-   "xg_home": 1.95,
-   "xg_away": 0.65,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Kasimpasa rated from its league table; Malatya Yeşilyurt treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Tue 11:00 PM",
-   "sort": 29965860,
-   "league": "Turkish Cup",
-   "home": "Adana 01 FK",
-   "away": "Amed SFK",
-   "xg_home": 0.85,
-   "xg_away": 1.9,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Adana 01 FK treated as a lower-league side; Amed SFK rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Tue 11:30 PM",
-   "sort": 29965890,
-   "league": "Turkish Cup",
-   "home": "Istanbul Basaksehir",
-   "away": "Bursaspor",
-   "xg_home": 1.95,
-   "xg_away": 0.95,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Istanbul Basaksehir rated from its league table; Bursaspor treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Wed 1:30 AM",
-   "sort": 29966010,
-   "league": "Turkish Cup",
-   "home": "Fenerbahce",
-   "away": "24 Erzincanspor",
-   "xg_home": 2.7,
-   "xg_away": 0.55,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Fenerbahce rated from its league table; 24 Erzincanspor treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Wed 2:45 AM",
-   "sort": 29966085,
-   "league": "Primeira Liga",
-   "home": "Braga",
-   "away": "Académico de Viseu",
+   "time": "Wed 3:30 AM",
+   "sort": 29986290,
+   "league": "Premier League",
+   "home": "Brighton & Hove Albion",
+   "away": "AFC Bournemouth",
    "xg_home": 1.5,
-   "xg_away": 1.07,
+   "xg_away": 1.2,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Braga 1.36 scored and 1.21 conceded a game over 14; Académico de Viseu 1.29 scored and 1.36 conceded a game over 14. League average 1.36 goals per team per game.",
+   "basis": "5 Jan, 19:30 UK time, model estimate (not yet researched): Brighton have one of the league's best defences; Bournemouth score and concede about 1.5 a game. Figures are approximate.",
    "presets": {}
   },
   {
-   "time": "Wed 3:45 AM",
-   "sort": 29966145,
-   "league": "League One",
-   "home": "Mansfield Town",
-   "away": "Leyton Orient",
+   "time": "Wed 3:30 AM",
+   "sort": 29986290,
+   "league": "Premier League",
+   "home": "Everton",
+   "away": "Aston Villa",
    "xg_home": 1.05,
-   "xg_away": 1.42,
+   "xg_away": 1.35,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Mansfield Town 1.24 scored and 1.35 conceded a game over 17; Leyton Orient 1.59 scored and 1.06 conceded a game over 17. League average 1.39 goals per team per game. This rearranged date comes from one fixture list and has not been confirmed elsewhere.",
+   "basis": "5 Jan, 19:30 UK time, model estimate (not yet researched): Everton have been on a long winless run; Villa are in the top five with a strong defence. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Wed 3:30 AM",
+   "sort": 29986290,
+   "league": "Premier League",
+   "home": "Nottingham Forest",
+   "away": "Hull City",
+   "xg_home": 1.15,
+   "xg_away": 1.05,
+   "book_over25": null,
+   "basis": "5 Jan, 19:30 UK time, model estimate (not yet researched): Forest score only about one a game; promoted Hull score about 1.3 and concede about 1.1. Figures are approximate.",
    "presets": {}
   },
   {
    "time": "Wed 4:00 AM",
-   "sort": 29966160,
-   "league": "Supercoppa Italiana",
-   "home": "Internazionale",
-   "away": "Lazio",
-   "xg_home": 1.7,
-   "xg_away": 1.5,
+   "sort": 29986320,
+   "league": "Copa del Rey",
+   "home": "Rayo Majadahonda",
+   "away": "Atlético Madrid",
+   "xg_home": 0.6,
+   "xg_away": 2.1,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Internazionale 2.87 scored and 1.60 conceded a game over 15; Lazio 2.27 scored and 0.87 conceded a game over 15. One-off final at San Siro, Inter's own ground, with Lazio's figure trimmed because finals tend to be tighter.",
+   "basis": "Round of 16, 5 Jan, 21:00 Spanish time (single leg at the third-tier side's ground), model estimate (not yet researched): Atlético are a top-four La Liga side; Majadahonda play in Primera Federación. Expect some rotation. Figures are approximate.",
    "presets": {}
   },
   {
-   "time": "Wed 4:45 AM",
-   "sort": 29966205,
-   "league": "Primeira Liga",
-   "home": "Sporting CP",
-   "away": "Estoril",
-   "xg_home": 2.6,
-   "xg_away": 0.6,
+   "time": "Wed 4:15 AM",
+   "sort": 29986335,
+   "league": "Premier League",
+   "home": "Sunderland",
+   "away": "Liverpool",
+   "xg_home": 0.95,
+   "xg_away": 1.55,
    "book_over25": null,
-   "basis": "Model estimate from league tables (not yet researched): Sporting CP 2.21 scored and 1.07 conceded a game over 14; Estoril 0.62 scored and 1.77 conceded a game over 13. League average 1.36 goals per team per game.",
-   "presets": {}
-  },
-  {
-   "time": "Wed 6:00 PM",
-   "sort": 29967000,
-   "league": "Turkish Cup",
-   "home": "Bandırmaspor",
-   "away": "Genclerbirligi",
-   "xg_home": 1.2,
-   "xg_away": 1.15,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Bandırmaspor treated as a lower-league side; Genclerbirligi rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Wed 8:00 PM",
-   "sort": 29967120,
-   "league": "Turkish Cup",
-   "home": "Sivasspor",
-   "away": "Samsunspor",
-   "xg_home": 1.4,
-   "xg_away": 1.2,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Sivasspor treated as a lower-league side; Samsunspor rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Wed 9:00 PM",
-   "sort": 29967180,
-   "league": "Turkish Cup",
-   "home": "Erzurum BB",
-   "away": "Antalyaspor",
-   "xg_home": 1.25,
-   "xg_away": 0.95,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Erzurum BB rated from its league table; Antalyaspor treated as a lower-league side. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Wed 10:00 PM",
-   "sort": 29967240,
-   "league": "Turkish Cup",
-   "home": "Fatih Karagümrük",
-   "away": "Caykur Rizespor",
-   "xg_home": 1.05,
-   "xg_away": 1.5,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Fatih Karagümrük treated as a lower-league side; Caykur Rizespor rated from its league table. Cup sides often rotate.",
-   "presets": {}
-  },
-  {
-   "time": "Thu 12:00 AM",
-   "sort": 29967360,
-   "league": "Turkish Cup",
-   "home": "Alanyaspor",
-   "away": "1461 Trabzon",
-   "xg_home": 1.6,
-   "xg_away": 0.75,
-   "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Alanyaspor rated from its league table; 1461 Trabzon treated as a lower-league side. Cup sides often rotate.",
+   "basis": "5 Jan, 20:15 UK time, model estimate (not yet researched): Sunderland are among the lowest scorers; Liverpool are fourth but have a long injury list. Figures are approximate.",
    "presets": {}
   },
   {
    "time": "Thu 1:30 AM",
-   "sort": 29967450,
-   "league": "Turkish Cup",
-   "home": "Galatasaray",
-   "away": "Muşspor",
-   "xg_home": 2.9,
-   "xg_away": 0.5,
+   "sort": 29987610,
+   "league": "Serie A",
+   "home": "AC Milan",
+   "away": "Fiorentina",
+   "xg_home": 1.55,
+   "xg_away": 1.0,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Galatasaray rated from its league table; Muşspor treated as a lower-league side. Cup sides often rotate.",
+   "basis": "6 Jan, 17:30 UK time (Epiphany round), model estimate (not yet researched): Milan sit near the top and are strong at San Siro; Fiorentina are top half. Figures are approximate.",
    "presets": {}
   },
   {
-   "time": "Thu 6:00 PM",
-   "sort": 29968440,
-   "league": "Turkish Cup",
-   "home": "Gaziantep FK",
-   "away": "Balıkesirspor",
+   "time": "Thu 1:30 AM",
+   "sort": 29987610,
+   "league": "Serie A",
+   "home": "Atalanta",
+   "away": "Como",
    "xg_home": 1.5,
-   "xg_away": 0.85,
+   "xg_away": 1.1,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Gaziantep FK rated from its league table; Balıkesirspor treated as a lower-league side. Cup sides often rotate.",
+   "basis": "6 Jan, 17:30 UK time, model estimate (not yet researched): Atalanta score well at home; Como play open, attacking football. Figures are approximate.",
    "presets": {}
   },
   {
-   "time": "Fri 12:00 AM",
-   "sort": 29968800,
-   "league": "Turkish Cup",
-   "home": "Trabzonspor",
-   "away": "Sebatspor",
-   "xg_home": 2.4,
-   "xg_away": 0.55,
+   "time": "Thu 1:30 AM",
+   "sort": 29987610,
+   "league": "Serie A",
+   "home": "Juventus",
+   "away": "Torino",
+   "xg_home": 1.4,
+   "xg_away": 0.8,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Trabzonspor rated from its league table; Sebatspor treated as a lower-league side. Cup sides often rotate.",
+   "basis": "6 Jan, 17:30 UK time. Turin derby, model estimate (not yet researched): Juventus are hard to break down; Torino score few away and derbies tend to be tight. Figures are approximate.",
+   "presets": {
+    "stakes": 1
+   }
+  },
+  {
+   "time": "Thu 1:30 AM",
+   "sort": 29987610,
+   "league": "Serie A",
+   "home": "Lazio",
+   "away": "Inter",
+   "xg_home": 1.0,
+   "xg_away": 1.55,
+   "book_over25": null,
+   "basis": "6 Jan, 17:30 UK time, model estimate (not yet researched): Inter are among the league's top scorers; Lazio are top half and fairly tight at home. Figures are approximate.",
    "presets": {}
   },
   {
-   "time": "Fri 1:30 AM",
-   "sort": 29968890,
-   "league": "Turkish Cup",
-   "home": "Besiktas",
-   "away": "Eskişehirspor",
-   "xg_home": 2.5,
-   "xg_away": 0.6,
+   "time": "Thu 1:30 AM",
+   "sort": 29987610,
+   "league": "Serie A",
+   "home": "Napoli",
+   "away": "Cagliari",
+   "xg_home": 1.75,
+   "xg_away": 0.75,
    "book_over25": null,
-   "basis": "Cup tie, model estimate (not yet researched): Besiktas rated from its league table; Eskişehirspor treated as a lower-league side. Cup sides often rotate.",
+   "basis": "6 Jan, 17:30 UK time, model estimate (not yet researched): Napoli are strong at home with a tight defence; Cagliari score little away. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Thu 1:30 AM",
+   "sort": 29987610,
+   "league": "Serie A",
+   "home": "Venezia",
+   "away": "Roma",
+   "xg_home": 1.0,
+   "xg_away": 1.45,
+   "book_over25": null,
+   "basis": "6 Jan, 17:30 UK time, model estimate (not yet researched): Roma are a top-half side with a tight defence; promoted Venezia struggle for goals. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Thu 3:30 AM",
+   "sort": 29987730,
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Chelsea",
+   "xg_home": 1.2,
+   "xg_away": 1.6,
+   "book_over25": null,
+   "basis": "6 Jan, 19:30 UK time, model estimate (not yet researched): Palace have conceded a league-high 38 and have a long injury list; Chelsea score freely but concede too. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Thu 3:30 AM",
+   "sort": 29987730,
+   "league": "Premier League",
+   "home": "Fulham",
+   "away": "Tottenham Hotspur",
+   "xg_home": 1.25,
+   "xg_away": 1.2,
+   "book_over25": null,
+   "basis": "6 Jan, 19:30 UK time, model estimate (not yet researched): Fulham have struggled for goals; Tottenham have a long injury list. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Thu 3:30 AM",
+   "sort": 29987730,
+   "league": "Premier League",
+   "home": "Ipswich Town",
+   "away": "Coventry City",
+   "xg_home": 1.3,
+   "xg_away": 1.15,
+   "book_over25": null,
+   "basis": "6 Jan, 19:30 UK time, model estimate (not yet researched): two of the league's leakiest defences (Ipswich about 35 conceded, Coventry about 34) in a relegation six-pointer. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Thu 4:00 AM",
+   "sort": 29987760,
+   "league": "Premier League",
+   "home": "Manchester United",
+   "away": "Newcastle United",
+   "xg_home": 1.3,
+   "xg_away": 1.35,
+   "book_over25": null,
+   "basis": "6 Jan, about 20:00 UK time (kick-off time provisional), model estimate (not yet researched): United have conceded about two a game this season; Newcastle concede about 1.6 a game but score regularly. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Thu 4:00 AM",
+   "sort": 29987760,
+   "league": "Copa del Rey",
+   "home": "CE Europa",
+   "away": "Real Madrid",
+   "xg_home": 0.6,
+   "xg_away": 2.3,
+   "book_over25": null,
+   "basis": "Round of 16, 6 Jan, 21:00 Spanish time at the small Nou Sardenya, model estimate (not yet researched): Real Madrid score well over two a game; third-tier Europa knocked out Rayo and Málaga. Expect rotation. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Thu 4:15 AM",
+   "sort": 29987775,
+   "league": "Premier League",
+   "home": "Leeds United",
+   "away": "Manchester City",
+   "xg_home": 1.05,
+   "xg_away": 1.5,
+   "book_over25": null,
+   "basis": "6 Jan, 20:15 UK time, model estimate (not yet researched): Leeds have the league's best defence and a strong home record; City score well over two a game. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Fri 2:00 AM",
+   "sort": 29989080,
+   "league": "Copa del Rey",
+   "home": "CD Castellón",
+   "away": "Real Betis",
+   "xg_home": 1.1,
+   "xg_away": 1.6,
+   "book_over25": null,
+   "basis": "Round of 16, 7 Jan, 19:00 Spanish time, model estimate (not yet researched): Segunda side Castellón play open, attacking football; Betis also play La Liga on 4 Jan, so rotation is likely. Figures are approximate.",
+   "presets": {
+    "a": {
+     "fat": 1
+    }
+   }
+  },
+  {
+   "time": "Fri 3:00 AM",
+   "sort": 29989140,
+   "league": "Copa del Rey",
+   "home": "CD Tenerife",
+   "away": "Sevilla",
+   "xg_home": 1.0,
+   "xg_away": 1.35,
+   "book_over25": null,
+   "basis": "Round of 16, 7 Jan, 19:00 Canary time, model estimate (not yet researched): Segunda side Tenerife at home to mid-table Sevilla, who score modestly. Figures are approximate.",
+   "presets": {
+    "trav": 1
+   }
+  },
+  {
+   "time": "Fri 4:00 AM",
+   "sort": 29989200,
+   "league": "Copa del Rey",
+   "home": "Sporting Gijón",
+   "away": "Barcelona",
+   "xg_home": 0.9,
+   "xg_away": 2.3,
+   "book_over25": null,
+   "basis": "Round of 16, 7 Jan, 21:00 Spanish time at El Molinón, model estimate (not yet researched): Barcelona score well over two a game; Segunda side Sporting are lively at home. Barcelona also play Espanyol on 3 Jan. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Fri 4:00 AM",
+   "sort": 29989200,
+   "league": "Copa del Rey",
+   "home": "Valencia",
+   "away": "Deportivo Alavés",
+   "xg_home": 1.3,
+   "xg_away": 0.95,
+   "book_over25": null,
+   "basis": "Round of 16, 7 Jan, 21:00 Spanish time, model estimate (not yet researched): two La Liga sides who both score modestly; Alavés also play Betis on 4 Jan. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Sat 3:00 AM",
+   "sort": 29990580,
+   "league": "Eredivisie",
+   "home": "FC Twente",
+   "away": "Fortuna Sittard",
+   "xg_home": 1.75,
+   "xg_away": 1.05,
+   "book_over25": null,
+   "basis": "8 Jan, 20:00 Dutch time, model estimate (not yet researched): Twente are a top-half side who score well at home; Fortuna Sittard are lower mid-table and concede regularly away. Figures are approximate.",
+   "presets": {}
+  },
+  {
+   "time": "Sat 3:30 AM",
+   "sort": 29990610,
+   "league": "Bundesliga",
+   "home": "Borussia Dortmund",
+   "away": "Mainz 05",
+   "xg_home": 1.9,
+   "xg_away": 1.0,
+   "book_over25": null,
+   "basis": "8 Jan, 20:30 German time (kick-off time provisional), the Bundesliga's return from its winter break, model estimate (not yet researched): Dortmund are strong at home; Mainz score modestly away. Figures are approximate.",
    "presets": {}
   }
  ]
