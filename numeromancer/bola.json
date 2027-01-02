@@ -1,48 +1,9 @@
 {
- "updated": "2027-01-02T23:07:00+08:00",
- "window": "Sat 11:15 PM – Sat 3:30 AM (MYT) · hourly update by Claude",
+ "updated": "2027-01-03T00:07:00+08:00",
+ "window": "Sun 1:30 AM – Sat 3:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
  "matches": [
-  {
-   "time": "Sat 11:15 PM",
-   "sort": 29981715,
-   "league": "La Liga",
-   "home": "Levante",
-   "away": "Valencia",
-   "xg_home": 1.2,
-   "xg_away": 1.15,
-   "book_over25": null,
-   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 16:15 Spanish time, 2 Jan; a few listings still show 3 Jan): Valencia derby between 18th-placed Levante and 15th-placed Valencia, four points apart. Models see an even game; Levante keep clean sheets only about a quarter of the time. No confirmed team news yet. Rechecked 11:07 PM MYT, 2 Jan: Sports Mole lists 15:15 UK on 2 Jan and tips 1-2 to Valencia (who have dominated this derby and just signed Ilias Akhomach on loan), though Sofascore and a few Spanish listings still show 3 Jan, so the date may change; Levante's Diego López Noguerol is out with a knee injury. Figures and pick unchanged.",
-   "presets": {
-    "stakes": 1,
-    "cp": {
-     "tab": "Total",
-     "sel": "Under 3.5",
-     "conf": 0.78,
-     "why": "An evenly matched derby between two struggling sides is more likely to be tight than wide open."
-    }
-   }
-  },
-  {
-   "time": "Sun 12:00 AM",
-   "sort": 29981760,
-   "league": "Ligue 1",
-   "home": "Brest",
-   "away": "Marseille",
-   "xg_home": 1.3,
-   "xg_away": 1.5,
-   "book_over25": null,
-   "basis": "Checked 8:40 PM MYT, 1 Jan (kick-off 17:00 French time, 2 Jan): Brest are near the top and Marseille are chasing Europe; prices are about Brest 2.83, draw 3.60, Marseille 2.65, and one model projects 1.4 v 1.5 goals. Ajorque (six goals) leads Brest's attack; no confirmed absences after the winter break. Rechecked 11:07 PM MYT, 2 Jan (kick-off 16:00 UK): Brest lose the suspended Pathé Mboup, Diambou is out or doubtful and Balde and Doumbia carry knocks, while Marseille miss defender Derek Cornelius. Prices are about 2.50, 3.40, 2.50 and several previews tip a 1-2 away win, with Marseille on 29 scored to Brest's 23, so Marseille's xG is nudged up and Brest's trimmed.",
-   "presets": {
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.76,
-     "why": "Two attacking sides near the top, with a model projecting close to three goals."
-    }
-   }
-  },
   {
    "time": "Sun 1:30 AM",
    "sort": 29981850,
@@ -52,9 +13,12 @@
    "xg_home": 1.45,
    "xg_away": 1.4,
    "book_over25": 1.62,
-   "basis": "Checked 5:12 PM MYT, 1 Jan (kick-off 17:30 UK, 2 Jan, as most listings now show): Bournemouth are without Alex Tóth (hamstring) and Juanlu Sánchez (ankle), while Alex Scott is fit after an eye knock. Villa, with the league's best away attack, get João Gomes back from suspension and Lindelöf is due back. Previews expect goals for both (BTTS about 58%, Over 2.5 about 55-61%). Latest prices have Bournemouth about 2.25, draw 3.40, Villa 3.00 and Over 2.5 about 1.62, so Villa's xG is trimmed slightly. Rechecked 8:07 PM MYT: one preview now tips Villa draw no bet at about 2.25 and a 1-2 away win, while a form-only model is much lower on goals (Over 2.5 about 29%), so the figures are left as they are. Rechecked 12:07 AM MYT, 2 Jan: Squawka tips Villa draw no bet at 5/4 and a 1-2 away win, and one model gives Bournemouth 33%, draw 25%, Villa 42%; no new injuries, so figures and pick are unchanged. Rechecked 2:07 AM MYT: Tóth and Juanlu remain Bournemouth's only absentees and Villa arrive unbeaten in 12; no change. Rechecked 11:07 PM MYT: Sports Mole's preview still tips 1-2 to Villa and no new absences are reported; no change.",
+   "basis": "Checked 5:12 PM MYT, 1 Jan (kick-off 17:30 UK, 2 Jan, as most listings now show): Bournemouth are without Alex Tóth (hamstring) and Juanlu Sánchez (ankle), while Alex Scott is fit after an eye knock. Villa, with the league's best away attack, get João Gomes back from suspension and Lindelöf is due back. Previews expect goals for both (BTTS about 58%, Over 2.5 about 55-61%). Latest prices have Bournemouth about 2.25, draw 3.40, Villa 3.00 and Over 2.5 about 1.62, so Villa's xG is trimmed slightly. Rechecked 8:07 PM MYT: one preview now tips Villa draw no bet at about 2.25 and a 1-2 away win, while a form-only model is much lower on goals (Over 2.5 about 29%), so the figures are left as they are. Rechecked 12:07 AM MYT, 2 Jan: Squawka tips Villa draw no bet at 5/4 and a 1-2 away win, and one model gives Bournemouth 33%, draw 25%, Villa 42%; no new injuries, so figures and pick are unchanged. Rechecked 2:07 AM MYT: Tóth and Juanlu remain Bournemouth's only absentees and Villa arrive unbeaten in 12; no change. Rechecked 11:07 PM MYT: Sports Mole's preview still tips 1-2 to Villa and no new absences are reported; no change. Rechecked 12:07 AM MYT, 3 Jan: Sports Mole says Villa must replace centre-back Tyrone Mings and may switch back to a 4-2-3-1, so a Villa defender-missing flag is added; the xGenius model now has the result level (37% each, 2-1 the likeliest score) with prices about 2.20, 3.50, 3.00. Pick unchanged.",
    "presets": {
     "h": {
+     "def": 1
+    },
+    "a": {
      "def": 1
     },
     "cp": {
@@ -278,7 +242,7 @@
    "xg_home": 2.4,
    "xg_away": 0.5,
    "book_over25": null,
-   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 16:15 Spanish time, 3 Jan, per ESPN and other listings; moved from 16:00 UK): 2nd-placed Madrid have 47 scored and 14 conceded in 18, while 16th-placed Getafe have scored only 9 and conceded 26 in 17. Madrid have won 16 straight home games against Getafe and the xGenius model forecasts 3-0 with Madrid 85% to win. Mario Martín is a doubt for Getafe. Madrid's xG is raised.",
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 16:15 Spanish time, 3 Jan, per ESPN and other listings; moved from 16:00 UK): 2nd-placed Madrid have 47 scored and 14 conceded in 18, while 16th-placed Getafe have scored only 9 and conceded 26 in 17. Madrid have won 16 straight home games against Getafe and the xGenius model forecasts 3-0 with Madrid 85% to win. Mario Martín is a doubt for Getafe. Madrid's xG is raised. Rechecked 12:07 AM MYT, 3 Jan: Madrid play a Copa del Rey tie three days later, so some rotation is possible, but the xGenius model still forecasts 3-0 (Madrid 85%); figures and pick unchanged.",
    "presets": {
     "a": {
      "form": -1
