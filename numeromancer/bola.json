@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-03T03:07:00+08:00",
+ "updated": "2027-01-03T04:07:00+08:00",
  "window": "Sun 7:30 PM – Sat 3:30 AM (MYT) · hourly update by Claude",
  "by": "Claude",
  "note": "Base expected goals and factors (team news, weather, referee, travel, stakes) estimated by Claude from public previews and news.",
@@ -13,7 +13,7 @@
    "xg_home": 2.5,
    "xg_away": 1.2,
    "book_over25": 1.33,
-   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 11:30 UK, 3 Jan): Inter top Serie A, scoring about 2.9 a game and conceding 1.3, while 14th-placed Sassuolo score about 1.5 and concede about 2.0 a game; Inter won the last meeting 5-0. No confirmed absences found yet, so Inter's xG is raised. No Over 2.5 price found. Rechecked 4:07 PM MYT: Inter are about 1.22 to win (too short for a pick) and have scored at least twice in each of their last eight home league games, while Sassuolo have won only three of their last 21 away; the pick moves to Inter scoring twice. Rechecked 5:07 PM MYT: Inter's official site confirms kick-off at 12:30 CET (11:30 UK) on 3 Jan, and notes Sassuolo arrive on back-to-back wins over Lecce and Parma, so Sassuolo's poor-form flag is removed and the pick's confidence trimmed slightly. Rechecked 2:07 AM MYT, 3 Jan: no new absences reported for either side; no change. Rechecked 3:07 AM MYT, 3 Jan: Inter are in fact second (37 points from 16) behind leaders Lazio, and their games have been wild, with four of their last five producing at least six goals (a 5-1 win at Lecce, 3-3 v Torino, 4-4 at Frosinone, 4-4 at Atalanta); Inter have conceded in four of their last five at home and Sassuolo have scored in four of their last five away, though Sassuolo have conceded the most goals in the league. Over 2.5 is priced about 1.33 and WinDrawWin tips 3-0, so both xG figures are raised and the pick moves to Over 2.5.",
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 11:30 UK, 3 Jan): Inter top Serie A, scoring about 2.9 a game and conceding 1.3, while 14th-placed Sassuolo score about 1.5 and concede about 2.0 a game; Inter won the last meeting 5-0. No confirmed absences found yet, so Inter's xG is raised. No Over 2.5 price found. Rechecked 4:07 PM MYT: Inter are about 1.22 to win (too short for a pick) and have scored at least twice in each of their last eight home league games, while Sassuolo have won only three of their last 21 away; the pick moves to Inter scoring twice. Rechecked 5:07 PM MYT: Inter's official site confirms kick-off at 12:30 CET (11:30 UK) on 3 Jan, and notes Sassuolo arrive on back-to-back wins over Lecce and Parma, so Sassuolo's poor-form flag is removed and the pick's confidence trimmed slightly. Rechecked 2:07 AM MYT, 3 Jan: no new absences reported for either side; no change. Rechecked 3:07 AM MYT, 3 Jan: Inter are in fact second (37 points from 16) behind leaders Lazio, and their games have been wild, with four of their last five producing at least six goals (a 5-1 win at Lecce, 3-3 v Torino, 4-4 at Frosinone, 4-4 at Atalanta); Inter have conceded in four of their last five at home and Sassuolo have scored in four of their last five away, though Sassuolo have conceded the most goals in the league. Over 2.5 is priced about 1.33 and WinDrawWin tips 3-0, so both xG figures are raised and the pick moves to Over 2.5. Rechecked 4:07 AM MYT, 3 Jan: TuttoMercatoWeb names Di Bello as referee and expects Calhanoglu to start, with Pio Esposito favoured over Thuram up front; no absences reported, so no change.",
    "presets": {
     "cp": {
      "tab": "Total",
@@ -91,15 +91,15 @@
    }
   },
   {
-   "time": "Mon 12:00 AM",
-   "sort": 29983200,
+   "time": "Sun 11:15 PM",
+   "sort": 29983155,
    "league": "La Liga",
    "home": "Real Madrid",
    "away": "Getafe",
    "xg_home": 2.4,
    "xg_away": 0.5,
    "book_over25": null,
-   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 16:15 Spanish time, 3 Jan, per ESPN and other listings; moved from 16:00 UK): 2nd-placed Madrid have 47 scored and 14 conceded in 18, while 16th-placed Getafe have scored only 9 and conceded 26 in 17. Madrid have won 16 straight home games against Getafe and the xGenius model forecasts 3-0 with Madrid 85% to win. Mario Martín is a doubt for Getafe. Madrid's xG is raised. Rechecked 12:07 AM MYT, 3 Jan: Madrid play a Copa del Rey tie three days later, so some rotation is possible, but the xGenius model still forecasts 3-0 (Madrid 85%); figures and pick unchanged. Rechecked 3:07 AM MYT, 3 Jan: several listings now give kick-off as 17:00 CET (16:00 UK), so the time is moved to midnight MYT, but check it. SoccerNews says Mourinho's Madrid are eight points behind Barcelona and have won 10 of 11 at the Bernabeu, though Getafe won 1-0 there last March; another model makes Madrid 86% to win. Figures and pick unchanged.",
+   "basis": "Checked 12:07 PM MYT, 2 Jan (kick-off 16:15 Spanish time, 3 Jan, per ESPN and other listings; moved from 16:00 UK): 2nd-placed Madrid have 47 scored and 14 conceded in 18, while 16th-placed Getafe have scored only 9 and conceded 26 in 17. Madrid have won 16 straight home games against Getafe and the xGenius model forecasts 3-0 with Madrid 85% to win. Mario Martín is a doubt for Getafe. Madrid's xG is raised. Rechecked 12:07 AM MYT, 3 Jan: Madrid play a Copa del Rey tie three days later, so some rotation is possible, but the xGenius model still forecasts 3-0 (Madrid 85%); figures and pick unchanged. Rechecked 3:07 AM MYT, 3 Jan: several listings now give kick-off as 17:00 CET (16:00 UK), so the time is moved to midnight MYT, but check it. SoccerNews says Mourinho's Madrid are eight points behind Barcelona and have won 10 of 11 at the Bernabeu, though Getafe won 1-0 there last March; another model makes Madrid 86% to win. Figures and pick unchanged. Rechecked 4:07 AM MYT, 3 Jan: ESPN and OddsCalendar both list kick-off at 16:15 CET (15:15 UK), so the time is moved back to 11:15 PM MYT; no new absences reported. No change.",
    "presets": {
     "a": {
      "form": -1
@@ -141,66 +141,21 @@
    "home": "Parma",
    "away": "Napoli",
    "xg_home": 0.8,
-   "xg_away": 1.35,
+   "xg_away": 1.25,
    "book_over25": null,
-   "basis": "Checked 1:07 PM MYT, 2 Jan (kick-off 17:00 UTC, 3 Jan, Stadio Tardini; time now confirmed by several listings): Napoli, now managed by Massimiliano Allegri, are favourites but Parma create few chances (chance-creation score 5.9 v Napoli's 10.1) and keep clean sheets only about a fifth of the time. WinDrawWin tips a 1-1 draw (Parma 28%, draw 34%, Napoli 38%) and the last meeting ended 1-1; De Bruyne has four goals for Napoli. No confirmed absences found, so the goal estimate is lowered. Rechecked 3:07 AM MYT, 3 Jan: SoccerNews says Parma are bottom and have scored no more than once in 10 of their last 11 games, while Allegri's Napoli are under pressure; one model has Parma 7%, draw 33%, Napoli 60%. Parma's xG is trimmed and Napoli's nudged up; the pick stays Under 3.5.",
+   "basis": "Checked 1:07 PM MYT, 2 Jan (kick-off 17:00 UTC, 3 Jan, Stadio Tardini; time now confirmed by several listings): Napoli, now managed by Massimiliano Allegri, are favourites but Parma create few chances (chance-creation score 5.9 v Napoli's 10.1) and keep clean sheets only about a fifth of the time. WinDrawWin tips a 1-1 draw (Parma 28%, draw 34%, Napoli 38%) and the last meeting ended 1-1; De Bruyne has four goals for Napoli. No confirmed absences found, so the goal estimate is lowered. Rechecked 3:07 AM MYT, 3 Jan: SoccerNews says Parma are bottom and have scored no more than once in 10 of their last 11 games, while Allegri's Napoli are under pressure; one model has Parma 7%, draw 33%, Napoli 60%. Parma's xG is trimmed and Napoli's nudged up; the pick stays Under 3.5. Rechecked 4:07 AM MYT, 3 Jan: TuttoMercatoWeb confirms 18:00 Italian time with La Penna refereeing, and says Allegri still has several absences, with Rrahmani and De Bruyne caught up in transfer talk and Lucca already sold to Genoa (Di Lorenzo is back in training). An attacker-missing flag is added for Napoli and their xG trimmed; the pick stays Under 3.5 with slightly higher confidence.",
    "presets": {
     "h": {
      "form": -1
+    },
+    "a": {
+     "att": 1
     },
     "cp": {
      "tab": "Total",
      "sel": "Under 3.5",
-     "conf": 0.83,
+     "conf": 0.84,
      "why": "Parma create few chances and previews expect a tight game, with 1-1 the tipped score."
-    }
-   }
-  },
-  {
-   "time": "Mon 1:30 AM",
-   "sort": 29983290,
-   "league": "Serie A",
-   "home": "Monza",
-   "away": "AC Milan",
-   "xg_home": 1.15,
-   "xg_away": 1.6,
-   "book_over25": null,
-   "basis": "Checked 2:07 PM MYT, 2 Jan (kick-off 17:30 UK / 18:30 CET, 3 Jan, U-Power Stadium, per most listings; a few sites still show 2 Jan, so the time may change): promoted Monza have won back-to-back home games and striker Gustavo Varela has 13 league goals in 15, while leaders Milan have won the last three meetings 6-1 on aggregate and eight of nine overall. The xGenius model forecasts 1-2 (Monza 26%, draw 25%, Milan 49%) and SoccerNews tips both teams to score at about 1.73 (1xBet), so Monza's xG is raised from the model figure. No confirmed absences found. Rechecked 2:07 AM MYT, 3 Jan: prices are about Monza 4.60, draw 3.75, Milan 1.73, and one preview says Milan have seven players out and Monza three, with a 1-2 tipped; Sports Mole and some betting sites list kick-off at 19:45 UK on 2 Jan instead, so the time is uncertain. Figures and pick unchanged. Rechecked 3:07 AM MYT, 3 Jan: Football Web Pages now lists this game at 17:30 UK on 3 Jan; Milan have won their last six meetings with Monza and are unbeaten away (4-4-0), while Monza's Akinsanmiro limped off injured in their last game. No change.",
-   "presets": {
-    "a": {
-     "form": 1
-    },
-    "stakes": 1,
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.77,
-     "why": "Monza's Varela is scoring freely at home and Milan have scored at least twice in their last three wins over Monza."
-    }
-   }
-  },
-  {
-   "time": "Mon 1:30 AM",
-   "sort": 29983290,
-   "league": "Serie A",
-   "home": "Fiorentina",
-   "away": "Lazio",
-   "xg_home": 1.2,
-   "xg_away": 1.6,
-   "book_over25": 1.6,
-   "basis": "Checked 2:07 PM MYT, 2 Jan (kick-off 17:30 UK, 3 Jan, Artemio Franchi): Doc's Sports lists Lazio well clear of a struggling Fiorentina in the standings, with US prices of Lazio about 1.82 and Fiorentina about 2.02 and the goals line set high at 3, so the total is raised and tilted towards Lazio. Fiorentina won three straight meetings 2-1 before last season's 2-2 draw. Standings data on the sites found look inconsistent and no confirmed team news was found, so figures stay moderate. Rechecked 2:07 AM MYT, 3 Jan: leaders Lazio are unbeaten (13 wins, 3 draws, 40 scored, 15 conceded) while Fiorentina are 17th (21 scored, 34 conceded, form LLWLL) and miss Sottil; prices are about Fiorentina 3.45, draw 3.80, Lazio 2.00, Over 2.5 about 1.60 and BTTS Yes about 1.51, with 1-2 the common tip. Both xG figures are raised and the pick's confidence too. Sports Mole and several betting sites list kick-off at 14:00 UK on 2 Jan, so this game may already have been played; check the time before betting. Rechecked 3:07 AM MYT, 3 Jan: Football Web Pages now lists this game at 17:30 UK on 3 Jan, and no result for 2 Jan was found, so it stays on Sunday night.",
-   "presets": {
-    "h": {
-     "form": -1
-    },
-    "a": {
-     "form": 1
-    },
-    "cp": {
-     "tab": "Total",
-     "sel": "Over 1.5",
-     "conf": 0.78,
-     "why": "Bookmakers set the goals line at 3 and recent meetings have all had at least two goals."
     }
    }
   },
